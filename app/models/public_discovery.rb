@@ -133,9 +133,8 @@ class PublicDiscovery
   end
 
   # Home events use the Organization block's meeting place, so the venue name
-  # and postal address cannot drift. Any other location is a PostalAddress only
-  # when it already contains a venue name, a numbered street, and city, state,
-  # and ZIP. Otherwise the name is one line and the address is omitted.
+  # and postal address cannot drift. Other venues can have a PostalAddress when
+  # the location contains a numbered street, city, state, and ZIP.
   def self.place_for(name)
     text = name.to_s.strip
     return if text.empty?
@@ -176,17 +175,15 @@ class PublicDiscovery
     return unless match
 
     parts = match[:prefix].split(",").map(&:strip).compact_blank
-    street = parts.last
-    return unless parts.size > 1 && street_line?(street)
+    street = parts.pop
+    return unless street && street_line?(street)
 
-    name = parts[0..-2].join(", ").squish
-    return if name.empty?
-
-    {
+    place = {
       "@type" => "Place",
-      "name" => name,
       "address" => PublicPost.postal_address(street, match[:locality].squish, match[:region], match[:postal])
     }
+    place["name"] = parts.join(", ").squish if parts.any?
+    place
   end
 
   def self.street_line?(text)

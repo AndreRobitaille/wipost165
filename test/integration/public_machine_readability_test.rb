@@ -52,7 +52,8 @@ class PublicMachineReadabilityTest < ActionDispatch::IntegrationTest
   end
 
   def where_text
-    css_select("dt").find { |node| node.text == "Where" }.parent.at_css("dd").text
+    location = css_select("dd.event-location").sole
+    (location.at_css(".event-map > span") || location).text.strip
   end
 
   def event_schema_for(attrs)
@@ -416,9 +417,20 @@ class PublicMachineReadabilityTest < ActionDispatch::IntegrationTest
     refute loose["location"].key?("address")
     refute loose.key?("endDate")
 
-    street_only = event_schema_for("id" => "street_only", "ends_at" => nil, "location" => "100 Main Street\nManitowoc, WI 54220")
-    assert_equal "100 Main Street Manitowoc, WI 54220", street_only.dig("location", "name")
-    refute street_only["location"].key?("address")
+    [ "100 Main Street, Manitowoc, WI 54220", "100 Main Street\nManitowoc, WI 54220" ].each do |location|
+      street_only = event_schema_for("id" => "street_only", "ends_at" => nil, "location" => location)
+      place = street_only.fetch("location")
+      assert_equal "Place", place["@type"]
+      refute place.key?("name")
+      assert_equal({
+        "@type" => "PostalAddress",
+        "streetAddress" => "100 Main Street",
+        "addressLocality" => "Manitowoc",
+        "addressRegion" => "WI",
+        "postalCode" => "54220",
+        "addressCountry" => "US"
+      }, place["address"])
+    end
 
     ambiguous = event_schema_for(
       "id" => "ambiguous_venue",
