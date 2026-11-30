@@ -32,7 +32,7 @@ class LaunchSiteTest < ActionDispatch::IntegrationTest
 
   test "calendar and map links use the published occasion on direct pages and in the dialog" do
     event = fixture("events").fetch("events").first.merge(
-      "title" => "Brat fry, lunch & music", "location" => "Riverside Park, 1 Main St, Two Rivers, WI",
+      "title" => "Brat fry, lunch & music", "location" => "Riverside Park, 1 Main St\nTwo Rivers, WI",
       "ends_at" => "2026-10-03T21:00:00-05:00")
     path = event_path(event["id"])
     url = "https://wipost165.org#{path}"
@@ -55,10 +55,13 @@ class LaunchSiteTest < ActionDispatch::IntegrationTest
           assert_equal [ "calendar.google.com", "/calendar/render", "_blank" ], [ google_url.host, google_url.path, google["target"] ]
           assert_equal [ event["title"], "20261003T230000Z/20261004T020000Z", event["location"], url ],
             query.values_at("text", "dates", "location", "details")
-          map = URI(css_select("a.event-map").sole["href"])
-          assert_select ".event-map[aria-label=?] .event-tool", "View on map — #{event["location"]}", text: "View on map"
+          map_link = css_select("a.event-map").sole
+          map = URI(map_link["href"])
+          assert_equal event["location"], css_select(".event-map > span:first-child").sole.text
+          assert_equal "View on map — #{event["location"]}", map_link["aria-label"]
+          assert_select ".event-map .event-tool", text: "View on map"
           assert_equal "www.google.com", map.host
-          assert_equal({ "api" => "1", "query" => event["location"] }, Rack::Utils.parse_query(map.query))
+          assert_equal({ "api" => "1", "query" => event["location"].squish }, Rack::Utils.parse_query(map.query))
         end
         get event_calendar_path(event["id"])
         assert_response :success
