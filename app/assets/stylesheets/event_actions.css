@@ -9,6 +9,7 @@
 }
 .event-details .event-when > span,
 .event-details .event-map > span:first-child { min-width: 0; overflow-wrap: anywhere; }
+.event-details .event-map > span:first-child { white-space: pre-line; }
 .event-calendar { position: relative; flex: none; max-inline-size: 100%; }
 .event-calendar, .event-map .event-tool { inline-size: min(11rem, 100%); }
 .event-when time { display: block; text-wrap: pretty; }
