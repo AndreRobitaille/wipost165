@@ -94,6 +94,14 @@ modal requests. Direct URLs and JavaScript-disabled links still render full even
 pages. Hover prefetch is disabled on these cards so a full-page response cannot
 be substituted for the modal fragment. Closing clears the frame; reopening reads
 through the same authenticated client and freshness checks.
+In both editions, Add to calendar opens one inline iCalendar event on phones and
+tablets. The device handles the file. Desktop visitors choose Apple Calendar
+or a prefilled Google Calendar entry. Both include the public detail URL for
+schedule changes. All-day entries retain their exclusive end date. Start-only
+entries identify the missing end time. Each calendar request rechecks the
+published event. Physical locations open directly from the published place text
+using Android’s `geo:` handler, an Apple Maps link on iOS or iPadOS, or
+Google Maps on desktop.
 If content expires while other request work is running, the page is replaced with
 an unavailable state rather than returning expired dynamic content.
 
