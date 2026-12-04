@@ -55,6 +55,6 @@ gem "kamal", "~> 2.12", require: false
 gem "minitest-mock", "~> 5.27", group: :test
 
 # JSON 3 takes parser options as keywords. Rails 8.1.4+ ActiveSupport::JSON.decode matches that.
-gem "json", "~> 3.1"
+gem "json", "~> 3.2"
 
 gem "icalendar", "~> 2.14"

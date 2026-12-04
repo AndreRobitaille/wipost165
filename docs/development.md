@@ -4,7 +4,7 @@ For what to build, use [ROADMAP](ROADMAP.md). Read [PURPOSE](PURPOSE.md) and
 [UI/UX and visual guidance](UI_UX_GUIDE.md) before shaping public features; this
 document covers runtime, data consumption, and verification commands.
 
-Ruby 4.0.6, Rails 8.1, Propshaft, Hotwire/importmap. This is a database-free public
+Ruby 4.0.10, Rails 8.1, Propshaft, Hotwire/importmap. This is a database-free public
 consumer of the reviewed [publishing contract](public-publishing-api-v1.md).
 There is no public-site editor, login system, upload endpoint, database connection,
 or background worker. The earlier development databases were not dropped; the
