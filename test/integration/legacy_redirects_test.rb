@@ -37,6 +37,16 @@ class LegacyRedirectsTest < ActionDispatch::IntegrationTest
     end
   end
 
+  test "legacy redirects preserve repeated, escaped, and blank query values" do
+    query = "ref=first&ref=second&path=a%2Fb&empty=&literal=%2B"
+
+    LEGACY_PATHS.each do |legacy, destination|
+      get "#{legacy}?#{query}"
+      assert_response :moved_permanently
+      assert_equal "http://www.example.com#{destination}?#{query}", response.headers["Location"]
+    end
+  end
+
   test "nearby unknown paths stay not found and the live pages are not redirected" do
     %w[/homes /contactus /about-post /about-post-1650 /home.html].each do |path|
       get path
