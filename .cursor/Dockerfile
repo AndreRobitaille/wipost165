@@ -3,7 +3,7 @@
 # repository after this image is built, so this file does not copy the app.
 # The production image at the repository root is separate and is not used here.
 
-FROM ruby:4.0.6-slim-bookworm
+FROM ruby:4.0.10-slim-bookworm
 
 ENV DEBIAN_FRONTEND=noninteractive \
     LANG=C.UTF-8 \
