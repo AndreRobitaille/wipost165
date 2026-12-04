@@ -1,0 +1,26 @@
+#!/usr/bin/env ruby
+
+require "open3"
+
+Dir.chdir(File.expand_path("..", __dir__))
+
+ruby_version = File.read(".ruby-version").strip.delete_prefix("ruby-")
+image_versions = {
+  "Dockerfile" => /^ARG RUBY_VERSION=(\S+)$/,
+  ".cursor/Dockerfile" => /^FROM ruby:([\d.]+)-/
+}
+failures = image_versions.filter_map do |path, version_pattern|
+  "#{path} must use Ruby #{ruby_version} from .ruby-version" unless File.read(path)[version_pattern, 1] == ruby_version
+end
+
+tracked, error, status = Open3.capture3("git", "ls-files", "-z")
+abort error unless status.success?
+
+restricted_paths = %r{\A(?:\.env(?:\..*)?|config/master\.key|config/credentials/(?:[^/]+\.key|development\.yml\.enc))\z}
+tracked.split("\0").each do |path|
+  next if path == ".env.example"
+
+  failures << "Local credential path tracked in Git: #{path}" if restricted_paths.match?(path)
+end
+
+abort failures.join("\n") if failures.any?

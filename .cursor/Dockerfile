@@ -1,6 +1,5 @@
 # Cursor Cloud Agent base image for the public site.
-# Ruby is pinned to the version in .ruby-version. Cursor checks out the
-# repository after this image is built, so this file does not copy the app.
+# Cursor checks out the repository after this image is built.
 # The production image at the repository root is separate and is not used here.
 
 FROM ruby:4.0.10-slim-bookworm

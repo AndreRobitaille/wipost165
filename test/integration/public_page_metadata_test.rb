@@ -8,24 +8,24 @@ class PublicPageMetadataTest < ActionDispatch::IntegrationTest
   SITE = PublicSiteHelper::DOCUMENT_TITLE
   PAGES = {
     "v1" => {
-      "/" => [ SITE, PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "home"), "Military service is our common bond." ],
+      "/" => [ SITE, PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "home"), "Military service gives us something in common." ],
       "/why-the-legion" => [ "Why the Legion? – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "why_legion"), "Some conversations start a little easier" ],
       "/events" => [ "Events – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "events"), "Find a date and make a plan." ],
       "/visit" => [ "Visit Us – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "visit"), "We meet the first Tuesday of each month at 6:30 p.m." ],
-      "/about" => [ "About the Post – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "about"), "Military service is our common bond." ],
+      "/about" => [ "About the Post – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "about"), "Our local work gives shape to The American Legion’s four pillars" ],
       "/contact" => [ "Contact – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "contact"), "Questions about a first visit, membership, or getting involved?" ],
-      "/membership" => [ "Membership – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "membership"), "how membership works" ],
-      "/veteran-help" => [ "Veteran Help – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "help"), "For questions about veterans benefits, start with the Manitowoc County Veteran Services Office." ]
+      "/membership" => [ "Membership – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "membership"), "Come to a meeting with your DD214 or other proof of eligibility." ],
+      "/veteran-help" => [ "Veteran Help – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "help"), "You don’t have to be a Post member to ask." ]
     },
     "v2" => {
       "/" => [ SITE, PublicSiteHelper::V2_HOME_WITHOUT_PEOPLE, "Get to know your local American Legion Post." ],
       "/why-the-legion" => [ "Why the Legion? – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "why_legion"), "Some conversations start a little easier" ],
       "/events" => [ "Events – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v2", "events"), "Public occasions over the next three months." ],
       "/visit" => [ "Visit Us – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v2", "visit"), "Regular Post meetings are on the first Tuesday of each month at 6:30 p.m." ],
-      "/about" => [ "About the Post – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "about"), "Military service is our common bond." ],
+      "/about" => [ "About the Post – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "about"), "Our local work gives shape to The American Legion’s four pillars" ],
       "/contact" => [ "Contact – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v2", "contact"), "Questions about coming along, membership, or the Post?" ],
-      "/membership" => [ "Membership – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "membership"), "how membership works" ],
-      "/veteran-help" => [ "Veteran Help – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "help"), "For questions about veterans benefits, start with the Manitowoc County Veteran Services Office." ]
+      "/membership" => [ "Membership – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "membership"), "Come to a meeting with your DD214 or other proof of eligibility." ],
+      "/veteran-help" => [ "Veteran Help – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "help"), "You don’t have to be a Post member to ask." ]
     }
   }.freeze
 
@@ -50,32 +50,29 @@ class PublicPageMetadataTest < ActionDispatch::IntegrationTest
   end
 
   test "each launched page has its own title, description, and apex canonical" do
-    PAGES.each do |edition, pages|
-      Rails.configuration.x.public_site_edition = edition
-      using_feed do
-        pages.each do |path, (title, description, phrase)|
-          @replies << Publishing::Unavailable.new("offline") if edition == "v2" || %w[/ /events].include?(path)
-          host! "www.wipost165.org"
-          get path, params: { utm_source: "newsletter", person: "frank" }
-          assert_response :success, "#{edition} #{path}"
-          assert_equal title, css_select("title").first.text
-          assert_select 'meta[name="description"][content=?]', description
-          assert_includes description, phrase
-          assert_includes response.body, phrase
-          assert_operator description.length, :>=, 60
-          assert_operator description.length, :<=, 160
-          assert_select 'link[rel="canonical"][href=?]', "https://wipost165.org#{path}"
-          assert_select 'link[rel="canonical"]', count: 1
-          assert_no_match(/[?&]utm_source|[?&]person=/, css_select('link[rel="canonical"]').first["href"])
-          if response.headers["X-Robots-Tag"].present?
-            assert_select 'meta[property^="og:"], meta[name^="twitter:"]', count: 0
-          else
-            assert_select 'meta[property="og:title"][content=?]', title
-            assert_select 'meta[property="og:description"][content=?]', description
-            assert_select 'meta[property="og:url"][content=?]', "https://wipost165.org#{path}"
-          end
-        end
+    each_launched_page do |path, (title, description)|
+      assert_equal title, css_select("head > title").sole.text
+      assert_select 'meta[name="description"]', count: 1
+      assert_select 'head > meta[name="description"][content=?]', description
+      assert_operator description.length, :>=, 60
+      assert_operator description.length, :<=, 160
+      assert_select 'link[rel="canonical"]', count: 1
+      assert_select 'head > link[rel="canonical"][href=?]', "https://wipost165.org#{path}"
+
+      if response.headers["X-Robots-Tag"].present?
+        assert_select 'meta[property^="og:"], meta[name^="twitter:"]', count: 0
+      else
+        assert_select 'head > meta[property="og:title"][content=?]', title
+        assert_select 'head > meta[property="og:description"][content=?]', description
+        assert_select 'head > meta[name="twitter:description"][content=?]', description
+        assert_select 'head > meta[property="og:url"][content=?]', "https://wipost165.org#{path}"
       end
+    end
+  end
+
+  test "each launched page displays its expected main content" do
+    each_launched_page do |path, (_title, _description, visible_copy)|
+      assert_includes css_select("main").sole.text.squish, visible_copy, path
     end
   end
 
@@ -86,7 +83,7 @@ class PublicPageMetadataTest < ActionDispatch::IntegrationTest
     assert_response :success
     assert_equal SITE, css_select("title").first.text
     assert_select 'meta[name="description"][content=?]', PublicSiteHelper::V2_HOME_WITH_PEOPLE
-    assert_includes response.body, "A few faces to know before you walk in."
+    assert_includes css_select("main").sole.text.squish, "A few faces to know before you walk in."
     assert_select 'link[rel="canonical"][href="https://wipost165.org/"]'
   end
 
@@ -99,7 +96,7 @@ class PublicPageMetadataTest < ActionDispatch::IntegrationTest
       assert_equal "Website coming soon – #{SITE}", css_select("title").first.text
       assert_select 'meta[name="description"][content=?]', PublicSiteHelper::COMING_SOON_DESCRIPTION
       assert_operator PublicSiteHelper::COMING_SOON_DESCRIPTION.length, :<=, 160
-      assert_includes response.body, "We’re preparing our new website."
+      assert_includes css_select("main").sole.text.squish, "We’re preparing our new website."
       assert_select 'link[rel="canonical"][href="https://wipost165.org/visit"]'
       assert_select 'meta[property^="og:"], meta[name^="twitter:"]', count: 0
       assert_select 'link[rel="icon"][href="/favicon-96x96.png"][sizes="96x96"]'
@@ -126,5 +123,22 @@ class PublicPageMetadataTest < ActionDispatch::IntegrationTest
 
     get "/robots.txt"
     assert_includes response.body, "Sitemap: https://wipost165.org/sitemap.xml"
+  end
+
+  private
+
+  def each_launched_page
+    host! "www.wipost165.org"
+    PAGES.each do |edition, pages|
+      Rails.configuration.x.public_site_edition = edition
+      using_feed do
+        pages.each do |path, expectations|
+          @replies << Publishing::Unavailable.new("offline") if edition == "v2" || %w[/ /events].include?(path)
+          get path, params: { utm_source: "newsletter", person: "frank" }
+          assert_response :success, "#{edition} #{path}"
+          yield path, expectations
+        end
+      end
+    end
   end
 end

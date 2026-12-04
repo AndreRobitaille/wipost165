@@ -23,8 +23,21 @@ source "$APP_ROOT/lib/release_image.sh"
 cd "$APP_ROOT"
 
 usage() {
-  echo "Usage: bin/release check|push|session|verify-image" >&2
-  exit 64
+  cat <<'HELP'
+Usage: bin/release check|push|session|verify-image|help
+
+check        Validate local release scripts and config.
+push         Push the reviewed branch to origin when authorized.
+session      Open the one owned production tunnel after release authorization.
+verify-image Verify the selected image inside that release session.
+
+Publish the successful image for the reviewed revision with
+bin/publish-image ACTIONS_RUN_ID and export its RELEASE_IMAGE_DIGEST.
+Export KAMAL_REGISTRY_PASSWORD and this site's POST165_PUBLIC_SECRET_KEY_BASE.
+Use this site's Rails production key and the publisher's read-only website token.
+Inside the session, use release_setup for initial setup or release_deploy for
+updates. Use release_verify and release_ssh before exiting the same shell.
+HELP
 }
 
 fail() {
@@ -228,9 +241,10 @@ local_check() {
 }
 
 command="${1:-}"
-[[ $# -eq 1 ]] || usage
+[[ $# -eq 1 ]] || { usage >&2; exit 64; }
 
 case "$command" in
+  help|-h|--help) usage ;;
   check) local_check ;;
   push) push_head ;;
   session) with_production_connection; exit ;;
@@ -242,5 +256,5 @@ case "$command" in
   setup|deploy|push-deploy)
     fail "standalone production commands are disabled: use bin/release session, then release_setup or release_deploy inside that same shell"
     ;;
-  *) usage ;;
+  *) usage >&2; exit 64 ;;
 esac

@@ -4,11 +4,9 @@ For what to build, use [ROADMAP](ROADMAP.md). Read [PURPOSE](PURPOSE.md) and
 [UI/UX and visual guidance](UI_UX_GUIDE.md) before shaping public features; this
 document covers runtime, data consumption, and verification commands.
 
-Ruby 4.0.10, Rails 8.1, Propshaft, Hotwire/importmap. This is a database-free public
-consumer of the reviewed [publishing contract](public-publishing-api-v1.md).
-There is no public-site editor, login system, upload endpoint, database connection,
-or background worker. The earlier development databases were not dropped; the
-application no longer opens them and `bin/setup` does not run migrations.
+Use the Ruby version in [`.ruby-version`](../.ruby-version). The [reviewed
+publishing contract](public-publishing-api-v1.md) describes the boundary with the
+companion editor. Earlier local development databases may still exist on disk.
 
 ```sh
 bundle install
@@ -176,14 +174,10 @@ bin/ci
 bin/publisher-check
 ```
 
-`bin/ci` runs style, gem/JS advisories, Brakeman, database-free application tests,
-autoload checks, and production assets. Tests use synthetic contract fixtures and
-injected HTTP responses, not the private app or its data. `bin/publisher-check` is
-a separate read-only check of the configured live feed using production credentials
-by default. For V1 it checks the upcoming collection and up to ten event details. V2 also
-checks featured stories and their portrait variants. It fails on missing/revoked authentication and does
-not publish content. A successful empty feed verifies connectivity, not real content
-readiness or portrait delivery.
+See [`config/ci.rb`](../config/ci.rb) for the CI checks. Tests use synthetic contract
+fixtures and injected HTTP responses. `bin/publisher-check` reads the configured
+live feed and uses production credentials by default. A successful empty feed
+verifies connectivity only.
 
 After asset changes, `bin/rails assets:clobber` removes generated production assets
 if a previous CI build masks development assets; restart a running development

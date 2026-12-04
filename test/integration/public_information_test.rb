@@ -77,6 +77,19 @@ class PublicInformationTest < ActionDispatch::IntegrationTest
     end
   end
 
+  test "membership has a focusable skip target and leaves the local dues amount off the page and metadata" do
+    %w[v1 v2].each do |edition|
+      with_information_settings(edition) do
+        get membership_path
+        assert_response :success
+        assert_select "html[lang=en] main", count: 1
+        target = css_select("a.skip").sole["href"].delete_prefix("#")
+        assert_select "[id=?][tabindex='-1']", target, count: 1
+        assert_no_match(/\$\s*\d|\b\d+(?:\.\d{2})?\s+dollars\b/i, response.body)
+      end
+    end
+  end
+
   test "contact page omits the Post phone number in both editions" do
     %w[v1 v2].each do |edition|
       with_information_settings(edition) do

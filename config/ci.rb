@@ -1,5 +1,7 @@
 # Run using bin/ci. No database or live publisher needed.
 CI.run do
+  step "Repository boundaries", "ruby script/check_repository"
+  step "Release configuration", "bin/release check"
   step "Style: Ruby", "bin/rubocop"
   step "Security: Gems", "bin/bundler-audit"
   step "Security: JavaScript", "bin/importmap audit"
