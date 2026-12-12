@@ -1,6 +1,10 @@
 <article class="why-invitation" aria-labelledby="why-title">
   <header class="why-welcome">
-    <%= image_tag "pull-up-a-chair.webp", class: "why-art", width: 1536, height: 1024, fetchpriority: "high", alt: "Painted illustration of coffee mugs around a shared table, with a chair pulled out toward you." %>
+    <%= image_tag "pull-up-a-chair.webp", class: "why-art", width: 1536, height: 1024, fetchpriority: "high",
+          alt: "Painted illustration of coffee mugs around a shared table, with a chair pulled out toward you.",
+          sizes: "(max-width: 540px) 100vw, clamp(616px, 82vw, 1181px)",
+          srcset: { "pull-up-a-chair-480.webp" => "480w", "pull-up-a-chair-864.webp" => "864w",
+                    "pull-up-a-chair-1200.webp" => "1200w", "pull-up-a-chair.webp" => "1536w" } %>
     <div class="why-welcome-copy">
       <p class="eyebrow">WHY THE LEGION?</p>
       <h1 id="why-title">Pull up<br>a chair.</h1>
@@ -31,7 +35,10 @@
       <p class="eyebrow">THE AMERICAN LEGION</p>
       <div class="why-purpose-heading">
         <h2 id="why-purpose-title">Part of something bigger.</h2>
-        <%= image_tag "legion-emblem.png", class: "why-purpose-emblem", width: 911, height: 948, alt: "The American Legion emblem", loading: "lazy", decoding: "async" %>
+        <picture class="why-purpose-emblem">
+          <source type="image/webp" srcset="<%= asset_path("legion-emblem-112.webp") %> 1x, <%= asset_path("legion-emblem-224.webp") %> 2x, <%= asset_path("legion-emblem-336.webp") %> 3x">
+          <%= image_tag "legion-emblem.png", width: 911, height: 948, alt: "The American Legion emblem", loading: "lazy", decoding: "async" %>
+        </picture>
       </div>
       <p>Here in Two Rivers, it starts with people. Across the country, the Legion brings veterans together to stand up for one another, strengthen their communities, and look after the next generation.</p>
       <%= link_to "What we do in Two Rivers →", about_path, class: "why-story-link" %>

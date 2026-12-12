@@ -75,6 +75,10 @@
 #launch .post-questions > section:first-child { padding-top: 0; }
 #launch .post-questions p { max-width: 65ch; }
 #launch .post-join > p:not(.post-label) { color: var(--muted); font-size: 1rem; }
+@media (min-width: 761px) {
+  /* Keep the meeting link in place as the sidebar text switches fonts. */
+  #launch .post-join > p:not(.post-label) { max-width: 16rem; text-wrap: pretty; }
+}
 #launch .post-help-page .post-page-heading { padding-block: 32px; }
 #launch .post-help-page .post-page-heading h1 { margin-bottom: 0; }
 #launch .post-crisis { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: center; gap: 16px 36px; margin: 36px 6% 0; padding: 28px 32px 22px; border: 1px solid var(--post-rule); border-top: 4px solid var(--red); }
@@ -108,5 +112,6 @@
   #launch .post-service, #launch .post-history { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   #launch .post-history { padding: 24px; }
   #launch .post-crisis { margin-top: 28px; padding: 22px; }
-  #launch .post-crisis .post-actions { gap: 10px 22px; }
+  /* Keep the call action on its own row when the font changes. */
+  #launch .post-crisis .post-actions { display: grid; justify-self: start; gap: 10px 22px; }
 }

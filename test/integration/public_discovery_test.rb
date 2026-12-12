@@ -1,5 +1,6 @@
 require "test_helper"
 require "minitest/mock"
+require "open3"
 require_relative "../support/publishing_helpers"
 
 class PublicDiscoveryTest < ActionDispatch::IntegrationTest
@@ -37,7 +38,7 @@ class PublicDiscoveryTest < ActionDispatch::IntegrationTest
     src = "https://www.googletagmanager.com/gtag/js?id=#{MEASUREMENT_ID}"
     assert_select "script[src*='googletagmanager'], script[src*='google-analytics']", count: 0
     assert_includes response.body, src
-    assert_match(/gtag\('config', #{Regexp.escape(MEASUREMENT_ID.to_json)}\)/, response.body)
+    assert_includes response.body, "gtag('config', #{MEASUREMENT_ID.to_json}"
     assert_match(/window\.dataLayer = window\.dataLayer \|\| \[\]/, response.body)
     assert_match(/requestIdleCallback\(inject, \{ timeout: 1500 \}\)/, response.body)
     assert_match(/setTimeout\(inject, 1500\)/, response.body)
@@ -109,6 +110,15 @@ class PublicDiscoveryTest < ActionDispatch::IntegrationTest
     get root_path
     assert_tags_absent
     assert_no_match(/alert\(1\)/, response.body)
+  end
+
+  test "page views are queued only until the Google tag can observe history changes" do
+    configure_tag
+    Rails.configuration.x.public_site_edition = "v1"
+    using_feed { get visit_path }
+    script = css_select("head script").find { |tag| tag.text.include?("window.dataLayer") }
+    output, status = Open3.capture2e("node", Rails.root.join("test/support/google_tag.mjs").to_s, stdin_data: script.text)
+    assert status.success?, output
   end
 
   test "health check and event dialog do not load the google tag" do

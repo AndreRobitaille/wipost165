@@ -132,8 +132,7 @@ module PublicSiteHelper
     "tel:#{public_contact_phone.to_s.gsub(/[^+0-9]/, '')}"
   end
 
-  # gtag config records the first full load. Later Turbo visits send their own page_view.
-  # The external library stays out of the initial HTML so its parse does not delay LCP.
+  # Keep the external Google library off the initial rendering path.
   def public_google_tag
     id = Rails.configuration.x.ga4_measurement_id.to_s.strip
     return unless id.match?(PublicSiteEnv::GA4_MEASUREMENT_ID)
@@ -163,13 +162,14 @@ module PublicSiteHelper
     public_site_v1? && action_name == "home" && @page_error.nil?
   end
 
-  # Home and the practical pages only need the launch sheet. Interior pages add their own.
-  def launch_stylesheets
-    sheets = %w[launch]
-    sheets << "event_actions" if %w[events event].include?(action_name)
-    sheets << "post_pages" if %w[about membership help].include?(action_name)
-    sheets << "why_legion" if action_name == "why_legion"
-    sheets
+  def launch_event_page?
+    %w[events event].include?(action_name)
+  end
+
+  def launch_page_stylesheet
+    return "event_actions" if launch_event_page?
+    return "post_pages" if %w[about membership help].include?(action_name)
+    "why_legion" if action_name == "why_legion"
   end
 
   def first_visit_subject
@@ -261,9 +261,24 @@ module PublicSiteHelper
       window.dataLayer = window.dataLayer || [];
       function gtag(){dataLayer.push(arguments);}
       gtag('js', new Date());
-      gtag('config', #{id.to_json});
+      gtag('config', #{id.to_json}, { send_page_view: false });
       (function() {
         var nonce = document.currentScript && document.currentScript.nonce;
+        // Capture the first page and any visits that finish before the deferred tag loads.
+        // After that, GA4 Enhanced Measurement handles Turbo's history changes.
+        var lastPage;
+        function pageURL() { return window.location.href.split("#")[0]; }
+        function queuePageView() {
+          var url = pageURL();
+          if (url === lastPage) return;
+          gtag("event", "page_view", {
+            page_location: url, page_title: document.title, page_referrer: lastPage || document.referrer
+          });
+          lastPage = url;
+        }
+        queuePageView();
+        document.addEventListener("turbo:load", queuePageView);
+
         var interactions = ["pointerdown", "keydown", "touchstart"];
         function inject() {
           interactions.forEach(function(type) { window.removeEventListener(type, inject, true); });
@@ -272,6 +287,17 @@ module PublicSiteHelper
           var script = document.createElement("script");
           script.async = true;
           script.fetchPriority = "low";
+          script.onload = function() {
+            document.removeEventListener("turbo:load", queuePageView);
+            // Turbo can push the URL before Google starts listening, then wait for CSS.
+            // Count that visit with its new title only if it finishes at the same URL.
+            var pending = pageURL();
+            if (pending !== lastPage) {
+              document.addEventListener("turbo:load", function() {
+                if (pageURL() === pending) queuePageView();
+              }, { once: true });
+            }
+          };
           if (nonce) script.nonce = nonce;
           script.src = #{src.to_json};
           document.head.appendChild(script);
@@ -287,14 +313,6 @@ module PublicSiteHelper
           }
         });
       })();
-      document.addEventListener("turbo:load", function() {
-        if (!window.gtag) return;
-        if (!window.__ga4SawInitialLoad) {
-          window.__ga4SawInitialLoad = true;
-          return;
-        }
-        gtag("event", "page_view", { page_location: window.location.href, page_title: document.title });
-      });
     JS
   end
 end

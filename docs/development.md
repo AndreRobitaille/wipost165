@@ -169,6 +169,23 @@ emit a verification meta tag. See the
 and platform limitations. Tests simulate launch readiness locally without a
 production feed or personal API token.
 
+### Page speed and Analytics
+
+V1 loads Turbo on every page and adds the JavaScript controllers on the calendar
+and event details. Page-specific styles follow Turbo visits. Structured data
+travels with the page body so the previous event leaves when its page does.
+After replacing either original Why the Legion image, run
+`ruby script/build_why_images.rb` with ImageMagick 7 to rebuild the WebP sizes.
+
+The deferred Google tag queues the landing page and early Turbo visits. Once
+the tag loads, the GA4 stream’s **Page changes based on browser history events**
+setting handles later visits. Keep that setting enabled with this implementation.
+Google’s [page view guide](https://developers.google.com/analytics/devguides/collection/ga4/views)
+explains why disabling the initial config view still allows history events.
+Leave `GA4_MEASUREMENT_ID` blank for local work. The
+[December checks](verification/2026-12-12-pagespeed.md) cover how to compare
+loads and test navigation without sending synthetic visits to Analytics.
+
 ### Commands
 
 ```sh
