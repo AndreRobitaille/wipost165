@@ -1,0 +1,6 @@
+<%# Turbo replaces the body on each visit but retains scripts in the head. %>
+<% if public_page_indexable? %>
+  <% public_json_ld_blocks.each do |data| %>
+    <script type="application/ld+json"><%= raw json_escape(data.to_json) %></script>
+  <% end %>
+<% end %>

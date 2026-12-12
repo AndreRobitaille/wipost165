@@ -206,6 +206,8 @@ class PublicMachineReadabilityTest < ActionDispatch::IntegrationTest
 
         get event_path(upcoming.fetch("id"))
         assert_response :success
+        assert_select 'head script[type="application/ld+json"]', count: 0
+        assert_select 'body script[type="application/ld+json"]', count: 2
         event_ld = json_ld_blocks.find { |data| data["@type"] == "Event" }
         organization = json_ld_blocks.find { |data| data["@type"] == "Organization" }
         assert event_ld, "event page is missing Event JSON-LD"

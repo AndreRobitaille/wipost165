@@ -10,8 +10,11 @@
     <meta name="turbo-cache-control" content="no-cache">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
-    <%= stylesheet_link_tag *launch_stylesheets, "data-turbo-track": "reload" %>
-    <%= javascript_importmap_tags %>
+    <%= stylesheet_link_tag "launch", "data-turbo-track": "reload" %>
+    <% if (sheet = launch_page_stylesheet) %>
+      <%= stylesheet_link_tag sheet, "data-turbo-track": "dynamic" %>
+    <% end %>
+    <%= javascript_importmap_tags(launch_event_page? ? "application" : "@hotwired/turbo-rails") %>
   </head>
   <body>
     <div id="launch">
@@ -27,7 +30,7 @@
         <nav class="launch-nav" aria-label="Main navigation">
           <%= link_to "Home", root_path, aria: { current: action_name == "home" ? "page" : nil } %>
           <%= link_to "Why the Legion?", why_legion_path, aria: { current: action_name == "why_legion" ? "page" : nil } %>
-          <%= link_to "Events", events_path, aria: { current: %w[events event].include?(action_name) ? "page" : nil } %>
+          <%= link_to "Events", events_path, aria: { current: launch_event_page? ? "page" : nil } %>
           <%= link_to "First visit", visit_path, aria: { current: action_name == "visit" ? "page" : nil } %>
           <%= link_to "Contact", contact_path, aria: { current: action_name == "contact" ? "page" : nil } %>
         </nav>
@@ -50,5 +53,6 @@
         </nav>
       </footer>
     </div>
+    <%= render "public_site/structured_data" %>
   </body>
 </html>

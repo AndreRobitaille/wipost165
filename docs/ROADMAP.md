@@ -72,6 +72,10 @@ issue reconciliation, the contact fallback repair, and separately prepared V2.
 
 ## Start here each session
 
+The [December 12 page speed and navigation review](verification/2026-12-12-pagespeed.md)
+records the public baseline, local comparisons and browser checks, including the
+tradeoffs for artwork, text and page view counts.
+
 Current audience work: the owner agreed that the site should answer why the
 Legion might matter before assuming interest in a meeting, then supplied three
 veteran perspectives based on their relationship to Two Rivers. The

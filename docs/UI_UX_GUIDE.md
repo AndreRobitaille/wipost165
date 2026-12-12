@@ -273,6 +273,11 @@ turning animation off must not remove content or selected-state information.
 
 ## Phone, keyboard, and accessibility
 
+Weigh PageSpeed gains against what visitors see and can do. Compare the same
+phone layout before and after. Keep the artwork, readable type and direct paths
+to help, events and contact. A higher score or another page view is a poor trade
+if someone has to wait longer to read, hunt for a link or make an extra click.
+
 Recompose for the phone; do not shrink a desktop overhead scene. A shallow arc
 or grouped introductions can sit above the readable surface, with visible labelled
 navigation nearby. Let long content scroll normally. If portrait framing pushes

@@ -169,7 +169,10 @@ class LaunchSiteTest < ActionDispatch::IntegrationTest
       assert_select ".launch-harbor img[src*='two-rivers-harbor-illustration'][srcset*='480w'][srcset*='768w'][srcset*='1024w'][srcset*='1200w'][srcset*='1536w'][sizes='(max-width: 900px) 100vw, 900px']"
       assert_select "link[rel='preload'][as='image'][type='image/webp'][imagesrcset][imagesizes='(max-width: 900px) 100vw, 900px'][fetchpriority='high']", count: 1
       assert_select "link[rel='stylesheet']", count: 1
-      assert_select "link[rel='stylesheet'][href*='launch']", count: 1
+      assert_select "link[rel='stylesheet'][href*='launch'][data-turbo-track=reload]", count: 1
+      assert_select "link[rel=modulepreload]", count: 1
+      assert_select "link[rel=modulepreload][href*=turbo]", count: 1
+      assert_select "script[type=module]", text: 'import "@hotwired/turbo-rails"'
       assert_select "link[rel='stylesheet'][href*='company'], link[rel='stylesheet'][href*='post_pages'], link[rel='stylesheet'][href*='why_legion'], link[rel='stylesheet'][href*='application']", count: 0
       assert_select ".launch-brand source[type='image/webp'][srcset*='1x'][srcset*='2x'][srcset*='legion-white-408'][srcset*='3x']", count: 1
       assert_select ".launch-brand img[src*='legion-white'][width='1500'][height='413']", count: 1
@@ -260,6 +263,25 @@ class LaunchSiteTest < ActionDispatch::IntegrationTest
     assert_includes response.headers["X-Robots-Tag"], "noindex"
   end
 
+  test "a publisher DNS failure leaves the homepage and calendar usable" do
+    @transport = Publishing::Transport.new
+    Net::HTTP.stub(:new, ->(*) { raise Socket::ResolutionError, "lookup failed" }) do
+      using_feed do
+        [ root_path, events_path ].each do |path|
+          get path
+          assert_response :success
+          assert_includes response.body, "calendar is temporarily unavailable"
+          assert_includes response.headers["X-Robots-Tag"], "noindex"
+          assert_select "a[href=?]", visit_path
+        end
+
+        get event_path("example")
+        assert_response :service_unavailable
+        assert_equal "10", response.headers["Retry-After"]
+      end
+    end
+  end
+
   test "cancelled occasions remain visible on the calendar but are not promoted as the next occasion" do
     travel_to Time.utc(2026, 10, 1, 12) do
       cancelled = fixture("events").fetch("events").last
@@ -282,6 +304,8 @@ class LaunchSiteTest < ActionDispatch::IntegrationTest
     using_feed { get event_path(event.fetch("id")), params: { person: "story_example_avery" } }
     assert_response :success
     assert_select "h1", text: event.fetch("title")
+    assert_select "link[rel=modulepreload][href*=event_device_controller]"
+    assert_select "script[type=module]", text: 'import "application"'
     assert_select ".recognition", count: 0
     assert_select 'a[href^="/people"]', count: 0
     assert_equal [ "/public/v1/events/#{event.fetch('id')}" ], @requests.map { |uri, _headers| uri.path }
@@ -295,6 +319,9 @@ class LaunchSiteTest < ActionDispatch::IntegrationTest
     assert_response :success
     assert_select ".launch-nav a:first-child[href=?]", root_path, text: "Home"
     assert_select ".launch-nav a[aria-current=page][href=?]", events_path
+    assert_select "link[rel=stylesheet][href*=event_actions][data-turbo-track=dynamic]"
+    assert_select "link[rel=modulepreload][href*=event_dialog_controller]"
+    assert_select "script[type=module]", text: 'import "application"'
     assert_select ".launch-event-card[aria-haspopup=dialog][data-action='click->event-dialog#open'][data-turbo-prefetch=false]", count: 2
     assert_select "dialog turbo-frame#event-details", count: 1
     assert_select "dialog turbo-frame[src]", count: 0
@@ -378,14 +405,17 @@ class LaunchSiteTest < ActionDispatch::IntegrationTest
       get why_legion_path
       assert_response :success
       assert_select "link[rel=stylesheet][href*=launch]", count: 1
-      assert_select "link[rel=stylesheet][href*=why_legion]", count: 1
+      assert_select "link[rel=stylesheet][href*=why_legion][data-turbo-track=dynamic]", count: 1
       assert_select "link[rel=stylesheet][href*=post_pages], link[rel=stylesheet][href*=company]", count: 0
       assert_select "link[rel=preload][as=image]", count: 0
+      assert_select "img.why-art[sizes][fetchpriority=high][srcset*='480w'][srcset*='864w'][srcset*='1200w'][srcset*='1536w']"
+      assert_select ".why-purpose-emblem source[type='image/webp'][srcset*='1x'][srcset*='2x'][srcset*='3x']"
+      assert_select ".why-purpose-emblem img[loading=lazy][src*=legion-emblem][alt='The American Legion emblem']"
 
       get about_path
       assert_response :success
       assert_select "link[rel=stylesheet][href*=launch]", count: 1
-      assert_select "link[rel=stylesheet][href*=post_pages]", count: 1
+      assert_select "link[rel=stylesheet][href*=post_pages][data-turbo-track=dynamic]", count: 1
       assert_select "link[rel=stylesheet][href*=why_legion], link[rel=stylesheet][href*=company]", count: 0
       assert_select "link[rel=preload][as=image]", count: 0
     end

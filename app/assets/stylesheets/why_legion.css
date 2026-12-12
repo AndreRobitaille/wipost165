@@ -33,7 +33,8 @@
 :is(#launch, #company) .why-purpose .eyebrow { margin-bottom: 22px; font-size: .75rem; letter-spacing: .1em; }
 :is(#launch, #company) .why-purpose-heading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(64px, 30%); align-items: center; gap: 20px; margin-bottom: 22px; }
 :is(#launch, #company) .why-purpose h2 { max-width: 12ch; color: white; font-size: clamp(2.25rem, 3.5vw, 3rem); }
-:is(#launch, #company) .why-purpose-emblem { display: block; width: 100%; max-width: 112px; height: auto; justify-self: end; }
+:is(#launch, #company) .why-purpose-emblem { width: 100%; max-width: 112px; justify-self: end; }
+:is(#launch, #company) .why-purpose-emblem img { display: block; width: 100%; height: auto; }
 :is(#launch, #company) .why-purpose-intro > p:not(.eyebrow) { max-width: 36ch; font-size: 1rem; line-height: 1.75; }
 :is(#launch, #company) .why-purpose-intro .why-story-link { margin-top: 20px; color: white; text-decoration-color: #ffffff80; }
 :is(#launch, #company) .why-purpose-intro .why-story-link:hover { text-decoration-color: white; }
