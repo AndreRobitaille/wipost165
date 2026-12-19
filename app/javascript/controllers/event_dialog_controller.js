@@ -50,6 +50,9 @@ export default class extends Controller {
   }
 
   closed() {
+    // A queued close event can arrive after the visitor has reopened the dialog.
+    if (this.dialogTarget.open) return
+
     document.documentElement.classList.remove("event-dialog-open")
     this.frameTarget.removeAttribute("src")
     this.frameTarget.replaceChildren()

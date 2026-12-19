@@ -306,6 +306,7 @@ class LaunchSiteTest < ActionDispatch::IntegrationTest
     assert_select "h1", text: event.fetch("title")
     assert_select "link[rel=modulepreload][href*=event_device_controller]"
     assert_select "script[type=module]", text: 'import "application"'
+    assert_select ".launch-detail-actions a", text: "Open event page", count: 0
     assert_select ".recognition", count: 0
     assert_select 'a[href^="/people"]', count: 0
     assert_equal [ "/public/v1/events/#{event.fetch('id')}" ], @requests.map { |uri, _headers| uri.path }
@@ -331,13 +332,17 @@ class LaunchSiteTest < ActionDispatch::IntegrationTest
   test "modal responses contain escaped event details without a page layout or profiles" do
     event = fixture("events").fetch("events").first.merge("description" => "An example <script>alert('test')</script> invitation.")
     @replies << publisher_response({ "schema_version" => 1, "timezone" => "America/Chicago", "event" => event })
-    using_feed { get event_path(event.fetch("id")), headers: { "Turbo-Frame" => "event-details" } }
+    using_feed do
+      get event_path(event.fetch("id")), params: { person: "story_example_avery", utm_source: "test" },
+        headers: { "Turbo-Frame" => "event-details" }
+    end
     assert_response :success
     assert_select "turbo-frame#event-details", count: 1
     assert_select "h2#event-title[tabindex='-1']", text: event.fetch("title")
     assert_not_includes response.body, "<html"
     assert_select "main, h1, script", count: 0
     assert_includes response.body, "&lt;script&gt;"
+    assert_select "a[data-turbo-frame='_top'][href=?]", event_path(event.fetch("id")), text: "Open event page", count: 1
     assert_select "a[data-turbo-frame='_top'][href=?]", contact_path
     assert_equal "no-store", response.headers["Cache-Control"]
     assert_equal [ "/public/v1/events/#{event.fetch('id')}" ], @requests.map { |uri, _headers| uri.path }
@@ -349,6 +354,7 @@ class LaunchSiteTest < ActionDispatch::IntegrationTest
     using_feed { get event_path(event.fetch("id")), headers: { "Turbo-Frame" => "event-details" } }
     assert_response :success
     assert_select "turbo-frame .event-notice", text: "This event has been cancelled."
+    assert_select "a[data-turbo-frame='_top'][href=?]", event_path(event.fetch("id")), text: "Open event page"
     assert_select "a[href=?]", visit_path, count: 0
     assert_select "a[href=?]", contact_path
   end
@@ -359,6 +365,7 @@ class LaunchSiteTest < ActionDispatch::IntegrationTest
     assert_response :not_found
     assert_select "turbo-frame#event-details h2", text: "This event is no longer available."
     assert_not_includes response.body, "<html"
+    assert_select "a", text: "Open event page", count: 0
     assert_select "main", count: 0
     assert_select "button", count: 0
     assert_equal "no-store", response.headers["Cache-Control"]
@@ -369,6 +376,7 @@ class LaunchSiteTest < ActionDispatch::IntegrationTest
     assert_response :service_unavailable
     assert_select "turbo-frame#event-details h2", text: "Event details are temporarily unavailable."
     assert_not_includes response.body, "<html"
+    assert_select "a", text: "Open event page", count: 0
     assert_select "main", count: 0
     assert_select "button[data-action='event-dialog#retry']", text: "Try again"
     assert_equal "10", response.headers["Retry-After"]

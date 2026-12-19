@@ -10,6 +10,9 @@
   <div class="body-copy compact"><%= simple_format(h(@event.description), {}, sanitize: false) %></div>
   <div class="launch-detail-actions">
     <% unless @event.cancelled? || @event.past? %><%= link_to "Plan your first visit →", visit_path, class: "main-action", data: { turbo_frame: "_top" } %><% end %>
+    <% if modal %>
+      <%= link_to "Open event page", event_path(@event), class: "text-action", data: { turbo_frame: "_top", turbo_prefetch: false } %>
+    <% end %>
     <% if public_contact_available? %><%= link_to "Ask the Post →", contact_path, class: "text-action", data: { turbo_frame: "_top" } %><% end %>
   </div>
 </section>
