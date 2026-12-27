@@ -50,7 +50,7 @@ group :development do
 end
 
 gem "net-http"
-gem "kamal", "~> 2.12", require: false
+gem "kamal", "~> 2.13", require: false
 
 gem "minitest-mock", "~> 5.27", group: :test
 
