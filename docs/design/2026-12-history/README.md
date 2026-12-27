@@ -87,6 +87,38 @@ was planned and a follow-up for what happened. The
 [editing guide](../../development.md#editing-the-history) describes
 the image pairs, reading text, close-ups and linked records.
 
+## Squadron 165 review, December 27, 2026
+
+The Post asked to tell the story of the group. The existing 1965 chapter
+at `/history/lakefront` opens with the parade on Washington Street. The
+Community House photograph carries its own date, circa 1969, including
+when it illustrates `#years-1969-green-bay`. The explorer has 52 stories
+and the collection has 268 sources in this local revision. The timeline
+still has 44 chapters and the year view has 100 reports.
+
+At `/history/explore#see-corps-photo`, six numbers in the margins of the
+group point to the same notes as the name selector. The last number marks
+the side of a row. Dean gave no more precise location for Tim. Both
+`#see-corps-1936` and `#see-corps-portraits` show the complete prints.
+In the chapter, enlarge controls beside the captions keep the studio
+credit and handwriting visible.
+
+- Both editions passed keyboard, search, Back, reduced motion, touch
+  emulation, zoom, Fit and script-free reading checks in Chromium. The
+  six targets remained separate at 29 widths from 320 to 1920 pixels.
+  All five chapter image controls stayed clear of the photos at 14 widths.
+  Axe found no violations in the chapter, group, viewer and comparison
+  states tested. WebKitGTK at 1024 and 390 pixels also passed the photo,
+  six identifications, Back, enlargement, comparison and year link checks.
+  These tests used local browsers. Physical iPhone Safari remains untested.
+- The full-size WebP matched all 1024 × 768 pixels of the supplied
+  photograph. The five image pairs contain no EXIF or XMP. The
+  [source notes](../../public-page-facts.md#7-about-the-post) distinguish
+  Dean’s account from the newspaper reports.
+- Desktop and phone captures for both editions are in the ignored local
+  directory `tmp/history-review/squadron-165/`. Start with `v1-mobile-chapter.png`,
+  `v1-photo.png`, `v1-viewer.png` and `v1-mobile-comparison.png`.
+
 ## Earlier v5 review and screenshots
 
 The private preview is a fixed copy of rendered pages and their assets.

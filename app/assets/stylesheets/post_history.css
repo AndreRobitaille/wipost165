@@ -161,8 +161,8 @@
 #post-history .ph-notices .ph-figure:first-child img {
   aspect-ratio: 453 / 688; object-fit: cover; object-position: center bottom;
 }
-#post-history :is(.ph-notices, .ph-clipping) .ph-enlarge { right: 0; top: calc(100% + 11px); }
-#post-history :is(.ph-notices, .ph-clipping) figcaption { padding-right: 44px; min-height: 46px; }
+#post-history :is(.ph-notices, .ph-clipping, .ph-lakefront) .ph-enlarge { right: 0; top: calc(100% + 11px); }
+#post-history :is(.ph-notices, .ph-clipping, .ph-lakefront) figcaption { padding-right: 44px; min-height: 46px; }
 #post-history .ph-clipping { max-width: 354px; }
 #post-history .ph-blue-star .ph-clipping img {
   aspect-ratio: 357 / 409; object-fit: cover; object-position: center bottom;
@@ -718,12 +718,13 @@ html:has(#post-history dialog[open]) { overflow: hidden; }
 #post-history .px-branches img { width: 78px; height: 62px; }
 #post-history .px-branches a:last-child { border-left: 1px solid var(--ph-rule); padding-left: 30px; }
 
-/* The names follow the newspaper captions. The coordinates are measured
+/* The names follow the source identifications. The coordinates are measured
    against each entire print, including its mount. Never crop these images. */
 #post-history .px-mount { container-type: inline-size; position: relative; width: 100%; }
 #post-history .px-mount-city-hall { --photo-ratio: 1.1927; max-width: calc(var(--px-print-h) * 2003 / 2389); }
 #post-history .px-mount-community-house { --photo-ratio: .8231; max-width: calc(var(--px-print-h) * 1611 / 1326); }
 #post-history .px-mount-city-manager { --photo-ratio: .8233; max-width: calc(var(--px-print-h) * 2682 / 2208); }
+#post-history .px-mount-corps-photo { max-width: calc(var(--px-print-h) * 4 / 3); }
 #post-history .px-mount img { width: 100%; height: auto; box-shadow: 1px 3px 14px #0005; }
 #post-history .px-mount nav { position: absolute; inset: 0; }
 #post-history .px-mount a {
@@ -749,6 +750,14 @@ html:has(#post-history dialog[open]) { overflow: hidden; }
   width: 3px; background: var(--ph-red); box-shadow: 0 0 0 1px white;
 }
 #post-history .px-mount a:focus-visible span { outline: 3px solid #facc60; outline-offset: 3px; }
+/* A group with several rows needs markers in the open space around the people.
+   A side marker indicates a row without pointing to an individual. */
+#post-history .px-mount nav a[data-pointer] {
+  top: var(--pin-y); transform: translate(-50%, -50%); width: 44px; height: 44px;
+}
+#post-history .px-mount a[data-pointer="up"]::after { top: auto; bottom: 50%; height: 5.5cqw; }
+#post-history .px-mount a[data-pointer="down"]::after { height: 8cqw; }
+#post-history .px-mount a[data-pointer="side"]::after { content: none; }
 #post-history .px-pick { font: 700 15px/1.5 var(--ph-ui); color: var(--ph-blue); margin-top: 20px; }
 #post-history .px-evidence { font: 400 14px/1.45 var(--ph-ui); margin-top: 12px; }
 #post-history .px-roster:has([data-person]:not([hidden])) { margin-block: auto; }
@@ -1035,6 +1044,12 @@ html:has(#post-history dialog[open]) { overflow: hidden; }
 #post-history #see-snow-schmitt .px-image img { object-fit: contain; object-position: top; }
 #post-history #see-lakefront-guards .px-image { aspect-ratio: 811 / 1279; }
 #post-history #see-lakefront-guards .px-image img { object-fit: contain; object-position: top; }
+/* Keep the people at both ends and the handwritten parade caption in view.
+   The enlargement links sit below the photographs. */
+#post-history :is(#see-corps-1936, #see-corps-portraits) .px-pair { align-items: end; }
+#post-history :is(#see-corps-1936, #see-corps-portraits) .px-image { aspect-ratio: auto; }
+#post-history :is(#see-corps-1936, #see-corps-portraits) .px-image img { position: static; height: auto; max-height: none; }
+#post-history :is(#see-corps-1936, #see-corps-portraits) .px-expand { display: none; }
 #post-history #see-vietnam-panel .px-neighbors .px-image { aspect-ratio: 1560 / 1884; }
 #post-history #see-vietnam-panel .px-neighbors .px-image img { object-fit: contain; }
 #post-history .px-neighbors .px-expand { top: auto; bottom: 6px; }

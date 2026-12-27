@@ -3,10 +3,10 @@
     <%= image_tag print.image, width: print.width, height: print.height, alt: print.alt, loading: "lazy", decoding: "async" %>
     <nav aria-label="Identify people from left to right" hidden>
       <% people.each_with_index do |person, index| %>
-        <a href="#see-<%= person[:id] %>" aria-label="<%= index + 1 %>. <%= person[:name] %>"
-             data-x="<%= person[:x] %>" data-y="<%= person[:y] %>">
+        <%= link_to "#see-#{person[:id]}", aria: { label: "#{index + 1}. #{person[:name]}" },
+              data: { x: person[:x], y: person[:y], pointer: person[:pointer] } do %>
           <span><%= index + 1 %></span>
-        </a>
+        <% end %>
       <% end %>
     </nav>
   </div>

@@ -3136,11 +3136,81 @@ chapters:
           CITY MANAGER JOINS LEGION — City Manager Robert L. Broucek of Two Rivers, speaker at a joint meeting of the Robert E. Burns Post No. 165 and the Auxiliary at the J. E. Hamilton Community House, Two Rivers, Tuesday night, was presented with a membership card upon his affiliation with the former group. He is a Navy veteran. The presentation was made by Peter J. Beitzel, past president and program chairman. Broucek spoke on the city manager form of government and its advantages in municipal administration. He also told of the city’s vast public works program, including the construction of a sewer river crossing over the West Twin. From left are Walter Czechanski, post commander; Broucek, Beitzel, and Mrs. Walter Czechanski, Auxiliary commander. (Photo by staff photographer.)
   - slug: lakefront
     year: 1965
-    label: "Washington Street"
-    title: "Sons and daughters in the drum corps"
-    intro: "Boys along Washington Street stood a little straighter when the drill team from Post 165 passed, a reporter noticed. The Sons’ drum and bugle corps marched in that parade. Some of its musicians were daughters of Legionnaires."
-    related: [sal-may-1936, sons-braun, drill-team, first-sons]
+    label: "Drum and bugle corps"
+    title: "Sons and daughters in the drum and bugle corps"
+    intro: "Meet the young musicians of Squadron 165 in Two Rivers, from the 1936 parade to the drum and bugle corps at the J. E. Hamilton Community House, circa 1969."
+    related: [sal-may-1936, sons-braun, sons-leaders, drill-team, first-sons]
     sources:
+      - id: corps-community-house
+        kind: Photograph
+        date: "Circa 1969"
+        title: "Squadron 165 at the J. E. Hamilton Community House"
+        credit: "Photograph shared by Dean Hirvela"
+        alt: "The Two Rivers drum and bugle corps poses in rows between flags. Buglers stand behind the drummers. Two children in polar bear suits sit beside the bass drums."
+        note: "The bass drums read “Squadron No. 165” and “Sons of the American Legion.” Kay sent the photograph to her brother Dean Hirvela, who identified the people below, placed the group in Two Rivers’ Community House and estimated the year."
+        width: 1024
+        height: 768
+        heading: "Dean Hirvela’s identifications"
+        text: |-
+          Lower left, in a gold blouse — Connie, Dean’s sister
+          Top row, far left — Dean Hirvela
+          Kneeling between the bass drums — Roy Hirvela, Dean’s father
+          Lower right, in a polar bear suit — Kay, Dean’s sister
+          Top row, far right — Jeff S., a fellow Legionnaire
+          Fourth row, right side — Tim, Dean’s brother
+      - id: sons-meeting
+        kind: Photograph
+        date: "1936"
+        title: "The first gathering of the Sons in Two Rivers"
+        credit: "Vassar Studio · Post 165 scrapbook"
+        alt: "Boys pose in rows in front of Legionnaires in caps. The boys in front sit cross-legged on the gym floor."
+        note: "The photographer’s mark and the handwritten caption both give the year. This was the organizing meeting for the Sons of the American Legion."
+        width: 1545
+        height: 1413
+        heading: "The handwritten caption"
+        text: |-
+          ORGANIZATION MEETING OF THE
+          SONS OF THE AMERICAN LEGION 1936
+      - id: corps-instruments
+        kind: Newspaper
+        date: "Undated"
+        title: "Collection of Old Papers to Start Nov. 18"
+        credit: "Post 165 scrapbook"
+        alt: "A newspaper notice asks residents to save papers and magazines for the corps’ instrument fund."
+        note: "The clipping names A. F. Malley, the Post’s liaison to the Sons. It ends in mid-sentence and gives no year."
+        width: 396
+        height: 459
+        heading: "The opening lines"
+        text: |-
+          Folks, save your old papers and magazines!
+
+          To raise funds for its instrument fund the Sons of the American Legion drum and bugle corps will again collect old papers and magazines in a city-wide roundup, beginning Saturday, November 18.
+      - id: corps-rules
+        kind: Record
+        date: "April 1, 1940"
+        title: "Rehearsal rules for the drum and bugle corps"
+        credit: "Robert E. Burns SAL Drum & Bugle Corps · Post 165 scrapbook"
+        alt: "A typed sheet lists nine offenses and the demerits for each. The last two instructions cover promptness and obedience."
+        note: "Members had to give William Kapitz, the musical director, their excuses for missing a rehearsal or a public appearance in advance."
+        width: 1537
+        height: 2116
+        detail: { label: "Read the whistle rule", bounds: [35, 1802, 1473, 110] }
+        heading: "Near the foot of the page"
+        text: |-
+          PROMPTNESS – Get into the habit of being prompt, and when you hear the corps whistle blow, immediately stop all talking and pay strict attention to your instructor.
+      - id: corps-memorial-1943
+        kind: Newspaper
+        date: "May 29, 1943"
+        title: "War Dead of City to Be Honored Tomorrow"
+        credit: "Memorial Day notice · Post 165 scrapbook"
+        alt: "A newspaper column names the two bands expected in the Memorial Day parade and explains why the Sons’ corps would be absent."
+        note: "The notice lists the Hamilton Band and the Washington High School band for the next day’s observance in Two Rivers."
+        width: 777
+        height: 2917
+        detail: { label: "Read why the corps would be absent", bounds: [9, 1292, 409, 308] }
+        heading: "From the parade notice"
+        text: |-
+          Missing from the line of march this year will be the popular Sons of the American Legion Drum and Bugle Corps. Many of the boys are now in the service fighting in a cause their fathers served a quarter of a century ago.
       - id: color-guards
         kind: Photograph
         date: "Undated"
