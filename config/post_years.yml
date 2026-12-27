@@ -430,7 +430,7 @@ reports:
     follow: [1955-camp, Where a veteran could pick up a form]
   - id: 1965-hospitals
     date: Reported April 26, 1965
-    label: Veterans’ hospitals
+    label: VA hospitals
     title: Members were asked to write to Washington
     body: "Post 165 and its Auxiliary met at the VFW Clubhouse. Members were asked to write President Johnson and Congress about proposed veterans’ hospital closings. The meeting also took up the budget at King, Wisconsin’s veterans home."
     document: [va-review-1965, Read the Veterans Administration’s account]
@@ -443,7 +443,7 @@ reports:
     follow: [1987-poppies, How Two Rivers helped veterans in hospitals]
   - id: 1965-lakefront
     date: May 8, 1965
-    label: Washington Street
+    label: The parade
     title: "The boys watching Post 165 march"
     body: "During the parade for the Two Rivers Lodge groundbreaking, a reporter noticed boys standing straighter as the Post’s drill team went by. The Sons’ drum and bugle corps also marched. The paper described the musicians as both sons and daughters of Legionnaires."
     records:
@@ -466,7 +466,7 @@ reports:
     follow: [1968-shedivy, "Where a returning veteran could get help"]
   - id: 1966-meeting
     date: December 7, 1966
-    label: At the VFW Center
+    label: At the VFW
     title: "A Wednesday night at Post 165"
     body: "Members heard they’d won the county Legion bowling tournament at Rudy’s Lanes. Walter Czechanski thanked the crew behind the Veterans Day paper. Commander Clarence Shimulunas called for silence on the 25th anniversary of Pearl Harbor and in memory of Clinton Bryant."
     image: commander-mail
@@ -477,7 +477,7 @@ reports:
     follow: [1966-vietnam, An invitation in the same Veterans Day issue]
   - id: 1967-daum
     date: February and March 1967
-    label: Community service
+    label: Eleanor Daum
     title: "A pin for Eleanor Daum"
     body: "At a joint meeting, Eleanor Daum was named Two Rivers’ candidate for an Americanism award for her service outside work. The Post hosted the district banquet in Mishicot. Back in Two Rivers, Post vice commander Luke Taddy presented the pin at an Auxiliary meeting."
     records:
@@ -489,7 +489,7 @@ reports:
     follow: [1967-corsage, The Auxiliary’s gift in June]
   - id: 1967-library
     date: April 24, 1967
-    label: Joseph Mann Library
+    label: Library gift
     title: "A history of the Legion for the public library"
     body: "Joseph Mann Library listed Raymond Moley’s The American Legion Story as a gift from Post 165. The library had also received a copy of the Post’s survey of Two Rivers. Edward Ellingboe dated the start of that work to April 24, 1930, exactly 37 years before the book notice."
     image: mem-anderley
@@ -563,7 +563,7 @@ reports:
     follow: [1968-plea, What Dean Hirvela wrote the next year]
   - id: 1968-panel
     date: Reported March 12, 1968
-    label: In remembrance
+    label: Panel 38E
     title: "Two names on Panel 38E"
     body: "Post 165 held memorial services for Marine Private Thomas John Blaha and Army Master Sergeant Edward Joseph Brefczynski. Both men had ties to Two Rivers. In Washington, look for Blaha on line 21 of Panel 38E of the Vietnam Veterans Memorial and Brefczynski on line 64."
     image: blaha-wisconsin
@@ -665,7 +665,7 @@ reports:
     follow: [1969-oak-creek, "Hirvela becomes state adjutant in Oak Creek"]
   - id: 1968-burns
     date: Reported December 9, 1968
-    label: A picture of Burns
+    label: Burns portrait
     title: "A picture for the clubhouse"
     body: "Fifty years after Robert E. Burns died, the commander told members the Post had received a picture of him. They intended to frame it and hang it in the VFW clubhouse. A portrait also appears in the scrapbook above Burns’s postcard. The paper doesn’t say whether it was the same one."
     image: tribute

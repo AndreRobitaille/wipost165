@@ -3210,7 +3210,7 @@ chapters:
         note: "The 1968 meeting account described Tom Blaha as a former Two Rivers resident. The federal list gives his home of record. The two descriptions answer different questions."
         width: 1560
         height: 1884
-        detail: { label: "Read Blaha’s entry, third from the bottom", bounds: [9, 1356, 1540, 81] }
+        detail: { label: "Read Blaha’s entry, third from the bottom", bounds: [9, 1356, 530, 81] }
       - id: brefczynski-wisconsin
         kind: Record
         date: "February 10, 1968"
@@ -3221,7 +3221,7 @@ chapters:
         note: "The Post meeting report called him Ed. The middle name is on a line of its own in this federal list."
         width: 1560
         height: 1884
-        detail: { label: "Read both lines of Brefczynski’s entry", bounds: [9, 802, 1540, 103] }
+        detail: { label: "Read both lines of Brefczynski’s entry", bounds: [9, 802, 425, 103] }
       - id: copeskey-senior
         kind: Photograph
         date: "1949"

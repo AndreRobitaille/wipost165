@@ -919,7 +919,10 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     end
     assert_select "#years-1968-panel .py-pair [data-region]", count: 2
     %w[blaha-wisconsin brefczynski-wisconsin].each do |id|
-      detail = PostHistory.source(id).detail
+      source = PostHistory.source(id)
+      detail = source.detail
+      # A full-width row fits like the entire page on phones. Focus on name and branch.
+      assert_operator detail[:bounds][2], :<, source.width / 2
       assert_select "#see-vietnam-panel .px-comparison a[data-open-record=?][data-region=?]", id, detail[:bounds].join(" "), text: detail[:label]
     end
     assert_select "#see-vietnam-panel .px-body", text: /former Two Rivers resident.*Madison.*38E/
