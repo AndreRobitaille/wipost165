@@ -2059,6 +2059,80 @@ stories:
         label: "Another gift at the same meeting"
       - to: "bugles-request"
         label: "A request for bugles from Camp Gordon"
+  - id: corps-photo
+    group: service
+    title: "The drum and bugle corps, circa 1969"
+    chapter: lakefront
+    cover: corps-community-house
+    format: lineup
+    roster_label: "Identified by Dean Hirvela · Circa 1969"
+    frames:
+      - id: corps-photo
+        time: "J. E. Hamilton Community House · Circa 1969"
+        heading: "Squadron 165 of Two Rivers"
+        text: "Between the two polar bears, the bass drums give the group’s name. These are the young musicians and marchers of Sons of the American Legion Squadron 165. Girls marched ahead of the corps on the drill team and played in the corps, too."
+        image: corps-community-house
+        references: [unitforty, shedivyguide, copeskeyinstall, chairvote]
+    links:
+      - to: corps-portraits
+        label: "Compare two portraits of Squadron 165"
+      - to: hopson-both
+        label: "Two buglers at opposite ends of town"
+    people:
+      - id: corps-connie
+        name: Connie
+        description: "Dean Hirvela identified his sister Connie at the lower left and recalled that her blouse was gold."
+        x: 17.9
+        y: 92.5
+        pointer: up
+        to: lakefront
+        link: "Sons and daughters in the 1965 parade"
+        source: corps-community-house
+      - id: corps-dean
+        name: Dean Hirvela
+        description: "Dean stands at the far left of the top row. As of December 2026, he is Post 165’s chaplain and co-commander of the joint honor guard of American Legion Post 165 and VFW Post 1248."
+        x: 22.9
+        y: 10.5
+        pointer: down
+        to: sons-convention
+        link: "The Sons’ officers planning the 1970 convention"
+        source: corps-community-house
+      - id: corps-roy
+        name: Roy Hirvela
+        description: "Dean’s father kneels between the bass drums. The June 10, 1968, issue of the Herald-Times-Reporter listed Roy as Post 165’s second vice commander. The August 11, 1969, issue carried his report to the Post on parades in Milwaukee, New Holstein, Shoto and Kiel."
+        x: 50.8
+        y: 92.5
+        pointer: up
+        to: corps-parades
+        link: "Where the corps marched that summer"
+        source: corps-community-house
+      - id: corps-kay
+        name: Kay
+        description: "Dean Hirvela’s sister Kay sits at the lower right in a polar bear suit, holding the head in her lap. Kay sent Dean the photograph."
+        x: 77.2
+        y: 92.5
+        pointer: up
+        to: corps-portraits
+        link: "The bass drums in two group pictures"
+        source: corps-community-house
+      - id: corps-jeff
+        name: "Jeff S."
+        description: "Dean Hirvela identified the last person on the right in the top row as fellow Legionnaire Jeff S."
+        x: 80.8
+        y: 10.5
+        pointer: down
+        to: corps-dean
+        link: "Dean at the far left"
+        source: corps-community-house
+      - id: corps-tim
+        name: Tim
+        description: "Dean Hirvela placed his brother Tim on the right side of the fourth row. The number marks the side of the row."
+        x: 89
+        y: 39
+        pointer: side
+        to: lakefront-guards
+        link: "Two of the corps’ first color guards"
+        source: corps-community-house
   - id: "sons-convention"
     group: "service"
     title: "Three state officers from Two Rivers"
@@ -2091,8 +2165,8 @@ stories:
         via: "sonsresults"
         follow: ["boys-state-reports", "Where the Two Rivers students reported back in 1959"]
     links:
-      - to: "vietnam-armistice"
-        label: "What Dean Hirvela wrote in 1968"
+      - to: corps-photo
+        label: "The drum and bugle corps at the Community House"
       - to: "sons-dinner"
         label: "The supper the Sons gave their fathers in 1940"
   - id: "pioneers-rest"
@@ -3205,9 +3279,9 @@ stories:
         label: "Roy Krenke’s D-Day story"
   - id: "lakefront"
     group: town
-    title: "Who marched in the Sons’ drum corps?"
+    title: "Who marched in the Sons’ drum and bugle corps?"
     chapter: lakefront
-    cover: color-guards
+    cover: sons-braun
     frames:
       - id: "lakefront"
         time: "Washington Street · May 8, 1965"
@@ -3223,6 +3297,17 @@ stories:
           - source: salutecorps
             summary: "The follow-up credited the corps and color guard with taking part."
         via: saluteprogress
+        prompt: "Go back to the Sons’ first meeting"
+        follow: [corps-photo, "The corps at the Community House, circa 1969"]
+      - id: corps-1936
+        time: "Two Rivers · 1936"
+        heading: "From the gym floor to the street"
+        text: "When the Sons organized in January, 42 boys enrolled at the Community House. Vassar Studio photographed the group with Legionnaires behind them. The second picture shows the drum and bugle corps passing spectators on May 30. Someone wrote the date and town under the print."
+        image: sons-meeting
+        paired: sal-may-1936
+        labels: ["Organizing the Sons", "May 30 parade"]
+        cite: sal-may-1936
+        alsoRecord: first-sons
         prompt: "Who carried the colors when the corps began?"
       - id: "lakefront-guards"
         time: "An earlier photograph · Two Rivers"
@@ -3232,7 +3317,45 @@ stories:
         paired: first-sons
         labels: ["The first guards", "The charter list"]
         cite: sal-may-1936
+        alsoRecord: first-sons
+        prompt: "What happened when the whistle blew?"
         follow: [hopson-taps, The boy who played taps at Pioneers Rest]
+      - id: corps-whistle
+        time: "Rehearsal rules · April 1, 1940"
+        heading: "At the sound of the whistle"
+        text: "Everyone had to stop talking and listen to the instructor. Without an excuse, arriving late cost one demerit and missing rehearsal cost four. A dirty uniform or instrument at a public appearance cost five. To raise money for instruments, the corps asked neighbors to save old papers and magazines."
+        image: corps-rules
+        cite: corps-instruments
+        prompt: "Why would the corps miss Memorial Day?"
+      - id: corps-memorial
+        time: "Two Rivers · May 29, 1943"
+        heading: "Missing from the line of march"
+        text: "The paper told readers to expect the Hamilton Band and the Washington High School band in the next day’s parade. Many of the boys of the Sons’ drum and bugle corps were now serving in the armed forces."
+        image: corps-memorial-1943
+        prompt: "Compare two group photographs"
+        follow: [bugles-request, "A request for bugles from an Army camp that fall"]
+      - id: corps-portraits
+        time: "Sons of the American Legion · Two Rivers"
+        heading: "Look at the bass drums"
+        text: "In the undated Braun Studio picture, “Squadron No. 165” appears on both drums. The Community House portrait has a polar bear beside each drum. Only the left drum carries the number. The right one gives the full name of the Sons of the American Legion."
+        image: sons-braun
+        paired: corps-community-house
+        labels: ["Braun Studio · Undated", "Community House · Circa 1969"]
+        cite: corps-community-house
+        prompt: "Where did the corps march in 1969?"
+        follow: [corps-photo, "Find six people in the Community House photograph"]
+      - id: corps-parades
+        time: "On the road · Summer 1969"
+        heading: "Seven parades in one summer"
+        text: "Reports at Post meetings put the corps in six parades before the trip to Green Bay. Two groups from Two Rivers took part in the Forty and Eight parade there. The corps received a participation award. The Post’s Clown Drill Team won first place in the drill division."
+        records:
+          - source: shedivyaward
+            summary: "At the July meeting, the corps reported trips to Reedsville and Kaukauna."
+          - source: chairvote
+            summary: "In August Roy Hirvela reported four more stops in Milwaukee, New Holstein, Shoto and Kiel."
+          - source: greenbay69
+            summary: "In September Luke Taddy reported the results of August’s parade in Green Bay."
+        follow: [corps-photo, "Meet the group at the Community House"]
     links:
       - to: bugles
         label: "Why an Army battalion wrote to the corps director"

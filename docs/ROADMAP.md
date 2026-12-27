@@ -314,6 +314,11 @@ ownership, publication consent, withdrawal, and maintenance before implementatio
 
 ## Session record
 
+- **2026-12-27 — SITE-07, Squadron 165.** The [local corps chapter and photo review](design/2026-12-history/README.md#squadron-165-review-december-27-2026)
+  covers the Community House group portrait, six identifications, the
+  scrapbook photographs and the parade accounts. The existing chronology
+  and year entries keep their addresses. No deployment.
+
 - **2026-12-27 — SITE-07, history.** [Local verification](design/2026-12-history/README.md)
   covered both Rails editions, including the chronology, searchable
   collection, document reader and explorer. About is now in the main

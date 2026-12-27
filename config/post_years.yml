@@ -556,8 +556,8 @@ reports:
     title: "A captain elected at Neshotah Park"
     body: "At the park patio, the Sons of the American Legion chose Dean Hirvela as captain. Gary Hopson, the eleven-year-old who had played taps on Memorial Day, became sergeant at arms. Girls from the drill team were guests of honor. When the Post met outdoors at Neshotah, the members welcomed the new officers."
     records:
-      - [parkvote, "The election", "The July 15 report names the officers and describes plans to go to Madison."]
-      - [parkreport, "The outdoor meeting", "In the August 7 report, Luke Taddy confirmed that the corps and drill squad had appeared at the state convention in Madison."]
+      - [parkvote, "The election", "The Sons chose Mike Hopson as first lieutenant and Roger Bunke as adjutant. Bernie Dunn became chaplain and Dan Desjardin historian."]
+      - [parkreport, "The outdoor meeting", "Former captains Don Taddy and Tom Pagels joined the new officers. Luke Taddy reported that the corps and drill squad had appeared at the state convention in Madison."]
     stop: [hopson-taps, Gary Hopson on Memorial Day]
     chapter: sons-convention
     follow: [1968-plea, What Dean Hirvela wrote the next year]
@@ -612,8 +612,8 @@ reports:
       - [unitforty, "The anniversary program", "Girls in the corps performed at the VFW Clubhouse, as did Girl Scouts of St. Luke Neighborhood."]
       - [shedivyguide, "In front of the musicians", "Scherer described the girls’ drill team in the November 11 issue."]
       - [shedivycoffee, "An invitation in December", "The meeting report invited eligible boys and girls to join the corps."]
-    stop: [sons-convention, The Sons host the state convention in 1970]
-    chapter: sons-convention
+    stop: [corps-photo, "The drum and bugle corps at the Community House, circa 1969"]
+    chapter: lakefront
     follow: [1967-patio, Guests at the squadron election]
   - id: 1968-buglers
     date: Memorial Day 1968
@@ -718,10 +718,14 @@ reports:
     label: Two awards
     title: "Two Rivers sent two units to Green Bay"
     body: "At the Forty and Eight’s state grand promenade parade, the Post 165 Clown Drill Team won first place in the drill division. The Sons’ drum and bugle corps also represented the county and received a participation award."
+    image: corps-community-house
+    caption: "The drum and bugle corps of Squadron 165 at the J. E. Hamilton Community House in Two Rivers, circa 1969. Photograph shared by Dean Hirvela."
     records:
+      - [shedivyaward, "Earlier that summer", "At the July Post meeting, the corps reported marching in Reedsville and Kaukauna."]
+      - [chairvote, "Four more parades", "Roy Hirvela told the Post the corps had marched in Milwaukee, New Holstein, Shoto and Kiel."]
       - [greenbay69, "The report at Reedsville", "The September 20 paper credits Luke Taddy with reporting the two results to the county Forty and Eight."]
-    stop: [sons-convention, The Sons in Two Rivers]
-    chapter: sons-convention
+    stop: [corps-photo, "Find six people in the corps photograph"]
+    chapter: lakefront
     follow: [1969-oak-creek, The Sons’ award for Americanism]
   - id: 1969-wheelchair
     date: Reported October 10, 1969

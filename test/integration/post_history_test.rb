@@ -360,6 +360,42 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     end
   end
 
+  test "Squadron 165 photographs belong to the corps chapter and keep their own dates" do
+    get history_story_path("lakefront")
+    assert_select "article h1", text: /drum and bugle corps/
+    assert_equal %w[corps-community-house sons-braun sons-meeting sal-may-1936 color-guards],
+      css_select("#lakefront figure [data-open-record]").pluck("data-open-record")
+    assert_select "#lakefront a[href=?]", history_explore_path(anchor: "see-corps-photo")
+    assert_select "#lakefront a[href=?]", history_explore_path(anchor: "see-corps-portraits")
+    assert_select "#source-corps-community-house .ph-record-date", text: "Circa 1969"
+    assert_select "#source-corps-community-house .ph-transcription", text: /Connie.*Dean Hirvela.*Roy Hirvela.*Kay.*Jeff S\..*Tim/m
+    assert_select "#source-sons-braun .ph-record-date", text: "Undated"
+    assert_select "#source-corps-rules .ph-transcription", text: /corps whistle/
+    assert_select "#source-corps-memorial-1943 .ph-transcription", text: /Many of the boys are now in the service/
+
+    get history_explore_path
+    assert_equal %w[sons-braun corps-community-house], css_select("#see-corps-portraits .px-image").pluck("data-open-record")
+    assert_select "#years-1969-green-bay .py-image figcaption", text: /Community House.*circa 1969/
+    assert_select "#years-1969-green-bay a[href='#see-corps-photo']"
+    assert_select "#see-corps-photo .px-chapter[href=?]", history_path(anchor: "lakefront")
+  end
+
+  test "Dean’s six identifications preserve the initial and the approximate location on the fourth row" do
+    get history_explore_path
+    names = [ "Connie", "Dean Hirvela", "Roy Hirvela", "Kay", "Jeff S.", "Tim" ]
+    assert_equal names, css_select("#see-corps-photo [data-person] h3").map(&:text)
+    assert_equal %w[up down up up down side], css_select("#see-corps-photo figure nav a").pluck("data-pointer")
+    assert_select "#see-corps-connie .px-body", text: /lower left.*gold/
+    assert_select "#see-corps-dean .px-body", text: /far left.*top row.*chaplain.*co-commander.*VFW Post 1248/
+    assert_select "#see-corps-roy .px-body", text: /between the bass drums.*second vice commander.*Milwaukee, New Holstein, Shoto and Kiel/
+    assert_select "#see-corps-kay .px-body", text: /lower right.*polar bear/
+    assert_select "#see-corps-jeff .px-body", text: /right.*top row.*Jeff S\./
+    assert_select "#see-corps-tim .px-body", text: /right side of the fourth row/
+    %w[293590742 293548729].each do |page|
+      assert_select "#see-corps-photo .px-notes a[href=?]", "https://www.newspapers.com/image/#{page}/"
+    end
+  end
+
   test "the 1954 map links every place to a story and stays separate from the collection" do
     get history_explore_path
     assert_select "nav a[href='#see-map']", text: /1954 map/
@@ -459,7 +495,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
       "early-years" => "charter-call", "a-daughters-letter" => "postcard-unit",
       "service-officer" => "mezera-camp", "sports-show" => "sports-show", "claytons" => "claytons-detail",
       "boys-state" => "boys-state", "allen-flag" => "allen-flag", "post-commanders" => "gonias",
-      "vietnam" => "vietnam", "blue-star" => "blue-star", "park-banners" => "park-banners"
+      "lakefront" => "corps-photo", "vietnam" => "vietnam", "blue-star" => "blue-star", "park-banners" => "park-banners"
     }
     chronology = css_select("main").sole
     links.each do |slug, stop|
