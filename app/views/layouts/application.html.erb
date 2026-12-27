@@ -8,16 +8,26 @@
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
     <%= stylesheet_link_tag :app, "data-turbo-track": "reload" %>
-    <%= javascript_importmap_tags %>
+    <%= public_site_javascript %>
   </head>
   <body>
     <div id="company">
       <a class="skip" href="#table-content" data-turbo="false">Skip to main content</a>
-      <% if preview_mode? %><div class="preview-note">DESIGN PREVIEW <span>Placeholder people and sample events · not the live Post calendar</span></div><% end %>
+      <% if preview_mode? %>
+        <aside class="preview-note" aria-label="Design preview">DESIGN PREVIEW <span>Placeholder people and sample events · not the live Post calendar</span></aside>
+      <% end %>
       <header class="masthead">
         <%= link_to root_path, class: "brand", aria: { label: "Post 165 welcome" } do %><%= render "public_site/legion_logo" %><% end %>
         <div class="post-name">ROBERT E. BURNS <strong>POST 165</strong><span>Two Rivers, Wisconsin</span></div>
-        <nav class="quick-nav" aria-label="Quick links"><%= link_to "Find an event ↗", events_path(person_context) %><%= link_to "Get in touch ↗", contact_path(person_context) %></nav>
+        <nav class="quick-nav" aria-label="Quick links">
+          <%= link_to events_path(person_context) do %>
+            <span class="quick-label">Find an event ↗</span><span class="quick-short">Events</span>
+          <% end %>
+          <%= link_to "About the Post", about_path, aria: { current: action_name == "about" ? "page" : nil } %>
+          <%= link_to contact_path(person_context) do %>
+            <span class="quick-label">Get in touch ↗</span><span class="quick-short">Contact</span>
+          <% end %>
+        </nav>
       </header>
       <main data-people-count="<%= @people.size %>" class="gathering <%= "interior" unless action_name == "home" %> <%= "without-people" if @people.empty? %>">
         <div class="table-shape" aria-hidden="true"><div class="table-inlay"></div></div>
@@ -32,7 +42,7 @@
             <% end %>
           </nav>
         <% end %>
-        <div class="table-content" id="table-content" tabindex="-1"><%= yield %></div>
+        <div class="<%= class_names("table-content", "history-content": post_history_page? && @page_error.nil?) %>" id="table-content" tabindex="-1"><%= yield %></div>
         <nav class="table-nav" aria-label="Explore the Post">
           <%= link_to "People", root_path, aria: { current: table_navigation == :people ? "page" : nil } %>
           <%= link_to "Events", events_path(person_context), aria: { current: table_navigation == :events ? "page" : nil } %>
@@ -42,7 +52,7 @@
       </main>
       <footer class="footer">
         <%= link_to "Service doesn’t end with a uniform.", about_path, class: "service-line" %>
-        <nav aria-label="More about the Post"><%= link_to "Why the Legion?", why_legion_path %><%= link_to "Veteran help", veteran_help_path %><%= link_to "Membership", membership_path %><%= link_to "Contact", contact_path(person_context) %><%= link_to "Members site ↗", "https://members.wipost165.org/" %><%= link_to "Facebook", post_facebook_url %></nav>
+        <nav aria-label="More about the Post"><%= link_to "Why the Legion?", why_legion_path %><%= link_to "History", history_path, data: { turbo: false } %><%= link_to "Veteran help", veteran_help_path %><%= link_to "Membership", membership_path %><%= link_to "Contact", contact_path(person_context) %><%= link_to "Members site ↗", "https://members.wipost165.org/" %><%= link_to "Facebook", post_facebook_url %></nav>
         <% if preview_mode? %><p class="credits">Placeholder portraits: <a href="https://www.pexels.com/photo/elderly-man-in-gray-long-sleeves-smiling-7322315/">Alena Darmel</a>, <a href="https://www.pexels.com/photo/a-close-up-shot-of-an-elderly-man-smiling-11346735/">Picas Joe</a>, <a href="https://www.pexels.com/photo/professional-portrait-of-smiling-middle-aged-woman-29405854/">Alimi Sandrine</a> / Pexels. Models are not Post members.</p><% end %>
       </footer>
     </div>

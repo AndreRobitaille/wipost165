@@ -1,0 +1,29 @@
+# Curated records for the public site draft. No dependency on the private catalog.
+module PostHistory
+  Source = Data.define(:id, :kind, :date, :title, :credit, :alt, :note,
+    :width, :height, :heading, :text, :chapter) do
+    def image = "history/#{id}.webp"
+    def thumbnail = "history/#{id}-small.webp"
+  end
+
+  Story = Data.define(:slug, :year, :label, :title, :intro, :sources, :related) do
+    def references = sources + related.map { |id| PostHistory.source(id) }
+    def path = "/history/#{slug}"
+    def to_param = slug
+    def updated = "2026-12-27"
+  end
+
+  STORIES = YAML.safe_load_file(Rails.root.join("config/post_history.yml")).fetch("chapters").map do |chapter|
+    data = chapter.symbolize_keys
+    data[:sources] = data.fetch(:sources).map do |source|
+      Source.new(**{ heading: nil, text: nil, chapter: data.fetch(:slug) }.merge(source.symbolize_keys))
+    end.freeze
+    Story.new(**{ related: [] }.merge(data))
+  end.freeze
+
+  SOURCES = STORIES.flat_map(&:sources).freeze
+  BY_ID = SOURCES.index_by(&:id).freeze
+
+  def self.find(slug) = STORIES.find { |story| story.slug == slug }
+  def self.source(id) = BY_ID.fetch(id)
+end

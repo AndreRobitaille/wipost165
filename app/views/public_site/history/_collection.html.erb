@@ -1,0 +1,78 @@
+<section id="collection" class="ph-collection" tabindex="-1" aria-labelledby="collection-title">
+  <div class="ph-collection-body">
+    <div class="ph-collection-header">
+      <h2 id="collection-title"><%= single ? "Chapter sources" : "Photographs and documents" %></h2>
+      <% if single %>
+        <%= link_to "Search the full collection", history_path(anchor: "collection") %>
+      <% else %>
+        <a href="#post-history">Back to top <span aria-hidden="true">↑</span></a>
+      <% end %>
+    </div>
+    <% unless single %>
+      <form class="ph-filters" role="search" aria-label="Search the history collection" hidden>
+        <label class="ph-query">
+          <span class="ph-visually-hidden">Search photographs, captions and transcriptions</span>
+          <%= render "public_site/history/icon", name: :search %>
+          <input name="q" type="search" autocomplete="off" placeholder="Name, place, year or keyword" aria-controls="ph-results">
+        </label>
+        <label>
+          <span class="ph-visually-hidden">Type of record</span>
+          <select name="kind" aria-controls="ph-results">
+            <option value="">All types</option>
+            <% sources.map(&:kind).uniq.sort.each do |kind| %>
+              <%= tag.option kind, value: kind %>
+            <% end %>
+          </select>
+        </label>
+        <label>
+          <span class="ph-visually-hidden">Chapter</span>
+          <select name="chapter" aria-controls="ph-results">
+            <option value="">All chapters</option>
+            <% PostHistory::STORIES.each do |story| %>
+              <%= tag.option story.label, value: story.slug %>
+            <% end %>
+          </select>
+        </label>
+        <button type="reset">Clear</button>
+      </form>
+      <p class="ph-results-count" role="status" aria-atomic="true">
+        <span data-count><%= sources.size %> items</span>
+      </p>
+    <% end %>
+    <ul class="ph-grid" role="list" id="ph-results">
+      <% sources.each do |source| %>
+        <li id="source-<%= source.id %>" data-record="<%= source.id %>" data-chapter="<%= source.chapter %>" data-kind="<%= source.kind %>"
+            data-width="<%= source.width %>" data-height="<%= source.height %>">
+          <%= link_to image_path(source.image), data: { open_record: source.id }, class: "ph-select" do %>
+            <span class="ph-thumb">
+              <%= image_tag source.thumbnail, alt: source.alt, loading: "lazy", decoding: "async",
+                    width: source.width, height: source.height %>
+              <span class="ph-enlarge"><%= render "public_site/history/icon", name: :expand %></span>
+            </span>
+            <span class="ph-record-date"><%= source.date %></span>
+            <strong><%= source.title %></strong>
+          <% end %>
+          <details class="ph-source-details">
+            <summary><%= source.text ? "Notes and text" : "Item notes" %></summary>
+            <div class="ph-description">
+              <p class="ph-credit"><%= source.credit %></p>
+              <p><%= source.note %></p>
+              <% if source.text %>
+                <h3><%= source.heading %></h3>
+                <p class="ph-transcription"><%= source.text %></p>
+                <% if source.text.include?("[") %>
+                  <p class="ph-reading-key">Brackets mark details added by the transcriber. A question mark inside brackets indicates an uncertain reading.</p>
+                <% end %>
+              <% end %>
+            </div>
+          </details>
+        </li>
+      <% end %>
+    </ul>
+    <p class="ph-no-results" hidden>No matching items. Try a surname on its own or clear the filters.</p>
+    <div class="ph-collection-footer">
+      <a href="#post-history">Back to top ↑</a>
+      <% unless single %><a href="#collection">Back to search ↑</a><% end %>
+    </div>
+  </div>
+</section>

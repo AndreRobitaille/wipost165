@@ -11,7 +11,7 @@ class ComingSoonTest < ActionDispatch::IntegrationTest
 
   test "public routes show only the holding page without contacting the publisher" do
     Publishing::Client.stub(:new, -> { raise "Coming soon must not use the publisher" }) do
-      %w[/ /events /events/example /people/example /visit /about /contact /membership /veteran-help].each do |path|
+      %w[/ /events /events/example /people/example /visit /about /history /history/explore /history/robert-e-burns /contact /membership /veteran-help].each do |path|
         get path
         assert_response :success
         assert_select "h1", "Website coming soon."

@@ -12,7 +12,9 @@ class PublicPageMetadataTest < ActionDispatch::IntegrationTest
       "/why-the-legion" => [ "Why the Legion? – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "why_legion"), "Some conversations start a little easier" ],
       "/events" => [ "Events – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "events"), "Find a date and make a plan." ],
       "/visit" => [ "Visit Us – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "visit"), "We meet the first Tuesday of each month at 6:30 p.m." ],
-      "/about" => [ "About the Post – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "about"), "Military service is our common bond." ],
+      "/about" => [ "About the Post – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "about"), "support fellow veterans" ],
+      "/history/explore" => [ "Explore Post 165 history – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "history_explore"), "military service shaped Two Rivers" ],
+      "/history" => [ "History of Post 165 – #{SITE}", PublicSiteHelper::HISTORY_SCOPE, "a scrapbook kept by Post 165 in Two Rivers" ],
       "/contact" => [ "Contact – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "contact"), "Questions about a first visit, membership, or getting involved?" ],
       "/membership" => [ "Membership – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "membership"), "how membership works" ],
       "/veteran-help" => [ "Veteran Help – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "help"), "For questions about veterans benefits, start with the Manitowoc County Veteran Services Office." ]
@@ -22,7 +24,9 @@ class PublicPageMetadataTest < ActionDispatch::IntegrationTest
       "/why-the-legion" => [ "Why the Legion? – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "why_legion"), "Some conversations start a little easier" ],
       "/events" => [ "Events – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v2", "events"), "Public occasions over the next three months." ],
       "/visit" => [ "Visit Us – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v2", "visit"), "Regular Post meetings are on the first Tuesday of each month at 6:30 p.m." ],
-      "/about" => [ "About the Post – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "about"), "Military service is our common bond." ],
+      "/about" => [ "About the Post – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "about"), "support fellow veterans" ],
+      "/history/explore" => [ "Explore Post 165 history – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "history_explore"), "military service shaped Two Rivers" ],
+      "/history" => [ "History of Post 165 – #{SITE}", PublicSiteHelper::HISTORY_SCOPE, "a scrapbook kept by Post 165 in Two Rivers" ],
       "/contact" => [ "Contact – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v2", "contact"), "Questions about coming along, membership, or the Post?" ],
       "/membership" => [ "Membership – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "membership"), "how membership works" ],
       "/veteran-help" => [ "Veteran Help – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "help"), "For questions about veterans benefits, start with the Manitowoc County Veteran Services Office." ]

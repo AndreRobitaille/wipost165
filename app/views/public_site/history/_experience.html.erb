@@ -1,0 +1,112 @@
+<% frames = story.fetch(:frames) %>
+<% portraits = story[:format] == "portraits" %>
+<% people = story[:people] %>
+<article class="px-story px-<%= story[:format] || "sequence" %>" data-story="<%= story[:id] %>" aria-label="<%= story[:title] %>">
+  <header class="px-strip">
+    <a href="#see-start"><%= render "public_site/history/icon", name: :back %> Start over</a>
+    <p><%= story[:title] %></p>
+    <% if people %>
+      <span>Photograph</span>
+    <% else %>
+      <nav aria-label="<%= story[:title] %>">
+        <% frames.each_with_index do |frame, index| %>
+          <a href="#see-<%= frame[:id] %>" aria-label="<%= index + 1 %>. <%= frame[:heading] %>"><span></span></a>
+        <% end %>
+      </nav>
+    <% end %>
+  </header>
+
+  <% if portraits %>
+    <nav class="px-faces" aria-label="Five names on the Hamilton memorial">
+      <% frames.each do |frame| %>
+        <% picture = PostHistory.source(frame[:image]) %>
+        <a href="#see-<%= frame[:id] %>">
+          <%= image_tag picture.thumbnail, alt: "", width: picture.width, height: picture.height, loading: "lazy", decoding: "async", class: "px-face-#{frame[:image]}" %>
+          <span><%= frame[:short] || "Tribute" %></span>
+        </a>
+      <% end %>
+    </nav>
+  <% end %>
+
+  <div class="px-pages">
+    <% frames.each_with_index do |frame, i| %>
+      <% print = PostHistory.source(frame[:image]) %>
+      <div class="px-page" id="see-<%= frame[:id] %>" data-stop="<%= frame[:id] %>" tabindex="-1">
+        <figure class="px-print">
+          <% if frame[:paired] %>
+            <%= render "public_site/history/paired", frame: frame, print: print %>
+          <% else %>
+            <% if people %>
+              <%= render "public_site/history/lineup", print: print, people: people, key: story[:id] %>
+            <% else %>
+              <%= link_to image_path(print.image), class: "px-image", data: { open_record: print.id }, aria: { label: "Enlarge #{print.title}" } do %>
+                <%= image_tag print.image, width: print.width, height: print.height, alt: print.alt, loading: "lazy", decoding: "async" %>
+                <span class="px-expand"><%= render "public_site/history/icon", name: :expand %></span>
+              <% end %>
+            <% end %>
+            <figcaption>
+              <span><%= print.credit %></span>
+              <%= link_to image_path(print.image), data: { open_record: print.id } do %>
+                <%= render "public_site/history/icon", name: :expand %> View original
+              <% end %>
+            </figcaption>
+          <% end %>
+        </figure>
+
+        <div class="px-side">
+          <div class="px-story-content">
+            <p class="px-kicker"><%= frame[:time] %></p>
+            <h2 tabindex="-1"><%= frame[:heading] %></h2>
+            <p class="px-body"><%= frame[:text] %></p>
+            <% if people %>
+              <p class="px-pick" hidden>Select a number on the photograph or choose a name.</p>
+            <% elsif frame[:prompt] %>
+              <a class="px-action" href="#see-<%= frames[(i + 1) % frames.size][:id] %>">
+                <%= frame[:prompt] %> <span aria-hidden="true">→</span>
+              </a>
+            <% end %>
+            <% if (follow = frame[:follow]) %>
+              <a class="px-follow" href="#see-<%= follow[0] %>"><%= follow[1] %> <span aria-hidden="true">→</span></a>
+            <% end %>
+          </div>
+          <% if people %>
+            <%= render "public_site/history/roster", story: story, people: people %>
+          <% end %>
+          <footer class="px-foot">
+            <% if i.positive? && !portraits %>
+              <a class="px-previous" href="#see-<%= frames[i - 1][:id] %>">
+                <%= render "public_site/history/icon", name: :previous %> Previous
+              </a>
+            <% end %>
+            <details class="px-notes">
+              <summary>Sources <%= render "public_site/history/icon", name: :down %></summary>
+              <ul>
+                <% [print.id, frame[:cite], frame[:alsoRecord]].compact.uniq.each do |id| %>
+                  <li><%= render "public_site/history/link", id: id, label: PostHistory.source(id).title %></li>
+                <% end %>
+                <% [frame[:via], frame[:also]].compact.each do |id| %>
+                  <% reference = PostExploration::REFERENCES.fetch(id.to_sym) %>
+                  <li><%= link_to reference[:label], reference[:url] %></li>
+                <% end %>
+              </ul>
+            </details>
+            <%= link_to history_path(anchor: frame[:chapter] || story[:chapter]), class: "px-chapter" do %>
+              In the timeline <%= render "public_site/history/icon", name: :link %>
+            <% end %>
+          </footer>
+        </div>
+      </div>
+    <% end %>
+  </div>
+
+  <nav class="px-branches" aria-label="Stories related to <%= story[:title] %>">
+    <p>Follow a connection</p>
+    <% story[:links].each do |link| %>
+      <% cover = link[:image] ? PostHistory.source(link[:image]) : PostExploration.cover_for(link[:to]) %>
+      <a href="#see-<%= link[:to] %>">
+        <%= image_tag cover.thumbnail, width: cover.width, height: cover.height, alt: "", loading: "lazy", decoding: "async" %>
+        <span><%= link[:label] %></span><span aria-hidden="true">→</span>
+      </a>
+    <% end %>
+  </nav>
+</article>

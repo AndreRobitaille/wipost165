@@ -1,0 +1,67 @@
+<section class="px-atlas" id="see-map" tabindex="-1" aria-labelledby="px-map-title">
+  <header class="px-strip">
+    <a href="#see-start"><%= render "public_site/history/icon", name: :back %> Start over</a>
+    <h2 id="px-map-title">Two Rivers in 1954</h2>
+    <span><%= PostExploration::PLACES.size %> places</span>
+  </header>
+  <div class="px-map-grid">
+    <figure class="px-plan">
+      <div class="px-sheet">
+        <%= image_tag "history/two-rivers-1954.webp", width: 1625, height: 1450, loading: "lazy",
+              alt: "A 1954 map of Two Rivers. The East and West Twin rivers meet just above the harbor on Lake Michigan." %>
+        <svg viewBox="0 0 1300 1160" aria-hidden="true" focusable="false">
+          <% PostExploration::PLACES.each do |place| %>
+            <g data-guide="<%= place[:id] %>">
+              <line x1="<%= place[:x] %>" y1="<%= place[:y] %>" x2="<%= place[:lx] %>" y2="<%= place[:ly] %>" />
+              <circle cx="<%= place[:x] %>" cy="<%= place[:y] %>" r="10" />
+            </g>
+          <% end %>
+        </svg>
+        <nav aria-label="Places on the map" hidden>
+          <% PostExploration::PLACES.each_with_index do |place, index| %>
+            <a href="#see-map-<%= place[:id] %>" data-mapped="<%= place[:id] %>"
+               data-x="<%= place[:lx] %>" data-y="<%= place[:ly] %>" aria-label="<%= index + 1 %>. <%= place[:name] %>">
+              <b><%= index + 1 %></b><span><%= place[:label] %></span>
+            </a>
+          <% end %>
+        </nav>
+      </div>
+      <figcaption>
+        <a href="https://prd-tnm.s3.amazonaws.com/StagedProducts/Maps/HistoricalTopo/PDF/WI/62500/WI_Manitowoc_503363_1954_62500_geo.pdf">U.S. Geological Survey, 1954 <%= render "public_site/history/icon", name: :link %></a>
+        <span>Locations are approximate.</span>
+      </figcaption>
+    </figure>
+    <div class="px-sites">
+      <div class="px-map-picker" hidden>
+        <label for="px-place-name">Pick a place</label>
+        <div class="px-chooser">
+          <a href="#see-map-field" aria-label="Previous place" data-place-prev><%= render "public_site/history/icon", name: :previous %></a>
+          <select id="px-place-name">
+            <% PostExploration::PLACES.each_with_index do |place, index| %>
+              <option value="map-<%= place[:id] %>"><%= index + 1 %>. <%= place[:label] %></option>
+            <% end %>
+          </select>
+          <a href="#see-map-factory" aria-label="Next place" data-place-next><%= render "public_site/history/icon", name: :next %></a>
+        </div>
+      </div>
+      <% PostExploration::PLACES.each do |place| %>
+        <section id="see-map-<%= place[:id] %>" data-place="<%= place[:id] %>" tabindex="-1">
+          <h3 tabindex="-1"><%= place[:name] %></h3>
+          <p class="px-locale"><%= place[:where] %></p>
+          <p class="px-body"><%= place[:text] %></p>
+          <ul role="list">
+            <% place[:links].each do |link| %>
+              <% print = PostHistory.source(link[:image]) %>
+              <li>
+                <a href="#see-<%= link[:to] %>">
+                  <%= image_tag print.thumbnail, width: print.width, height: print.height, alt: "", loading: "lazy", decoding: "async" %>
+                  <span><%= link[:label] %></span><span aria-hidden="true">→</span>
+                </a>
+              </li>
+            <% end %>
+          </ul>
+        </section>
+      <% end %>
+    </div>
+  </div>
+</section>

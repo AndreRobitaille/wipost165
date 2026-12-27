@@ -42,6 +42,9 @@ mockups.html
 /storage/*
 !/storage/.keep
 /public/assets/
+# Only cleared web renditions belong with the history pages.
+/app/assets/images/history/*
+!/app/assets/images/history/*.webp
 /config/master.key
 /config/credentials/*.key
 /config/credentials/development.yml.enc

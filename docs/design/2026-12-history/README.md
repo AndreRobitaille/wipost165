@@ -1,0 +1,125 @@
+# History of Post 165
+
+December 27, 2026 · Approved for publication
+
+These stories draw on a scrapbook kept by Post 165 in Two Rivers.
+Keep the page title and navigation independent of the source collection.
+The first audience is veterans who have yet to visit the Post. Neighbors
+should also find familiar places and events in the history of Two Rivers.
+
+## Reading and navigation
+
+- **About the Post** appears before Contact. It links to **Explore Post 165
+  history** at `/history/explore` and to the timeline at `/history`.
+  The namesake section links to Burns’s postcard. His chapter remains
+  available at `/history#robert-e-burns`.
+- **Explore Post 165 history** opens with military service and Walsh Field.
+  Search **All stories** for a person, place or unit. At
+  `/history/explore#see-community-house-culligan`, follow Clarence Culligan
+  from the Community House photograph to the City Hall detail ten years
+  later. A name selector provides the same choices as the numbered markers.
+  At `/history/explore#see-postcard` turn the card to see the address side.
+- **1954 map** opens at Central Park. Each place links to relevant stories.
+  For example, `/history/explore#see-map-field` leads to the Snow Festival
+  at Walsh Field. The map gives approximate locations and links to the
+  original USGS sheet. Its local image is separate from the collection.
+- **Washington High** at `/history/explore#see-map-school` links to
+  Edgar Hetue’s Pearl Harbor account and two classmates from 13th Street.
+  At `/history/explore#see-thirteenth`, follow George Watson to his company
+  or compare the reports at `/history/explore#see-thirteenth-pallbearers`.
+  The portraits show Roy Krenke and George Watson. The funeral reports
+  compare Krenke with George’s brother Frederick.
+- **History of Post 165** opens with the Braun Studio photograph of the drill
+  team. It has a chronological table of contents and one continuous account.
+  The photo credit identifies the studio. A matching newspaper image
+  identifies the team. The date of the sitting remains open.
+- **Photographs and documents** at `/history#collection` draws from the
+  same records as the chapters.
+  Search checks the captions, notes and transcribed text. Filters narrow
+  the results by chapter and type. The reader steps through the current
+  results and puts the open item in the address as `#source-<id>`. Back
+  returns to the search or reading position. With scripts off, a document
+  bookmark scrolls to the outlined item. Visitors can expand source notes
+  and follow image links directly.
+- **Individual pages** use `/history/:slug`. Preserve earlier addresses
+  as new chapters arrive. Each chapter links to its place in
+  the chronology. Unrecognized slugs offer a return to the chronology or
+  the collection.
+
+Use the site’s Legion colors and type. Write plainly, identify the source
+and distinguish recollections from contemporary reports. Show the actual
+photograph or document with its caption. Keep uncertain dates and attributions
+visible beside the claim. The [fact notes](../../public-page-facts.md#7-about-the-post)
+record how the sources support each account.
+
+## Publication and review
+
+The Post cleared the reviewed web renditions and readings for publication,
+including the historical addresses and lists in the selection. The master
+archive stays separate and read-only. Keep original scans, the working
+catalog, raw transcription files and current membership lists private.
+Check rights, attribution, visible details and embedded metadata for each
+addition.
+The [local instructions](../../development.md#post-history) describe the
+asset and export boundaries.
+
+The private preview is a fixed copy of rendered pages and their assets.
+Its `/review` address sends a temporary, uncached redirect to `/history`.
+The local screenshots are in `tmp/history-review/`. The preview does
+not serve the screenshots or working files.
+
+| View | Files |
+| --- | --- |
+| Timeline | `edition-desktop.png`, `edition-mobile.png` |
+| Search and reader | `edition-search.png`, `edition-document.png` and their `-mobile.png` versions |
+| About, Burns and Explore | `edition-{about,namesake,explorer}-{desktop,mobile}.png` |
+| People and places | `edition-{city-hall,walsh-field,map,map-school}-{desktop,mobile}.png` |
+| Navy photograph | `edition-pearl-harbor-channel-{desktop,mobile}.png` |
+| 13th Street | `edition-{thirteenth,thirteenth-pallbearers}-{desktop,mobile,compact}.png` |
+
+## Local verification on December 27
+
+The two menus passed keyboard, focus, touch, skip link and Back checks.
+The layout checks covered 43 widths from 320 to 1920 pixels per edition.
+The paired portraits and funeral reports stayed aligned at 31 widths.
+
+- Rails tests and the static adapter check both paths from About, the
+  reserved explorer route, original chapter URLs, document IDs, the
+  supplementary map and local image references. The rendered pages keep
+  native anchors and image links for visitors without JavaScript.
+- Chromium followed each story, person and place, including the route
+  from the Community House to City Hall. Checks covered the name selector,
+  touch targets, map links, reader Back, keyboard navigation, reduced motion
+  and no-script reading. Every map label was checked at 45 widths.
+- WebKitGTK at 1440 and 390 pixels covered the About links, search, reader,
+  zoom, close, postcard turn, both photographs, Walsh Field and map links.
+  These are engine checks. Physical iPhone Safari remains untested.
+- Search for Stordock now finds the Walsh Field report as well as the
+  Community House photograph and its newspaper caption.
+- The company link from 13th Street uses George Watson’s photograph.
+  Story search uses the matched image and destination, including the
+  lookups for Watson, Roy Krenke and the two newspaper reports. Clearing
+  the search restores each original story cover. The two highlighted
+  names were checked against both readings.
+
+### Verified private snapshot (edition-v5-watson)
+
+- The December 27 review covered 18 stories with 57 frames, 20 person
+  links, 8 map locations and 15 timeline chapters. The reader includes
+  92 scrapbook views and Navy photograph NH 50766. The 1954 USGS map
+  is separate. Derive current totals from the models for future checks.
+- Local `bin/ci` passed 147 Rails tests with 12,130 assertions and 14
+  static adapter tests, plus style, security, autoloading and asset checks.
+- Chromium reached all 77 story and person destinations and returned
+  from their evidence with Back. Each of the 93 document bookmarks and
+  the gavel chapter’s additional source worked with scripts on and off
+  at desktop and phone widths. The reader checks covered every image,
+  keyboard navigation, zoom, panning and focus restoration. The axe
+  checks found no violations in the tested states.
+- Both private addresses returned the expected status, content type and
+  SHA-256 digest for all 258 responses, including the 187 history WebPs.
+  The pages matched the running local Rails edition after removing
+  development comments and request-specific CSRF tags. Unlisted assets,
+  screenshots, source files and configuration were inaccessible.
+- No embedded EXIF or XMP data was detected. Three readings contain
+  historical street addresses that were included in the Post’s clearance.

@@ -8,7 +8,7 @@ class PublicSiteController < ApplicationController
   after_action :set_indexing_header
   rescue_from Publishing::NotFound, with: :not_found
   rescue_from Publishing::Unavailable, with: :unavailable
-  helper_method :preview_mode?, :public_page_indexable?, :public_content_unavailable?
+  helper_method :preview_mode?, :public_page_indexable?, :public_content_unavailable?, :post_history_page?
 
   def home
     return unless public_site_v1?
@@ -44,6 +44,15 @@ class PublicSiteController < ApplicationController
 
   def about; end
   def why_legion; end
+
+  def history; end
+
+  def history_explore; end
+
+  def history_story
+    @history_story = PostHistory.find(params[:slug])
+    not_found unless @history_story
+  end
 
   def contact
     render :contact_v1 if public_site_v1?
@@ -99,9 +108,15 @@ class PublicSiteController < ApplicationController
     Rails.configuration.x.public_site_preview
   end
 
+  def post_history_page?
+    %w[history history_explore history_story].include?(action_name)
+  end
+
   def load_public_content
-    @content = PublicContent.new(preview: preview_mode?)
     @people = []
+    return if post_history_page?
+
+    @content = PublicContent.new(preview: preview_mode?)
     return if public_site_v1?
 
     @people = @content.people

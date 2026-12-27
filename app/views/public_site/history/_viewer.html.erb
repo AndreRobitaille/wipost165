@@ -1,0 +1,31 @@
+<dialog class="ph-viewer" aria-labelledby="ph-record-title">
+  <div class="ph-viewer-body">
+    <header class="ph-view-head">
+      <div class="ph-stepper">
+        <button type="button" data-act="prev" aria-label="Previous item"><%= render "public_site/history/icon", name: :previous %></button>
+        <span data-position></span>
+        <button type="button" data-act="next" aria-label="Next item"><%= render "public_site/history/icon", name: :next %></button>
+      </div>
+      <h2 id="ph-record-title" aria-live="polite"></h2>
+      <button class="ph-close" type="button" data-act="close" autofocus aria-label="Close viewer">
+        <span>Close</span><%= render "public_site/history/icon", name: :close %>
+      </button>
+    </header>
+    <div class="ph-image-area">
+      <div class="ph-pan" role="region" aria-label="Image. When enlarged, scroll or use the arrow keys to move around." tabindex="0">
+        <div class="ph-canvas"><img alt="" draggable="false"></div>
+      </div>
+      <div class="ph-zoom" role="group" aria-label="Image size">
+        <button type="button" data-act="minus" aria-label="Zoom out"><%= render "public_site/history/icon", name: :minus %></button>
+        <button type="button" data-act="fit">Fit</button>
+        <button type="button" data-act="plus" aria-label="Zoom in"><%= render "public_site/history/icon", name: :plus %></button>
+        <button type="button" data-act="width">Fit width</button>
+        <a class="ph-full" target="_blank" rel="noopener" aria-label="Open image in new tab">Full size <%= render "public_site/history/icon", name: :link %></a>
+      </div>
+    </div>
+    <section class="ph-info" aria-label="Item details" tabindex="0">
+      <p class="ph-info-date"></p>
+      <div data-description></div>
+    </section>
+  </div>
+</dialog>

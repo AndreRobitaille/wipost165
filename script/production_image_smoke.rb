@@ -50,6 +50,23 @@ request.https!
 request.get "/up"
 verify!(request.response.status == 200, "Health check failed")
 Rails.configuration.x.public_site_edition = "v1"
+%w[/about /history /history/explore /history/robert-e-burns].each do |path|
+  request.get path
+  verify!(request.response.status == 200, "#{path} did not render in the image")
+  html = Nokogiri::HTML(request.response.body)
+  if path == "/about"
+    verify!(html.at_css('a#explore-history[href="/history/explore"]'), "Missing history link")
+  else
+    verify!(html.at_css("post-history #source-burns"), "Missing Burns document on #{path}")
+    verify!(html.at_css("#see-map-school"), "Missing Two Rivers map") if path == "/history/explore"
+  end
+  files = request.response.body.scan(%r{/assets/(?:history/[\w-]+\.webp|post_history-[\w-]+\.(?:css|js))}).uniq
+  verify!(files.any?, "No history assets on #{path}")
+  files.each do |file|
+    verify!(Rails.public_path.join(file.delete_prefix("/")).size?, "Missing compiled asset #{file}")
+  end
+  checks << { edition: "v1", path: path, history_assets: files.size }
+end
 request.get "/people/synthetic-check"
 verify!(request.response.status == 404, "V1 people route exposed")
 asset = Nokogiri::HTML(request.response.body).at_css('link[rel="stylesheet"]')&.[]("href")

@@ -1,0 +1,36 @@
+<section id="see-stories" class="px-directory" aria-labelledby="px-index-heading" tabindex="-1">
+  <header>
+    <h2 id="px-index-heading">All stories</h2>
+    <form role="search" aria-label="Explore stories" hidden>
+      <label>
+        <%= render "public_site/history/icon", name: :search %>
+        <input name="topic" type="search" aria-label="Find a person, place or unit" placeholder="Find a person, place or unit" autocomplete="off">
+      </label>
+      <button type="reset" hidden>Clear</button>
+    </form>
+    <button type="button" data-draw hidden>Surprise me <span aria-hidden="true">↗</span></button>
+  </header>
+  <p class="px-status" role="status"></p>
+  <div class="px-columns">
+    <% PostExploration::GROUPS.each do |group, heading| %>
+      <div class="px-topic">
+        <h3><%= heading %></h3>
+        <ul role="list">
+          <% PostExploration::STORIES.select { |s| s[:group] == group }.each do |story| %>
+            <% print = PostExploration.cover_for(story[:id]) %>
+            <li>
+              <a href="#see-<%= story[:id] %>" data-index="<%= story[:id] %>">
+                <%= image_tag print.thumbnail, width: print.width, height: print.height, alt: "", loading: "lazy", decoding: "async" %>
+                <div><strong><%= story[:title] %></strong><span><%= story[:frames].first[:time] %></span></div>
+                <span aria-hidden="true">→</span>
+              </a>
+            </li>
+          <% end %>
+        </ul>
+      </div>
+    <% end %>
+  </div>
+  <p class="px-scope"><%= PublicSiteHelper::HISTORY_SCOPE %>
+    <%= link_to "Search all photographs and documents", history_path(anchor: "collection") %>
+  </p>
+</section>

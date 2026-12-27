@@ -1,0 +1,142 @@
+# The 1954 USGS sheet is the base map. Its landmarks connect stories across several decades.
+# Plate coordinates use a 1300 × 1160 viewBox. x/y mark the location and lx/ly position its label.
+- id: "forest"
+  name: "Forest View Cemetery"
+  label: "Forest View"
+  where: "Mishicot Road"
+  x: 281
+  y: 174
+  lx: 215
+  ly: 244
+  text: "One Veterans Day, Post 165 moved its salute here from City Hall. The newspaper names a father and two sons buried near the firing squad. In the foreground lies a young soldier killed on D-Day."
+  links:
+    - to: "forest-view"
+      label: "John, George and Frederick Watson"
+      image: "forest-salute"
+    - to: "omaha-beach"
+      label: "Roy Krenke at Omaha Beach"
+      image: "krenke-photo"
+    - to: "thirteenth-pallbearers"
+      label: "Two names on both lists"
+      image: "krenke-procession"
+- id: "school"
+  name: "Washington High School"
+  label: "Washington High"
+  where: "West bank of the East Twin River"
+  x: 656
+  y: 465
+  lx: 776
+  ly: 297
+  text: "Roy Krenke and George Watson graduated in 1938, Edgar Hetue in 1939 and Jack Anderberg in 1940. Their service took them to Omaha Beach, New Guinea, Pearl Harbor and the skies over Germany."
+  links:
+    - to: "thirteenth"
+      label: "Two classmates from 13th Street"
+      image: "watson-george"
+    - to: "pearl-harbor"
+      label: "Edgar Hetue aboard USS Phoenix"
+      image: "hetue-photo"
+    - to: "airman"
+      label: "Jack Anderberg’s 28 missions"
+      image: "anderberg-presentation"
+- id: "pioneer"
+  name: "Pioneers Rest Cemetery"
+  label: "Pioneers Rest"
+  where: "25th Street and Forest Avenue"
+  x: 565
+  y: 526
+  lx: 289
+  ly: 471
+  text: "On Memorial Day weekend in 1943 the rain let up long enough for the parade. As Lorenz Lueck sounded taps, a heavy fog rolled in off Lake Michigan."
+  links:
+    - to: "band"
+      label: "The musicians who filled in during the war"
+      image: "kapitz-hamilton"
+    - to: "city-hall-lueck"
+      label: "Find Lueck in the Veterans Day detail"
+      image: "flag"
+- id: "field"
+  name: "Walsh Field"
+  label: "Walsh Field"
+  where: "22nd and Polk streets"
+  x: 945
+  y: 605
+  lx: 1062
+  ly: 426
+  text: "For the third Snow Festival in July 1939, Post 165 brought snow onto the ball field in front of more than 7,000 spectators. The visiting team came from Appleton in bathing suits."
+  links:
+    - to: "walsh-field"
+      label: "The snowball fight under the lights"
+      image: "snow-throw"
+    - to: "walsh-field-pole"
+      label: "125 feet above the crowd"
+      image: "snow-aerial"
+- id: "park"
+  name: "Central Park"
+  label: "Central Park"
+  where: "Downtown Two Rivers"
+  x: 660
+  y: 743
+  lx: 365
+  ly: 706
+  text: "The Community House stood on West Park Street, City Hall on East Park. Between them stood a Civil War soldier who once occupied the middle of Washington Street."
+  links:
+    - to: "central-park"
+      label: "The soldier on Washington Street"
+      image: "statue-bath"
+    - to: "community-house"
+      label: "The handshake at the Community House"
+      image: "handshake-wall"
+    - to: "city-hall"
+      label: "Meet the men at City Hall"
+      image: "flag"
+- id: "factory"
+  name: "Hamilton Manufacturing"
+  label: "Hamilton"
+  where: "Jefferson Street and the East Twin River"
+  x: 710
+  y: 768
+  lx: 984
+  ly: 681
+  text: "Frank Anderley worked here after his Navy service. A generation later the company put five names in a memorial for employees who died in World War II."
+  links:
+    - to: "hamilton"
+      label: "Five men who worked at Hamilton"
+      image: "gauthier-head"
+    - to: "transport"
+      label: "A sailor’s gift to Post 165"
+      image: "mem-anderley"
+    - to: "red-arrow-guinea"
+      label: "A cabinetmaker in the 127th Infantry"
+      image: "konieczka-photo"
+- id: "harbor"
+  name: "Coast Guard station"
+  label: "Coast Guard"
+  where: "Two Rivers harbor"
+  x: 762
+  y: 830
+  lx: 1007
+  ly: 960
+  text: "In World War II, hundreds of Coast Guard recruits came to Two Rivers for basic training. One of their drills called for bringing people ashore from a ship."
+  links:
+    - to: "station"
+      label: "Boot camp on Lake Michigan"
+      image: "coast-guard-training"
+    - to: "homecoming"
+      label: "The welcome home in 1946"
+      image: "welcome-edition"
+- id: "road"
+  name: "Memorial Drive"
+  label: "Memorial Drive"
+  where: "Along the lakeshore toward Manitowoc"
+  x: 431
+  y: 1000
+  lx: 367
+  ly: 1073
+  text: "For one night in 1928, the new road along the lake had another name. Two Legionnaires went before the county board the next morning."
+  links:
+    - to: "memorial-drive"
+      label: "A quarter for the elms"
+      image: "appeal"
+    - to: "city-hall-lueck"
+      label: "One of the men behind the name"
+      image: "flag"

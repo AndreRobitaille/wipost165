@@ -5,6 +5,31 @@ brief distilled from the owner's feedback, with practical implementation and
 critique guidance. It is not a claim that every existing screen meets the brief.
 Layout and treatments can evolve; preserve the reasons behind the design.
 
+### December 27, 2026 · History of Post 165
+
+Speak first to veterans who have yet to visit the Post, then to people
+interested in their community’s history. Show where military service and
+daily life in Two Rivers meet. A visitor on **About the Post** should see
+**Explore Post 165 history** and a separate path to the long read. Use
+**History** in the footer for the continuous account.
+
+Keep the chronological sidebar, direct links to people and events,
+searchable collection and enlarged view that returns readers to their
+place. The history page introduces the source once near the opening.
+“These stories draw on a scrapbook kept by Post 165 in Two Rivers.”
+Keep that qualification off About.
+
+Andre requested plain local-history prose and the original photographs.
+Identify people, places, dates and the source of an account. Keep the
+qualification beside a date or attribution that remains uncertain. Omit
+invented scenes, illustrations standing in for records, reveal questions
+and promotional headlines. Give the actual photograph room and preserve
+its framing. A visitor can read continuously without using search or zoom.
+The [history brief](design/2026-12-history/README.md) covers the
+current boundaries for using those images.
+
+### Earlier design guidance
+
 October 7 update: the people-centered shared-table experience below is preserved
 for V2. The first launch is a deliberate photo-free composition around a welcome,
 public occasions, and practical first-visit/contact information. See the
@@ -84,10 +109,11 @@ After approving those cards, the owner requested a deeper strip below them.
 “Part of something bigger” now gives the four actual pillars in plain language,
 with separate links to verified Post work and National’s mission. Keep that
 detail after the emotional invitation and before the final first-visit actions.
-Audience distinctions belong in the brief, not in the visitor-facing pitch. V1 navigation is Home, Why the
-Legion?, Events, First visit, Contact. About, Membership and Veteran help remain
-secondary resources. The homepage gives the reason-to-belong link priority while
-keeping events directly accessible. Phone navigation wraps into readable rows.
+Keep audience distinctions in the brief. V1 navigation is Home, Why the
+Legion?, Events, First visit, About the Post, Contact. Membership and
+Veteran help remain in the footer. The homepage gives the reason-to-belong
+link priority while keeping events directly accessible. Phone navigation
+uses two aligned rows in the same reading order.
 
 ## The experience we are trying to create
 

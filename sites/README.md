@@ -1,5 +1,10 @@
 # Post 165 working V1 preview on Sites
 
+The history explorer, map, timeline and chapter pages use the approved web
+images and readings in Rails. The exporter takes assets from the production
+build. The local adapter tests check each page and its assets. Updating
+this separate preview requires its own publication step.
+
 The design, copy, markup, fonts, assets and browser interactions come from the
 Rails application in `AndreRobitaille/wipost165`, via `script/export_site_preview.rb`.
 The export generates templates, not sample events or a frozen calendar.
@@ -8,8 +13,8 @@ Do not hand-edit generated templates or redesign this separate checkout.
 Sites runs a Cloudflare Worker, so `worker/worker.mjs` supplies the database-free
 public calendar adapter. It reads only the published events API, server-side,
 using the read-only website token stored as the Sites secret `PUBLISHER_TOKEN`.
-No AI API key is needed. No credentials, private member data, people or portraits
-are included in source or public assets. Requests fail closed; there is no stale
+No AI API key is needed. Credentials, private member data, and the member
+introduction feed stay out of source and public assets. Requests fail closed; there is no stale
 or sample fallback. HTML is no-store and noindex. Static informational pages
 remain usable during calendar outages.
 

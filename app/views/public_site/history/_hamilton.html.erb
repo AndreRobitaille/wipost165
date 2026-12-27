@@ -1,0 +1,18 @@
+<%= render "public_site/history/figure", id: "hamilton-five", style: "ph-side", priority: single, eager: single,
+      caption: "Hamilton Manufacturing’s tribute to five of its men. The notice has no date." %>
+<p>Hamilton Manufacturing printed a star beside each of five names. It gave each man a line or two. The rest of their stories turn up in the newspaper clippings saved by the Post.</p>
+<p><strong>Russell Gauthier</strong> delivered the <i>Reporter</i>, played clarinet and <%= render "public_site/history/link", id: "gauthier", label: "worked as a welder at Hamilton" %>. He was 18 when a Japanese submarine sank his escort carrier, the <i>USS Liscome Bay</i>, <a href="https://www.history.navy.mil/about-us/leadership/director/directors-corner/h-grams/h-gram-025/h-025-1.html">off Makin on November 24, 1943</a>. His parents waited a year for the Navy’s final word.</p>
+<p><strong>Earl Erickson</strong> drove a truck in the infantry. In his <%= render "public_site/history/link", id: "erickson-weiss", label: "last letter to his mother" %>, dated December 18, he told her that some of his Christmas gifts had arrived. He was killed six days later in Belgium. His brother Alvin had died of wounds that July.</p>
+<p><strong>Roy Krenke</strong> went to a national high school meet with the <%= render "public_site/history/link", id: "krenke", label: "Washington High debate team" %>. He served in North Africa and Sicily. On June 6, 1944, he was killed at Omaha Beach with the 16th Infantry.</p>
+
+<div class="ph-portraits ph-hamilton-men">
+  <% { "gauthier-head" => "Russell Gauthier", "erickson-face" => "Earl Erickson", "krenke-photo" => "Roy Krenke",
+       "konieczka-photo" => "Peter Konieczka", "boettcher-photo" => "Ornie Boettcher" }.each do |id, name| %>
+    <%= render "public_site/history/figure", id: id, caption: name, small: true %>
+  <% end %>
+</div>
+<p><strong>Peter Konieczka</strong> made cabinets at Hamilton. In 1940 he joined <%= render "public_site/history/link", id: "konieczka-death", label: "Company E in Manitowoc" %>. His regiment was the 127th Infantry, the same one Robert Burns had served in during World War I.</p>
+<p>On July 16, 1944, in New Guinea, a machine gun section had to abandon a gun. Konieczka crawled forward under fire to recover it. He was mortally wounded as he reached it. The 32nd Division awarded him the <%= render "public_site/history/link", id: "konieczka", label: "Silver Star" %>.</p>
+<p><strong>Ornie Boettcher</strong> served with the 149th Infantry. In his last letters home from the Philippines he mentioned <%= render "public_site/history/link", id: "boettcher-loss", label: "a package from Hamilton" %>. He was killed on Luzon on March 24, 1945.</p>
+<p class="ph-note">The <a href="https://16thinfassn.org/wp-content/uploads/2017/02/16th-Infantry-Roll-of-Honor-2017-02-12.pdf#page=44">16th Infantry roll</a> lists Krenke at Omaha Beach. For Konieczka’s company and award, see the <a href="https://www.32nd-division.org/history/history-of-the-32d-red-arrow-infantry-division/world-war-ii-history-of-the-32d-red-arrow-infantry-division/roll-of-honor-for-the-32d-red-arrow-division-during-wwii/surnames-h-through-k/">32nd Division roll, entry 663</a>, and the <a href="https://worldwartwoveterans.org/wp-content/uploads/2025/01/32nd-Infantry-Division-Part-2-of-7.pdf#page=90">award orders of March 1, 1945</a>.</p>
+<p class="ph-note"><%= link_to "See the five portraits from Hamilton", history_explore_path(anchor: "see-hamilton"), data: { turbo: false } %></p>

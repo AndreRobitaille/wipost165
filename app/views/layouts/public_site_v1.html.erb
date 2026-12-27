@@ -14,13 +14,13 @@
     <% if (sheet = launch_page_stylesheet) %>
       <%= stylesheet_link_tag sheet, "data-turbo-track": "dynamic" %>
     <% end %>
-    <%= javascript_importmap_tags(launch_event_page? ? "application" : "@hotwired/turbo-rails") %>
+    <%= public_site_javascript %>
   </head>
   <body>
     <div id="launch">
       <a class="skip" href="#main-content" data-turbo="false">Skip to main content</a>
       <% if preview_mode? %>
-        <div class="preview-note">DESIGN PREVIEW <span>Sample occasions are not the live Post calendar.</span></div>
+        <aside class="preview-note" aria-label="Design preview">DESIGN PREVIEW <span>Sample occasions are not the live Post calendar.</span></aside>
       <% end %>
       <header class="launch-header">
         <%= link_to root_path, class: "launch-brand", aria: { label: "Post 165 home" } do %>
@@ -32,11 +32,12 @@
           <%= link_to "Why the Legion?", why_legion_path, aria: { current: action_name == "why_legion" ? "page" : nil } %>
           <%= link_to "Events", events_path, aria: { current: launch_event_page? ? "page" : nil } %>
           <%= link_to "First visit", visit_path, aria: { current: action_name == "visit" ? "page" : nil } %>
+          <%= link_to "About the Post", about_path, aria: { current: action_name == "about" ? "page" : nil } %>
           <%= link_to "Contact", contact_path, aria: { current: action_name == "contact" ? "page" : nil } %>
         </nav>
       </header>
       <main id="main-content" class="launch-main <%= "launch-interior" unless action_name == "home" %>" tabindex="-1">
-        <% if %w[home events visit contact about membership help why_legion].include?(action_name) && @page_error.nil? %>
+        <% if @page_error.nil? && (post_history_page? || %w[home events visit contact about membership help why_legion].include?(action_name)) %>
           <%= yield %>
         <% else %>
           <div class="launch-reading"><%= yield %></div>
@@ -46,6 +47,7 @@
         <div><%= link_to "Service doesn’t end with a uniform.", about_path, class: "launch-service" %><p>Robert E. Burns American Legion Post 165 · Two Rivers, Wisconsin</p></div>
         <nav aria-label="More about the Post">
           <%= link_to "About the Post", about_path %>
+          <%= link_to "History", history_path, data: { turbo: false } %>
           <%= link_to "Membership", membership_path %>
           <%= link_to "Veteran help", veteran_help_path %>
           <%= link_to "Members site ↗", "https://members.wipost165.org/" %>

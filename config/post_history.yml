@@ -1,0 +1,1928 @@
+# Each image is an individual view. Dates on clippings may be publication dates.
+# In transcriptions, square brackets mark editorial additions and uncertain readings.
+chapters:
+  - slug: robert-e-burns
+    year: 1918
+    label: "Robert E. Burns"
+    title: "Robert E. Burns"
+    intro: "Robert E. Burns of Two Rivers served in Company H, 127th Infantry. His daughter’s letter tells how her family remembered the Post named for him."
+    sources:
+      - id: burns
+        kind: Photograph
+        date: "Undated"
+        title: "Robert E. Burns"
+        credit: "Post 165 memorial page"
+        alt: "Robert E. Burns in a suit and tie, in a hand-drawn circular frame."
+        note: "This portrait sits beneath Burns’s name on the memorial page. The photographer and date are unknown."
+        width: 1220
+        height: 1225
+      - id: postcard-message
+        kind: Correspondence
+        date: "March 23, 1918"
+        title: "A postcard from France"
+        credit: "Robert E. Burns to Nick Rau"
+        alt: "A handwritten greeting on American YMCA stationery, signed “Bobbie.”"
+        note: "The YMCA supplied the card for members of the American Expeditionary Force. An officer added an endorsement at lower left."
+        width: 3693
+        height: 2412
+        heading: "Transcription"
+        text: |-
+          AMERICAN
+          YMCA
+          On Active Service
+          WITH THE AMERICAN EXPEDITIONARY FORCE
+
+          “In France”
+          Mar. 23rd 1918.
+
+          Hello Nick.
+          How is the world using you.
+
+          Best Wishes and Good Luck
+          to you.
+          Bobbie.
+
+          [Separate endorsement at lower left]
+          O.K.
+          [A. D.?] [surname illegible]
+          2nd Lieut H 127 Inf.
+      - id: postcard-address
+        kind: Correspondence
+        date: "March 23, 1918"
+        title: "The address side of Burns’s card"
+        credit: "Robert E. Burns to Nick Rau"
+        alt: "Postmark and censorship stamps overlap the address to Nick Rau in Two Rivers."
+        note: "The reply address identifies Corporal Robert Burns and Company H. Someone wrote “Answered” across this side in blue."
+        width: 3187
+        height: 2125
+        heading: "Transcription"
+        text: |-
+          [Across the top]
+          “Soldier Mail”
+
+          POST-CARD
+
+          [Address]
+          Mr Nick Rau.
+          Two Rivers.
+          Wis.
+
+          [Reply panel, rotated for reading]
+          Reply to Corp. Robt. Burns.
+          Co. H. 127 Inf.
+          A.E.F. VIA New York.
+
+          American Expeditionary Force, France
+
+          [Blue diagonal annotation]
+          Answered
+
+          [Overlapping marks, partial readings]
+          MAR [29?] [illegible]
+          1918
+          [Lower arc] […]ST[…] SE[…]
+          [Small circle at upper right] [705?]
+          PASSED AS CENSORED A. 1[5?]
+          [Overlapping endorsement] O.K. [initials and name illegible] 2nd Lieut H 127 Inf.
+      - id: roll-entry
+        kind: Newspaper
+        date: "Undated"
+        title: "Manitowoc County’s war dead"
+        credit: "“In Memory,” newspaper clipping"
+        alt: "The first lines of a county memorial list, with Burns on the last visible line."
+        note: "The entry gives his age as 30 and his rank as sergeant. The March postcard gives corporal. Neither record dates a promotion."
+        width: 837
+        height: 428
+        heading: "Entry for Robert E. Burns"
+        text: |-
+          Burns, Robert E., 30 Two Rivers; sgt. 127 inf.; died of wounds, Oct. 9, ’18.
+  - slug: early-years
+    year: 1920
+    label: "The charter"
+    title: "The founding of Post 165"
+    intro: "Two Rivers veterans secured a charter in January 1920. Post historian E. Ellingboe recorded who signed it and where the members met."
+    sources:
+      - id: twenty-ago
+        kind: Newspaper
+        date: "Recounts November 1919"
+        title: "Organizing in Two Rivers"
+        credit: "“Twenty Years Ago Today”"
+        alt: "A brief item about former servicemen organizing a local American Legion chapter."
+        note: "The clipping looks back to November 1919. The day of the month is hard to read."
+        width: 520
+        height: 188
+        heading: "Transcription"
+        text: |-
+          TWENTY YEARS AGO TODAY
+          November [9?], 1919
+
+          The boys living in this city who have served with the colors object to joining the Manitowoc chapter of the American Legion and are about to organize a chapter in this city.
+      - id: history-signers
+        kind: Newspaper
+        date: "November 9, 1934"
+        title: "The charter and first officers"
+        credit: "E. Ellingboe, The Reporter and Chronicle"
+        alt: "Opening of Ellingboe’s history, with a list of 32 names and the first officers."
+        note: "Ellingboe dated the grant to January 12, 1920. Other clippings call additional men charter members."
+        width: 748
+        height: 882
+        heading: "Opening of the article"
+        text: |-
+          HISTORY OF THE ROBERT E. BURNS POST NO. 165 OF THE AMERICAN LEGION
+
+          A charter was granted to the Robert E. Burns Post No. 165 on January 12, 1920 and signed by the following members:
+
+          Newman E. Nash, Dr. Eugene Gates, Dr. A. M. Farrell, Bert L. Larkin, N. E. Martin, Norman Allie, Arthur Lonzo, E. P. [H]amilton, Albert F. Malley, A. J. Wilsman, F. J. Mertens, Frank M. Smith, Mark H. Hammel, Walter E. Suettinger, Charles J. Popelka, William Koch, F. J. Kracha, Archie Last, Joseph Dahm, Bernard Nehring, Henry Schmeichel, Melvin Peronto, Ralph Last, Joseph Vanderbloemen, Carl Lauber, Ben Wolf, William Volin, F. Malcolm Tidmarsh, L. B. Clarke, J. R. Glesner, Fred Laubenstein, George W. Bacon.
+
+          Many still members
+
+          Many of these are still members of the Post, a few have moved to other parts of the United States.
+
+          This Charter was obtained through the efforts of our first Commander, Newman E. Nash, who was elected to that office on March 4, 1920. The other first officers were as follows: Arthur Wilsman, adjutant; Norman Allie, treasurer; George W. Bacon, master at arms; Melvin Peronto, color sergeant; F. Malcolm Tidmarsh, chaplain; Bert L. Larkin, L. B. Clarke and Ben Wolf, directors.
+      - id: history-long-column
+        kind: Newspaper
+        date: "November 9, 1934"
+        title: "Memorial Day and early meetings"
+        credit: "E. Ellingboe, The Reporter and Chronicle"
+        alt: "The long column of the Post history, from Memorial Day in 1920 through the summer of 1933."
+        note: "The account continues in a strip mounted across the top of the scrapbook page."
+        width: 546
+        height: 3584
+        heading: "Continuation of the article"
+        text: |-
+          On May 30, 1920, and every year thereafter, the American Legion has had complete charge of the Memorial Day exercises. This was formerly handled by the G. A. R. veterans. It was not until January 18, 1921, that we received our post colors and standard, and on March 12, our rifles were received from the U. S. Arsenal, Rock Island, Illinois. These rifles are used by the drill team at funerals and Memorial Day exercises.
+
+          Bodies Brought Back
+
+          In August and September of 1921, the bodies of many of our buddies who died “over there” were brought here for burial from the French cemeteries. All were given a military funeral by our Post.
+
+          A suitable meeting place for the Post was always a great problem. The first meeting was held in Schroeder Hall; other meetings were held in the public library, Washington Hall, Wisconsin House, Haas’ Hall, Armory Building, Elks Club, new high school building, Hotel Hamilton, Waverly Hotel, K. C. Club, and at present, in the J. E. Hamilton Community House.
+
+          On July 4, 1922, the Post had its first Independence Day celebration, which was a decided success. The proceeds were used to purchase a lot on the corner of Washington and Twenty-first streets, which was later sold to the Masonic Lodge and the money invested in gold bonds.
+
+          In November, 1922, a move was made to organize a drill team but it was not until February, 1927, that uniforms were purchased and real drilling started under the command of Arthur J. Wilsman. In August, 1928, our drill team was appointed Honor Guard for President Calvin Coolidge at the Wausau State Convention, and it has attended practically every state convention since.
+
+          Set Thousand Elms
+
+          In June, 1928, a drive was made to raise money for trees along the highway between Two Rivers and Manitowoc. Approximately $3,000 was contributed and Christ Hansen, local florist, with the assistance of members of the Post, set out a thousand elm trees and named it Memorial Drive.
+
+          On July 4, 1929, a second celebration was held in the streets of Two Rivers. About 30,000 people visited the city and enjoyed themselves.
+
+          Several times during each year, the Post sponsored plays and dances.
+
+          In April, 1930, our Post took over the job of signing up boys for the Citizens Military Training Camp.
+
+          On April 24th, 1930, the American Legion undertook to make a community survey which was sponsored by the state department. This was one of the biggest pieces of community work the local Post and state department ever attempted. We received second place for this work.
+
+          On October 23, 1930, the drill team in uniform and the newly elected officers went to Kiel to attend a joint installation of officers.
+
+          April 28, 1931, the American Legion Post held its first meeting in the J. E. Hamilton Community House. This meeting was attended by the Legion Posts of Manitowoc, Reedsville, Kiel, and Valders; also several noted speakers, including State Commander Colonel Roy Farrand.
+
+          Use Building Free
+
+          Through the courtesy of Mr. J. E. Hamilton, donor of the building, the Robert E. Burns Post has been given permission to hold all meetings and have rooms and equipment in the Hamilton Community House. An honorary American Legion guest card, together with a gold watch fob with the Legion emblem, was presented to Mr. Hamilton on the night of the opening of the Community House. This is the only one of its kind in the state.
+
+          On April 5, 1932, eight flag books were presented to the schools of the city of Two Rivers and Mishicot. These were donated by the Legion and Auxiliary.
+
+          In November, 1932, the Legion sanctioned the Lake Shore Drive project which is now one of the prettiest drives anywhere along the lake shore. A committee appeared before the county highway commission and requested them to provide for the care of the elm trees along Memorial Drive.
+
+          On February 7, 1933, a past commanders meeting was held, but due to the extremely cold weather, only a few attended. Past Commander Bert Larkin had charge of the meeting; talks were given by other past commanders and charter members present.
+
+          On July 4, 1933, a celebration and children’s picnic was held at Neshotah Park, opening with one of the largest parades ever witnessed. The big feature was that it consisted only of children and floats made by children. It was decided to make this an annual event. Recently, a flag was presented to the city for use in Neshotah Park. Another flag was presented to the Two Rivers
+      - id: history-continuation
+        kind: Newspaper
+        date: "November 9, 1934"
+        title: "The gavel and the county council"
+        credit: "E. Ellingboe, The Reporter and Chronicle"
+        alt: "Five short columns continue the history through 1934."
+        note: "The first line finishes a sentence about the Two Rivers High School Band. The list of deaths continues in the inset with the commanders."
+        width: 1485
+        height: 355
+        heading: "Transcription"
+        text: |-
+          High School Band, November 10, 1933.
+
+          Gavel Presented
+
+          October 3, 1933, a gavel was presented to the Legion by Past Commander F. J. Anderley. The wood for the gavel was received from the trenches of France and Belgium and manufactured by the Hamilton Manufacturing Company.
+
+          November 10, The Reporter was taken over by the Legion for the Armistice Day Edition. Also, our annual Armistice Day Dance was held at the Community House.
+
+          A Manitowoc County Council was formed. Frank J. Anderley was elected commander in December, 1933. Comrades Vic. Tomek and Albert Naidl also served on this council.
+
+          May 30, 1934. The annual Memorial Day exercises were held. The address was given by the State Chaplain, Reverend Stecker. This was the first Memorial Day that we did not have a G. A. R. Veteran present. The last G. A. R. Veteran was too sick to attend and passed away a short time later, at which time a full military funeral was attended by the Robert E. Burns Post. The G. A. R. flag has been given to the Post to take care of.
+
+          Annual Celebration
+
+          July 1934. On Independence Day our annual celebration was held. Dr. Leighton, Grand Chef de Gar [as printed] of the 40 et 8 gave a talk to help organize a 40 et 8 Voiture in Manitowoc County. This was organized a short time after and called the Frank J. Anderley Voiture in his honor, as it was through his efforts that it was organized.
+
+          The initiation for its members was held at the Green Bay convention August 20.
+
+          The following comrades have passed away during the past year:
+          Dr. A. M. Farrell.
+          Nels Peterson.
+      - id: history-commanders
+        kind: Newspaper
+        date: "November 9, 1934"
+        title: "Post commanders, 1920–1934"
+        credit: "E. Ellingboe, The Reporter and Chronicle"
+        alt: "Two columns of names and years with the historian’s credit in the lower right."
+        note: "The first three names finish the preceding list of members who died. The list of commanders begins with Newman E. Nash."
+        width: 737
+        height: 328
+        heading: "Transcription"
+        text: |-
+          Frank J. Anderley
+          Ed. Stipek.
+          Joseph Benesh
+
+          The following is a list of Past Commanders and the year they served:
+          Newman E. Nash—1920.
+          Bert L. Larkin—1921.
+          Lief Schreiner—1922-1923.
+          George Eisenbeiss—1924.
+          August Fanslau—1925.
+          Lyman Fischer—1926.
+          Hubert Schroeder—1927.
+          John Mezera—1928.
+          Lorenz F. Lueck—1929.
+          Victor Tomek—1930.
+          Roland C. Bleser—1931.
+          Walter E. Lahey—1932.
+          Frank J. Anderley—1933.
+          A. J. Wilsmann—1934.
+
+          E. Ellingboe, Historian.
+  - slug: memorial-drive
+    year: 1928
+    label: "Memorial Drive"
+    title: "The elms along Memorial Drive"
+    intro: "Post 165 wrote to families in Two Rivers for help planting elms along the new road to Manitowoc. The requested donation was a quarter."
+    sources:
+      - id: tree-motion
+        kind: Newspaper
+        date: "Before the 1928 planting"
+        title: "A committee to plant trees"
+        credit: "“Service Officer Is Promoted to Be Commander”"
+        alt: "A dispatch on the change of officers and the proposed planting along the highway."
+        note: "Hubert Schroeder raised the idea at the end of his term as commander. This clipping names the men asked to carry it out."
+        width: 395
+        height: 2343
+        heading: "Transcription"
+        text: |-
+          SERVICE OFFICER
+          IS PROMOTED TO
+          BE COMMANDER
+
+          Other Officers Elected at
+          Session of Post On
+          Tuesday Night
+
+          COMMITTEE IS NAMED
+
+          Post Will Plant Trees
+          Along Highways to
+          Manitowoc
+
+          John Mezera was elected com-
+          mander of the Robert E. Burns
+          Post No. 165, American Legion at
+          the meeting held at the Woodman
+          hall last night to succeed Hubert
+          Schroeder.
+
+          A good representation of Legion
+          men were present at the meeting
+          and according to the number of
+          votes cast for Mr. Mezera he will
+          be a very popular commander.
+
+          Mezera is well qualified to fill
+          the position as he has taken a very
+          active part in Legion doings for
+          the past several years and his
+          work as service officer for the past
+          few years well qualify him for the
+          position of honor entrusted to him
+          for the ensuing year.
+
+          The Legionnaires expect big
+          things from John and he is the
+          type of man who can put it across.
+          We extend our congratulations
+          with the rest of the Legionnaires
+          and will assist in putting the Leg-
+          ion where it should be in this com-
+          munity.
+
+          Other officers who were elected
+          for the ensuing year are Arthur
+          Wilsman, 1st vice commander;
+          Frank J. Hasheck. 2nd vice com-
+          mander, Peter J. Beitzel, adjutant,
+          Hugo Holst of Mishicot, service
+          officer, Victor Tomek, historian,
+          Peter J. Beitzel, finance officer.
+          Lyman Fischer, chaplain, and
+          Clyde Williamson, sergeant at
+          arms.
+
+          COMMITTEE
+          APPOINTED
+
+          Hubert Schroeder, who conclud-
+          ed his term as commander last
+          night, has started a job which will
+          be completed by the new com-
+          mander which is a worthy under-
+          taking, that of planting trees along
+          Highway 17 on the new Manito-
+          woc road. A committee was ap-
+          pointed by comrade Schroeder to
+          investigate the cost and get in
+          touch with other civic organiza-
+          tions on this matter. The com-
+          mittee appointed is Lyman Fisch-
+          er, chairman, Hubert Schroeder,
+          Roland Bleser, John Mezera and
+          Raymond Schneider.
+
+          REPORT OF
+          PLAY COMMITTEE
+
+          John Mezera, chairman of the
+          play committee, and Roland Bles-
+          er, chairman of the ticket cam-
+          paign committee, both gave re-
+          ports on the progress of the play,
+          “The Haunted House” which will
+          be presented under the direction of
+          “Foam” Lueck at the Rivoli on
+          Armistice day, Nov. 11.
+
+          Lyman Fischer and Hubert
+          Schroeder reported on the work
+          accomplished so far by the pro-
+          perty committee of the play,
+          which according to all indications
+          will be a sell out. Seats for the
+          play will be reserved at Kirsts
+          drug store starting Nov. 1st.
+
+          LUNCH
+          SERVED
+
+          After the meeting a hamburger
+          lunch was served, which was fol-
+          lowed by an ice cream treat. Den-
+          nis Market, proprietor of the
+          Princess and a member of the Leg-
+          ion donated the Gridley brick ice
+          cream for the occasion, and the
+          boys gave Denny a rising vote of
+          thanks for the delicacy.
+      - id: appeal
+        kind: Correspondence
+        date: "1928 campaign"
+        title: "Letter to the citizens of Two Rivers"
+        credit: "Robert E. Burns Post No. 165"
+        alt: "Post letterhead above an appeal for 25 cents toward roadside elms."
+        note: "The letter is undated. It describes the proposed size and spacing of the trees and directs contributions to Roland C. Bleser at the Bank of Two Rivers."
+        width: 1553
+        height: 2028
+        heading: "Transcription"
+        text: |-
+          JOHN MEZERA, Commander
+          [Emblem] AMERICAN U.S. LEGION
+          PETER J. BEITZEL, Adjutant
+          THE AMERICAN LEGION
+          ROBERT E. BURNS POST NO. 165
+          Two Rivers, Wisconsin
+
+          TO THE CITIZENS OF TWO RIVERS:
+
+          The beautiful cement road between Two Rivers and Manitowoc has now been completed and we are quite sure that the citizens of Two Rivers and community would be heartily in favor of planting Elm Trees along both sides of this road, these trees to be approximately eight feet tall and to be planted forty feet apart. This project would require approximately 900 trees and the total cost of carrying out the project would be something like $2500 or $3000.
+
+          The Robert E. Burns Post No. 165 of the American Legion, Two Rivers, Wisconsin, is fostering the plan of planting these trees and are asking the citizens of Two Rivers and community to make a small contribution towards this fund. We are only asking for the small sum of TWENTY-FIVE CENTS (25c) cents but, of course, larger donations will be gladly accepted and we are inclosing a self-addressed, stamped envelope in which the donated coin may be inclosed and returned to
+
+          ROLAND C. BLESER
+          Bank of Two Rivers
+          Two Rivers, Wisconsin
+
+          We are positive that the citizens of Two Rivers are interested in such a project and we will be glad to receive the co-operation of all so that the work can be taken care of soon.
+
+          Thanking you in advance for whatever you may give, we remain,
+
+          Yours very truly,
+
+          Hubert Schroeder
+          Lyman Fischer
+          Peter Beitzel
+          John Mezera
+          Raymond Schneider
+          Roland C. Bleser
+      - id: elms
+        kind: Newspaper
+        date: "November 9, 1934"
+        title: "“Set Thousand Elms”"
+        credit: "E. Ellingboe, The Reporter and Chronicle"
+        alt: "A paragraph in the Post history names Christ Hansen as the local florist."
+        note: "Ellingboe wrote six years after the planting. The numbers in his recollection differ from those reported in 1928."
+        width: 430
+        height: 196
+        heading: "Excerpt"
+        text: |-
+          Set Thousand Elms
+
+          In June, 1928, a drive was made to raise money for trees along the highway between Two Rivers and Manitowoc. Approximately $3,000 was contributed and Christ Hansen, local florist, with the assistance of members of the Post, set out a thousand elm trees and named it Memorial Drive.
+  - slug: drill-team
+    year: 1930
+    label: "The drill team"
+    title: "The state champion drill team"
+    intro: "The Two Rivers team won three straight state titles at Wausau, Kenosha and Sheboygan. Photographs show the men on parade and in formation."
+    sources:
+      - id: drill-team
+        kind: Photograph
+        date: "1930"
+        title: "The state convention in Sheboygan"
+        credit: "Glaeser Photo, Sheboygan"
+        alt: "Two men lead the team with a Two Rivers Honor Guards banner past crowds on both sidewalks."
+        note: "The inscription identifies the Post 165 drill team as “First Prize Winners.” The banner refers to the honor guard for President Coolidge."
+        width: 1620
+        height: 1284
+        heading: "Transcription"
+        text: |-
+          [Inscription]
+          DRILL TEAM
+          ROBERT E. BURNS POST NO.165
+          FIRST PRIZE WINNERS
+          STATE CONVENTION – 1930
+          SHEBOYGAN, WIS.
+
+          [Photographer’s mark]
+          GLAESER PHOTO
+          SHEBOYGAN
+          #5
+
+          [Banner]
+          TWO RIVERS HONOR GUARDS
+          “THE ORIGINAL” [illegible] PRES. COOLIDGE [illegible]
+
+          [Signs]
+          SHEBOYGAN
+          H. C. PRANGE CO.
+          CANDY
+          SECURITY FOR YOUR SAVINGS
+          WELCOME AMERICAN LEGION
+      - id: drill-1928
+        kind: Photograph
+        date: "August 25, 1928"
+        title: "Two Rivers March and Drill Team"
+        credit: "The Manitowoc Herald-News"
+        alt: "Newspaper photograph of the Two Rivers March and Drill Team."
+        note: "A separate strip on the mount carries the newspaper’s name and date."
+        width: 1728
+        height: 948
+        heading: "Caption"
+        text: |-
+          Two Rivers March and Drill Team
+      - id: braun-group
+        kind: Photograph
+        date: "Undated"
+        title: "The Post 165 drill team"
+        credit: "Braun Studio"
+        alt: "The men stand and kneel in two ranks outside a stone building, flags and drum in the center."
+        note: "The Milwaukee Journal reproduced the photograph on September 23, 1934. The print in the scrapbook includes the studio credit in the lower right corner."
+        width: 1722
+        height: 1365
+      - id: journal-drill
+        kind: Newspaper
+        date: "September 23, 1934"
+        title: "The drill team in The Milwaukee Journal"
+        credit: "The Milwaukee Journal"
+        alt: "A wide reproduction of the Braun Studio group portrait above a short caption."
+        note: "The caption names Post 165 and describes the team’s appearance at the state convention in Green Bay."
+        width: 2496
+        height: 794
+        heading: "Transcription"
+        text: |-
+          THE MILWAUKEE JOURNAL
+          SUNDAY, SEPTEMBER 23, 1934
+          THIS CRACK DRILL TEAM, which made a splendid showing at the recent American Legion state convention at Green Bay, is the pride of the Robert E. Burns post No. 165 of Two Rivers, Wis.
+      - id: green-bay-return
+        kind: Newspaper
+        date: "1934"
+        title: "Three previous state titles"
+        credit: "Green Bay Press-Gazette"
+        alt: "A photograph and advance report on the upcoming Green Bay drill contest."
+        note: "The reporter listed Wausau, Kenosha and Sheboygan as the sites of the team’s 1928, 1929 and 1930 wins."
+        width: 1480
+        height: 1369
+        heading: "Excerpt from the preview"
+        text: |-
+          SPIRITED competition between Legion drill teams during the American Legion convention here next month was assured by the entry of the Two Rivers Drill team, pictured above. The entry of the 1928-29-30 champions was announced this morning at convention headquarters. This team won the statt meets at Wausau, Kenosha and Sheboygan in the above years, but was defeated in 1931 at Chippewa Falls and at LaCrosse in 1932 by the Electric Post team of Milwaukee, and lastyear at Janesville both of these were defeated by the newly formed and finely drilled team of the George Washington Post. No. 2 of Milwaukee. This year the Two Rivers outfit, according to Commander John Mezera, expects to regain past laurels, and win out over their old rivals.
+      - id: green-bay-scores
+        kind: Record
+        date: "August 19–20, 1934"
+        title: "Scores at Green Bay"
+        credit: "State convention competition results"
+        alt: "A typescript sheet gives separate scores for the firing squads and drill teams."
+        note: "The lower table records Monday’s drill competition. Above it are Sunday’s scores for the burial service and firing squads."
+        width: 1982
+        height: 1534
+        heading: "Drill team scores, August 20"
+        text: |-
+          Two Rivers    79
+          Electric Post    86
+          George Washington Post    91
+  - slug: gavel
+    year: 1933
+    label: "Anderley’s gavel"
+    title: "Frank Anderley’s gavel"
+    intro: "When Frank Anderley left office in 1933, he gave Post 165 an oak gavel made in Two Rivers from wood he had received from France and Belgium."
+    related: [history-continuation]
+    sources:
+      - id: mem-anderley
+        kind: Photograph
+        date: "1934 memorial"
+        title: "Frank J. Anderley"
+        credit: "“In Memoriam,” Post 165 scrapbook"
+        alt: "A formal portrait of Frank Anderley above a short account of his Navy service."
+        note: "Anderley served as Post historian and commander and belonged to the drill team. The printed September 31 discharge date is an error."
+        width: 420
+        height: 1046
+        heading: "Memorial notice"
+        text: |-
+          FRANK J. ANDERLEY
+
+          Born in the Town of Franklin, Kewaunee County, Wisconsin on Oct. 3, 1899 and died at the Two Rivers Municipal hospital on July 31, 1934.
+
+          He enlisted on June 17, 1917 at Milwaukee, Wisconsin and was discharged on Sept. 31, 1921 at Great Lakes, Illinois.
+
+          At discharge he was a Yeoman, 2nd Class and made several trips overseas on the U. S. S. President Grant.
+
+          He was Past Post Commander, Past County Commander, Member of the Robert E. Burns Post drill team, Past Post Historian and an active all round Legion worker.
+
+          He was also the organizer of the 40 et 8 Voiture No. 1130 of Manitowoc County and was the duly elected Chef de Gare.
+      - id: gavel
+        kind: Newspaper
+        date: "October 1933"
+        title: "Installation at American Hall"
+        credit: "“Legion Holds Big Meeting”"
+        alt: "A narrow column reports the installation of Arthur J. Wilsmann and describes the gavel."
+        note: "The report gives the origins of the head and handle. Ellingboe’s later history supplies the date and the name of the manufacturer."
+        width: 369
+        height: 1360
+        heading: "Transcription"
+        text: |-
+          LEGION HOLDS BIG MEETING
+          Wilsmann And Other New Officers Are Installed
+
+          With one of the largest gatherings in its history in attendance new officers of the Robert E. Burns Post, 165 American Legion, were installed in elaborate ceremonies at the American Hall Tuesday night. Past Sixth District Commander John Mezera acted as installing officer.
+
+          Arthur J. Wilsmann, a charter member of the post and one of its most active workers, was installed as commander, succeeding Frank J. Anderley, whose administration was one of the most successful in years.
+
+          Other officers installed were Heber Clayton, first vice commander; Edward Stipek, second vice commander; Edward Ellingboe, historian; Lyman Fischer, chaplain; Ade Walters, adjutant and finance officer; Louis Schauer, sergeant-at-arms, and Joseph Gehrke, assistant sergeant-at-arms.
+
+          A rising vote of thanks was extended to the retiring commander, Mr. Anderley for his exceptional service to the post in the past year.
+
+          Mr. Anderley responded by thanking the Legionnaires for their cooperation during his administration, and presented the post with a handsome oak gavel. The wood for the head of the gavel came from the Argonne forest in France, while the wood for the handle came from Vermousailles, Belgium. Mr. Anderley received the material from an ex-service man of both nations several months ago and had the gavel constructed here.
+
+          A feature of the event was a show by the Legion White-Faced Burlesque Minstrels, with accordian accompaniment. The offering made a big hit. The cast included Charles Welz, Heber Clayton, Bill Mosuch, Louis Cretton, Robert Jebavy, John Mazera and Gerald Henrickson. Music was furnished by Olien’s brass band.
+
+          Lunch and refreshments concluded the affair.
+      - id: anderley-death
+        kind: Newspaper
+        date: "1934"
+        title: "Anderley at Hamilton Manufacturing"
+        credit: "“Death Shocks City, Funeral on Saturday”"
+        alt: "An obituary describes Anderley’s work, family and Legion service."
+        note: "Anderley joined the company in 1919. He headed the time study department when he died on July 31, 1934."
+        width: 837
+        height: 3553
+        heading: "From the obituary"
+        text: |-
+          Mr. Anderley was an employe of the Hamilton Manufacturing company since 1919, and at the time of his death was head of the time study department.
+  - slug: snow-festival
+    year: 1938
+    label: "The Snow Festival"
+    title: "The July Snow Festival"
+    intro: "Post 165 brought snow to Walsh Field in July. Local photographers recorded the drum corps, the crowds and a snowball fight under the lights."
+    sources:
+      - id: snow
+        kind: Program
+        date: "July 23, 1938"
+        title: "The second Snow Festival"
+        credit: "The Free Press, souvenir edition"
+        alt: "A full-page announcement names Post 165 as sponsor and lists the evening’s events."
+        note: "The program pairs the Junior Chambers of Commerce from Two Rivers and Manitowoc."
+        width: 1906
+        height: 2931
+        heading: "Transcription"
+        text: |-
+          SNOW FESTIVAL SOUVENIR EDITION - 10,000 CIRCULATION
+          THE FREE PRESS
+          MANITOWOC COUNTY’S LARGEST & FASTEST GROWING WEEKLY
+          Published Every Friday   Saturday, July 23   FOR THOSE WHO WANT RESULTS   TWO RIVERS, WIS.
+
+          WELCOME TO
+          TWO RIVERS
+          COOLEST
+          SPOT
+          IN WISCONSIN
+          To See The Nationally Famous
+          SNOW
+          FESTIVAL
+          SATURDAY
+          JULY 23, 1938
+          SPONSORED BY THE AMERICAN LEGION
+          ROBERT E. BURNS POST NO. 165
+
+          Program
+
+          6:00 P. M.   $35,000 Goodyear Rubber Balloon Parade
+          8:00 P. M.   Drum Corps Exhibition
+          American Legion Junior Drum Corps
+          8:30 P. M.   Snow Ball Fight
+          Junior Chamber of Commerce - Two Rivers
+          - vs -
+          Junior Chamber of Commerce - Manitowoc
+          9:00 P. M.   Ice Skating Exhibition and Vaudeville
+          9:45 P. M.   Crowning of Snow Queen on Ice Pyramid
+          10:30 P. M.   Dancing - Hamilton Community House
+
+          Line Of March Of Parade
+
+          Assemble at Washington High School, proceed down Washington Street to 12th street; West to Madison; North on Madison to 14th Street; East on 14th Street to Monroe St.; North on Monroe Street to 17th Street; East on 17th Street to River and Jackson Streets; North on River and Jackson Streets to 22nd Street; East on 22nd Street to Walsh Field.
+
+          Bands In Parade
+
+          Luxemburg High School Band, Luxemburg, Wis.,
+          Algoma High School Band, Algoma, Wis.,
+          Kiel High School Band, Kiel, Wis.,
+          Manitowoc Sons of the American Legion Band,
+          Manitowoc, Wis.
+          Two Rivers High School Band, Two Rivers, Wis.
+          Sons of the American Legion Drum Corps, Two Rivers
+      - id: balloon-hit
+        kind: Newspaper
+        date: "1938 festival"
+        title: "The Manitowoc match"
+        credit: "Manitowoc Herald-Times"
+        alt: "A report on the balloon parade and snowball fight at the second festival."
+        note: "Referee Ray Geigel gave the decision to Santa Claus after the teams played to a draw."
+        width: 845
+        height: 2126
+        heading: "Match report"
+        text: |-
+          In the feature event of the evening, the snowball fight between the Two Rivers and Manitowoc Junior Chambers of Commerce, the two teams fought to a draw, thus allowing Referee Ray Geigel to give the decision to Santa Claus. Santa Claus got into the snowball fight too, but only when the members of the two teams “ganged up” on him in the same manner they “ganged up” on the referee.
+      - id: snow-march
+        kind: Photograph
+        date: "July 1939"
+        title: "The drum corps on the march"
+        credit: "Vassar Studio"
+        alt: "A drum major leads a line of uniformed drummers onto the lighted field."
+        note: "One of a series of festival prints with the year and the name of the studio on the border."
+        width: 880
+        height: 691
+        heading: "Caption"
+        text: |-
+          TWO RIVERS ANNUAL JULY SNOW FESTIVAL
+          Vassar Studio     “COOLEST SPOT IN WISCONSIN”     1939
+      - id: snow-lineup
+        kind: Photograph
+        date: "July 1939"
+        title: "On the field at night"
+        credit: "Vassar Studio"
+        alt: "Musicians in white trousers form a line across the field, facing a lone figure."
+        note: "The printed mount identifies the Two Rivers Annual July Snow Festival."
+        width: 868
+        height: 694
+        heading: "Caption"
+        text: |-
+          TWO RIVERS ANNUAL JULY SNOW FESTIVAL
+          Vassar Studio     “COOLEST SPOT IN WISCONSIN”     1939
+      - id: snow-scramble
+        kind: Photograph
+        date: "July 1939"
+        title: "Snow piled on the field"
+        credit: "Vassar Studio"
+        alt: "Players in swimming trunks bend down for snow as others take aim."
+        note: "The print identifies the festival and year. It gives no names for the players."
+        width: 888
+        height: 705
+        heading: "Caption"
+        text: |-
+          TWO RIVERS ANNUAL JULY SNOW FESTIVAL
+          Vassar Studio     “COOLEST SPOT IN WISCONSIN”     1939
+      - id: snow-throw
+        kind: Photograph
+        date: "July 1939"
+        title: "The snowball fight"
+        credit: "Vassar Studio"
+        alt: "A streak of snow crosses the field between players in bathing suits."
+        note: "The studio printed “Coolest Spot in Wisconsin” beneath the scene."
+        width: 874
+        height: 694
+        heading: "Caption"
+        text: |-
+          TWO RIVERS ANNUAL JULY SNOW FESTIVAL
+          Vassar Studio     “COOLEST SPOT IN WISCONSIN”     1939
+      - id: festival-program
+        kind: Program
+        date: "Likely July 1939"
+        title: "The third festival at Walsh Field"
+        credit: "Robert E. Burns Post No. 165"
+        alt: "A program lists the Appleton and Two Rivers teams, the drum corps and a ski jumper."
+        note: "The program has no printed year. The annual sequence and a handwritten date elsewhere in the scrapbook point to 1939."
+        width: 1473
+        height: 1883
+        heading: "Transcription"
+        text: |-
+          PROGRAM
+          Robert E. Burns Post No. 165 - American Legion
+          Third Annual Snow Festival
+          Two Rivers, Wis. — Saturday, 8 P. M. — Walsh Field
+
+          Opening by Master of Ceremonies
+          Introduction of American Legion Commander, Ade Walters
+          Address of Welcome . . . Otto F. Wilke, President, Two Rivers City Council
+          Selection: “At the Snow Festival” . . . Romy Gosz and his Orchestra
+          Composed and written by William Kapitz
+          Introduction of Governor Julius P. Heil by Legionnaire Howell G. Evans
+          Crowning of the King and Queen on Pyramid of Ice . . . Gov. Julius P. Heil
+          Exhibition by the Sons of the American Legion Drum Corps
+          Snowball Fight and Sampling of Real Snow by Visitors
+          Appleton Junior Chamber of Commerce
+          vs.
+          Two Rivers Junior Chamber of Commerce
+          Act: Hand Balancing, Comedy and Acrobatics . . . John and Jorie Armstrong
+          Act: Aerial, Trapeze and Contortion Act—King of the Air
+          Introduction: State Commander and Adjutant of the American Legion
+          Act: Roller Skating—Buddy & Jean
+          Grand Finale: Ski Jumper, the Great Siegfried
+          Direct from the New York World’s Fair
+          Dancing at the Hamilton Community House
+          Music by Romy Gosz and His Recording Orchestra
+      - id: festival-seven-thousand
+        kind: Newspaper
+        date: "Third festival"
+        title: "Appleton and Two Rivers at Walsh Field"
+        credit: "“More Than 7,000 Thrilled By Snow Festival Program”"
+        alt: "A newspaper account and a short wire report describe the same evening."
+        note: "The reports describe the finish differently. The local account names referee Clarence Laurent. The wire report gives the judges’ decision."
+        width: 1511
+        height: 3265
+        heading: "From the wire and local reports"
+        text: |-
+          Decked out in swimming suits, members of the Two Rivers and Appleton Junior Chambers of Commerce pelted each other with snowballs Saturday night. Judges called it a draw after 15 minutes. The snow had been stored since last winter. Festival King Eugene Kopetsky and Queen Betty Gunderson were installed on a throne made of 15 tons of natural ice.
+
+          With snow in July as the feature attraction backed up by a host of other attractions, the Robert E. Burns post of the American Legion provided a full evening of entertainment for more than 7,000 persons who came from all sections of the state and from several other states.
+
+          Snow was dumped upon the field about 8:45 p. m. when the teams of the Appleton and Two Rivers Junior Chamber of Commerce, dressed in bathing suits had been lined up for the fray. Santa Claus escorted the snow into the field and supervised the placing of the ammunition dumps for the fighters.
+
+          The snow was in ideal condition for the fight being just as white and soft as last winter when it was buried by the American Legion to be unearthed for this occasion.
+
+          American Legion officials, sponsors of the show, expressed great satisfaction with it and are already looking forward to an even bigger and better show next year. The festival was the third of its kind staged here, all of which were the result of an accidental find of snow here in July 1936 while WPA workers were digging in the area at 14th and School streets.
+
+          As in the past two years the snowball fight provided the punch in the celebration, but it had several close competitors, the performance of The Great Eugene atop a willowy, 125 foot pole almost stealing the show. Then, too, there was the breath-taking performance of the Great Siegfried with his exhibition of ski-jumping.
+
+          Two distinguished visitors took part in the program, State Commander Henry Regner and State Adjutant Gil Stordock of the American Legion. They spoke after the snowball fight had taken place and said the “doubting Thomases” had been convinced and that they planned to return for the event next year.
+      - id: fourth-program
+        kind: Program
+        date: "July 20, 1940"
+        title: "The fourth Snow Festival"
+        credit: "Robert E. Burns Post No. 165"
+        alt: "A printed program lists a Hamilton Band concert, a pageant and dancing."
+        note: "The program gives Walsh Field for the show and the Hamilton Community House for the dance."
+        width: 954
+        height: 1454
+        heading: "Transcription"
+        text: |-
+          ● PROGRAM ●
+          Robert E. Burns Post No. 165 American Legion
+          Fourth Annual
+          Snow Festival
+          Saturday, July 20, 1940
+          WALSH FIELD 8:00 P. M., TWO RIVERS, WIS.
+
+          7:00 P. M.
+          Band Concert—Hamilton Band
+
+          8:00 P. M.
+          Opening by Master of Ceremonies.
+          Introduction of American Legion Commander, Steve Gregor
+          Recorded Greeting of National Commander Raymond J. Kelly
+          to the Robert E. Burns Post No. 165.
+          Address of Welcome—Arthur Luebke, President of City Council.
+          Snow Festival Pageant—Robert Winn and his Eskimo Troupe—
+          A Winter Scene—Snow Ball Fight with Real Snow.
+          Selection by Hamilton Band
+          Ed. Kelly Ice Skating Revue—7 People.
+          Selection by American Legion Drum & Bugle Corp.
+          Ring Act—Joe Fanton & Co.
+          Comedy Clown Act—Three Acts.
+          Hand Balancing Act—Phil and Doty
+          100 Foot Pole Act—Winnie and Dolly
+
+          10:30 P. M.
+          DANCING AT THE HAMILTON COMMUNITY HOUSE
+          Music by Romy Gosz and His Recording Orchestra.
+
+          THANK YOU!
+      - id: snow-aerial
+        kind: Photograph
+        date: "July 1939"
+        title: "High above the Snow Festival"
+        credit: "Vassar Studio, Two Rivers"
+        alt: "A performer balances on a pole below an American flag against a black sky."
+        note: "The print identifies the festival and year, but gives no name for the performer."
+        width: 700
+        height: 854
+        heading: "Caption"
+        text: |-
+          TWO RIVERS ANNUAL JULY SNOW FESTIVAL
+          Vassar Studio     “COOLEST SPOT IN WISCONSIN”     1939
+      - id: statue-bath
+        kind: Program
+        date: "Friday, November 11"
+        title: "A parade to Central Park"
+        credit: "Robert E. Burns Post, membership parade notice"
+        alt: "A broadside advertises a bath for the Civil War soldier at 7:30 p.m."
+        note: "The notice gives the day and hour. It does not print a year or report the outcome."
+        width: 1183
+        height: 1748
+        heading: "Transcription"
+        text: |-
+          Robert E. Burns Post
+          MEMBERSHIP DRIVE
+          PARADE
+          Friday Nite-Nov. 11th
+
+          A Bath for The Civil War
+          Veterans Statue In Central
+          Park at 7:30 P. M.
+
+          The membership drive is over and of course there is a losing team.
+
+          The penalty imposed on the losers is the task of cleaning the Civil War Veteran on the monument in Central Park. The parade will form at Washington High School headed by the sons of the American Legion Drum & Bugle Corp and proceed to Central Park where the ceremony will take place.
+  - slug: scrapbook
+    year: 1940
+    label: "The scrapbook"
+    title: "Frank Shekosky and the scrapbook"
+    intro: "Frank P. Shekosky of Hamilton Manufacturing made the covers and cardboard pages that hold the Post’s photographs, letters and clippings."
+    sources:
+      - id: scrapbook
+        kind: Record
+        date: "After August 13, 1940"
+        title: "Dedication to Frank P. Shekosky"
+        credit: "Post 165 scrapbook"
+        alt: "A typewritten note inside a ruled border credits the donor of the book’s covers and pages."
+        note: "The dedication identifies Shekosky as a charter member. It does not say who selected or mounted the material."
+        width: 1470
+        height: 842
+        heading: "Transcription"
+        text: |-
+          The covers for this book and also the cardboard pages were made up and donated to the American Legion by
+
+          Frank P. Shekosky
+
+          who was a charter member of the Robert E. Burns Post and very active on all committee assignments and also in all membership drives. The Legion lost a good enthusiastic worker when Frank died on Aug. 13, 1940.
+      - id: shekosky
+        kind: Newspaper
+        date: "August 1940"
+        title: "Frank Shekosky’s obituary"
+        credit: "“Legionnaire Frank Shekosky Summoned”"
+        alt: "A Two Rivers obituary describes his work at Hamilton and his service with the Post."
+        note: "Shekosky had worked there for 30 years and was in charge of the printing department."
+        width: 849
+        height: 1573
+        heading: "From the obituary"
+        text: |-
+          From the time that the Robert E. Burns post of the Legion was organized here in 1919 until he was stricken a month ago Shekosky had been a leader in the activity of the post. In addition to being a charter member of the Burns post here, he was also a charter member of the Manitowoc county voiture, No. 1130, of the 40 et 8. He held several positions in the post during the past 21 years and had always been a member of the post drill team.
+
+          At the time of his death he was in charge of the printing department at the Hamilton plant here. His employment at the plant dates back 30 years.
+  - slug: wartime-two-rivers
+    year: 1941
+    label: "Wartime Two Rivers"
+    title: "From Washington High to Pearl Harbor"
+    intro: "A sailor on the USS Phoenix and an airman stationed in England told the Two Rivers paper what they remembered when they came home on leave."
+    sources:
+      - id: hetue-photo
+        kind: Photograph
+        date: "Undated"
+        title: "Edgar Hetue of the South Side"
+        credit: "Newspaper portrait, “In Pacific Waters”"
+        alt: "Edgar Hetue in uniform with a Great Lakes Naval Training Station life ring."
+        note: "The caption identifies the cruiser Phoenix and his class at Washington High School."
+        width: 397
+        height: 1114
+        heading: "Caption"
+        text: |-
+          In Pacific Waters
+
+          [Life ring] U.S. NAV. TRA STA.    GREAT LAKES, ILL.
+
+          On duty aboard the cruiser U. S. S. Phoenix, based at Pearl Harbor, Honolulu, is First Class Seaman Edgar Hetue, above, son of Mr. and Mrs. Edmund Hetue of the Southside. Hetue has been at Honolulu for the past year but has not been heard from for the past two months. He is a graduate of Washington High school with the class of 1939 and enlisted in the navy in September, 1940.
+      - id: phoenix-1941
+        kind: Photograph
+        date: "December 7, 1941"
+        title: "USS Phoenix at Pearl Harbor"
+        credit: "U.S. Navy · NH 50766"
+        alt: "The light cruiser USS Phoenix passes clouds of smoke off Battleship Row at Pearl Harbor."
+        note: "The battleships West Virginia and Arizona are burning behind the cruiser. The Naval History and Heritage Command holds this photograph, which accompanies Edgar Hetue’s account from the scrapbook."
+        width: 2400
+        height: 1902
+      - id: hetue-account
+        kind: Newspaper
+        date: "May 20, 1943"
+        title: "On deck at Pearl Harbor"
+        credit: "Two Rivers Reporter, interview with Edgar Hetue"
+        alt: "A newspaper account of Hetue’s visit home and what he saw on December 7, 1941."
+        note: "Hetue spoke to the Reporter while on leave. The original article includes derogatory wartime language."
+        width: 1600
+        height: 1331
+        heading: "From the interview"
+        text: |-
+          [Next column] […]ing here in November 1940 after spending a leave with his parents, Edgar was assigned to Pearl Harbor duty. He knew the name of the ship on which Carl was stationed and looked him up. The ship was at sea at the time and he watched daily for its return and met Carl on Christmas Eve, 1940. The cousi[ns] spent the eve together.
+
+          “Anyway I don’t want to appear a hero by recounting all my experiences. We’ll all have plenty to tell when this is over,” Edgar said.
+
+          Seaman Hetue has his heart set on landing a rating of carpenter’s mate and is satisfied to wait until there is an opening in that division before seeking a higher rating.
+      - id: coast-guard-training
+        kind: Newspaper
+        date: "August 3, 1946"
+        title: "Boot camp at the Two Rivers station"
+        credit: "Two Rivers Reporter, Welcome Home Edition"
+        alt: "A report describes rescue practice, seamanship and signaling at the Coast Guard station."
+        note: "The paper estimates the total number of trainees. It says that exact figures were unavailable."
+        width: 1057
+        height: 903
+        heading: "Transcription"
+        text: |-
+          Coast Guard Station Here Beehive Of Activity During World War II
+
+          The Two Rivers coast guard station, during wartime, was a beehive of training activity, in comparison with its current peacetime routine.
+
+          Although the exact figures are not available, it is estimated that between 800 and 1,000 apprentice seamen were trained here for eventual duty with the U. S. coast guard in its numerous activities in practically every battle area in the world.
+
+          The top number of trainees here at one time was about 80 in early 1942. The men were quartered on both upper decks at the station, in double-deck bunks.
+
+          Their training consisted of the usual seamanship, including power life boat and pulling boat (oars) drills; signaling with flags and blinker lights; regulations—rules of the road and motor boat laws; beach apparatus drills, ship to shore rescue; marlin spike (splicing lines and sewing canvas); infantry drills with small arms.
+
+          Lieut. Oscar A. Johnson was the officer-in-charge at the outbreak of the war and was replaced by Chief Boatswain R. L. Flewelling in 1944. These two officers were in charge of the bulk of the training here.
+
+          Chief Boatswain’s Mate Richard F. Peters relieved Mr. Flewelling, and he in turn, was replaced by Chief Boatswain’s Mate Kenneth E. Carre who recently was transferred to an Ohio station.
+
+          Boatswain Thomas Daly is the current commanding officer of the Two Rivers group command.
+      - id: anderberg-presentation
+        kind: Photograph
+        date: "Published October 17, 1944"
+        title: "An Air Medal for Jack Anderberg"
+        credit: "Official Air Force photo"
+        alt: "Col. James T. Posey pins the Air Medal on Tech. Sgt. John R. Anderberg in England."
+        note: "The headline calls him Jack. The photograph’s caption gives his name as John R. Anderberg. The publication date does not date the ceremony."
+        width: 674
+        height: 786
+        heading: "From the caption"
+        text: |-
+          AT AN EIGHTH AAF LIBERATOR STATION, Somewhere in England—Tech. Sergeant John R. Anderberg, Two Rivers, Wis., is presented with the Air Medal by Col. James T. Posey, commanding officer of this well known Liberator group. Sergeant Anderberg won this award for “exceptionally meritorious achievements while participating in five separate bomber combat missions over enemy occupied continental Europe. The courage, coolness and skill displayed by this man upon these occasions reflect great credit upon himself and the armed forces of the United States” reads the citation. Sergeant Anderberg, who is a radio operator and gunner, has participated in such celebrated attacks as those on Wilhelmshaven and Munster.
+      - id: anderberg-home
+        kind: Newspaper
+        date: "September 18, 1944"
+        title: "A phone call from Milwaukee"
+        credit: "Two Rivers newspaper, September 18"
+        alt: "Jack Anderberg’s homecoming account includes his portrait and school activities."
+        note: "A radio operator and gunner, Anderberg returned to Two Rivers on leave after 28 missions. The article names two other local men he met in England."
+        width: 1283
+        height: 1643
+        heading: "From the homecoming story"
+        text: |-
+          The former Washington high school star athlete, with 28 missions to his credit as a radio operator and gunner, will be here for 21 days for a well-deserved rest.
+
+          Anderberg’s missions took him over Germany, Africa and occupied countries of the middle east. He arrived in the states the middle of [last] week. His parents were unaware of his visit until the young airman called them from Milwaukee to inform them he was on his way home.
+
+          He told of meeting Eddie Everson of this city in London about a year ago and of also meeting Eugene Kopetsky, also of this city, in England the early part of this year.
+  - slug: bugles
+    year: 1943
+    label: "The bugle corps"
+    title: "Bugles for an Army battalion"
+    intro: "Three letters to William Kapitz trace a request from Camp Gordon, Georgia, to the arrival of bugles at Fort Jackson, South Carolina."
+    sources:
+      - id: sal-may-1936
+        kind: Photograph
+        date: "May 30, 1936"
+        title: "The Sons of the American Legion on parade"
+        credit: "Two Rivers, Wisconsin"
+        alt: "The drum and bugle corps passes spectators on a tree-lined street."
+        note: "The handwritten note beneath the photograph names the corps, date and city."
+        width: 908
+        height: 768
+        heading: "Caption"
+        text: |-
+          “SONS OF THE AMERICAN LEGION”
+          DRUM AND BUGLE CORP
+          MAY 30, 1936
+          TWO RIVERS, WIS.
+      - id: sons-braun
+        kind: Photograph
+        date: "Undated"
+        title: "Squadron 165 drum and bugle corps"
+        credit: "Braun Studio, newspaper reproduction"
+        alt: "Rows of uniformed musicians pose with two large bass drums in front."
+        note: "The lettering on both bass drums identifies the squadron and Two Rivers."
+        width: 1582
+        height: 917
+        heading: "Caption"
+        text: |-
+          Latest Photo of Sons of Legion Drum & Bugle Corps
+          [On each bass drum] SQUADRON NO. 165 / TWO RIVERS WIS.
+          —Courtesy of Braun Studio
+      - id: sons-leaders
+        kind: Photograph
+        date: "Undated"
+        title: "The men who led the corps"
+        credit: "Braun Studio, newspaper reproduction"
+        alt: "A group photograph shows Joseph Vanderbloemen, William F. Kapitz and Al F. Malley."
+        note: "The caption identifies Vanderbloemen as drillmaster, Kapitz as director and organizer, and Malley as the Post liaison."
+        width: 820
+        height: 1008
+        heading: "Caption"
+        text: |-
+          Guiding Spirit of S. O. A. L.
+          —Courtesy of Braun Studio
+          Pictured above, left to right are Joseph Vanderbloemen, drillmaster of the Sons of the American Legion Drum and Bugle corps, William F. Kapitz, director and organizer, and Al F. Malley, liaison officer of the Robert E. Burns post 165, to the Sons of the American Legion group.
+      - id: bugles-oct
+        kind: Correspondence
+        date: "October 29, 1943"
+        title: "A request from Camp Gordon"
+        credit: "Camp Gordon, Georgia, to Mr. Kapitz"
+        alt: "A handwritten page asks for help finding about six bugles in G."
+        note: "Only this page is visible. None of the three pages addressed to Kapitz includes a signature."
+        width: 920
+        height: 1438
+        heading: "Surviving page"
+        text: |-
+          29 October 43
+          Camp Gordon, Ga.
+
+          Dear Mr. Kapitz:
+
+          We’ve got quite a prob-
+          lem on our hands down here.
+
+          This battalion is organ-
+          izing a drum & bugle corps, &
+          we find we are short about
+          six bugles. Have tried several
+          music dealers in town to
+          assist us in purchasing some,
+          but none are to be had.
+
+          [Rememberd?] your Sons
+          of the Legion Corp, and told
+          our battalion comdr. that
+          possibly if I wrote you; you
+          would know of a place, or
+          possibly the Corp. would have
+          some for sale. They want a
+          “G” bugle, & would like about
+          [continuation not visible]
+      - id: bugles-offer
+        kind: Correspondence
+        date: "November 7, 1943"
+        title: "Kapitz’s offer reaches headquarters"
+        credit: "Letter to Mr. Kapitz"
+        alt: "The writer describes the officers’ reaction to the offer of bugles."
+        note: "The battalion commander wanted the adjutant to reply by telegram."
+        width: 916
+        height: 1444
+        heading: "Surviving page"
+        text: |-
+          7 Nov 43
+
+          Dear Mr. Kapitz:
+
+          Received your swell
+          compliment, and offer on
+          the bugles. Turned your
+          letter over to Battalion
+          Hdqs, and by now you
+          have probably heard from
+          them.
+
+          Never saw a group
+          of Officers so pleased when
+          I read the offer which
+          you gave them on the
+          bugles. The Bn. Comdr. was
+          so excited that he wanted
+          the Adjutant send a reply
+          by telegram. Of course I
+          [continuation not visible]
+      - id: bugles-arrival
+        kind: Correspondence
+        date: "November 26, 1943"
+        title: "The bugles arrive at Fort Jackson"
+        credit: "Fort Jackson, South Carolina, to Mr. Kapitz"
+        alt: "A letter on Fort Jackson stationery reports the arrival and use of the bugles."
+        note: "The writer says that Lieutenant Seeley placed the order and that the unit moved before the instruments arrived."
+        width: 1289
+        height: 1879
+        heading: "Surviving page"
+        text: |-
+          FORT JACKSON, S. C.
+
+          26 Nov. 43
+
+          Dear Mr. Kapitz:
+
+          In reply to your letter
+          which I just received; we have
+          received the bugles, & in very
+          good condition.
+
+          Since Lt. Seeley put the
+          order in for them we moved,
+          & are now at Ft. Jackson, S.C.
+          Lt. Seeley was going to wire you
+          to inform you of the new address,
+          but finally thought it not nec-
+          essary.
+
+          As yet I haven’t seen the
+          instruments, for I was on the
+          firing range all week, but couple
+          of the buglers used them for retreat
+          parades this last week, and they
+          really enjoyed playing them, and
+          [continuation not visible]
+      - id: memorial-43-report
+        kind: Newspaper
+        date: "June 1, 1943"
+        title: "Taps in the fog at Pioneers Rest"
+        credit: "Two Rivers Memorial Day report"
+        alt: "A newspaper column describes the observance at Pioneers Rest Cemetery."
+        note: "The firing squads came from Robert E. Burns Post 165 and Eleven Gold Star Post 1248, Veterans of Foreign Wars."
+        width: 446
+        height: 2659
+        heading: "From the report"
+        text: |-
+          Overcast skies and early morning rains subsided long enough for the annual parade and ceremonies, but a heavy fog rolled in from the lake as Lorenz F. Lueck sounded taps and the firing squads of the Robert E. Burns Post 165 of the American Legion and the Eleven Gold Star post 1248 of the Veterans of Foreign Wars fired the three volleys of shots over the soldiers’ graves.
+      - id: kapitz-hamilton
+        kind: Newspaper
+        date: "April 11, 1945"
+        title: "Who kept the Hamilton Band playing?"
+        credit: "Two Rivers Reporter"
+        alt: "A photograph of William F. Kapitz accompanies a report of his election as band president."
+        note: "Director Lorenz Lueck thanked musicians who had returned to the band while younger players served in the war."
+        width: 795
+        height: 1131
+        heading: "From the Hamilton Band report"
+        text: |-
+          The Hamilton band, long one of the state’s leading musical organizations, its personnel cut in half through members serving with the armed forces, looks with confidence toward its continuance, despite wartime obstacles.
+
+          Monday night the band elected as its president, William F. Kapitz, widely known drummer, who is in his 20th year as a member of the organization. He had server on several other occasions as the band’s vice president.
+
+          Beginning his 24th year as director of the band, which he developed into one of the state’s finest musical groups, is Lorenz F. Lueck, who took over the baton from the late Tony Hansen in 1921. Lueck has served continuously as the band’s director.
+
+          “I want to express my thanks to the veteran musicians of the community who are so faithfully carrying on for the young men who have left us for the service,” said Director Lueck. “A number rejoined the band at the advent of the war and they have helped considerably in keeping the band in existence.”
+  - slug: hamilton
+    year: 1944
+    label: "Hamilton’s five"
+    title: "The five men Hamilton remembered"
+    intro: "Hamilton Manufacturing honored five men who died in World War II. The local paper followed their service from the Gilbert Islands to Normandy."
+    sources:
+      - id: hamilton-five
+        kind: Record
+        date: "Undated"
+        title: "Hamilton’s memorial to five men"
+        credit: "Hamilton Manufacturing, “In Memoriam”"
+        alt: "Five stars mark the names of Russell Gauthier, Earl Erickson, Roy Krenke, Peter Konieczka and Ornie Boettcher."
+        note: "Hamilton grouped these men by their connection to the company. This is not a list of Post members. The tribute and the newspaper give different ranks for Boettcher."
+        width: 1023
+        height: 1537
+        heading: "Transcription"
+        text: |-
+          In Memoriam . . .
+
+          WE PAY TRIBUTE to the following members of the Hamilton organization who made the supreme sacrifice in World War II:
+
+          Russell Gauthier, S2-c
+          Lost in sinking of Flat Top Carrier Escort Liscome Bay, November 1943.
+
+          Pvt. Earl Erickson
+          In action in Belgium, December 24, 1944.
+
+          Pvt. Roy R. Krenke
+          First day Allied Invasion of Normandy, June 6, 1944.
+
+          S. Sgt. Peter Konieczka
+          In action in New Guinea, 1944.
+
+          Sgt. Ornie Boettcher
+          In action at Luzon, March 24, 1945.
+          Clark Field
+      - id: gauthier-head
+        kind: Photograph
+        date: "December 7, 1944"
+        title: "Russell Gauthier"
+        credit: "Two Rivers Reporter, portrait detail"
+        alt: "Small portrait of Russell Gauthier in a sailor’s uniform."
+        note: "Gauthier worked as a welder at Hamilton. His photograph appears in the article on the Navy’s notice to his parents."
+        width: 177
+        height: 266
+      - id: gauthier
+        kind: Newspaper
+        date: "December 7, 1944"
+        title: "Russell Gauthier and the Liscome Bay"
+        credit: "Two Rivers Reporter"
+        alt: "A report on the loss of Gauthier, a sailor from Two Rivers, includes a letter from the Navy."
+        note: "The Navy’s notice came a year after the ship sank. The loss of the ship in November 1943 and the official declaration in 1944 are separate dates."
+        width: 1326
+        height: 1974
+        heading: "From the account of Russell Gauthier’s life"
+        text: |-
+          Russell Gauthier was born in Two Rivers on March 14, 1925, and attended the Koenig Elementary school. He attended high school for two years and then entered the Vocational school, taking employment as a welder at the Hamilton Manufacturing company. While in high school he played clarinet in the high school band, later playing with local orchestras for private parties and weddings.
+
+          His two brothers, already in the service, Russell insisted upon enlisting in the navy, securing the permission of his parents, on March 1, 1943, 13 days before reaching his 18th birthday. He was assigned to sea duty on May [31?], 1943, sailing out of Bremerton, Washington on the Liscome Bay, making her initial trip into action.
+      - id: erickson-face
+        kind: Photograph
+        date: "January 8, 1945"
+        title: "Earl Erickson"
+        credit: "Two Rivers Reporter, portrait detail"
+        alt: "Earl Erickson in uniform and cap."
+        note: "His portrait appears in a report about Erickson and Lt. Edward Weiss. They had different assignments."
+        width: 406
+        height: 691
+      - id: erickson-weiss
+        kind: Newspaper
+        date: "January 8, 1945"
+        title: "News from Belgium"
+        credit: "Two Rivers Reporter"
+        alt: "A newspaper column reports Earl Erickson’s death and Edward Weiss’s disappearance."
+        note: "Erickson drove a truck in the infantry. The report also names his older brother Alvin, who died in July 1944."
+        width: 1871
+        height: 4213
+        heading: "From the report on Earl Erickson"
+        text: |-
+          Telegrams from the war department the past weekend told of Pvt. Erickson, a truck driver in the infantry, being killed in action in Belgium on December 24, and that Lieut. Weiss has been missing in action since December 17, also in Belgium.
+
+          Death of Pvt. Erickson marked the second son in the Erickson family to lose his life in the war. His brother, Sergt. Alvin Erickson, 26, died from wounds received in action in France, on July 16, 1944. The latter’s wife, a native of Georgia, was visiting here when the wire was received.
+
+          Pvt. Earl Erickson was born at Sampson, Oconto county, October 14, 1923, the family moving to this city 18 years ago. He was graduated from Washington high school with the class of 1942 and shortly thereafter was inducted into the service. He went overseas early last June, landing in England. Less than a month later he went to France.
+
+          In his last letter written to his mother on December 18, Pvt. Erickson said that he had received Christmas gifts, but some had been missing.
+      - id: krenke-photo
+        kind: Photograph
+        date: "July 1944"
+        title: "Roy R. Krenke"
+        credit: "Two Rivers newspaper, “Killed in Action”"
+        alt: "Portrait and caption identifying Pvt. Roy R. Krenke, 23."
+        note: "The caption identifies him as a member of Eleven Gold Star Post 1248, Veterans of Foreign Wars."
+        width: 406
+        height: 912
+        heading: "Caption"
+        text: |-
+          Killed in Action
+
+          Above is Pvt. Roy R. Krenke, 23, son of Mr. and Mrs. Richard Krenke, 2304 13th street, first local man reported killed in the invasion of Normandy. The message received here yesterday revealed he lost his life on D-Day. Of 160 World War II members in the Eleven Gold Star Post 1248 of the Veterans of Foreign Wars, Pvt. Krenke was the first reported killed.
+      - id: krenke
+        kind: Newspaper
+        date: "July 6, 1944"
+        title: "The news of D-Day reaches the Krenkes"
+        credit: "Two Rivers newspaper, date strip"
+        alt: "A report on Roy Krenke’s death in Normandy recalls his years on the debate team."
+        note: "The article describes his schooling in Two Rivers and his service in North Africa and Sicily before the invasion of France."
+        width: 771
+        height: 1894
+        heading: "From the account of Krenke’s school days"
+        text: |-
+          While at high school Roy Krenke was a member of the debate team and was outstanding in other forensic work. He was a member of the debate team that went to Wooster, Ohio, for the national high school meet in the late 30’s. He graduated with honors in 1938 as a member of the National Honor society, and was a cornetist with the Washington high school band.
+      - id: konieczka-photo
+        kind: Photograph
+        date: "1944"
+        title: "Peter Konieczka"
+        credit: "Two Rivers newspaper, portrait detail and caption"
+        alt: "Staff Sgt. Peter Konieczka in uniform."
+        note: "The caption gives his name as Peter Paul. His Silver Star orders use Peter P. Konieczka. A later newspaper account gives another middle initial."
+        width: 428
+        height: 1205
+        heading: "Caption"
+        text: |-
+          [Date strip] […]t 29, 1944
+          17th Casualty Here
+
+          Staff Sergt. Peter Paul Konieczka, above, son of Mrs. Mary Konieczka, [2021?] School st., is this city’s 17th World War II casualty. Word that Sergt. Konieczka was killed in New Guinea on July [16th?] was received by his mother Sunday and followed by two weeks a message that he was missing in action.
+      - id: konieczka-death
+        kind: Newspaper
+        date: "1944"
+        title: "From Hamilton to Company E"
+        credit: "Two Rivers newspaper"
+        alt: "News of Peter Konieczka’s death in New Guinea and a short account of his life in Wisconsin."
+        note: "The article identifies his civilian trade and his National Guard unit. The division’s award orders establish the date of his action as July 16, 1944."
+        width: 861
+        height: 1288
+        heading: "Before the war"
+        text: |-
+          Sergt. Konieczka, a cabinet maker at the Hamilton Manufacturing company prior to his entering the service, was born in Pulaski, Wisconsin on June [24?], 1917, and came to this city with his parents at the age of one and a half years. He graduated from the Sacred Heart Catholic school and attended Washington high school for two years before joining up with the CCC’s.
+
+          He became a member of Company E, 127 infantry at Manitowoc on June [21?], 1940, and was one of the first county men to leave for service in World War II.
+      - id: konieczka
+        kind: Newspaper
+        date: "March 21, 1945"
+        title: "A Silver Star for Peter Konieczka"
+        credit: "Newspaper report of the posthumous award"
+        alt: "The article describes the loss of a machine gun position and Konieczka’s attempt to reach it."
+        note: "The clipping prints Peter J. His name in the 32nd Division’s March 1 award orders is Peter P. The newspaper account uses derogatory wartime language."
+        width: 417
+        height: 1313
+        heading: "From the announcement"
+        text: |-
+          The award is for gallantry in action.
+
+          Sgt. Konieczka entered the federal service with the National Guard in October, 1940, having been a member of Co. E of Manitowoc. He left with that unit and received his training at Camp Livingston in Louisiana and moved with them to Fort Devens, Mass., and later to the West coast to go to Australia and then to New Guinea. He went safely through the Buna campaign but was killed in a later action on that island and was among the first to sacrifice his life in the service from this city.
+      - id: boettcher-photo
+        kind: Photograph
+        date: "April 20, 1945"
+        title: "Ornie L. Boettcher"
+        credit: "Newspaper portrait, “Killed on Luzon”"
+        alt: "Photograph of Ornie Boettcher above a short caption."
+        note: "The newspaper calls him a private first class. The Hamilton tribute calls him a sergeant. The difference in rank remains unresolved."
+        width: 403
+        height: 868
+        heading: "Caption"
+        text: |-
+          [Date strip] April 20, 1945    […]TER
+          Killed on Luzon
+
+          Pfc. Ornie L. Boettcher, 24, (above), son of Mr. and Mrs. William Boettcher, who live on County Trunk D a half mile west of the city limits, was killed in action on Luzon March 24. He was serving with the 149th [gap] and had previously seen [act]ion on New Guinea.
+      - id: boettcher-loss
+        kind: Newspaper
+        date: "April 19, 1945"
+        title: "A parcel from Hamilton"
+        credit: "Two Rivers newspaper"
+        alt: "The account of Ornie Boettcher’s service describes his last letters home."
+        note: "The paper reports a package from his former employer. It places him with the 149th Infantry on Luzon."
+        width: 423
+        height: 1696
+        heading: "From Boettcher’s letters and service account"
+        text: |-
+          Pfc. Boettcher had been awarded an expert infantry rifleman badge and the Asiatic and Pacific-Philippine Liberation ribbons. He was hospitalized for a time with a leg infection but recovered and returned to duty. His last letters to his parents were dated March 9 and 12 and in these he said that he was well and getting along fine but that the supply of cigarets was now limited to a pack for every four or five days. He also mentioned receiving welcome parcels from home and one from the Hamilton company.
+
+          Born in the town of Montpelier, Kewaunee county March 1, 1921 Ornie Boettcher was brought to this city by his parents at the age of seven. He attended the local schools and after leaving school had been employed at the Hamilton Manufacturing company up to the time of his induction.
+  - slug: homecoming
+    year: 1946
+    label: "Returning veterans"
+    title: "Veterans return to Two Rivers"
+    intro: "The city and town of Two Rivers planned a welcome for returning World War II veterans. A photograph records the Post’s initiation later that year."
+    sources:
+      - id: eleven-inducted
+        kind: Newspaper
+        date: "September 5, 1945"
+        title: "Eleven World War II veterans join"
+        credit: "Clipping with a September 5 date slip"
+        alt: "A short report on the installation program and the admission of eleven veterans."
+        note: "The clipping credits past commander John Mezera with conducting the program."
+        width: 403
+        height: 608
+        heading: "Transcription"
+        text: |-
+          [Remnants above the rule] mo[covered]sking fo[cut off] / the[covered]he coun-
+          [Date slip] September 5, 1945
+
+          Eleven Inducted Into Legion Post
+
+          The induction of eleven World War II veterans into the membership of Robert E. Burns post 165, American Legion, was the feature of the installation program last night which was in charge of John Mezera, a past district, county and post commander.
+
+          In addition to the regular program for the evening, Lieut. Robert E. Koutnik, army air officer who is home on leave, and Lieut Donald Davis, Cleveland, Ohio, coast guard officer who is visiting here on leave, gave off the record talks on personal experiences in the service. The usual refreshments were served after the meeting.
+      - id: welcome-edition
+        kind: Newspaper
+        date: "August 3, 1946"
+        title: "Welcome Home Edition"
+        credit: "Two Rivers Reporter"
+        alt: "Front page of the special edition with a welcome banner and the day’s news."
+        note: "Two Rivers announced a reception for veterans of the city and the surrounding township."
+        width: 3182
+        height: 5147
+        heading: "Masthead"
+        text: |-
+          WELCOME HOME EDITION
+          [Eagle banner] [E PLURIBUS UNUM?]
+          TWO RIVERS REPORTER
+          THE WEATHER
+          Fair and cooler tonight and Sunday.
+          Wide World   TWO RIVERS, WIS., SATURDAY EVE., AUGUST 3, 1946   Associated Press   Price Five Cents
+      - id: welcome
+        kind: Newspaper
+        date: "August 3, 1946"
+        title: "Plans for the Community House reception"
+        credit: "Two Rivers Reporter"
+        alt: "A report headed “City to Welcome Veterans Of World War II Tuesday.”"
+        note: "The organizers expected about 600 veterans. This advance account describes the plans for the evening."
+        width: 2178
+        height: 3464
+        heading: "From the reception announcement"
+        text: |-
+          The “welcome home mat” will be laid in front of the main entrances to the J. E. Hamilton Community house here next Tuesday evening for some 600 sons and daughters of the city and township of Two Rivers who served their community and country in many and varied capacities as members of the armed forces during World War II.
+
+          Food of all sorts—and as much as the vets can stow away—will be provided, along with a goodly supply of beer and soft drinks. During the course of the evening, the Inter-City Quartet, specializing in barber-shop harmony, and composed of Jack D. Markham and Seymour Althen of this city and C. C. McDermand and E. W. Walthers of Manitowoc, will keep the boys and gais entertained.
+
+          Each veteran attending will be presented with a pocket piece, a token of esteem for the service rendered their community during the recent conflict. No one but veterans of World War II will be admitted to the Community House.
+      - id: handshake-wall
+        kind: Photograph
+        date: "1946"
+        title: "Walter Rose and Clarence Culligan"
+        credit: "J. E. Hamilton Community House, Two Rivers"
+        alt: "Ten men pose beneath the Legion emblem as Rose and Culligan shake hands."
+        note: "State commander Walter A. Rose congratulates Post commander Clarence “Pat” Culligan. The December 7 newspaper caption identifies the other eight men."
+        width: 1611
+        height: 1326
+        heading: "Names from the newspaper caption"
+        text: |-
+          [From left to right] Peter J. Beitzel, Manitowoc county commander; C. K. Wettengal, state personnel director for the Veterans Administration; Jack L. Spore, state department adjutant; J. S. Piechoneski, Green Bay regional personnel director for the VA; Commander Culligan; L. C. De Bruin, Green Bay regional director for the VA; Commander Rose; Gil Stordock, Wausau regional director for the VA; Morry De Wein, state department sergeant-at-arms; Edgar Paulsen, sixth district commander.
+      - id: state-visit-1946
+        kind: Newspaper
+        date: "December 7, 1946"
+        title: "State Legion Officials Here"
+        credit: "Two Rivers Reporter"
+        alt: "The group portrait as printed in the newspaper, with the names of all ten men."
+        note: "The meeting included an initiation for 32 candidates. The newspaper date is later than the meeting."
+        width: 1127
+        height: 1080
+        heading: "Transcription"
+        text: |-
+          [cut off]ening, December 7, 1946   THE TWO RIVERS REPORTER
+          State Legion Officials Here
+
+          [Wall emblem] AMERICAN / US [lower portion covered]
+
+          State department, district and county officials of the American Legion gathered at the J. E. Hamilton Community house here Tuesday to take part in the initiation of 32 new candidates to the local Robert E. Burns post, No. 165. Pictured above, Walter A. Rose, newly-elected state department commander, congratulates Clarence (Pat) Culligan, commander of the Burns post, on the aggressiveness of his organization in all Legion and civic affairs.
+
+          Others in the picture are, left to right, Peter J. Beitzel, Manitowoc county commander; C. K. Wettengal, state personnel director for the Veterans Administration; Jack L. Spore, state department adjutant; J. S. Piechoneski, Green Bay regional personnel director for the VA; Commander Culligan; L. C. De Bruin, Green Bay regional director for the VA; Commander Rose; Gil Stordock, Wausau regional director for the VA; Morry De Wein, state department sergeant-at-arms; Edgar Paulsen, sixth district commander.
+  - slug: forest-view
+    year: 1947
+    label: "Forest View"
+    title: "From Omaha Beach to Forest View"
+    intro: "Roy Krenke came home to Two Rivers three years after D-Day. A later photograph shows the Post’s color guard near his grave."
+    sources:
+      - id: krenke-rites
+        kind: Newspaper
+        date: "December 15, 1947"
+        title: "An hour of mourning in Two Rivers"
+        credit: "Funeral announcement, date strip"
+        alt: "Local merchants and City Hall announce a closing from two to three on Tuesday."
+        note: "The notice assigns the graveside honors to the Veterans of Foreign Wars. The photograph of Post 165’s salute shows a different occasion."
+        width: 1141
+        height: 629
+        heading: "From the funeral announcement"
+        text: |-
+          The Rev. W. G. Haase will officiate and burial will be in Forest View cemetery. The Eleven Gold Star post of the Veterans of Foreign Wars of which the deceased was a member will conduct graveside military ceremonies.
+
+          Out of respect to the first local war dead to be returned for final burial here all Two Rivers stores will remain closed between the hours of 2 and 3 p. m. tomorrow, according to an announcement by the board of directors of the Community club.
+
+          A proclamation by Council President Martin Zermuehlen is being published in tonight’s edition of The Reporter and City Manager John P. Hoffman has announced that the city hall will also be closed between the specified hours. All flags in the city will fly at half mast, he said, and flags will be flown in Central park.
+      - id: krenke-procession
+        kind: Photograph
+        date: "Published December 17, 1947"
+        title: "Roy Krenke’s pallbearers"
+        credit: "Newspaper photograph, Forest View Cemetery"
+        alt: "Six pallbearers carry a flag-draped casket through the snow behind the minister."
+        note: "The report appeared on Wednesday, the day after the burial."
+        width: 1428
+        height: 911
+        heading: "Printed caption"
+        text: |-
+          Uniformed pall-bearers carry the body of Pvt. Roy Krenke, first Manitowoc county war hero to be repatriated, to his final resting place in Forest View cemetery Tuesday afternoon. The Rev. W. G. Haase, who conducted funeral services at the St. John Lutheran church, precedes the casket. Pallbearers are, left to right, Earl Schneider, Ivan Stegeman, Kenneth Kappelman, Donald Koeser, Kenneth Emond and Virgil Ariens.
+      - id: krenke-flag
+        kind: Photograph
+        date: "Published December 17, 1947"
+        title: "The flag for Roy Krenke’s mother"
+        credit: "Newspaper photograph, Forest View Cemetery"
+        alt: "The Army escort hands the folded flag to Mrs. Krenke as her family stands beside her."
+        note: "The caption names Cpl. Arthur S. Waldowski of Fort Sheridan as the military escort."
+        width: 1043
+        height: 717
+        heading: "Printed caption"
+        text: |-
+          In the lower picture Cpl. Arthur S. Waldowski, military escort from Ft. Sheridan, Ill., is shown presenting the flag which covered Pvt. Krenke’s casket to his mother, Mrs. Richard Krenke of 2304 13th st. Mr. Krenke and Pvt. Krenke’s sister Carol are also standing at the head of the grave.
+      - id: watson
+        kind: Newspaper
+        date: "1944, month cut off"
+        title: "Pfc. George Watson Is Killed in Action"
+        credit: "Two Rivers newspaper, partial date strip"
+        alt: "The two-column account of George Watson’s death names a second family on the same block of 13th Street."
+        note: "Two sets of parents learned of their sons’ deaths in the summer of 1944. The reports about Watson and Krenke each call their subject the sixteenth local casualty. The count is uncertain."
+        width: 845
+        height: 1328
+        heading: "From the report on George Watson"
+        text: |-
+          The death of the young soldier, the second residing in the same block to be reported killed in action in the past month and a half, marked the 16th Two Rivers war casualty in World War II. Shortly over a month ago, Pfc. Roy R. Krenke, 2304 13th street, was reported a casualty in France.
+
+          George Watson graduated from Washington high school in 1938 and in his sophomore and junior years he was a member of the Washington high school football team. In his senior year he served as a member of the Civic Service society. Following his graduation from high school he attended Mission House college at Plymouth for two years and in 1940 joined Company E with which he left for service in October of that year, receiving his basic training at camps in Louisiana. During the summer vacation periods the young man worked with his father, who is a partner in the Lahey and Watson plumbing and electrical firm.
+
+          In his last letter to his parents, written on July [16?], Pfc. Watson said he expected to be home for Christmas.
+      - id: watson-george
+        kind: Photograph
+        date: "Published July 15, 1948"
+        title: "Pfc. George G. Watson"
+        credit: "Newspaper portrait, July 15, 1948"
+        alt: "George Watson in uniform and service cap, with his name beneath the portrait."
+        note: "The paper printed this portrait alongside his brother’s when their return for burial was announced."
+        width: 363
+        height: 600
+        heading: "Printed caption"
+        text: |-
+          Pfc. George G. Watson
+      - id: brothers-again
+        kind: Photograph
+        date: "Published August 19, 1948"
+        title: "Frederick and George Watson"
+        credit: "Newspaper portraits, August 19, 1948"
+        alt: "Lt. Frederick Watson, left, and Pfc. George Watson, right, in uniform."
+        note: "The caption gives Frederick’s rank as lieutenant. Reports disagree on the grade."
+        width: 720
+        height: 617
+        heading: "Printed caption"
+        text: |-
+          [Portraits, left to right] Lt. Frederick Watson     Pfc. George Watson
+      - id: krenke-burial
+        kind: Newspaper
+        date: "December 17, 1947"
+        title: "The six men who carried Roy Krenke"
+        credit: "Newspaper photographs and caption, December 17, 1947"
+        alt: "Two photographs show Roy Krenke’s funeral. His pallbearers are named in the lower right column."
+        note: "The caption names all six men. This page includes the two photographs shown separately in this chapter."
+        width: 1468
+        height: 1737
+        heading: "From the newspaper caption"
+        text: |-
+          Uniformed pall-bearers carry the body of Pvt. Roy Krenke, first Manitowoc county war hero to be repatriated, to his final resting place in Forest View cemetery Tuesday afternoon. The Rev. W. G. Haase, who conducted funeral services at the St. John Lutheran church, precedes the casket. Pallbearers are, left to right, Earl Schneider, Ivan Stegeman, Kenneth Kappelman, Donald Koeser, Kenneth Emond and Virgil Ariens.
+      - id: watson-buried
+        kind: Newspaper
+        date: "August 21, 1948"
+        title: "Watson Brothers Rites Are Held"
+        credit: "Newspaper account, August 21, 1948"
+        alt: "Separate paragraphs list the men who carried Frederick and George Watson at Forest View."
+        note: "Virgil Ariens and Donald Koeser appear here and in the caption for Roy Krenke’s funeral. The first paragraph prints the family name as Waston."
+        width: 389
+        height: 1031
+        heading: "Transcription"
+        text: |-
+          [Date strip] [cut off], Saturday, August 21, 1948
+          Watson Brothers Rites Are Held
+
+          Funeral services for the two sons of Mr. and Mrs. John F. Waston, Legion Memorial drive, whose bodies were brought here for reburial from foreign cemeteries, were held Friday afternoon at the Beduhn funeral home at 2 o’clock. Rev. M. J. Roehrdanz, pastor of Emanuel church, officiated.
+
+          Pallbearers for Lt. Frederick Watson, who was killed in Germany in 1945 and whose body was temporarily interred in the St. Avold-Metz military cemetery in France, were Paul Kriehn, Virgil Ariens, Ira Ariens Jr., Donald Koeser, Harold Eberhardt Jr. all of Two Rivers and Howard Gregor of California.
+
+          Six members of Co. E served as pallbearers for Pfc. George Watson, whose body was buried temporarily in the USAF cemetery, Finschaffen No. 1 in British New Guinea after he died in service in New Guinea in 1944. They were Charles Khail and Al Steeber of this city and Roman Wisniewski, Joseph Labinsky, Theodore Novak and Harold Koch, all of Manitowoc.
+
+          Reburial took place in Forest View cemetery.
+      - id: forest-salute
+        kind: Photograph
+        date: "Veterans Day, year uncertain"
+        title: "The Post’s salute at Forest View"
+        credit: "Newspaper photograph and caption"
+        alt: "The firing squad lines up opposite the color guard near the graves of several Two Rivers families."
+        note: "A handwritten date reads November 12, 1960. The caption describes a Thursday observance. The exact date of the photograph is uncertain. The caption uses several spellings of Nielsen."
+        width: 1391
+        height: 1557
+        heading: "From the caption"
+        text: |-
+          [Handwritten] Nov 12 1960
+
+          SALUTE FOR WAR DEAD — At 11 a.m. Thursday, marking Veterans Day, the Firing Squad and Color Guard of the Robert E. Burns Post 165, American Legion, which formerly fired a salute to mark the end of hostilities in World War I, in front of the Two Rivers City Hall, moved to Forest View Cemetery, Two Rivers. There before the graves of a father and his two sons, a next door neighbor, a Coast Guard veteran of World War I and II, and his Infantryman son, a salute was fired and taps were sounded by Lorenz F. Lueck, a post past commander. To the right are the graves of 1st Lt. Frederick Watson, 21, and Pfc. George Watson, 24, sons of Mrs. John F. Watson, of Memorial Drive. Their father, John F. Watson, a World War I veteran, a Two Rivers business man who died several years ago, is buried at the extreme left. In the foreground is the grave of Roy Krenke, 23, the first Two Rivers young man, to lose his life on foreign soil.
+
+          The firing squad to the right of Lorenz Lueck from left are: Owen Clayton, Joseph Shedivy Jr., Al Malley Jr., Richard Walters and Ben Braley. The color guard in background from left are Heber Clayton, Peter J. Beitzel, Ade Walters and Edward Ellingboe. Post Commander Earl Daetz and daughter Brenda Rae, 4, are at left. (Photo by staff photographer)
+  - slug: a-daughters-letter
+    year: 1949
+    label: "Annette Burns Brien"
+    title: "Annette Burns Brien’s letter"
+    intro: "In October 1949, Robert Burns’s daughter wrote from Mohawk, New York, to the American Legion post in Two Rivers that bore her father’s name."
+    sources:
+      - id: annette-excerpt
+        kind: Correspondence
+        date: "October 12, 1949"
+        title: "In Annette’s handwriting"
+        credit: "Annette Burns Brien, Mohawk, New York"
+        alt: "The opening lines of the handwritten letter above the corresponding lines in print."
+        note: "The two passages come from the manuscript of October 12 and the Armistice Day edition of November 11."
+        width: 1260
+        height: 746
+        heading: "Manuscript excerpt"
+        text: |-
+          Dear Legion Members:
+
+          Last Sunday. October 9th was
+          the anniversary of my fathers death. Your
+          Legion Post is named after him.
+      - id: annette
+        kind: Newspaper
+        date: "November 11, 1949"
+        title: "Annette Burns Brien’s letter in print"
+        credit: "Post 165, Armistice Day Edition"
+        alt: "A two-column letter from the daughter of Robert E. Burns to the members of the Post."
+        note: "The manuscript is dated October 12. The typesetter printed “as” where Brien had written “was” in the opening sentence."
+        width: 990
+        height: 1355
+        heading: "Transcription"
+        text: |-
+          Daughter of Bobby Burns Is
+          An Active Auxiliary Member
+
+          American Legion — Robert E.
+          Burns Post No. 165 from the
+          daughter of Robert E. Burns.”
+
+          Dear Legion Members:
+          Last Sunday—October 9th —
+          as the anniversary of my fa-
+          ther’s death.
+
+          Your Legion Post is named
+          after him. Many years have
+          passed since I have heard from
+          anyone out there. The last cor-
+          respondence is dated Oct. 10,
+          1921 and was written to my
+          guardian by Mr. Bert Larkin—
+          Post Commander.
+
+          Many times in the past years
+          I have thought how nice it was
+          for you people out there to hon-
+          or the memory of my father
+          by naming the Post after him.
+          Please accept my appreciation
+          in this grand gesture.
+
+          Being an Auxiliary member,
+          I am interested in both the
+          Legion and Auxiliary having
+          joined twenty three years ago at
+          Cold Springs, New York. Five
+          years ago we moved to Mo-
+          hawk, New York. Since then I
+          have been working with the
+          Auxiliary Unit there, being Unit
+          President for two years and
+          serving as one of the county of-
+          ficers.
+
+          I would like to hear about
+          the Post, how large it is and
+          if you have an Auxiliary. Some-
+          time I hope to have the privi-
+          lege of meeting you Legion-
+          naires.
+
+          Before closing I would like
+          you to know I have a son, 16,
+          the oldest of five children. His
+          name is also Robert and if some
+          of the older members remem-
+          ber my dad, he was a great
+          ball player and Bobbie is fol-
+          lowing his namesake.
+
+          Sincerely yours,
+          Mrs. Robert (Annette Burns)
+          Brien
+          2nd Vice Chairman
+          American Legion Auxiliary
+          Herkimer County Committee
+          Mohawk, New York
+      - id: edition-1949
+        kind: Newspaper
+        date: "November 11, 1949"
+        title: "Armistice Day Edition"
+        credit: "Robert E. Burns Post No. 165"
+        alt: "The front page includes Brien’s letter and a portrait of Marie Lintereur."
+        note: "The issue identifies itself as volume XIV, number 1."
+        width: 4086
+        height: 5349
+        heading: "Masthead"
+        text: |-
+          [Left emblem] AMERICAN   US   LEGION
+          Two Rivers Robert E. Burns Post No. 165
+          1918   ARMISTICE DAY EDITION   1949
+          [Right emblem] Armistice Day
+          Volume XIV—No. 1   PUBLISHED FOR ARMISTICE DAY   November 11, 1949
+      - id: marie-lintereur
+        kind: Photograph
+        date: "November 11, 1949"
+        title: "Marie Lintereur"
+        credit: "Post 165, Armistice Day Edition"
+        alt: "A newspaper portrait of Marie Lintereur above her identification as Auxiliary president."
+        note: "The caption identifies her husband, the late Fred Lintereur, as a World War I veteran and former Post commander."
+        width: 486
+        height: 1071
+        heading: "Printed caption"
+        text: |-
+          AUXILIARY HEAD — Mrs. Marie Lintereur, wife of the late Fred Lintereur, a veteran of World War I and a former commander of the Robert E. Burns post 165, American Legion, is the new president of the American Legion Auxiliary.
+      - id: auxiliary
+        kind: Newspaper
+        date: "November 11, 1949"
+        title: "The Auxiliary’s work for disabled veterans"
+        credit: "Marie Lintereur, Armistice Day Edition"
+        alt: "A column with Lintereur’s portrait calls for care for veterans and their families."
+        note: "Marie Lintereur signed the column as Mrs. Fred Lintereur."
+        width: 966
+        height: 2383
+        heading: "Column"
+        text: |-
+          Holiday Message From Leader of Post Auxiliary
+          Mrs. Lintereur Tells of Rehabilitation of Veterans
+          By Mrs. Fred Lintereur
+
+          Rehabilitation of our ill and disabled veterans is the unheralded, unsung, little publicized program that is the very heart and soul of The American Legion Auxiliary, which is dedicated “to consecrate and santify our comradeship by our devotion to mutual helpfulness.”
+
+          Yet, rehabilitation is the most vital of the many patriotic services rendered by the American Legion Auxiliary.
+
+          As the late great Abel Davis so aptly said, “They cheer and forget! — There are too many kind words on tombstones—We are pledged to a duty that is above every other duty—to see that the men who gave without stint to their country are properly cared for and their families properly protected.”
+
+          Rehabilitation of our ill and disabled is a bigger, tougher job today than ever before—more than four times greater than in 1940. That is why it is imperative that we must maintain the reputation of which we are so proud. If we keep on insisting that the public must not let our disabled down—we must do that—then The American Legion Auxiliary itself cannot let them down.
+
+          Let us therefore on this Armistice Day rededicate ourselves to a program of rehabilitation that will enlighten all Americans to the greatest task ahead of them in taking care of the veterans who have been disabled and need all the attention and care that can be rendered them. Let us not forget their wives and other dependents so that they may have the proper care accorded them in their time of need. With a united spirit of cooperation we can do many deeds that will be cherished deeply by those unable to take care of their needs properly. With this in mind The American Legion Auxiliary will be enabled to do its job—and do it well.
+  - slug: post-commanders
+    year: 1954
+    label: "Post commanders"
+    title: "Eight past commanders"
+    intro: "The 1954 Veterans Day edition of the Two Rivers Reporter pictured eight past commanders who had served in World War II."
+    sources:
+      - id: edition-1954
+        kind: Newspaper
+        date: "November 10, 1954"
+        title: "The 19th annual edition"
+        credit: "Two Rivers Reporter, Veterans Day Edition"
+        alt: "A newspaper front page with the Post’s name across the masthead and a group of eight portraits."
+        note: "The paper is dated November 10. The commemorative heading gives Veterans Day, November 11."
+        width: 3851
+        height: 5375
+        heading: "Masthead"
+        text: |-
+          Wednesday, November 10, 1954
+          [Emblems on both sides] AMERICAN LEGION    US
+          Two Rivers Robert E. Burns Post No. 165
+          1918    VETERAN’S DAY EDITION    1954
+          19th Annual Edition    Published for Veterans Day    November 11, 1954
+      - id: ellingboe-1954
+        kind: Photograph
+        date: "November 10, 1954"
+        title: "Edward Ellingboe"
+        credit: "Two Rivers Reporter, Veterans Day Edition"
+        alt: "A portrait with the caption “Edition Head.”"
+        note: "The caption names Ellingboe as chairman of the Veterans Day edition and a past commander."
+        width: 451
+        height: 917
+        heading: "Caption"
+        text: |-
+          [Cap] 165    WIS[…]    [Lapel] 165
+
+          EDITION HEAD—Edward Ellingboe (above), a past commander of the Robert E. Burns Post 165, American Legion, again serves as the chairman for the publication of the “Veterans Day Edition” in the Two Rivers Reporter.
+      - id: wwii-leaders
+        kind: Newspaper
+        date: "November 10, 1954"
+        title: "Eight past commanders"
+        credit: "Two Rivers Reporter, Veterans Day Edition"
+        alt: "A newspaper panel shows four pairs of veterans with the names printed below each pair."
+        note: "The paper grouped commanders who had served in World War II. The arrangement gives no dates for their terms."
+        width: 951
+        height: 3216
+        heading: "Transcription"
+        text: |-
+          Robert E. Burns Post 165
+          WORLD WAR II PAST COMMANDERS of the American Legion
+          Clarence Culligan    Joseph Menchal
+          Walter Kanzelberger    Ed. Keip Jr.
+          Lawrence Gonia    Orville Schaden
+          Owen Clayton    Earl Mathiesen
+
+          [Menchal, cap] 165    TWO RIVER[…]
+          [Kanzelberger, cap] 165
+          [Gonia, cap] 165    WISCONSIN
+          [Schaden, cap] 165    TWO RIVER[…]    [Lapel] 165
+          [Clayton, cap] 165    WISCONSIN
+          [Mathiesen, cap] 165    TWO RIVER[…]    [Lapel] 165
+      - id: culligan-1954
+        kind: Photograph
+        date: "November 10, 1954"
+        title: "Clarence Culligan"
+        credit: "Two Rivers Reporter, Veterans Day Edition"
+        alt: "Newspaper portrait of Clarence Culligan."
+        note: "Culligan also appears with Walter A. Rose in the 1946 photograph at the Community House."
+        width: 451
+        height: 771
+      - id: menchal-1954
+        kind: Photograph
+        date: "November 10, 1954"
+        title: "Joseph Menchal"
+        credit: "Two Rivers Reporter, Veterans Day Edition"
+        alt: "Newspaper portrait of Joseph Menchal."
+        note: "First row, right, in the group of eight past commanders."
+        width: 460
+        height: 774
+      - id: kanzelberger-1954
+        kind: Photograph
+        date: "November 10, 1954"
+        title: "Walter Kanzelberger"
+        credit: "Two Rivers Reporter, Veterans Day Edition"
+        alt: "Newspaper portrait of Walter Kanzelberger."
+        note: "Second row, left, opposite Ed. Keip Jr."
+        width: 454
+        height: 777
+      - id: keip-1954
+        kind: Photograph
+        date: "November 10, 1954"
+        title: "Ed. Keip Jr."
+        credit: "Two Rivers Reporter, Veterans Day Edition"
+        alt: "Newspaper portrait of Ed. Keip Jr."
+        note: "Second row, right, opposite Walter Kanzelberger."
+        width: 468
+        height: 783
+      - id: lawrence-gonia-1954
+        kind: Photograph
+        date: "November 10, 1954"
+        title: "Lawrence Gonia"
+        credit: "Two Rivers Reporter, Veterans Day Edition"
+        alt: "Newspaper portrait of Lawrence Gonia."
+        note: "Third row, left, opposite Orville Schaden."
+        width: 468
+        height: 765
+      - id: schaden-1954
+        kind: Photograph
+        date: "November 10, 1954"
+        title: "Orville Schaden"
+        credit: "Two Rivers Reporter, Veterans Day Edition"
+        alt: "Newspaper portrait of Orville Schaden."
+        note: "Third row, right, opposite Lawrence Gonia."
+        width: 471
+        height: 760
+      - id: owen-1954
+        kind: Photograph
+        date: "November 10, 1954"
+        title: "Owen Clayton"
+        credit: "Two Rivers Reporter, Veterans Day Edition"
+        alt: "Newspaper portrait of Owen Clayton."
+        note: "Fourth row, left, opposite Earl Mathiesen."
+        width: 457
+        height: 757
+      - id: earl-1954
+        kind: Photograph
+        date: "November 10, 1954"
+        title: "Earl Mathiesen"
+        credit: "Two Rivers Reporter, Veterans Day Edition"
+        alt: "Newspaper portrait of Earl Mathiesen."
+        note: "Fourth row, right, opposite Owen Clayton."
+        width: 463
+        height: 751
+  - slug: veterans-day
+    year: 1956
+    label: "Veterans Day"
+    title: "Eleven o’clock at City Hall"
+    intro: "A World War II captain commanded the detail and a World War I veteran sounded taps outside Two Rivers City Hall in November 1956."
+    sources:
+      - id: flag
+        kind: Photograph
+        date: "Likely November 12, 1956"
+        title: "Post 165 outside City Hall"
+        credit: "Photographic print, Two Rivers"
+        alt: "An American flag flies above ten men outside City Hall. The bugler stands on the right."
+        note: "The arrangement of the men, the steps and the flagpole match the newspaper photograph. The print itself carries no date."
+        width: 2003
+        height: 2389
+        heading: "Inscription on the building"
+        text: |-
+          [Sign] CITY HA[…]
+          [Stone set in the wall] 1903
+      - id: flag-caption
+        kind: Newspaper
+        date: "November 13, 1956"
+        title: "The ten men at City Hall"
+        credit: "Two Rivers newspaper, “Salutes on Veterans Day at Two Rivers”"
+        alt: "The newspaper identifies the ten men in a photograph of the salute."
+        note: "This view identifies Clarence Culligan as drillmaster and Lorenz Lueck as the bugler. The date slip belongs to the newspaper, not the ceremony."
+        width: 1400
+        height: 1296
+        heading: "Caption"
+        text: |-
+          [Date slip] Tuesday, November 13, 1956
+
+          SALUTES ON VETERANS DAY AT TWO RIVERS—At 11 a. m. Monday in observance of Veterans Day, the Robert E. Burns Post 165, American Legion Drill Team, with Drillmaster Clarence S. (Pat) Culligan, extreme left, World War II Air Force captain in command, fired three salutes in front of the Two Rivers City Hall. Blowing taps is Lorenz F. (Foam) Lueck, World War I veteran and past commander of the post, who has assumed the duty for many years on Memorial Day as director of the Hamilton Band. From left are Culligan, Lawrence Gonia, Orville Schaden, Owen Clayton, Richard Walters, Joseph Menchal, Norman Behrendt, Fred Stoeger, Post Commander Peter J. Beitzel and Lueck. (Photo by staff photographer)
+      - id: salute-notice-1956
+        kind: Newspaper
+        date: "November 10, 1956"
+        title: "Why the observance was on Monday"
+        credit: "“Special Attention,” Robert E. Burns Post 165"
+        alt: "A newspaper notice announces the time and place of the volleys and taps."
+        note: "In 1956 November 11 fell on a Sunday. The announcement gives Monday, November 12 as the observance."
+        width: 780
+        height: 394
+        heading: "Transcription"
+        text: |-
+          SPECIAL ATTENTION
+          The Robert E. Burns Post No. 165 of The American Legion will institute a new procedure in Two Rivers this Veterans Day.
+          Of course, Nov. 11 falls on Sunday this year so the holiday will be observed on Monday, Nov. 12.
+          At 11 o’clock in the morning which is the official closing of World War I the Firing Squad of the Legion composed of veterans from World War II will fire three volleys and immediately following will be the taps blown by Lorenz Lueck, a past commander of the Robert E. Burns Post No. 165.
+          This entire ceremony will take place in front of the City Hall.

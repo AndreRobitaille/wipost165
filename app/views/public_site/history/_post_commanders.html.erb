@@ -1,0 +1,10 @@
+<p>On November 10, 1954, the <i>Two Rivers Reporter</i> published the Post’s nineteenth annual commemorative edition. Past commander Edward Ellingboe chaired the committee that prepared the issue. Twenty years earlier he had written the account of the Post’s first meetings and the planting of Memorial Drive.</p>
+
+<p>The front page brought together these eight past commanders who had served in World War II.</p>
+<div class="ph-portraits">
+  <% %w[culligan-1954 menchal-1954 kanzelberger-1954 keip-1954 lawrence-gonia-1954 schaden-1954 owen-1954 earl-1954].each_with_index do |id, index| %>
+    <%= render "public_site/history/figure", id: id, caption: PostHistory.source(id).title,
+          priority: single && index.zero?, eager: single && index.zero? %>
+  <% end %>
+</div>
+<p class="ph-note">The portraits appear here in the order the newspaper printed them. <%= render "public_site/history/link", id: "edition-1954", label: "See the full Veterans Day front page" %>.</p>

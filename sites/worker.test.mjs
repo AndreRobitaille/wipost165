@@ -1,18 +1,17 @@
 import { test, after } from 'node:test';
 import assert from 'node:assert/strict';
 import { mkdtempSync, mkdirSync, writeFileSync, readFileSync, rmSync } from 'node:fs';
-import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { execFileSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { createWorker } from './worker.mjs';
 
-const root = mkdtempSync(join(tmpdir(), 'post165-templates-'));
+// Use a disposable checkout for the generated templates and assets.
+const root = mkdtempSync(join(process.cwd(), 'tmp', 'post165-templates-'));
 after(() => rmSync(root, { recursive: true, force: true }));
 mkdirSync(join(root, '.openai'));
 writeFileSync(join(root, '.openai/hosting.json'), '{}');
-execFileSync('bin/rails', ['runner', 'script/export_site_preview.rb', root], {
-  env: { ...process.env, RAILS_ENV: 'development', PUBLIC_SITE_PREVIEW: '0', PUBLIC_SITE_EDITION: 'v1', PUBLIC_SITE_COMING_SOON: '0' }, stdio: 'pipe'
-});
+const exportEnv = { ...process.env, RAILS_ENV: 'development', PUBLIC_SITE_PREVIEW: '0', PUBLIC_SITE_EDITION: 'v1', PUBLIC_SITE_COMING_SOON: '0' };
+execFileSync('bin/rails', ['runner', 'script/export_site_preview.rb', root], { env: exportEnv, stdio: 'pipe' });
 const templates = JSON.parse(readFileSync(join(root, 'worker/templates.json')));
 const NOW = Date.parse('2026-10-07T17:00:00Z');
 const TOKEN = 'synthetic-test-website-token';
@@ -32,6 +31,22 @@ async function request(path, fetcher, options = {}) {
   const response = await worker.fetch(new Request(`https://preview.example${path}`, options.request), { PUBLISHER_TOKEN: options.token ?? TOKEN });
   return { response, html: await response.text() };
 }
+
+test('an export with sample content enabled cannot overwrite a previous build', t => {
+  const target = mkdtempSync(join(process.cwd(), 'tmp', 'post165-sample-check-'));
+  t.after(() => rmSync(target, { recursive: true, force: true }));
+  mkdirSync(join(target, '.openai'));
+  writeFileSync(join(target, '.openai/hosting.json'), '{}');
+  mkdirSync(join(target, 'dist'));
+  const sentinel = join(target, 'dist/index.html');
+  writeFileSync(sentinel, 'previous build');
+  const result = spawnSync('bin/rails', ['runner', 'script/export_site_preview.rb', target], {
+    env: { ...exportEnv, PUBLIC_SITE_PREVIEW: '1' }, encoding: 'utf8'
+  });
+  assert.equal(result.status, 1);
+  assert.match(result.stderr, /Export requires development, V1, live-content mode/);
+  assert.equal(readFileSync(sentinel, 'utf8'), 'previous build');
+});
 
 test('bookmark and sharing assets are exported and served without publisher access', async () => {
   const worker = createWorker(templates, { fetcher: () => { throw new Error('Unexpected publisher request'); } });
@@ -69,7 +84,7 @@ test('live collection uses the fixed public API and keeps its credential out of 
 
 test('static pages and blocked routes never fetch publisher content', async () => {
   const never = () => { throw new Error('Unexpected publisher request'); };
-  for (const path of ['/why-the-legion', '/visit', '/contact', '/about', '/membership', '/veteran-help']) {
+  for (const path of ['/why-the-legion', '/visit', '/contact', '/about', '/history/explore', '/history', '/history/robert-e-burns', '/membership', '/veteran-help']) {
     const { response, html } = await request(path, never, { token: '' });
     assert.equal(response.status, 200);
     assert.match(html, /<h1/);
@@ -78,6 +93,71 @@ test('static pages and blocked routes never fetch publisher content', async () =
     assert.equal((await request(path, never)).response.status, 404);
   }
   assert.equal((await request('/events', never, { request: { method: 'POST' } })).response.status, 405);
+});
+
+test('About offers the history explorer and a direct link to the chronology', async () => {
+  const never = () => { throw new Error('Unexpected publisher request'); };
+  const about = await request('/about', never);
+  const main = about.html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)[1];
+  assert.match(main, /<a\b(?=[^>]*\bid="explore-history")(?=[^>]*\bhref="\/history\/explore")[^>]*>/);
+  assert.match(main, /href="\/history"/);
+  const explorer = await request('/history/explore', never);
+  assert.equal(explorer.response.status, 200);
+  assert.match(explorer.html, /<title>Explore Post 165 history/);
+  assert.match(explorer.html, /\/assets\/post_history-[\w-]+\.css/);
+  assert.match(explorer.html, /import "post_history"/);
+  assert.match(explorer.html, /href="#see-map"/);
+  assert.match(explorer.html, /\/assets\/history\/two-rivers-1954-[\w-]+\.webp/);
+  const stories = Array.from(explorer.html.matchAll(/data-story="([^"]+)"/g), match => match[1]);
+  const index = Array.from(explorer.html.matchAll(/data-index="([^"]+)"/g), match => match[1]);
+  assert.deepEqual(index.sort(), stories.sort());
+  assert.ok(stories.includes('postcard') && stories.includes('walsh-field'));
+  for (const id of ['community-house-culligan', 'city-hall-culligan', 'postcard-address', 'map-school', 'pearl-harbor-channel']) {
+    assert.ok(explorer.html.includes(`id="see-${id}"`));
+    assert.ok(explorer.html.includes(`href="#see-${id}"`));
+  }
+  for (const image of new Set(explorer.html.match(/\/assets\/history\/[\w-]+\.webp/g))) {
+    assert.ok(readFileSync(join(root, 'dist/client', image)).length > 0, image);
+  }
+  const old = await request('/history/explore.html', never);
+  assert.equal(old.response.status, 302);
+  assert.equal(old.response.headers.get('Location'), '/history/explore');
+});
+
+test('the chronology, collection and individual pages are available without the publisher', async () => {
+  const never = () => { throw new Error('Unexpected publisher request'); };
+  const index = await request('/history', never);
+  assert.match(index.html, /id="collection"/);
+  const records = Array.from(index.html.matchAll(/data-record="([^"]+)"/g), match => match[1]);
+  assert.equal(new Set(records).size, records.length);
+  assert.ok(records.includes('history-continuation'));
+  assert.ok(records.includes('phoenix-1941'));
+  const images = new Set(index.html.match(/\/assets\/history\/[\w-]+\.webp/g));
+  assert.equal(images.size, records.length * 2);
+  const scripts = new Set(index.html.match(/\/assets\/post_history-[\w-]+\.(?:js|css)/g));
+  assert.equal(scripts.size, 2);
+  for (const asset of [...images, ...scripts]) {
+    assert.ok(readFileSync(join(root, 'dist/client', asset)).length > 0, asset);
+  }
+  const stories = Object.keys(templates.pages).filter(path => path.startsWith('/history/') && path !== '/history/explore');
+  const sections = Array.from(index.html.matchAll(/data-section="([^"]+)"/g), match => '/history/' + match[1]);
+  assert.deepEqual(stories.slice().sort(), sections.sort());
+  assert.ok(stories.includes('/history/drill-team'));
+  for (const path of stories) {
+    assert.ok(index.html.includes(`id="${path.slice('/history/'.length)}"`), path);
+    const { response, html } = await request(path, never);
+    assert.equal(response.status, 200);
+    assert.match(html, /<h1/);
+    if (path === '/history/gavel') assert.match(html, /data-record="history-continuation"/);
+    assert.doesNotMatch(html, /synthetic-test-website-token|__SITES_|preview-note/);
+    const old = await request(path + '.html', never);
+    assert.equal(old.response.status, 302);
+    assert.equal(old.response.headers.get('Location'), path);
+  }
+  const missing = await request('/history/missing', never);
+  assert.equal(missing.response.status, 404);
+  assert.match(missing.html, /href="\/history"/);
+  assert.match(missing.html, /href="\/history#collection"/);
 });
 
 test('details support a modal and direct URL with escaped text', async () => {

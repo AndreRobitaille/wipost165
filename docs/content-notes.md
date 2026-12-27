@@ -52,10 +52,20 @@ it does not establish that they are accurate today:
 | Email | wipost165@gmail.com |
 | Facebook group | https://www.facebook.com/groups/amlegionpost165wi |
 
-The post's charter year and Robert E. Burns biography were unresolved. The
-national organization's 1919 founding year does not establish this post's charter
-year. Historical event notes described the brat fry and car show as confirmed at
+The [December 27 source review](public-page-facts.md#7-about-the-post) resolves
+the namesake and charter month. The Post honors Robert E. Burns of Two Rivers.
+The January 1920 grant and receipt accounts refer to different steps. Keep
+the date of the first meeting open. The national organization's 1919 founding
+year cannot establish a local founding date.
+
+The history page states “These stories draw on a scrapbook kept by Post 165
+in Two Rivers.” Keep the source note on History. About introduces the Post’s
+work with veterans and the community and links to both ways of reading.
+Keep supporting citations with individual claims. The Post approved the
+December 27 selection for publication. Review additions separately.
+
+Historical event notes described the brat fry and car show as confirmed at
 the time; other proposed annual milestones were provisional. Current dates,
 frequency, volunteer time commitments, dues, eligibility, counts, contact consent,
-photo descriptions/permissions, and local history need confirmation before use.
+photo descriptions/permissions, and any additional local history need confirmation before use.
 The former custom seal was a placeholder, not the official Legion emblem.

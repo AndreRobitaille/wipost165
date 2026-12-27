@@ -1,0 +1,46 @@
+<%= javascript_import_module_tag "post_history" %>
+<post-history id="post-history" class="history" data-turbo="false">
+  <post-explore id="see-start" tabindex="-1">
+    <header class="px-heading">
+      <h1><a href="#see-start">Explore Post 165 history</a></h1>
+      <nav aria-label="Ways to explore">
+        <a href="#see-map" data-map-entry><%= render "public_site/history/icon", name: :map %> 1954 map</a>
+        <a href="#see-stories"><%= render "public_site/history/icon", name: :list %> All stories</a>
+        <%= link_to history_path do %>
+          <span>Read the timeline</span><%= render "public_site/history/icon", name: :link %>
+        <% end %>
+      </nav>
+    </header>
+
+    <div class="px-overview">
+      <div class="px-doors">
+        <% [["airman", "Military service", "Jack Anderberg’s 28 missions", "Meet the airman"],
+            ["walsh-field", "Around Two Rivers", "July snow at Walsh Field", "Where did the snow come from?"]].each do |key, group, title, action| %>
+          <% print = PostExploration.cover_for(key) %>
+          <a class="px-door px-door-<%= key %>" href="#see-<%= key %>">
+            <%= image_tag print.image, width: print.width, height: print.height, alt: "", fetchpriority: "high" %>
+            <div class="px-door-text">
+              <span class="px-kicker"><%= group %></span>
+              <h2><%= title %></h2>
+              <span class="px-door-action"><%= action %> <span aria-hidden="true">→</span></span>
+            </div>
+          </a>
+        <% end %>
+      </div>
+      <%= render "public_site/history/directory" %>
+    </div>
+
+    <%= render "public_site/history/places" %>
+    <div class="px-stories">
+      <% PostExploration::STORIES.each do |story| %>
+        <%= render "public_site/history/experience", story: story %>
+      <% end %>
+    </div>
+  </post-explore>
+
+  <%# Reuse the original reader. Without scripts every story and source link still works. %>
+  <div hidden data-explorer-index>
+    <%= render "public_site/history/collection", sources: PostHistory::SOURCES, single: true %>
+  </div>
+  <%= render "public_site/history/viewer" %>
+</post-history>

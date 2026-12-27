@@ -1,0 +1,16 @@
+<p>Post 165 takes its name from Robert E. Burns of Two Rivers. He served in France with Company H, 127th Infantry, 32nd Division. He died of his wounds on October 9, 1918, at age 30.</p>
+
+<p>On March 23, 1918, Burns sent a postcard to Nick Rau in Two Rivers. “Hello Nick. How is the world using you.”</p>
+
+<div class="ph-pair ph-cards">
+  <%= render "public_site/history/figure", id: "postcard-message",
+        caption: "March 23, 1918. Burns wrote on a YMCA card and signed it “Bobbie.”" %>
+  <%= render "public_site/history/figure", id: "postcard-address",
+        caption: "The other side gives his company and regiment. In blue pencil, someone wrote “Answered.”" %>
+</div>
+
+<p>The <a href="https://www.32nd-division.org/history/history-of-the-32d-red-arrow-infantry-division/world-war-i-history-of-the-32d-red-arrow-infantry-division/roll-of-honor-for-the-32d-red-arrow-division-during-world-war-i/surnames-bf-through-bz/">32nd Division’s roll of honor</a> lists Burns at Cierges, Fismes and Juvigny. Entry 387 also records the naming of the Post. His name appears on <%= render "public_site/history/link", id: "roll-entry", label: "Manitowoc County’s list of war dead" %>.</p>
+
+<p>Thirty-one years after his death, Burns’s daughter Annette wrote to the members in Two Rivers. “Many times in the past years I’ve thought, how nice it was for you people out there to honor the memory of my father by naming the Post after him.”</p>
+<p class="ph-note"><%= link_to "Annette Burns Brien’s letter, October 12, 1949", single ? history_story_path("a-daughters-letter") : "#a-daughters-letter" %></p>
+<p class="ph-note"><%= link_to "Turn over the postcard from France", history_explore_path(anchor: "see-postcard"), data: { turbo: false } %></p>

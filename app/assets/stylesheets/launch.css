@@ -62,7 +62,7 @@ body { margin: 0; }
 #launch .skip:focus { top: 16px; }
 #launch .preview-note { padding: 8px 20px; background: var(--gray); color: var(--ink); text-align: center; font-size: 13px; }
 #launch .preview-note span { margin-left: 12px; }
-#launch .launch-header { display: flex; align-items: center; gap: 16px; padding: 16px max(24px, calc((100% - 1280px) / 2)); background: var(--deep); color: white; border-top: 5px solid var(--red); }
+#launch .launch-header { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 16px; padding: 16px max(24px, calc((100% - 1280px) / 2)); background: var(--deep); color: white; border-top: 5px solid var(--red); }
 /* The transparent logo includes whitespace; 20px adds at least one L-width. */
 #launch .launch-brand { display: block; flex: 0 0 176px; padding: 20px; }
 #launch .launch-brand picture { display: block; width: 100%; }
@@ -70,7 +70,7 @@ body { margin: 0; }
 #launch .launch-post { font-size: 12px; line-height: 1.45; letter-spacing: .04em; }
 #launch .launch-post strong { display: block; font-size: 23px; letter-spacing: .01em; }
 #launch .launch-post span { display: block; font-size: 13px; letter-spacing: 0; }
-#launch .launch-nav { display: flex; align-items: center; gap: 26px; margin-left: auto; font-size: 16px; }
+#launch .launch-nav { display: flex; align-items: center; gap: clamp(18px, 2vw, 26px); margin-left: auto; font-size: 16px; }
 #launch .launch-nav a { position: relative; display: flex; align-items: center; min-height: 44px; padding: 10px 0; white-space: nowrap; }
 #launch .launch-nav a::after { content: ""; position: absolute; bottom: 3px; left: 0; right: 100%; height: 3px; background: white; transition: right .18s; }
 #launch .launch-nav a:hover::after, #launch .launch-nav a[aria-current="page"]::after { right: 0; }
@@ -220,8 +220,8 @@ html.event-dialog-open { overflow: hidden; }
 #launch .launch-event-detail [data-event-dialog-target="heading"]:focus { outline: none; }
 #launch .launch-event-detail .body-copy p + p { margin-top: 16px; }
 @media (max-width: 1000px) {
-  #launch .launch-header { flex-wrap: wrap; gap: 4px 16px; }
-  #launch .launch-nav { gap: 20px; }
+  #launch .launch-header { justify-content: center; padding-block: 10px 12px; }
+  #launch .launch-nav { width: 100%; justify-content: space-between; margin: 0; gap: 0 12px; }
   #launch .launch-introduction { padding: 36px 8%; }
   #launch .launch-practical { grid-template-columns: minmax(0, 1fr) 220px; gap: 28px; }
   #launch .launch-visit-body { grid-template-columns: minmax(0, 1fr) 260px; gap: 5%; }
@@ -247,7 +247,7 @@ html.event-dialog-open { overflow: hidden; }
   #launch .launch-post { font-size: 11px; }
   #launch .launch-post strong { font-size: 21px; }
   #launch .launch-post span { font-size: 12px; }
-  #launch .launch-nav { flex-wrap: wrap; justify-content: flex-start; width: 100%; margin: 0; font-size: 15px; gap: 0 22px; }
+  #launch .launch-nav { font-size: 15px; }
   #launch .launch-practical { grid-template-columns: minmax(0, 1fr); padding-block: 28px; gap: 24px; }
   #launch .launch-invitation { padding: 24px; gap: 20px; grid-template-columns: 64px minmax(0, 1fr); }
   #launch .launch-invitation h2 { font-size: 24px; }
@@ -295,6 +295,12 @@ html.event-dialog-open { overflow: hidden; }
   #launch #welcome-title { font-size: 40px; margin-block: 20px; }
   #launch .launch-welcome-copy { font-size: 17px; }
   #launch .launch-help-bar { padding-block: 28px; }
+}
+/* Keep the six links in reading order and align both rows on phones. */
+@media (max-width: 600px) {
+  #launch .launch-nav { display: grid; grid-template-columns: 1fr max-content 1fr; justify-items: start; }
+  #launch .launch-nav a:nth-child(3n + 2) { justify-self: center; }
+  #launch .launch-nav a:nth-child(3n) { justify-self: end; }
 }
 @media (max-width: 360px) {
   #launch .launch-header { padding-inline: 14px; column-gap: 10px; }

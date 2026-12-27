@@ -1,0 +1,30 @@
+<% records = [print, PostHistory.source(frame.fetch(:paired))] %>
+<% rolls = frame[:rolls] %>
+<div class="px-pair <%= rolls ? "px-papers" : "px-neighbors" %>">
+  <% records.each do |source| %>
+    <%= link_to image_path(source.image), class: "px-image", data: { open_record: source.id },
+          aria: { label: "Enlarge #{source.title}" } do %>
+      <%= image_tag source.image, width: source.width, height: source.height, alt: source.alt,
+            loading: "lazy", decoding: "async" %>
+      <span class="px-expand"><%= render "public_site/history/icon", name: :expand %></span>
+    <% end %>
+  <% end %>
+</div>
+<figcaption class="px-comparison">
+  <% records.each_with_index do |source, index| %>
+    <% label = frame.fetch(:labels).fetch(index) %>
+    <div>
+      <%= link_to image_path(source.image), data: { open_record: source.id } do %>
+        <%= label %> <%= render "public_site/history/icon", name: :expand %>
+      <% end %>
+      <% if rolls %>
+        <span><%= source.date %></span>
+        <ul role="list" aria-label="Pallbearers for <%= label %>">
+          <% rolls.fetch(index).each do |name| %>
+            <li><%= rolls.all? { |list| list.include?(name) } ? tag.mark(name) : name %></li>
+          <% end %>
+        </ul>
+      <% end %>
+    </div>
+  <% end %>
+</figcaption>

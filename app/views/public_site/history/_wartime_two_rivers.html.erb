@@ -1,0 +1,20 @@
+<%= render "public_site/history/figure", id: "hetue-photo", style: "ph-side ph-narrow", priority: single, eager: single,
+      caption: "Edgar Hetue, Washington High School class of 1939. The life ring bears the name of the Great Lakes Naval Training Station." %>
+<p>Two Rivers cousins Edgar and Carl Hetue spent Christmas Eve 1940 together at Pearl Harbor. Carl’s ship was at sea when Edgar arrived. He watched for it every day until the two could meet.</p>
+<p>At 7:55 on the morning of December 7, 1941, lookouts on the signal bridge of the <i>USS Phoenix</i> spotted aircraft attacking Pearl Harbor. The cruiser’s <a href="https://www.history.navy.mil/research/archives/digital-exhibits-highlights/action-reports/wwii-pearl-harbor-attack/ships-m-r/uss-phoenix-cl-46-action-report.html">action report</a> records the time.</p>
+<p>Down on deck, Edgar Hetue of Two Rivers heard machine gun fire. He saw smoke rising from a ship nearby. When general quarters sounded, he was already at his post.</p>
+<%= render "public_site/history/figure", id: "phoenix-1941",
+      caption: "USS Phoenix passing the burning battleships West Virginia and Arizona on December 7, 1941. U.S. Navy photograph NH 50766." %>
+<p>By 8:45 the cruiser was ready to sail. Twice the ship had orders to turn back. At 11:15 she finally <a href="https://www.history.navy.mil/content/history/nhhc/research/histories/ship-histories/danfs/p/phoenix-iii.html">headed out through the South Channel</a>.</p>
+<p>On leave in May 1943, Hetue <%= render "public_site/history/link", id: "hetue-account", label: "told the Two Rivers Reporter" %> what he could. “Anyway I don’t want to appear a hero by recounting all my experiences. We’ll all have plenty to tell when this is over,” he said.</p>
+
+<%= content_tag(single ? :h2 : :h3, "Boot camp on Lake Michigan", class: "ph-subheading") %>
+<p>Men were coming to Two Rivers for training, too. At the <a href="https://www.atlanticarea.uscg.mil/Our-Organization/Great-Lakes-District/Units/Sector-Lake-Michigan/Units/Two-Rivers/History/">Coast Guard station</a>, recruits slept in double bunks on the two upper decks. They practiced ship-to-shore rescues, spliced lines and sent signals with flags and blinker lights.</p>
+<p>The <%= render "public_site/history/link", id: "coast-guard-training", label: "Reporter’s 1946 Welcome Home Edition" %> put the wartime total at 800 to 1,000 trainees. About 80 men were there at once in early 1942.</p>
+
+<%= content_tag(single ? :h2 : :h3, "A call from Milwaukee", class: "ph-subheading") %>
+<%= render "public_site/history/figure", id: "anderberg-presentation", style: "ph-side",
+      caption: "Col. James T. Posey pins the Air Medal on Tech. Sgt. John R. “Jack” Anderberg in England. Official Air Force photo." %>
+<p>Jack Anderberg played football and basketball at Washington High, a year behind Hetue. He flew as a radio operator and gunner with the <a href="https://www.8af.org/anderberg-john-a1512-44bg.cfm">68th Bomb Squadron, 44th Bomb Group</a>, Eighth Air Force. His Air Medal citation covered five combat missions. By September 1944 he had flown 28, including raids on Münster and Wilhelmshaven. In England he ran into two other men from Two Rivers, Eddie Everson and Eugene Kopetsky.</p>
+<p>Anderberg’s parents had no idea he was coming home until he phoned from Milwaukee. After sixteen months overseas he had <%= render "public_site/history/link", id: "anderberg-home", label: "21 days of leave" %>.</p>
+<p class="ph-note"><%= link_to "Find Washington High on the 1954 map", history_explore_path(anchor: "see-map-school"), data: { turbo: false } %></p>

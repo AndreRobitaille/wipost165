@@ -1,0 +1,15 @@
+<%= render "public_site/history/figure", id: "appeal", style: "ph-side", eager: single, priority: single,
+      caption: "The committee’s appeal to residents. It asked for 25 cents and enclosed a stamped return envelope." %>
+<p>The concrete road along the lake between Two Rivers and Manitowoc was new when Post 165 proposed lining it with American elms in memory of the men who died in World War I.</p>
+
+<p>The Post mailed 2,200 letters asking for a quarter. Residents could put the coin in the enclosed envelope and mail it to Roland C. Bleser at the Bank of Two Rivers.</p>
+
+<p>Christ Hansen, a Two Rivers florist, took the contract in June 1928. Post members helped him plant the elms on both sides of the road, forty feet apart. County trucks brought topsoil. The city supplied a truck to water the trees.</p>
+
+<%= content_tag(single ? :h2 : :h3, "How the road got its name", class: "ph-subheading") %>
+<p>On November 20, the County Board voted unanimously to name the road Connell Drive in honor of the late highway commissioner, Joseph Connell. The Legionnaires met that night. They had understood that the road would carry the name of their memorial.</p>
+
+<p>Two representatives of the Post went to the board the next morning. The supervisors reversed the vote and named the highway American Legion Memorial Drive on November 21, 1928.</p>
+
+<p class="ph-note">In his <a href="https://www.manitowoccountyhistory.org/stories/american-legion-memorial-trees">account for the Manitowoc County Historical Society</a>, Bob Fay reports a contract for 925 trees and 900 planted. Ellingboe’s <%= render "public_site/history/link", id: "elms", label: "1934 account" %> put the number at a thousand.</p>
+<p class="ph-note"><%= link_to "Find Memorial Drive on the 1954 map", history_explore_path(anchor: "see-map-road"), data: { turbo: false } %></p>

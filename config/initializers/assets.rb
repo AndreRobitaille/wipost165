@@ -3,5 +3,8 @@
 # Version of your assets, change this if you want to expire all your assets.
 Rails.application.config.assets.version = "1.0"
 
-# Add additional assets to the asset load path.
-# Rails.application.config.assets.paths << Emoji.images_path
+# Local production builds use public/assets, including the manifest that ships
+# in the image. Keep that manifest from masking edits in development or test.
+if Rails.env.development? || Rails.env.test?
+  Rails.application.config.assets.output_path = Rails.root.join("tmp/assets", Rails.env)
+end

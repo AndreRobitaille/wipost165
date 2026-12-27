@@ -227,7 +227,7 @@ class LaunchSiteTest < ActionDispatch::IntegrationTest
 
   test "practical pages ignore person context and make no publisher requests" do
     using_feed do
-      %w[/why-the-legion /visit /about /contact /membership /veteran-help].each do |path|
+      %w[/why-the-legion /visit /about /history /history/explore /history/bugles /contact /membership /veteran-help].each do |path|
         get path, params: { person: "story_example_avery" }
         assert_response :success
         assert_select "h1", count: 1
@@ -426,6 +426,12 @@ class LaunchSiteTest < ActionDispatch::IntegrationTest
       assert_select "link[rel=stylesheet][href*=post_pages][data-turbo-track=dynamic]", count: 1
       assert_select "link[rel=stylesheet][href*=why_legion], link[rel=stylesheet][href*=company]", count: 0
       assert_select "link[rel=preload][as=image]", count: 0
+
+      get history_path
+      assert_response :success
+      assert_select "link[rel=stylesheet][href*=post_history][data-turbo-track=dynamic]", count: 1
+      assert_select "link[rel=stylesheet][href*=post_pages], link[rel=stylesheet][href*=company]", count: 0
+      assert_select ".history img[fetchpriority=high]", count: 1
     end
     assert_empty @requests
   end
