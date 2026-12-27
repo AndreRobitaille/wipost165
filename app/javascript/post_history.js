@@ -602,6 +602,12 @@ class PostExplore extends HTMLElement {
   }
 
   showStop(hash, keepControl = false, initial = false) {
+    // Keep bookmarks for the original 2019 story on the same step of the tour.
+    if (hash === "#see-wall-stephens") {
+      hash = "#see-wall-escort"
+      history.replaceState(history.state, "", hash)
+    }
+
     cancelAnimationFrame(this.frame)
     const target = this.targets.get(hash)
     const page = target?.closest("[data-stop]")

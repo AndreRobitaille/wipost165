@@ -34,6 +34,18 @@ new work. Future agents may rethink them without seeking permission merely
 because an old document chose differently. Rails and Hetzner are the current
 user-directed choices; the remaining architecture and design are open.
 
+## Post history and public copy
+
+Before writing for the Post, read the standing editorial instructions in
+`history-editorial.local` or `~/Private/LegionHistory/HISTORY-EDITORIAL.md` on
+the maintainer host. Apply them to the Post’s own public wording, including
+headings, captions, alternative text, link labels, summaries, and metadata.
+Keep the 2019 Wall account focused on the veterans, the escort and the
+people along the route. Carry the same editorial choices into related
+stories and promotions. Keep the events, original source materials and
+accurate attribution intact. Never transfer individual credit to someone else.
+Earlier research drafts may predate these instructions.
+
 ## Authorization and execution
 
 Carry requested work through implementation and proportionate verification.
