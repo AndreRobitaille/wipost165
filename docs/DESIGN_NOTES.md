@@ -189,5 +189,6 @@ facts rather than around them:
 2. Who is the named contact, and are they willing to be named?
 3. Are there photographs the post is proud of — and if not, is shipping without
    any an accepted outcome?
-4. Robert E. Burns: who was he? A real local name is the most un-fakeable "then"
-   anchor available, and it is still missing.
+4. The earlier question about Robert E. Burns was resolved on December 27,
+   2026. See the [namesake evidence](public-page-facts.md#7-about-the-post)
+   and the [history brief](design/2026-12-history/README.md).

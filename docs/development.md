@@ -60,8 +60,9 @@ America/Chicago calendar date.
 
 ## Content and caching
 
-The people/portrait details below describe V2. V1 shares the authenticated event
-client and practical pages, without invoking people/story/portrait reads.
+The member profiles and portraits below belong to V2. V1 shares the authenticated
+event client and practical pages. Both editions use local sources for the Post
+history and the Burns portrait, independent of the publisher.
 
 `Publishing::Transport` makes bounded, non-redirecting HTTPS requests. The client
 sends the website bearer token on JSON, image, and conditional requests, and never
@@ -105,14 +106,89 @@ Google Maps on desktop.
 If content expires while other request work is running, the page is replaced with
 an unavailable state rather than returning expired dynamic content.
 
+## Post history
+
+The [history section](design/2026-12-history/README.md) runs in this
+Rails checkout. For a loopback review without a live publisher or analytics,
+choose a free port and run the following locally.
+
+```sh
+PUBLIC_SITE_EDITION=v1 PUBLIC_SITE_PREVIEW=1 PUBLIC_SITE_COMING_SOON=0 \
+  GA4_MEASUREMENT_ID='' bin/rails server -b 127.0.0.1 -p 3167
+```
+
+About links to `/history/explore` using `#explore-history` and separately to
+`/history`. The **History** footer link opens the long read. The explicit
+explorer route precedes `/history/:slug`. Reserve `explore` when adding
+chapters. All three history actions use `post_history` assets and render
+without publisher calls. The query string cannot select a source file.
+
+### Editing the history
+
+1. Check the [fact notes](public-page-facts.md#7-about-the-post) and record
+   the evidence for new claims. Preserve uncertainty about dates and
+   attribution beside the relevant passage. The long read, its description
+   and the discovery summary share `PublicSiteHelper::HISTORY_SCOPE`.
+   Keep this source note off About and avoid a fixed date range.
+2. Use the reviewed editorial data in `config/post_history.yml` and the
+   `PostHistory` model. Keep each slug stable for the chronology fragment,
+   About links and individual page. Use a concise introduction suitable
+   for metadata. Set `updated` when the copy changes. In
+   `PublicPageRevisions` adjust the dates for About, the explorer and the history index
+   when their text changes. The sitemap and static templates use the same
+   `PostHistory::STORIES` list. Use `PostHistory::SOURCES` to count the
+   collection and check each image pair. Give each source a unique ID under one
+   chapter. A second chapter can include the ID in `related`. For example,
+   the gavel account links to Ellingboe’s history this way. Each chapter
+   displays its own `references` and the full collection lists each item once.
+   Keep each document’s `id="source-…"` in the HTML so that the same bookmark
+   also works when the JavaScript reader is unavailable.
+3. Add short stories in `config/post_exploration.yml`. Reference the
+   existing source and chapter IDs. The first frame uses the story ID.
+   Each additional frame or person needs a distinct ID for its
+   `#see-…` bookmark. Keep the numbered photograph links in the same
+   order as the caption and name selector. Verify each person’s evidence
+   link and the destination of their story link. For a link to a specific
+   frame, check the thumbnail against that frame. Search results should
+   show the matched image and restore the story cover when cleared.
+   Check paired images against both captions and the two original records.
+4. Map locations live in `config/post_exploration_places.yml`. Each
+   `#see-map-…` destination links to one or more stories. Check both
+   the location and the label against the map’s SVG viewBox. Keep the
+   1954 map separate from the collection and its image pairs.
+5. Preserve full framing, useful alternative text, source attribution and
+   readable captions. The master archive is private and separate. Use
+   approved web renditions only. Keep the catalog, raw transcriptions,
+   current membership lists, personal contacts and complete scans private.
+6. Run `rails-check test test/integration/post_history_test.rb` and `bin/ci`.
+   Check both editions, direct links, keyboard focus, Back, reduced motion,
+   no-script reading, phone layouts and image enlargement. Inspect the rendered pages and
+   referenced assets for private material before sharing a review.
+
+### History assets and review
+
+The Post approved the December 27 selection for publication, including
+the historical addresses and lists in the selected material. The checked-in
+`app/assets/images/history/` directory holds a full WebP and a small WebP for
+each record plus the map. The readings live in `config/post_history.yml`.
+Check rights, attribution, visible details and metadata for additions
+before adding them to this public repository. Keep private review files
+out of the asset tree.
+
+Production and the Sites exporter use `public/assets`. Development and test
+each use their own manifest under `tmp/assets` so a production build cannot
+mask subsequent local edits. The adapter tests generate an isolated copy
+under `tmp/`. A separate private preview should serve only selected rendered
+pages and their assets. Never serve the archive or working directory.
+
 ## Verification
 
 ### Indexing and sharing during development
 
 Each public page, including the coming-soon page, has its own title and a
 description taken from that page’s copy, without repeating the on-page headline.
-Static titles use the plain page name: Events, Visit Us, About the Post,
-Contact, Membership, and Veteran Help. The document title is
+Static titles use the plain page name, including History of Post 165. Each history
+reader uses its story title. The document title is
 `Page – American Legion Post 165, Two Rivers`; the home page uses only
 `American Legion Post 165, Two Rivers`. A self-referencing canonical URL uses
 `https://wipost165.org` and omits query strings, including V2 recognition context.
@@ -147,8 +223,8 @@ regeneration, and platform checks after an authorized release.
 
 Robots directives are crawler instructions, not access controls or guarantees
 about third-party previews. Keep coming-soon enabled publicly until the selected
-edition's content and exposed routes are reviewed. V1 keeps people routes
-unavailable regardless of what story records the publisher holds; V2 requires
+edition's content and exposed routes are reviewed. V1 keeps member profile
+routes unavailable regardless of the introductions the publisher holds. V2 requires
 fictional story/portrait withdrawal before public exposure. `/robots.txt` allows
 crawling so crawlers can read per-response noindex rules, including while the
 coming-soon page is public, and references `https://wipost165.org/sitemap.xml`.
@@ -224,6 +300,6 @@ freshness limit. Browser HTML is no-store; there is no stale/sample fallback.
 See [identity and refresh procedure](design/2026-10-harbor-study/sites-preview/README.md).
 `sites/worker.mjs` contains only the Sites transport/rendering adapter. Change
 visual design and copy in Rails, then regenerate; do not maintain a second design
-in the Sites checkout. `bin/ci` includes ten focused adapter tests after compiling
+in the Sites checkout. `bin/ci` includes focused adapter tests after compiling
 assets. Node 22 or newer is required for these tests; no npm dependencies are
 needed for the published Worker.

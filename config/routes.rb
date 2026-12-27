@@ -20,6 +20,9 @@ Rails.application.routes.draw do
   get "visit", to: "public_site#visit", as: :visit
   get "why-the-legion", to: "public_site#why_legion", as: :why_legion
   get "about", to: "public_site#about", as: :about
+  get "history", to: "public_site#history", as: :history
+  get "history/explore", to: "public_site#history_explore", as: :history_explore, format: false
+  get "history/:slug", to: "public_site#history_story", as: :history_story, format: false
   get "contact", to: "public_site#contact", as: :contact
   get "membership", to: "public_site#membership", as: :membership
   get "veteran-help", to: "public_site#help", as: :veteran_help

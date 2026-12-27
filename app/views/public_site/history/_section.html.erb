@@ -1,0 +1,28 @@
+<article class="ph-chapter ph-<%= story.slug %>" id="<%= story.slug %>" aria-labelledby="title-<%= story.slug %>" tabindex="-1">
+  <% if story.slug == "robert-e-burns" %>
+    <%= render "public_site/history/figure", id: "burns", caption: "Robert E. Burns. Portrait from the Post’s memorial page.",
+          style: "ph-portrait", eager: true, priority: single %>
+  <% end %>
+  <header class="ph-heading">
+    <p class="ph-year"><%= story.year %></p>
+    <%= content_tag(single ? :h1 : :h2, story.title, id: "title-#{story.slug}") %>
+  </header>
+  <%= render "public_site/history/#{story.slug.underscore}", single: single %>
+  <footer class="ph-references">
+    <% if single %>
+      <a href="#collection">Photographs and documents (<%= story.references.size %>)</a>
+    <% else %>
+      <details>
+        <summary>Sources (<%= story.references.size %>) <%= render "public_site/history/icon", name: :down %></summary>
+        <ul>
+          <% story.references.each do |source| %>
+            <li><%= link_to source.title, image_path(source.image), data: { open_record: source.id } %><span><%= source.date %></span></li>
+          <% end %>
+        </ul>
+      </details>
+      <%= link_to history_story_path(story), class: "ph-direct", aria: { label: "Open #{story.title} on its own page" } do %>
+        Open chapter <%= render "public_site/history/icon", name: :link %>
+      <% end %>
+    <% end %>
+  </footer>
+</article>

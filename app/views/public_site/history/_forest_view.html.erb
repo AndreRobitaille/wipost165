@@ -1,0 +1,15 @@
+<p>The Community Club announced that every store in Two Rivers would close from two to three on Tuesday, December 16, 1947. <%= render "public_site/history/link", id: "krenke-rites", label: "City Hall announced it would close too" %>. The funeral for Pvt. Roy Krenke was at two at St. John Lutheran Church.</p>
+<%= render "public_site/history/figure", id: "krenke-procession", priority: single, eager: single,
+      caption: "Earl Schneider, Ivan Stegeman, Kenneth Kappelman, Donald Koeser, Kenneth Emond and Virgil Ariens carry Krenke’s casket through the snow at Forest View Cemetery. Published December 17, 1947." %>
+<p>Krenke had been buried in Normandy. Back in Two Rivers, his own Veterans of Foreign Wars post, Eleven Gold Star Post 1248, was to conduct the graveside honors. Cpl. Arthur S. Waldowski of Fort Sheridan <%= render "public_site/history/link", id: "krenke-flag", label: "presented the flag to Krenke’s mother" %>.</p>
+<%= content_tag(single ? :h2 : :h3, "Neighbors on 13th Street", class: "ph-subheading") %>
+<%= render "public_site/history/figure", id: "brothers-again", style: "ph-side",
+      caption: "Frederick Watson, left, and his older brother George. The portraits ran together on August 19, 1948." %>
+<p>Roy Krenke and George Watson lived on <%= render "public_site/history/link", id: "watson", label: "the same block of 13th Street" %>. Both graduated from Washington High in 1938. George played football. Roy played cornet in the band and went to a national debate meet.</p>
+<p>Like Peter Konieczka, George joined Company E, 127th Infantry, in Manitowoc in 1940. George was <a href="https://www.32nd-division.org/history/history-of-the-32d-red-arrow-infantry-division/world-war-ii-history-of-the-32d-red-arrow-infantry-division/roll-of-honor-for-the-32d-red-arrow-division-during-wwii/surnames-t-through-z/">killed near Aitape, New Guinea</a>, on July 29, 1944, thirteen days after Peter. George’s younger brother Frederick died in Germany in March 1945.</p>
+<p>The Watson brothers were <%= render "public_site/history/link", id: "watson-buried", label: "buried together at Forest View" %> on August 20, 1948. Six men from Company E carried George. Two of Frederick’s pallbearers, Virgil Ariens and Donald Koeser, had carried Roy Krenke through the snow eight months before.</p>
+<p class="ph-note"><%= link_to "Compare the two lists of pallbearers", history_explore_path(anchor: "see-thirteenth-pallbearers"), data: { turbo: false } %></p>
+<p>For a later observance, Post 165 moved its Veterans Day salute from City Hall to Forest View. A newspaper photograph places Roy’s grave in the foreground. To the right lie George and Frederick. At the far left lies their father, John Watson, a veteran of World War I.</p>
+<%= render "public_site/history/figure", id: "forest-salute",
+      caption: "The Post at Forest View. The newspaper places Krenke’s grave in the foreground. Someone wrote “Nov 12 1960” on the clipping. The date of the ceremony is uncertain." %>
+<p class="ph-note"><%= link_to "Find Forest View on the 1954 map", history_explore_path(anchor: "see-map-forest"), data: { turbo: false } %></p>

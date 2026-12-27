@@ -1,6 +1,6 @@
 # Public website development roadmap
 
-Updated November 1, 2026. This is the working backlog for future sessions.
+Updated December 27, 2026. This is the working backlog for future sessions.
 It records outcomes and dependencies, not a fixed visual specification. Improve
 the design as we learn; preserve the public/private boundary and coordinate any
 change to the reviewed API contract.
@@ -165,9 +165,11 @@ IDs remain stable for historical links; the scopes below supersede earlier entri
 | SITE-04 | Consumer verified within available access; publisher evidence accounted for | done for reviewed paths — [consumer evidence](verification/2026-09-27-consumer-coverage.md) and [November 1 publisher handback](companion-work-queue.md#november-1-2026--publisher-evidence-handback) | Current local/test evidence; no claim of a new production editorial exercise |
 | SITE-05 | Technical launch preparation, final real content, then release | V1 done — [production and container evidence](deployment/2026-10-12-v1-launch.md); V2 later | Consented real people/content and separate V2 authorization |
 | SITE-06 | Improvements based on use | later | Evidence of an actual visitor or editor need |
+| SITE-07 | History of Post 165 | [Explorer and long read approved for publication](design/2026-12-history/README.md) · December 27, 2026 | [Evidence](public-page-facts.md#7-about-the-post) and clearance for new material |
 
-**Next work:** respond to V1 feedback and prepare consented V2 content when the
-owner is ready. #8 is deployed, verified and closed.
+**Next work** includes reviewing new historical material, responding to
+V1 feedback and preparing consented V2 content when the owner is ready.
+#8 is deployed, verified and closed.
 The reviewed publisher lifecycle cases now have local evidence. Real publishing
 grants, consented content, current deployment inspection and V2 release remain
 separate private/operational actions.
@@ -180,7 +182,7 @@ separate private/operational actions.
 | [#4 Publisher evidence](https://github.com/AndreRobitaille/wipost165/issues/4) | Closed as completed after owner approval; local handback at companion `879e2e8`, 59 tests / 1,212 assertions, within the documented limits. |
 | [#5 Improvements based on use](https://github.com/AndreRobitaille/wipost165/issues/5) | Later. No visitor/editor need has been selected; candidate features are not promised scope. |
 | [#6 Launch](https://github.com/AndreRobitaille/wipost165/issues/6) | V1 complete; retain only consented V2 content, fictional-content withdrawal, final readback and separately authorized release. |
-| [#7 About](https://github.com/AndreRobitaille/wipost165/issues/7) | Closed as completed after owner approval; delivered in PR #10, with supported history and unknown charter/namesake omitted. |
+| [#7 About](https://github.com/AndreRobitaille/wipost165/issues/7) | Closed as completed after owner approval. PR #10 omitted the namesake and charter pending evidence. See the [December 27 findings](public-page-facts.md#7-about-the-post) for the subsequent correction. |
 | [#8 Membership](https://github.com/AndreRobitaille/wipost165/issues/8) | Closed as completed after the authorized November 1 deployment and live verification. Guide and contact fallback are live; dues remain intentionally omitted. |
 | [#9 Veteran help](https://github.com/AndreRobitaille/wipost165/issues/9) | Closed as completed after owner approval; PR #10 content and PR #24 Service Officer label. Official resource details rechecked November 1. |
 
@@ -311,6 +313,16 @@ API request only when the data actually belongs in the companion; establish fiel
 ownership, publication consent, withdrawal, and maintenance before implementation.
 
 ## Session record
+
+- **2026-12-27 — SITE-07, history.** [Local verification](design/2026-12-history/README.md)
+  covered both Rails editions, including the chronology, searchable
+  collection, document reader and explorer. About is now in the main
+  menu and links to both the explorer and the long read. Visitors can
+  follow a veteran from the Community House to City Hall, turn Burns’s
+  postcard or find Walsh Field on the 1954 map. Washington High links
+  to the two classmates from 13th Street. The Forest View comparison
+  shows the names shared by two newspaper accounts eight months apart.
+  The Post cleared the full reviewed selection for publication. No companion changes.
 
 - **2026-11-01 — Issues #3–#9 and PR #26:** patched Rack 3.2.8 in PR #26 after reproducing the four upstream defect classes; no audit exceptions. Reconciled merged PR #10 and completed V1 milestones. Executed synthetic companion evidence at `879e2e8` (59 tests / 1,212 assertions) without changing companion source or live data. Fixed email-disabled Membership/Contact empty states locally; regression checks fail before and pass after the repair. Final local CI passed 96 tests / 2,176 assertions plus 10 adapter tests after removing generated V1 assets that masked V2 preview assets on a repeat run. V2 content and publication remain separate.
 

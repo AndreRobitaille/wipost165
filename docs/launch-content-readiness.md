@@ -1,5 +1,12 @@
 # Launch content readiness
 
+December 27, 2026. The [history fact notes](public-page-facts.md#7-about-the-post)
+confirm Robert E. Burns as the Post’s namesake and distinguish the January
+1920 grant and receipt of the charter. The Post cleared the
+[selected historical photographs and readings](design/2026-12-history/README.md)
+for public use. This work leaves the existing rules for current
+member introductions and portraits in place.
+
 November 1 maintenance review: SITE-03 is complete and V1 is already launched.
 Merged PR #10 supplies the About, Membership and Veteran help pages; local
 source notes are in [the fact sheets](public-page-facts.md). The owner's October
@@ -22,8 +29,8 @@ This is the fact/ownership worksheet;
 [ROADMAP](ROADMAP.md) remains the backlog. The owner supplied the
 [existing public contact page](https://wiamericanlegionpost165.org/contact-us)
 as the source for contact and meeting details. Those facts were read live and
-added locally. Other historical candidates in [content notes](content-notes.md)
-remain unverified. The owner also confirmed meeting attendance and basic parking/
+added locally. See the updated [content notes](content-notes.md) for the
+status of historical claims. The owner also confirmed meeting attendance and basic parking/
 access details below. Local dues, joining and renewal steps, and the Service
 Officer’s scope are now confirmed in the owner-supplied October 7
 [public page fact sheets](public-page-facts.md). Introductions and individual

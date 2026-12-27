@@ -53,6 +53,8 @@
 #company .post-name > span { display: block; font-size: 14px; letter-spacing: 0; margin-top: 4px; color: #d1e3ee; }
 #company .quick-nav { display: flex; gap: 28px; margin-left: auto; }
 #company .quick-nav a { display: flex; align-items: center; min-height: 44px; border-bottom: 1px solid #6a91b1; }
+#company .quick-nav a:hover, #company .quick-nav a[aria-current="page"] { border-color: white; box-shadow: inset 0 -2px white; }
+#company .quick-short { display: none; }
 
 /* Faces sit at the far edge; the reading surface grows with its content. */
 #company .gathering { position: relative; max-width: 1180px; margin: 10px auto 0; padding: 0 0 100px; }
@@ -109,6 +111,7 @@
 #company .interior, #company .without-people { padding-top: 65px; }
 #company .interior .table-shape, #company .without-people .table-shape { top: 0; border-top-left-radius: 46% 75px; border-top-right-radius: 46% 75px; }
 #company .interior .table-content { width: 58%; }
+#company .interior .table-content.history-content { width: 100%; max-width: none; margin-inline: 0; }
 #company .interior .portrait { margin-bottom: 28px; }
 #company .body-copy { font-size: 18px; line-height: 1.65; margin: 0 auto 22px; max-width: 540px; }
 #company .compact { font-size: 16px; }
@@ -161,9 +164,11 @@
 #company .credits a { text-decoration: underline; }
 
 @keyframes arrive { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: translateY(0); } }
+@media (max-width: 900px) {
+  #company .masthead { flex-wrap: wrap; gap: 12px 24px; justify-content: center; }
+  #company .quick-nav { flex-basis: 100%; justify-content: center; margin: 0; gap: 6vw; }
+}
 @media (max-width: 800px) {
-  #company .masthead { flex-wrap: wrap; gap: 16px 24px; }
-  #company .quick-nav { gap: 24px; }
   #company .table-shape { left: 2%; right: 2%; }
   #company .table-content, #company .interior .table-content { width: 75%; }
   #company .people { gap: 18px; }
@@ -178,8 +183,10 @@
   #company .post-name { font-size: 10px; }
   #company .post-name strong { font-size: 20px; }
   #company .post-name > span { font-size: 12px; }
-  #company .quick-nav { width: 100%; justify-content: space-between; margin: 0; font-size: 16px; }
+  #company .quick-nav { justify-content: space-between; gap: 12px; font-size: 15px; }
   #company .quick-nav a { padding: 8px 0; }
+  #company .quick-label { display: none; }
+  #company .quick-short { display: inline; }
   #company .gathering { padding-bottom: 85px; margin-top: 0; }
   #company .table-shape { inset: 75px -18% 45px; border-radius: 49% 49% 35% 35% / 95px 95px 60px 60px; box-shadow: 0 8px 0 #a8bdcd, 0 14px 0 #1c537f; }
   #company .table-inlay { inset: 10px; }

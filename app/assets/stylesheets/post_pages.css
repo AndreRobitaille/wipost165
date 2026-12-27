@@ -1,4 +1,10 @@
 /* Shared editorial pages; each edition retains its own fonts and surrounding layout. */
+/* The history has its own reading column and mobile margins. */
+#company .interior .table-content:has(> #post-history) {
+  width: 100%;
+  max-width: none;
+  margin-inline: 0;
+}
 :is(#launch, #company) .post-page {
   --post-rule: #b9cbd7;
   text-align: left;
@@ -11,7 +17,6 @@
 :is(#launch, #company) .post-page p + p { margin-top: 14px; }
 :is(#launch, #company) .post-page h2 + p { margin-top: 12px; }
 #company .post-page-heading { margin-bottom: 32px; }
-#company .post-about-intro { margin-bottom: 28px; }
 :is(#launch, #company) .post-page .post-lead { font-size: 1.25rem; line-height: 1.55; margin-bottom: 18px; }
 :is(#launch, #company) .post-page .eyebrow { font-size: .8125rem; }
 :is(#launch, #company) .post-label { margin-bottom: 10px; color: var(--muted); font-size: .875rem; font-weight: 700; line-height: 1.5; }
@@ -19,12 +24,83 @@
 :is(#launch, #company) .post-link { display: inline-flex; align-items: center; min-height: 44px; padding-block: 9px; color: var(--blue); font-size: 1rem; font-weight: 700; text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--post-rule); }
 :is(#launch, #company) .post-page a:hover { text-decoration-color: currentColor; }
 :is(#launch, #company) .post-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 24px; margin-top: 20px; }
+/* About. Keep both ends of the 1956 detail and the flag in view. */
+:is(#launch, #company) .post-about-page { --pa-navy: #002e55; --pa-warm: #f5efe4; background: white; }
+:is(#launch, #company) .post-about-page .pa-intro {
+  display: grid; align-items: start; grid-template-columns: 1fr 1.75fr;
+  gap: 12px 5%; padding: clamp(22px, 2.5vw, 44px) 5.25% clamp(12px, 1.6vw, 30px);
+}
+:is(#launch, #company) .post-about-page .pa-intro h1 {
+  color: var(--pa-navy); font: 700 clamp(36px, 3.9vw, 58px)/1.09 "Launch Noto Sans", "Company Sans", Arial, sans-serif;
+  letter-spacing: -.045em; margin: 0; text-wrap: balance;
+}
+:is(#launch, #company) .pa-intro p { max-width: 62ch; font-size: clamp(17px, 1.38vw, 20px); line-height: 1.55; }
+:is(#launch, #company) .pa-intro .post-actions { margin-top: 6px; row-gap: 0; }
+:is(#launch, #company) .pa-invitation {
+  display: grid; grid-template-columns: 47% 53%; isolation: isolate;
+  background: var(--pa-navy); color: white; overflow: hidden;
+}
+:is(#launch, #company) .pa-photo { position: relative; min-height: min(39vw, 570px); }
+:is(#launch, #company) .pa-photo img {
+  display: block; width: 100%; height: 100%; position: absolute; inset: 0;
+  object-fit: cover; object-position: 50% 84%;
+}
+:is(#launch, #company) .pa-invitation-body {
+  padding: clamp(32px, 4.7vw, 78px) 9%; align-self: center;
+}
+:is(#launch, #company) .pa-invitation .pa-overline {
+  color: #c9dfec; font: 700 .78rem/1.6 "Launch Noto Sans", "Company Sans", Arial, sans-serif;
+  letter-spacing: .11em; text-transform: uppercase;
+}
+:is(#launch, #company) .post-about-page .pa-invitation h2 {
+  font: 400 clamp(40px, 4.25vw, 66px)/1.07 Georgia, "Times New Roman", serif;
+  color: white; margin: 14px 0 20px; letter-spacing: -.035em; text-wrap: balance; max-width: 18ch;
+}
+:is(#launch, #company) .post-about-page .pa-invitation h2 + p {
+  max-width: 46ch; font-size: clamp(17px, 1.3vw, 20px); line-height: 1.6; color: white;
+}
+:is(#launch, #company) .pa-paths { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 24px; margin-top: clamp(22px, 2.35vw, 32px); }
+:is(#launch, #company) .pa-paths a { display: inline-flex; gap: 18px; align-items: center; min-height: 44px; font-size: 1rem; font-weight: 700; line-height: 1.35; }
+:is(#launch, #company) #explore-history { padding: 15px 21px; color: var(--pa-navy); background: var(--pa-warm); text-decoration: none; }
+:is(#launch, #company) #explore-history span { font-size: 1.55em; line-height: 1; }
+:is(#launch, #company) #explore-history:hover { background: white; }
+:is(#launch, #company) .pa-paths a:focus-visible { outline: 3px solid white; outline-offset: 4px; }
+:is(#launch, #company) .pa-paths .pa-read { color: white; text-decoration: underline; text-decoration-color: #adc3d3; text-underline-offset: 5px; }
+:is(#launch, #company) .post-burns-portrait { width: 25%; height: auto; float: right; margin: 0 0 15px clamp(16px, 3vw, 26px); }
+:is(#launch, #company) .post-about-page .post-about-copy p { margin: 0; }
+#company .post-about-page .post-about-body { padding-inline: 5.25%; }
+@media (max-width: 1000px) {
+  :is(#launch, #company) .post-about-page .pa-intro { grid-template-columns: 1fr 1.65fr; gap: 12px 3%; }
+  :is(#launch, #company) .pa-invitation-body { padding: 34px 8% 26px; }
+  :is(#launch, #company) .pa-photo { display: grid; align-items: center; }
+  :is(#launch, #company) .pa-photo img { position: static; height: auto; }
+}
+@media (max-width: 750px) {
+  :is(#launch, #company) .post-about-page .pa-intro, :is(#launch, #company) .post-about-page .pa-invitation { grid-template-columns: minmax(0,1fr); }
+  :is(#launch, #company) .pa-intro .post-actions { gap: 0 18px; }
+  :is(#launch, #company) .pa-intro .post-link { font-size: .9375rem; }
+  :is(#launch, #company) .pa-photo { min-height: 0; }
+  :is(#launch, #company) .pa-photo img { height: auto; aspect-ratio: 1.79; object-fit: cover; object-position: 50% 78%; }
+  :is(#launch, #company) .pa-invitation-body { padding: 26px 6% 24px; }
+  :is(#launch, #company) .post-about-page .pa-invitation h2 { font-size: clamp(33px, 8.6vw, 44px); margin: 10px 0 13px; }
+  :is(#launch, #company) .post-about-page .pa-invitation h2 + p { font-size: 1rem; }
+  :is(#launch, #company) .pa-invitation .pa-overline { font-size: .71rem; letter-spacing: .085em; }
+  :is(#launch, #company) .pa-paths { gap: 5px 18px; margin-top: 17px; }
+  :is(#launch, #company) #explore-history { padding: 14px 16px; justify-content: space-between; }
+  :is(#launch, #company) .post-burns-portrait { width: min(33%, 130px); }
+}
+@media (max-width: 470px) {
+  :is(#launch, #company) #explore-history { width: 100%; gap: 6px; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  :is(#launch, #company) #explore-history span { transition: transform .2s; }
+  :is(#launch, #company) #explore-history:hover span { transform: translateX(4px); }
+}
+
 :is(#launch, #company) .post-service { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 28px; padding: 28px 0; border-top: 1px solid var(--post-rule); }
+:is(#launch, #company) .post-service > h2 + p { margin-top: 0; }
 :is(#launch, #company) .post-service .post-link { margin-top: 8px; }
-:is(#launch, #company) .post-history { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 26px; padding: 28px; margin-top: 16px; background: #e7eff5; border-left: 4px solid var(--blue); }
-:is(#launch, #company) .post-history .post-year { color: var(--blue); font-size: 2.5rem; font-weight: 700; line-height: 1.2; letter-spacing: -.04em; }
-:is(#launch, #company) .post-history .post-link { margin-top: 10px; }
-:is(#launch, #company) .post-next { margin-top: 36px; padding-top: 28px; border-top: 1px solid var(--post-rule); }
+:is(#launch, #company) .post-service .post-actions { margin-top: 0; }
 /* One invitation note; questions remain open on the page. */
 :is(#launch, #company) .post-join { padding: 26px; border: 1px solid var(--post-rule); border-top: 4px solid var(--red); background: white; box-shadow: 0 5px 0 #e2eaf0; }
 :is(#launch, #company) .post-join .post-label { color: var(--red); font-size: .75rem; letter-spacing: .09em; }
@@ -48,7 +124,6 @@
 :is(#launch, #company) .post-contact-unavailable { padding-left: 16px; border-left: 3px solid var(--post-rule); }
 @media (max-width: 600px) {
   :is(#launch, #company) .post-service { grid-template-columns: 1fr; gap: 14px; }
-  :is(#launch, #company) .post-history { grid-template-columns: 1fr; gap: 14px; padding: 22px; }
   :is(#launch, #company) .post-crisis { padding: 22px; }
   :is(#launch, #company) .post-page .post-lead { font-size: 1.125rem; }
 }
@@ -59,16 +134,10 @@
 #launch .post-page-heading h1 { font-size: clamp(2.5rem, 4.6vw, 4rem); }
 #launch .post-page-heading .post-lead { max-width: 54ch; margin: 0; font-size: 1.1875rem; }
 #launch .post-page-heading .eyebrow { font-size: .75rem; }
-#launch .post-about-body { padding: 38px 6% 48px; }
-#launch .post-about-intro { max-width: 74ch; margin-bottom: 34px; }
+#launch .post-about-body { padding: 0 6% 16px; }
+#launch .post-service:first-child { border-top: 0; }
 #launch .post-service { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 6%; padding: 32px 0; }
 #launch .post-service p { max-width: 66ch; }
-#launch .post-service .post-label { max-width: 26ch; color: var(--muted); }
-#launch .post-history { grid-template-columns: minmax(0, 1fr) minmax(0, 2fr); gap: 6%; margin-top: 24px; padding: 32px; border-left-color: var(--red); }
-#launch .post-history .post-year { font: 900 clamp(4rem, 7vw, 6rem)/1 "Launch Noto Condensed", sans-serif; color: var(--blue); }
-#launch .post-history p:not(.post-year) { max-width: 65ch; }
-#launch .post-next { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 28px; }
-#launch .post-next .post-actions { margin: 0; }
 #launch .post-membership-body { display: grid; grid-template-columns: minmax(0, 1fr) 320px; align-items: start; gap: 6%; padding: 40px 6% 48px; }
 #launch .post-membership-body .post-join { grid-column: 2; grid-row: 1; }
 #launch .post-membership-body .post-questions { grid-column: 1; grid-row: 1; }
@@ -108,10 +177,15 @@
   #launch .post-page-heading .launch-post-number { display: none; }
   #launch .post-page-heading h1 { font-size: 2.5rem; }
   #launch .post-page-heading .post-lead { font-size: 1.0625rem; }
-  #launch .post-about-body { padding-block: 28px 36px; }
-  #launch .post-service, #launch .post-history { grid-template-columns: minmax(0, 1fr); gap: 16px; }
-  #launch .post-history { padding: 24px; }
+  #launch .post-service { grid-template-columns: minmax(0, 1fr); gap: 12px; padding-block: 24px; }
   #launch .post-crisis { margin-top: 28px; padding: 22px; }
   /* Keep the call action on its own row when the font changes. */
   #launch .post-crisis .post-actions { display: grid; justify-self: start; gap: 10px 22px; }
+}
+
+@media (max-width: 750px) {
+  :is(#launch, #company) .pa-invitation .pa-invitation-body { display: flex; flex-direction: column; align-items: flex-start; padding-top: 20px; }
+  :is(#launch, #company) .pa-invitation .pa-invitation-body .pa-paths { order: 1; margin: 4px 0 12px; width: 100%; }
+  :is(#launch, #company) .pa-invitation .pa-invitation-body h2 + p { order: 2; color: #d6e5ed; font-size: .94rem; }
+  :is(#launch, #company) .pa-invitation .pa-photo img { aspect-ratio: 2.2; object-position: 50% 81%; }
 }

@@ -68,8 +68,10 @@ render_page = lambda do |route, modal: false, status: 200|
 end
 
 SitesTemplateContent.event = template_event
-pages = %w[/why-the-legion /visit /contact /about /membership /veteran-help].to_h { |route| [ route, render_page.call(route).to_html ] }
+static_paths = PublicSiteHelper::SITEMAP_PATHS - %w[/ /events]
+pages = static_paths.to_h { |route| [ route, render_page.call(route).to_html ] }
 templates = { "pages" => pages, "home" => {}, "calendar" => {}, "details" => {}, "errors" => {} }
+templates["errors"]["404_history"] = render_page.call("/history/missing", status: 404).to_html
 templates["event_map_prefixes"] = PublicSiteHelper::EVENT_MAP_PREFIXES
 templates["non_map_locations"] = PublicSiteHelper::NON_MAP_LOCATIONS.map(&:source)
 

@@ -35,6 +35,9 @@
 /app/assets/builds/*
 !/app/assets/builds/.keep
 /public/assets
+# Include only the web renditions used by the history pages.
+/app/assets/images/history/*
+!/app/assets/images/history/*.webp
 
 # Ignore CI service files.
 /.github

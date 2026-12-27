@@ -185,6 +185,11 @@ class PublicMachineReadabilityTest < ActionDispatch::IntegrationTest
         assert_includes response.body, "#{ORIGIN} is the official site of #{PublicPost::NAME}, #{PublicPost::LOCALITY}."
         assert_includes response.body, "#{PublicPost::PREVIOUS_DOMAIN} forwards here."
         assert_includes response.body, PublicPost.meeting_summary
+        assert_includes response.body, "[About the Post](#{ORIGIN}/about)"
+        assert_includes response.body, "[Explore Post 165 history](#{ORIGIN}/history/explore)"
+        assert_includes response.body, "#{ORIGIN}/history/robert-e-burns"
+        assert_includes response.body, "#{ORIGIN}/history)"
+        assert_includes response.body, "#{ORIGIN}/history#collection"
         assert_includes response.body, "#{ORIGIN}/visit"
         assert_includes response.body, "#{ORIGIN}/membership"
         assert_includes response.body, "Email: #{PublicPost.email}"
@@ -479,6 +484,7 @@ class PublicMachineReadabilityTest < ActionDispatch::IntegrationTest
       Rails.configuration.x.public_site_edition = edition
       get "/sitemap.xml"
       assert_response :success
+      assert_equal 1, response.body.scan("<loc>#{ORIGIN}/history/explore</loc>").length
       PublicSiteHelper::SITEMAP_PATHS.each do |path|
         lastmod = sitemap_lastmod(path)
         assert lastmod, "#{edition} #{path} is missing lastmod"

@@ -282,6 +282,7 @@ export function createWorker(templates, { fetcher = (...args) => fetch(...args),
         headers.Location = path.slice(0, -5);
         return respond('', 302);
       }
+      if (path.startsWith('/history/')) return respond(templates.errors['404_history'], 404);
       const match = path.match(/^\/events\/([^/]+)(\/calendar\.ics)?$/);
       const download = Boolean(match?.[2]);
       const modal = !!match && request.headers.get('Turbo-Frame') === 'event-details';

@@ -1,5 +1,38 @@
 # Project handoff
 
+## December 27, 2026 — History of Post 165
+
+The history speaks first to veterans who have yet to visit the Post and
+then to neighbors interested in Two Rivers. Both menus put **About the
+Post** before Contact. About offers **Explore Post 165 history** at
+`/history/explore` and a separate link to the continuous account at
+`/history`. Keep the Braun Studio opening, sidebar, original photographs,
+document reader and direct chapter addresses intact.
+
+The explorer links service stories, two annotated photographs and a
+1954 map of Two Rivers. Try the Community House and City Hall photographs
+at `/history/explore#see-community-house-culligan` or turn Burns’s card at
+`/history/explore#see-postcard`. The chronology now includes
+`wartime-two-rivers`, `hamilton`, `forest-view` and `veterans-day`. Derive
+chapter and record totals from the model. The map is a separate reference.
+The source note belongs on History.
+
+The [editorial record](public-page-facts.md#7-about-the-post) resolves the
+namesake and distinguishes the charter grant from its receipt. See the
+[review record](design/2026-12-history/README.md) and
+[development notes](development.md#post-history) for the route and review
+details. At
+`/history/explore#see-thirteenth` compare the classmates’ portraits, then
+open `#see-thirteenth-pallbearers` for the two newspaper reports. The
+company link uses George Watson’s portrait.
+
+The Post cleared the reviewed selection for publication, including the
+historical addresses and lists in the selected readings. The repository
+includes the web renditions, captions and readings used by Rails. The
+master archive, working catalog and review files remain private.
+Review additions individually before publishing them.
+Earlier release entries below describe their own dates.
+
 ## November 1 — dependency updates deployed
 
 PRs #13, #14, #16, #17 and #18 are merged after fresh CI against each successive

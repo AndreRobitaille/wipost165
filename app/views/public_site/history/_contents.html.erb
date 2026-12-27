@@ -1,0 +1,21 @@
+<nav class="ph-toc" aria-label="History chapters">
+  <details class="ph-picker" open>
+    <summary>
+      <span><%= render "public_site/history/icon", name: :list %> Contents</span>
+      <%= render "public_site/history/icon", name: :down %>
+    </summary>
+    <ol role="list">
+      <% PostHistory::STORIES.each do |story| %>
+        <li>
+          <a href="#<%= story.slug %>" data-section="<%= story.slug %>">
+            <span><%= story.year %></span> <%= story.label %>
+          </a>
+        </li>
+      <% end %>
+    </ol>
+  </details>
+  <a href="#collection" class="ph-search-link">
+    <%= render "public_site/history/icon", name: :search %>
+    <span>Search <span class="ph-wide">the </span>collection</span>
+  </a>
+</nav>

@@ -24,12 +24,15 @@ module PublicSiteHelper
     [ "two-rivers-harbor-illustration.webp", "1536w" ]
   ].freeze
   DOCUMENT_TITLE = "American Legion Post 165, Two Rivers".freeze
+  HISTORY_SCOPE = "These stories draw on a scrapbook kept by Post 165 in Two Rivers.".freeze
   SHARING_IMAGE_URL = "#{PUBLIC_ORIGIN}/sharing/post-165-v1.jpg".freeze
   SHARING_IMAGE_ALT = "The American Legion logo on the left, beside Post 165 and Two Rivers on the right, on a blue background.".freeze
   # Static public pages. Upcoming public event URLs are added from the feed.
-  SITEMAP_PATHS = %w[/ /why-the-legion /events /visit /about /contact /membership /veteran-help].freeze
+  SITEMAP_PATHS = (%w[/ /why-the-legion /events /visit /about /history/explore /history /contact /membership /veteran-help] +
+    PostHistory::STORIES.map(&:path)).freeze
   PAGE_HEADINGS = {
-    "events" => "Events", "visit" => "Visit Us", "about" => "About the Post",
+    "events" => "Events", "visit" => "Visit Us", "about" => "About the Post", "history" => "History of Post 165",
+    "history_explore" => "Explore Post 165 history",
     "contact" => "Contact", "membership" => "Membership", "help" => "Veteran Help", "why_legion" => "Why the Legion?"
   }.freeze
   # Page copy with the on-page headline removed. Shared templates use the V1 wording.
@@ -39,7 +42,9 @@ module PublicSiteHelper
       "home" => "Military service is our common bond. Fellowship, mutual helpfulness, and service to our community keep that bond alive.",
       "events" => "Public occasions over the next three months. Find a date and make a plan. Your first time here? A public event is a good way to get to know us.",
       "visit" => "Start with a public event—it’s a good way to get to know us. We meet the first Tuesday of each month at 6:30 p.m. at the Manitowoc Rifle & Pistol Club.",
-      "about" => "Military service is our common bond. Fellowship, mutual helpfulness, and service to our community keep that bond alive.",
+      "about" => "Veterans at American Legion Post 165 in Two Rivers, Wisconsin, support fellow veterans and their families, honor military service and serve the community.",
+      "history_explore" => "Explore how military service shaped Two Rivers through photographs, letters and stories from Robert E. Burns American Legion Post 165.",
+      "history" => HISTORY_SCOPE,
       "contact" => "Questions about a first visit, membership, or getting involved? Mailing address: American Legion Post 165, PO Box 11, Two Rivers, WI 54241.",
       "membership" => "Interested in joining? Learn who’s eligible for the American Legion and how membership works at Post 165 in Two Rivers.",
       "help" => "For questions about veterans benefits, start with the Manitowoc County Veteran Services Office. The Post’s contact channels are not emergency services."
@@ -68,6 +73,7 @@ module PublicSiteHelper
     return v2_home_description if !public_site_v1? && action_name == "home"
     return @profile.introduction.to_s.squish.truncate(150) if @profile
     return event_meta_description if @event
+    return @history_story.intro if @history_story
 
     edition = public_site_v1? ? "v1" : "v2"
     PAGE_DESCRIPTIONS.dig(edition, action_name) || PAGE_DESCRIPTIONS.dig("v1", action_name)
@@ -77,6 +83,7 @@ module PublicSiteHelper
     path = case action_name
     when "person" then @profile ? person_path(@profile) : request.path
     when "event" then @event ? event_path(@event) : request.path
+    when "history_story" then @history_story&.path || request.path
     else request.path
     end
     "#{PUBLIC_ORIGIN}#{path}"
@@ -106,7 +113,7 @@ module PublicSiteHelper
 
   def table_navigation
     case action_name
-    when "home", "person", "about" then :people
+    when "home", "person" then :people
     when "events", "event" then :events
     when "visit", "contact" then :visit
     end
@@ -168,8 +175,23 @@ module PublicSiteHelper
 
   def launch_page_stylesheet
     return "event_actions" if launch_event_page?
+    return "post_history" if post_history_page?
     return "post_pages" if %w[about membership help].include?(action_name)
     "why_legion" if action_name == "why_legion"
+  end
+
+  def public_site_javascript
+    # The document reader owns its fragment history. Turbo restoration would
+    # fetch a fresh page on Back and discard the active search and focus.
+    if post_history_page?
+      return safe_join([ tag.meta(name: "turbo-visit-control", content: "reload"), javascript_inline_importmap_tag ], "\n")
+    end
+
+    javascript_importmap_tags(public_site_v1? && !launch_event_page? ? "@hotwired/turbo-rails" : "application")
+  end
+
+  def burns_portrait_path
+    Rails.application.assets.resolver.resolve("history/burns.webp")
   end
 
   def first_visit_subject
@@ -215,11 +237,13 @@ module PublicSiteHelper
 
   def public_page_heading
     return "Website coming soon" if Rails.configuration.x.public_site_coming_soon
+    return "History page unavailable" if @page_error == :not_found && action_name == "history_story"
     return "That page isn’t here" if @page_error == :not_found
     return "Please check back shortly" if @page_error == :unavailable
     return if action_name == "home"
     return "Meet #{@profile.name}" if @profile
     return @event.title if @event
+    return @history_story.title if @history_story
 
     PAGE_HEADINGS.fetch(action_name)
   end
@@ -229,6 +253,8 @@ module PublicSiteHelper
   end
 
   def not_found_description
+    return "This page is unavailable. The history of Post 165 includes a chronology, photographs and records." if action_name == "history_story"
+
     if public_site_v1?
       "That page isn’t here. Visit the public calendar or contact the Post for current information."
     else

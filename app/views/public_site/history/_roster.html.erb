@@ -1,0 +1,22 @@
+<div class="px-roster">
+  <% people.each_with_index do |person, i| %>
+    <section id="see-<%= person[:id] %>" data-person="<%= person[:id] %>" tabindex="-1">
+      <p class="px-kicker"><%= story[:id] == "city-hall" ? "City Hall · 1956" : "Community House · 1946" %></p>
+      <h3 tabindex="-1"><%= person[:name] %></h3>
+      <p class="px-body"><%= person[:description] %></p>
+      <a class="px-follow" href="#see-<%= person[:to] %>"><%= person[:link] %> <span aria-hidden="true">→</span></a>
+      <% source = PostHistory.source(person[:source]) %>
+      <p class="px-evidence"><%= render "public_site/history/link", id: source.id, label: source.title %></p>
+    </section>
+  <% end %>
+  <div class="px-chooser" hidden>
+    <a data-person-prev href="#see-<%= people.last[:id] %>" aria-label="Previous person"><%= render "public_site/history/icon", name: :previous %></a>
+    <select aria-label="Choose a name">
+      <option value="<%= story[:id] %>">Choose a name</option>
+      <% people.each_with_index do |person, i| %>
+        <option value="<%= person[:id] %>"><%= i + 1 %>. <%= person[:name] %></option>
+      <% end %>
+    </select>
+    <a data-person-next href="#see-<%= people.first[:id] %>" aria-label="Next person"><%= render "public_site/history/icon", name: :next %></a>
+  </div>
+</div>

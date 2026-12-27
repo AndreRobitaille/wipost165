@@ -1,0 +1,34 @@
+<%= javascript_import_module_tag "post_history" %>
+<post-history class="history" data-turbo="false" id="post-history">
+  <% print = PostHistory.source("braun-group") %>
+  <header class="ph-hero">
+    <%= image_tag print.image, width: print.width, height: print.height, alt: print.alt,
+          fetchpriority: "high", class: "ph-cover" %>
+    <div class="ph-hero-frame">
+      <div class="ph-cover-heading">
+        <h1>History of Post 165</h1>
+        <p><%= PublicSiteHelper::HISTORY_SCOPE %></p>
+      </div>
+      <%= link_to history_explore_path, class: "ph-enter" do %>
+        Explore by person or place <span aria-hidden="true">→</span>
+      <% end %>
+      <div class="ph-cover-credit">
+        <p>Post 165 drill team <span aria-hidden="true">·</span> Braun Studio, undated</p>
+        <%= link_to image_path(print.image), data: { open_record: print.id }, class: "ph-expand-cover" do %>
+          <%= render "public_site/history/icon", name: :expand %> <span>View photograph</span>
+        <% end %>
+      </div>
+    </div>
+  </header>
+
+  <div class="ph-layout">
+    <%= render "public_site/history/contents" %>
+    <div class="ph-reading">
+      <% PostHistory::STORIES.each do |story| %>
+        <%= render "public_site/history/section", story: story, single: false %>
+      <% end %>
+    </div>
+  </div>
+  <%= render "public_site/history/collection", sources: PostHistory::SOURCES, single: false %>
+  <%= render "public_site/history/viewer" %>
+</post-history>
