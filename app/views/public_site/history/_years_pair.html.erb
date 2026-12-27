@@ -1,0 +1,20 @@
+<%# Both enlargements use the original prints. Bounds are x,y,width,height in their natural pixels. %>
+<details class="py-pair"<% if pair[:expanded] %> open<% end %>>
+  <summary><span><%= pair.fetch(:compare, "Compare the two photographs") %></span><span><%= pair.fetch(:original, "Return to the full photograph") %></span>
+    <%= render "public_site/history/icon", name: :down %></summary>
+  <div>
+    <% pair.fetch(:pictures).each do |part| %>
+      <% picture = PostHistory.source(part.fetch(:image)) %>
+      <% x, y, w, h = part.fetch(:bounds) %>
+      <%= link_to image_path(picture.image), data: { open_record: picture.id, region: [x, y, w, h].join(" ") } do %>
+        <span class="py-detail" style="aspect-ratio: <%= w %> / <%= h %>">
+          <%= image_tag (pair[:expanded] ? picture.thumbnail : picture.image), alt: part.fetch(:alt), width: picture.width, height: picture.height,
+                loading: "lazy", decoding: "async",
+                style: "width: #{picture.width * 100.0 / w}%; left: #{-x * 100.0 / w}%; top: #{-y * 100.0 / h}%" %>
+        </span>
+        <span><%= part.fetch(:label) %> <%= render "public_site/history/icon", name: :expand %></span>
+      <% end %>
+    <% end %>
+  </div>
+  <p><%= pair.fetch(:caption) %></p>
+</details>

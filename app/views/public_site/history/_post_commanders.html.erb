@@ -8,3 +8,10 @@
   <% end %>
 </div>
 <p class="ph-note">The portraits appear here in the order the newspaper printed them. <%= render "public_site/history/link", id: "edition-1954", label: "See the full Veterans Day front page" %>.</p>
+
+<p>Look at the bottom right of the group. In May, Commander <%= render "public_site/history/link", id: "earl-1954", label: "Earl Mathiesen" %> had <a href="https://www.newspapers.com/image/1028309062/">welcomed the Memorial Day crowd</a> to the Community House. By November his brother <%= render "public_site/history/link", id: "norman-mathiesen", label: "Norman" %> had succeeded him. The brothers still worked together. Norman headed the <%= render "public_site/history/link", id: "committees-1954", label: "Building Committee" %> and Earl was one of its members.</p>
+<%= content_tag(single ? :h2 : :h3, "An invitation to a veteran", class: "ph-subheading") %>
+<p>Lawrence Gonia, fifth in this line of portraits, wanted members to make a personal invitation. In his <%= render "public_site/history/link", id: "edition-1949", label: "1949 message as commander" %>, he asked members to tell a veteran who hadn’t joined that “the fellows in the Post have brought up his name and are eager to have him become one of them.”</p>
+<p>Eight years later his father, <%= render "public_site/history/link", id: "gonia-1957", label: "Commander Laddie Gonia" %>, wrote about the members the Post was losing. The Legion had promised service and comradeship. In the <a href="https://www.newspapers.com/image/1028306582/"><i>Two Rivers Reporter</i> of November 11, 1957, page 6-M</a>, he wrote, “Let us deliver what we sell and we won’t have to ‘sell’ The American Legion to the same veterans all over again next fall.”</p>
+<p class="ph-note"><%= link_to "Read Lawrence’s invitation on the front page", history_explore_path(anchor: "see-gonias"), data: { turbo: false } %></p>
+<p class="ph-note"><%= link_to "Browse Post reports from 1954 onward", history_explore_path(anchor: "years-1954-commanders"), data: { turbo: false } %></p>

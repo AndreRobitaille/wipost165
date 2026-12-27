@@ -8,7 +8,7 @@
   y: 174
   lx: 215
   ly: 244
-  text: "One Veterans Day, Post 165 moved its salute here from City Hall. The newspaper names a father and two sons buried near the firing squad. In the foreground lies a young soldier killed on D-Day."
+  text: "In November 1960, Post 165 moved its Veterans Day salute here from City Hall. The newspaper names a father and two sons buried near the firing squad. In the foreground lies a young soldier killed on D-Day."
   links:
     - to: "forest-view"
       label: "John, George and Frederick Watson"
@@ -27,8 +27,11 @@
   y: 465
   lx: 776
   ly: 297
-  text: "Roy Krenke and George Watson graduated in 1938, Edgar Hetue in 1939 and Jack Anderberg in 1940. Their service took them to Omaha Beach, New Guinea, Pearl Harbor and the skies over Germany."
+  text: "Krenke, Watson, Hetue and Anderberg graduated between 1938 and 1940. In 1959 Post 165 sponsored a junior here for a week of student government at Ripon College."
   links:
+    - to: "boys-state"
+      label: "A judge from Washington High"
+      image: "culligan-1954"
     - to: "thirteenth"
       label: "Two classmates from 13th Street"
       image: "watson-george"
@@ -48,6 +51,12 @@
   ly: 471
   text: "On Memorial Day weekend in 1943 the rain let up long enough for the parade. As Lorenz Lueck sounded taps, a heavy fog rolled in off Lake Michigan."
   links:
+    - to: "park-banners"
+      label: "Two firing squads in 1943"
+      image: "memorial-43-report"
+    - to: "pioneers-rest"
+      label: "The Memorial Day procession in 1971"
+      image: "frances-wisniewski"
     - to: "band"
       label: "The musicians who filled in during the war"
       image: "kapitz-hamilton"
@@ -67,6 +76,9 @@
     - to: "walsh-field"
       label: "The snowball fight under the lights"
       image: "snow-throw"
+    - to: "car-show"
+      label: "The joint guard at Post 165’s car show"
+      image: "car-show-guard"
     - to: "walsh-field-pole"
       label: "125 feet above the crowd"
       image: "snow-aerial"
@@ -78,8 +90,14 @@
   y: 743
   lx: 365
   ly: 706
-  text: "The Community House stood on West Park Street, City Hall on East Park. Between them stood a Civil War soldier who once occupied the middle of Washington Street."
+  text: "The Community House stood on West Park Street and City Hall on East Park. In 2024, eight banners went up on light poles in Central Park East."
   links:
+    - to: "sports-show"
+      label: "A water tank in the Community House gym"
+      image: "tank-family"
+    - to: "banners-2024"
+      label: "Eight banners in Central Park East"
+      image: "memorial-43-report"
     - to: "central-park"
       label: "The soldier on Washington Street"
       image: "statue-bath"

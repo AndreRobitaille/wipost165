@@ -5,6 +5,13 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   STORIES = PostHistory::STORIES
   ORIGIN = PublicSiteHelper::PUBLIC_ORIGIN
   SOURCE_HOSTS = %w[
+    www.virtualwall.org www.wisconsinmaritime.org
+    www.va.gov www.presidency.ucsb.edu doa.wi.gov www.govinfo.gov www.lesterlibrary.org wilegion.org
+    manitowoccountywi.gov my.lwv.org www.mthorebhistory.org
+    content.mpl.org www.flickr.com img1.wsimg.com wilenet.widoj.gov wisal.org www.weather.gov
+    arc.lib.montana.edu blogs.loc.gov www.archives.gov asset.library.wisc.edu www.wbay.com vvaveteran.org mccmeetings.blob.core.usgovcloudapi.net
+    d3n9y02raazwpg.cloudfront.net ussvicb.org theclio.com lakeshorecommunityfoundation.org
+    www.2manitowoc.com www.fold3.com www.legion.org www.newspapers.com www.seehafernews.com
     16thinfassn.org dma.wi.gov history.army.mil npgallery.nps.gov prd-tnm.s3.amazonaws.com search.library.wisc.edu
     trsnowfest.org woodtype.org worldwartwoveterans.org www.32nd-division.org www.8af.org
     www.atlanticarea.uscg.mil www.history.navy.mil www.manitowoccountyhistory.org
@@ -70,10 +77,10 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     end
   end
 
-  test "the explorer offers military service and Two Rivers stories before scripts run" do
+  test "the explorer offers veterans’ stories and Two Rivers accounts before scripts run" do
     get history_explore_path
     explorer = css_select("post-explore").sole
-    assert_equal %w[#see-airman #see-walsh-field], explorer.css(".px-door").pluck("href")
+    assert_equal %w[#see-membership-night #see-wall-2019], explorer.css(".px-door").pluck("href")
     assert_equal PostExploration::GROUPS.values, explorer.css(".px-topic h3").map(&:text)
     assert_equal PostExploration::STORIES.pluck(:id).sort, explorer.css("[data-index]").pluck("data-index").sort
     assert_select "#see-stories form[role=search][hidden] input[type=search][aria-label]"
@@ -103,6 +110,233 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
       end
     end
     assert_select "#see-postcard a[href='#see-postcard-address']"
+  end
+
+  test "close readings point into the original images and written records retain direct source links" do
+    get history_explore_path
+    assert_select "#see-allen-flag a[data-region][data-open-record=manitowoc-visitors]"
+    assert_select "#see-gonias a[data-region][data-open-record=edition-1949]"
+    assert_select "#see-postcard-unit a[data-region][data-open-record=edition-1949]"
+    assert_select "#see-postcard-annette a[href='#see-postcard-unit']"
+    assert_select "#see-postcard-poppies a[data-open-record=gonia-aux-1953]"
+    assert_select "#see-banners-2024 .px-records a[href*=seehafernews]"
+    assert_select "#see-allen-records .px-records a[href*=fold3]", count: 2
+
+    PostExploration::STORIES.each do |story|
+      story[:frames].each do |frame|
+        page = css_select("#see-#{frame[:id]}").sole
+        assert frame.key?(:image) ^ frame.key?(:records), frame[:id]
+        assert_not_empty page.css(".px-notes li")
+        if (detail = frame[:detail] || (frame[:image] && PostHistory.source(frame[:image]).detail))
+          source = PostHistory.source(frame.fetch(:image))
+          x, y, width, height = detail.fetch(:bounds)
+          assert [ x, y ].none?(&:negative?)
+          assert [ width, height ].all?(&:positive?)
+          assert_operator x + width, :<=, source.width
+          assert_operator y + height, :<=, source.height
+          link = page.css("a[data-open-record='#{source.id}'][data-region]").sole
+          assert_equal detail[:bounds].join(" "), link["data-region"]
+          assert_equal detail[:label], link.text.squish
+          assert_equal image_path_for(source.image), link["href"]
+        end
+
+        next unless (records = frame[:records])
+
+        assert_empty page.css(".px-print img")
+        assert_equal records.pluck(:summary), page.css(".px-records dd").map(&:text)
+        references = records.map { |record| PostExploration::REFERENCES.fetch(record.fetch(:source).to_sym) }
+        assert_equal references.pluck(:url), page.css(".px-records dt a").pluck("href")
+        assert_equal references.pluck(:label), page.css(".px-records dt a").map(&:text)
+        notes = page.css(".px-notes a[href^='https:']").pluck("href")
+        assert_empty references.pluck(:url) - notes
+        assert_equal notes.uniq, notes
+      end
+    end
+  end
+
+  test "the founding notices and the council motion retain their own readings and page links" do
+    stops = { "charter-call" => "charter-call", "open-meeting" => "high-school-invitation", "memorial-motion" => "memorial-motion" }
+    get history_explore_path
+    stops.each do |stop, id|
+      item = PostHistory.source(id)
+      credit = css_select("#see-#{stop} figcaption span a").sole
+      assert_equal item.page_url, credit["href"]
+      assert_equal item.credit, credit.text
+      assert_select "#see-#{stop} .px-image[data-open-record=?]", id
+    end
+
+    get history_story_path("early-years")
+    stops.each_value do |id|
+      item = PostHistory.source(id)
+      assert_select "article [data-open-record=?]", id
+      assert_select "#source-#{id} .ph-credit a[href=?]", item.page_url
+      assert_equal item.text, css_select("#source-#{id} .ph-transcription").sole.text
+      next unless item.detail
+
+      link = css_select("article a.ph-picture[data-open-record='#{id}']").sole
+      assert_equal item.detail.fetch(:bounds).join(" "), link["data-region"]
+      assert_equal image_path_for(item.image), link["href"]
+    end
+    assert_select "#source-charter-call .ph-transcription", text: /six living members.*bring another service man/m
+    assert_select "#source-high-school-invitation .ph-transcription", text: /LEGEON.*whether a member.*compensation/m
+    assert_select "#source-memorial-motion .ph-transcription", text: /Robert E. Burns Post.*Motion carried/m
+  end
+
+  test "Mezera’s advice and the Blue Star opening are the same credited passages in both views" do
+    { "service-officer" => "mezera-claim", "blue-star" => "blue-star-launch" }.each do |chapter, id|
+      item = PostHistory.source(id)
+      get history_story_path(chapter)
+      assert_select "article a[data-region][data-open-record=?]", id
+      assert_select "article figcaption a[href=?]", item.page_url, text: item.credit
+      assert_equal item.text, css_select("#source-#{id} .ph-transcription").sole.text
+
+      get history_explore_path
+      assert_select "#see-#{chapter} .px-image[data-open-record=?]", id
+      assert_select "#see-#{chapter} figcaption a[href=?]", item.page_url, text: item.credit
+      assert_select "#see-#{chapter} figcaption [data-region=?]", item.detail.fetch(:bounds).join(" ")
+    end
+    assert_select "#see-service-officer .px-notes [data-open-record=mezera-recruit-face]"
+    assert_select "#source-mezera-claim .ph-transcription", text: /I at once advised him/
+    assert_select "#source-blue-star-launch .ph-transcription", text: /Post #165.*Lodge #1380/
+  end
+
+  test "historical errors stay in the source with corrections beside them" do
+    get history_story_path("allen-flag")
+    assert_match(/mother.*1919.*sister.*June 1921/, css_select("article figcaption").sole.text.squish)
+    assert_match(/mother.*1919/, css_select("#source-manitowoc-visitors .ph-transcription").sole.text.squish)
+    assert_select "article a[href=?]", "https://www.newspapers.com/image/1027759393/"
+    assert_equal "August 22, 1944", PostHistory.source("watson").date
+    assert_includes PostHistory.source("watson").note, "lacks the month"
+
+    get history_explore_path
+    assert_select "#see-allen-records .px-records", text: /lobar pneumonia/
+    assert_equal "November 11, 1936", PostHistory.source("roll-entry").date
+    assert_select "#see-allen-records .px-notes a[href=?]", PostHistory.source("roll-entry").page_url
+    assert_select "[data-explorer-index]:not([hidden]) #source-roll-entry summary"
+    assert_select "#see-allen-flag .px-body", text: /mother.*1919.*sister.*1921/
+  end
+
+  test "the wedding notice, Army card and obituaries identify William Allen’s sister" do
+    notices = %w[1027898772 1028110937 291412603].map { |id| "https://www.newspapers.com/image/#{id}/" }
+    get history_story_path("allen-flag")
+    article = css_select("article").sole
+    notices.each { |url| assert article.at_css("a[href='#{url}']"), url }
+    assert_equal 2, article.css("a[href*='fold3.com']").size
+    text = article.text.squish
+    assert_includes text, "Two men stood guard there."
+    assert_match(/June 17, 1921.*June 18/, text)
+    assert_match(/Violet Kabot.*Violet Cabot.*Eva Allen/, text)
+    assert_match(/Violet Allen and Mike Cabot.*December 5, 1905/, text)
+    assert_includes text, "Eva Violet Allen Kabat"
+    assert_select "#source-manitowoc-visitors .ph-description", text: /Eva Violet Allen Kabat/
+    assert_select "article a[href=?]", history_explore_path(anchor: "see-allen-records")
+
+    get history_explore_path
+    panel = css_select("#see-allen-records").sole
+    citations = panel.css(".px-records dt a").pluck("href")
+    assert_equal notices, citations.grep(/newspapers/)
+    assert_equal 2, citations.grep(/fold3/).length
+    assert_match(/Violet Allen and Mike Cabot.*Violet Kabot.*Violet Cabot.*Eva Allen.*Eva Violet Allen/, panel.text.squish)
+    assert_select "#see-allen-records .px-body", text: /point to Eva Violet Allen Kabat.*Post 165/
+    assert_select "#see-allen-escort .px-body", text: /Two men stood guard there\./
+  end
+
+  test "the Sons’ dinner photograph connects the families and distinguishes the four newspaper dates" do
+    photograph = PostHistory.source("sons-dinner")
+    assert_equal "Published January 26, 1940", photograph.date
+    assert_equal "https://www.newspapers.com/image/1028112043/", photograph.page_url
+    assert_match(/More than 60 sons.*Jackie Delmore.*Dickie Anderley/, photograph.text)
+    assert_includes photograph.note, "January 18 banquet"
+    assert_includes photograph.note, "more than 130 fathers and sons"
+    get history_story_path("claytons")
+    article = css_select("article").sole
+    %w[1028107466 1028108918 1028111440 1028112043].each do |id|
+      assert article.at_css("a[href='https://www.newspapers.com/image/#{id}/']"), id
+    end
+    assert_match(/Christmas party on December 21.*January 18, 1940.*fathers were the guests/, article.text.squish)
+    assert_select "article a[href=?]", history_story_path("gavel")
+    assert_select "article a[href=?]", history_explore_path(anchor: "see-sons-dinner")
+    assert_select "article figure a.ph-picture[data-open-record=sons-dinner]", count: 1
+
+    get history_explore_path
+    assert_select "#see-claytons .px-action[href='#see-sons-dinner']"
+    assert_select "#see-sons-dinner .px-kicker", text: /January 18, 1940/
+    assert_select "#see-sons-dinner figcaption a[href=?]", photograph.page_url, text: /Reporter Photo/
+    assert_select "#see-sons-dinner .px-body", text: /Jackie Delmore.*Dickie Anderley.*devil’s food cake.*1934/
+    assert_select "#see-sons-dinner .px-action[href='#see-claytons-installation']"
+    assert_select "#see-sons-dinner .px-follow[href='#see-transport-oak']"
+    assert_select "#see-transport-oak .px-follow[href='#see-sons-dinner']"
+  end
+
+  test "the 1966 invitation leads to the Sons commander’s plea and the county jubilee" do
+    notice = PostHistory.source("vietnam-membership")
+    assert_equal "https://www.newspapers.com/image/1029161903/", notice.page_url
+    assert_includes notice.text, "Viet Nam Vets Are Accepted"
+    assert_includes notice.note, "national change in eligibility"
+    get history_story_path("vietnam")
+    assert_select "article figcaption a[href=?]", notice.page_url, text: notice.credit
+    assert_select "article a[data-open-record=vietnam-membership][data-region=?]", notice.detail[:bounds].join(" ")
+    text = css_select("article").sole.text.squish
+    assert_match(/You veterans in Two Rivers.*commander of Post 165.*Wisconsin commander W. H. Emanuel/, text)
+    assert_select "article p a[data-open-record=postcard-address]"
+    assert_select "#source-postcard-address .ph-transcription", text: /Co\. H\. 127 Inf\./
+    assert_match(/Company H, 127th Infantry.*October 9.*November 11, 1918.*November 11, 1968.*Squadron 165.*a cease fire in Vietnam/, text)
+    assert_match(/February 1969.*color guard.*county celebration of the American Legion’s 50th anniversary.*Mishicot/, text)
+    %w[1028130843 293690340 293739575].each do |id|
+      assert_select "article a[href=?]", "https://www.newspapers.com/image/#{id}/"
+    end
+
+    get history_explore_path
+    assert_select "#see-gonias .px-follow[href='#see-vietnam']"
+    assert_select "#see-claytons .px-follow[href='#see-vietnam-armistice']"
+    assert_select "#see-vietnam .px-action[href='#see-vietnam-panel']"
+    assert_select "#see-vietnam-panel .px-action[href='#see-vietnam-shedivy']"
+    assert_select "#see-vietnam-shedivy .px-action[href='#see-vietnam-armistice']"
+    assert_select "#see-vietnam [data-open-record=vietnam-membership][data-region]"
+    assert_select "#see-vietnam-armistice .px-body", text: /Squadron 165.*his own hope.*cease fire/
+    assert_select "#see-vietnam-armistice .px-records", text: /1918.*Post sponsored his squadron.*color guard/m
+    assert_select "#see-vietnam-armistice .px-action[href='#see-vietnam-inductees']"
+    assert_select "#see-vietnam-inductees .px-action[href='#see-vietnam-memorial']"
+    assert_select "#see-vietnam-armistice .px-follow[href='#see-postcard-address']"
+    assert_select "#see-postcard-address .px-follow[href='#see-vietnam-armistice']"
+  end
+
+  test "flag plans, the dedication and joint purchase have distinct newspaper pages" do
+    pages = %w[292841512 292843959 292843989].map { |id| "https://www.newspapers.com/image/#{id}/" }
+    get history_story_path("vietnam")
+    article = css_select("article").sole
+    pages.each { |url| assert article.at_css("a[href='#{url}']"), url }
+    text = article.text.squish
+    assert_match(/May 24.*Post 165.*Disabled American Veterans.*planned.*800 flags.*May 27.*six Two Rivers men/, text)
+    assert_match(/auxiliaries bought the monument together.*city landscaped.*VFW Post 1248.*accepted it for Two Rivers/, text)
+    assert_select "article a[href=?]", history_explore_path(anchor: "see-vietnam-memorial")
+
+    get history_explore_path
+    assert_select "#see-park-banners .px-follow[href='#see-vietnam-memorial']"
+    assert_select "#see-vietnam-memorial .px-kicker", text: /May 27, 1985/
+    assert_equal pages, css_select("#see-vietnam-memorial .px-records dt a").pluck("href")
+    assert_select "#see-vietnam-memorial .px-records dd", text: /planned more than 800/
+    assert_select "#see-vietnam-memorial .px-body", text: /Vietnam Veterans Memorial Park.*auxiliaries bought the monument together/
+    assert_select "#see-vietnam-memorial .px-follow[href='#see-banners-2024']"
+  end
+
+  test "photographs and map locations lead to the Post’s own work" do
+    get history_explore_path
+    assert_select "#see-city-hall-gonia a[href='#see-gonias']"
+    assert_select "#see-city-hall-clayton a[href='#see-claytons-detail']"
+    assert_select "#see-map-school a[href='#see-boys-state']"
+    assert_select "#see-gonias-laddie a[href='#see-open-meeting']"
+    assert_select "#see-open-meeting .px-chapter[href=?]", history_path(anchor: "early-years")
+    assert_select "#see-charter-call .px-action[href='#see-open-meeting']"
+    assert_select "#see-open-meeting .px-action[href='#see-memorial-motion']"
+    assert_select "#see-memorial-motion .px-follow[href='#see-park-banners']"
+    assert_select "#see-map-park a[href='#see-sports-show']"
+    assert_select "#see-map-park a[href='#see-banners-2024']"
+    assert_select "#see-boys-state .px-body", text: /Post 165 sponsored.*Koprowski.*Rotary sponsored.*Rocheleau/
+    assert_select "#see-boys-state-reports .px-body", text: /Post and Auxiliary officers/
+    assert_select "#see-blue-star .px-kicker", text: /Post 165 and Elks Lodge 1380/
+    assert_select "#see-banners-2024 .px-records", text: /Post 165 and VFW Post 1248/
+    assert_select "#see-record-drive a[href='#see-record-drive-scrap']"
   end
 
   test "numbered photographs have an equivalent name selector, native links and evidence for each person" do
@@ -197,12 +431,35 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     shared.each { |name| assert_includes css_select("article").sole.text, name }
   end
 
+  test "the publication date of the Forest View photograph is distinct from the day of the salute" do
+    photo = PostHistory.source("forest-salute")
+    assert_equal "Veterans Day observance, November 1960", photo.date
+    assert_equal "https://www.newspapers.com/image/1028294910/", photo.page_url
+    assert_includes photo.credit, "Two Rivers Reporter, Nov. 12, 1960, p. 12-M"
+    assert_match(/publication date.*Thursday.*Friday.*uncertain/, photo.note)
+    assert_match(/\[Handwritten\] Nov 12 1960.*At 11 a\.m\. Thursday/m, photo.text)
+    get history_story_path("forest-view")
+    assert_select "article figcaption a[href=?]", photo.page_url, text: photo.credit
+    assert_select "article p", text: /Veterans Day observance in November 1960/
+    assert_equal photo.text, css_select("#source-forest-salute .ph-transcription").sole.text
+
+    get history_explore_path
+    %w[claytons-detail thirteenth-salute forest-view forest-view-detail].each do |stop|
+      assert_select "#see-#{stop} .px-kicker", text: /November 1960/
+      assert_select "#see-#{stop} figcaption a[href=?]", photo.page_url, text: photo.credit
+    end
+  end
+
   test "the chronology and standalone chapters link to the same story or place" do
     get history_path
     links = {
       "robert-e-burns" => "postcard", "memorial-drive" => "map-road", "snow-festival" => "walsh-field",
       "wartime-two-rivers" => "map-school", "hamilton" => "hamilton", "homecoming" => "community-house",
-      "forest-view" => "map-forest", "veterans-day" => "city-hall"
+      "forest-view" => "map-forest", "veterans-day" => "city-hall",
+      "early-years" => "charter-call", "a-daughters-letter" => "postcard-unit",
+      "service-officer" => "mezera-camp", "sports-show" => "sports-show", "claytons" => "claytons-detail",
+      "boys-state" => "boys-state", "allen-flag" => "allen-flag", "post-commanders" => "gonias",
+      "vietnam" => "vietnam", "blue-star" => "blue-star", "park-banners" => "park-banners"
     }
     chronology = css_select("main").sole
     links.each do |slug, stop|
@@ -265,6 +522,11 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
 
   test "native document links and expandable notes are present before the search and reader load" do
     get history_path
+    STORIES.each do |story|
+      option = css_select("select[name=chapter] option[value='#{story.slug}']").sole
+      assert_equal story.related, option["data-related"].split
+      assert_not_empty story.references
+    end
     assert_select "form[role=search][hidden]" do
       assert_select "input[type=search][aria-controls=ph-results]"
       assert_select "select[name=chapter] option", count: STORIES.length + 1
@@ -289,6 +551,10 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
       assert_equal record.title, item.at_css("strong").text
       assert item.at_css("details summary")
       assert_includes item.at_css("details").text, record.credit
+      if record.page_url
+        assert_equal record.page_url, item.css(".ph-credit a").sole["href"]
+        assert_nil URI.parse(record.page_url).query
+      end
       assert_includes item.at_css("details").text, record.note
       assert_equal record.text, item.at_css(".ph-transcription").text if record.text
     end
@@ -406,6 +672,280 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     end
     get "/history/bugles.json"
     assert_response :not_found
+  end
+
+  test "the membership print leads to the work veterans did and the commander’s recollection" do
+    get history_story_path("membership-night")
+    assert_select "article img[alt*='gavel']"
+    assert_select "article a[data-open-record=schaden-members]"
+    assert_match(/poor night at the Post meeting/, css_select("article").sole.text)
+    assert_match(/Graves Registration and Building/, css_select("article").sole.text)
+    assert_match(/finance officer and Earl Daetz as commander/, css_select("article").sole.text)
+
+    get history_explore_path
+    assert_select "#see-membership-tv a[data-region][data-open-record=schaden-members]"
+    assert_select "#see-membership-officers a[href$='1028295219/']"
+    %w[central-park membership-memory].each do |id|
+      assert_select "#see-#{id} .px-notes a[href$='1028294335/']"
+      assert_select "#see-#{id} .px-body", text: /monument.*[Aa]nother year.*square.*hand brushes/
+    end
+  end
+
+  test "the two returning delegates and the county courthouse have their own school and Legion records" do
+    get history_explore_path
+    assert_select "#see-boys-state .px-image[data-open-record=junior-rotarians]"
+    assert_equal %w[koprowski-yearbook rocheleau-yearbook], css_select("#see-boys-state-reports .px-image").pluck("data-open-record")
+    assert_select "#see-boys-state-reports .px-body", text: /June 29.*July 7/
+    assert_select "#see-boys-state-reports a[href='#see-youth-government']"
+    assert_select "#see-youth-government .px-body", text: /Post 165 and Auxiliary Unit 165.*among the 107/
+    assert_select "#see-youth-government figcaption a[href$='#page=8']"
+  end
+
+  test "the car show, certificates and nomination lead to the specific public reports" do
+    get history_explore_path
+    assert_select "#see-car-show a[data-open-record=car-show-guard][data-region]"
+    assert_select "#see-car-show a[href='#see-vietnam-armistice']"
+    assert_select "#source-car-show-guard .ph-transcription", text: /Photo submitted by Post 165 Chaplin/
+    assert_select "#see-service-certificates .px-body", text: /Havlichek.*30 years.*Mott.*50/
+    assert_select "#see-wiesner a[href='#see-wiesner-peers']"
+    assert_select "#see-wiesner-peers .px-records a", count: 3
+
+    get history_story_path("wiesner")
+    assert_select "article a[href*='seehafernews.com']", text: /name forward/
+    assert_select "article a[href*='wilenet.widoj.gov']"
+    assert_select "article a[href*='legion.org']", text: /national Law Enforcement Officer/
+    assert_select "#source-wiesner-award .ph-credit", text: /Owen J. Bagwell/
+  end
+
+  test "the same installation records the speakers, officers and sheepshead players" do
+    get history_explore_path
+    assert_select "#see-boys-state-reports a[href='#see-july-cards']"
+    assert_select "#see-july-cards .px-notes a[href$='1028288424/']"
+    assert_select "#see-july-cards a[href='#see-membership-officers']"
+    assert_select "#source-joint-officers .ph-transcription", text: /Stueck.*Wisniewski.*Crabb.*sheepshead/
+  end
+
+  test "the Wisconsin Sons supplied the dogs and a local Legion member arranged the visit" do
+    get history_story_path("operation-alf")
+    assert_select "article img[alt*='stuffed dog']"
+    assert_match(/Wisconsin Sons.*Stephens picked up.*Post 165 family/, css_select("article").sole.text.squish)
+    assert_select "#source-alf-visit .ph-credit a[href$='#page=10']"
+    get history_explore_path
+    assert_select "#see-operation-alf a[href='#see-alf-children']"
+    assert_select "#see-alf-children a[href='#see-blue-star']"
+  end
+
+  test "dated reports are complete native links in reading order including multiple accounts in one year" do
+    get history_explore_path
+    ids = PostYears::REPORTS.pluck(:id)
+    assert_equal ids.uniq, ids
+    assert_equal ids.map { it.first(4) }.sort, ids.map { it.first(4) }
+    assert_equal ids, css_select("#years [data-year-report]").pluck("data-year-report")
+    assert_equal ids.map { |id| "#years-#{id}" }, css_select("#years nav a").pluck("href")
+    assert_equal ids, css_select(".py-dates option").pluck("value")
+    assert_equal ids.map { it.first(3) + "0s" }.uniq, css_select(".py-jump option").pluck("value")
+    assert_equal ids.uniq { it.first(4) }, PostYears::FIRST_IN_YEAR
+    assert_select "#years[data-start=?]", PostYears::START
+    pages = css_select("#years article").index_by { it["data-year-report"] }
+    PostYears::REPORTS.each do |item|
+      id = item.fetch(:id)
+      assert_match(/\A\d{4}-[a-z\d-]+\z/, id)
+      report = pages.fetch(id)
+      assert_not report.key?("hidden")
+      assert_equal item.fetch(:title), report.at_css("h3").text
+      assert_equal item.fetch(:body), report.at_css(".py-body").text
+      assert_includes item.fetch(:date), id.first(4)
+      assert item.key?(:image) || item[:records].present?, id
+      expected_notes = item[:image] && item[:records].present? ? 1 : 0
+      assert_equal expected_notes, report.css("details.py-notes").size, id
+      assert item.fetch(:records).any? unless item.key?(:image)
+      links = report.css("a").pluck("href")
+      assert_includes links, history_path(anchor: PostHistory.find(item.fetch(:chapter)).slug)
+      pair = item.fetch(:follow)
+      assert_equal 2, pair.length, id
+      assert_includes ids, pair.first
+      assert_not_equal id, pair.first
+      assert_equal "#years-#{pair.first}", report.at_css(".py-follow")["href"]
+      assert_includes links, "#see-#{item[:stop].first}" if item[:stop]
+      item.fetch(:records, []).each do |record|
+        assert_equal 3, record.size, id
+        assert_includes links, PostYears::REFERENCES.fetch(record.first.to_sym).fetch(:url)
+      end
+      if item[:image]
+        assert_equal item[:image], report.at_css(".py-image a")["data-open-record"]
+        assert_equal item[:caption], report.at_css(".py-image figcaption").text
+        page = PostHistory.source(item[:image]).page_url
+        assert_equal page, report.at_css(".py-image figcaption a")["href"] if page.present?
+      end
+    end
+  end
+
+  test "every document comparison opens the right region of each source and includes a text description" do
+    get history_explore_path
+    pairs = PostYears::REPORTS.filter_map { it[:pair]&.to_sym }.uniq
+    assert_equal pairs.sort, PostYears::PAIRS.keys.sort
+    PostYears::REPORTS.select { it[:pair] }.each do |report|
+      pair = PostYears::PAIRS.fetch(report.fetch(:pair).to_sym)
+      panel = css_select("#years-#{report[:id]} .py-pair").sole
+      assert_equal pair[:caption], panel.at_css("p").text
+      assert_equal 2, panel.css("a").size
+      assert_equal 2, pair.fetch(:pictures).size
+      panel.css("a").zip(pair.fetch(:pictures)).each do |link, picture|
+        source = PostHistory.source(picture.fetch(:image))
+        x, y, w, h = picture.fetch(:bounds)
+        assert [ x, y ].none?(&:negative?)
+        assert [ w, h ].all?(&:positive?)
+        assert_operator x + w, :<=, source.width
+        assert_operator y + h, :<=, source.height
+        assert_equal source.id, link["data-open-record"]
+        assert_equal image_path_for(source.image), link["href"]
+        assert_equal [ x, y, w, h ].join(" "), link["data-region"]
+        assert_equal picture.fetch(:alt), link.at_css("img")["alt"]
+        assert_includes link.text, picture.fetch(:label)
+      end
+    end
+  end
+
+  test "Pat Day’s photograph leads to the same opening and to the slip by the booklet" do
+    get history_explore_path
+    assert_select ".px-overview a.px-book[href='#years-1999-book']"
+    assert_select "#years-1999-book details.py-pair[open]"
+    assert_select "#years-1999-book .py-image [data-open-record=day-book]"
+    assert_equal %w[day-opening open-book], css_select("#see-book-opening .px-image").pluck("data-open-record")
+    assert_select "#see-book-commanders [data-open-record=five-commanders]"
+    assert_select "#see-book-historian .px-body", text: /Luke Taddy.*1991/
+    assert_select "#see-flags-1990 .px-notes a[href$='1029037122/']"
+    assert_select "#see-adjutant-1998 .px-notes a[href$='1029170156/']"
+    get history_story_path("big-book")
+    assert_select ".ph-opening [data-open-record=day-opening]"
+    assert_select ".ph-opening [data-open-record=open-book]"
+    assert_select "#source-day-book .ph-credit a[href$='291356417/']"
+    assert_select "blockquote", text: /We want to see it grow/
+    assert_select "#source-day-opening .ph-description", text: /quarter turn/
+  end
+
+  test "the Post and Sons are distinct in the two meetings and the cemetery coverage" do
+    get history_explore_path
+    assert_select "#see-sons-convention .px-body", text: /traveling trophy.*Loyalty Day/
+    assert_select "#see-sons-state-officers .px-body", text: /Americanism Trophy.*Achievement Trophy/
+    assert_select "#years-1972-invitation .py-body", text: /planned.*November 1/
+    assert_select "#years-1974-route .py-evidence a[href$='293635259/']"
+    assert_select "#see-pioneers-salute .px-image[data-open-record=salute-1977]"
+    assert_select "#see-pioneers-flags .px-body", text: /Taddy was there for Post 165.*Shimulunas.*Disabled American Veterans/
+    assert_select "#see-gavel-memory .px-body", text: /Mezera.*Château-Thierry/
+  end
+
+  test "the report finder uses every dated account and the linked account’s own photograph" do
+    %w[v1 v2].each do |edition|
+      Rails.configuration.x.public_site_edition = edition
+      get history_explore_path
+      assert_response :success
+      assert_select "#years-find nav a", count: PostYears::REPORTS.size
+      assert_select "a[data-find-report][href='#years-find'][hidden]", count: 1
+      assert_select ".py-search[hidden] form[role=search] input[type=search][aria-controls=py-found]", count: 1
+      assert_select ".py-search[hidden] [aria-live=polite][aria-atomic=true]", count: 1
+      assert_select ".py-empty a[href=?]", history_path(anchor: "collection")
+      links = css_select("#py-found li a")
+      assert_equal PostYears::REPORTS.reverse.map { |report| "#years-#{report.fetch(:id)}" }, links.pluck("href")
+      assert_equal PostYears::REPORTS.reverse.pluck(:title), links.map { |a| a.at_css("strong").text }
+      assert_equal PostYears::REPORTS.reverse.map { |entry| PostHistory.find(entry.fetch(:chapter)).label }, links.pluck("data-subject")
+      assert_equal PostYears::REPORTS.reverse.pluck(:date), links.map { |a| a.at_css("small").text }
+
+      expected = css_select("[data-record]").index_by { |record| record["data-record"] }
+      (links + css_select(".py-follow")).each do |link|
+        key = link["href"].delete_prefix("#years-")
+        source = PostYears::BY_ID.fetch(key)[:image]
+        img = link.at_css("img")
+        if source
+          assert_equal expected.fetch(source).at_css("img")["src"], img["src"], key
+          assert_empty img["alt"]
+          assert_equal "lazy", img["loading"]
+        else
+          assert_nil img
+        end
+      end
+    end
+  end
+
+  test "local records distinguish the partnership, endorsement and the council’s vote" do
+    assert_equal 1999, PostHistory.find("blue-star").year
+    get history_story_path("blue-star")
+    assert_select "article", text: /Elks revived the custom in 1996.*joined them in 1999.*endorsement came in 2002/m
+    assert_select "article a[href='https://www.newspapers.com/image/293371875/']", text: /8–0/
+    assert_select "article a[href='https://www.newspapers.com/image/293374523/']", text: /Gerald Wojta/
+    get history_explore_path
+    assert_select "#see-blue-star-behringers .px-image[data-open-record=blue-star-behringers]"
+    assert_select "#see-blue-star-city", text: /May 4.*photo illustration/m
+    assert_select "#see-blue-star-2010", text: /23 military families.*Wisconsin Blue Star Mothers/m
+    assert_select "#years-2010-banners .py-pair [data-region]", count: 2
+    assert_select "#years-2021-dedication", text: /4815 Memorial Drive.*Jeff Dawson/m
+    assert_select "#years-2024-roll", text: /planned to read 62 names/m
+    assert_select "#years-2025-subfest .py-pair [data-region]", count: 2
+  end
+
+  test "the drill squad handoff and the indoor service lead to three families" do
+    get history_story_path("drill-team")
+    %w[flag flag-caption rain-march rain-service gonia-1958 richard-walters clayton-owen].each do |id|
+      assert_select "article a[data-open-record=?]", id
+      assert_select "#source-#{id}"
+    end
+    assert_select "article", text: /six Gold Star mothers/i
+    get history_explore_path
+    assert_select "#see-drill-fathers a.px-action[href='#see-drill-rain']"
+    assert_select "#see-drill-after-rain a.px-action[href='#see-drill-sons']"
+    assert_select "#years-1954-drill .py-pair a[data-open-record=flag]"
+    assert_select "#years-1954-rain .py-body", text: /smaller procession/
+    assert_select "#years-1955-camp .py-body", text: /answer is to render service/
+    assert_select "#see-walters-detail", text: /Clayton/
+  end
+
+  test "the new speaker took his card on Tuesday and the photograph appeared on Thursday" do
+    get history_explore_path
+    assert_select "#see-city-manager .px-kicker", text: /February 2, 1960/
+    assert_select "#source-broucek-caption a[href='https://www.newspapers.com/image/1028284942/']"
+    assert_select "#see-city-manager .px-mount nav a", count: 4
+    assert_select "#see-city-manager-broucek h3", text: "Robert L. Broucek"
+    assert_select "#see-city-manager-president .px-kicker", text: "Community House · 1960"
+    assert_select "#years-1960-manager .py-image figcaption", text: /February 4/
+    assert_select "#years-1959-toys", text: /Auxiliary/
+    assert_select "#see-snow-schmitt .px-body", text: /Seventeen years later/
+    assert_select "#years-1986-county details.py-notes a[href='https://www.newspapers.com/image/1029030505/']"
+  end
+
+  test "a memorial and a museum proposal share one meeting report but have different outcomes" do
+    get history_explore_path
+    %w[1968-panel 1968-museum].each do |report|
+      assert_select "#years-#{report} a[href='https://www.newspapers.com/image/291589523/']"
+    end
+    assert_select "#years-1968-panel .py-pair [data-region]", count: 2
+    %w[blaha-wisconsin brefczynski-wisconsin].each do |id|
+      detail = PostHistory.source(id).detail
+      assert_select "#see-vietnam-panel .px-comparison a[data-open-record=?][data-region=?]", id, detail[:bounds].join(" "), text: detail[:label]
+    end
+    assert_select "#see-vietnam-panel .px-body", text: /former Two Rivers resident.*Madison.*38E/
+    assert_select "#see-museum-support .px-body", text: /locally built.*Groton.*1970/
+    assert_select "#years-1968-museum .py-follow[href='#years-2025-subfest']"
+    get history_story_path("vietnam")
+    assert_select "article p", text: /September 1968.*plans to contact.*service officer Joe Shedivy Jr/
+    assert_select "article p", text: /assigned.*Shedivy and Luke Taddy.*coffee/
+    assert_select "article a[href=?]", history_explore_path(anchor: "years-1970-skating")
+    assert_select "article p", text: /City Council president Joseph Shedivy Jr.*accepted it for Two Rivers/
+  end
+
+  test "the same people appear in different roles in later accounts" do
+    get history_explore_path
+    assert_select "#see-hopson-taps .px-body", text: /Gary Hopson, 11/
+    assert_select "#see-hopson-both .px-body", text: /Pioneers Rest.*Patrick Deprey.*Mishicot Road/
+    assert_select "#years-1967-patio .py-body", text: /Hirvela.*Gary Hopson.*sergeant at arms/
+    assert_select "#years-1968-burns .py-body", text: /intended to frame/
+    assert_select "#years-1968-mail [data-open-record=copeskey-senior]"
+    assert_select "#years-1969-oak-creek .py-body", text: /Hirvela.*adjutant/
+    assert_select "#years-1969-wheelchair a[href='https://www.newspapers.com/image/293548729/']"
+    assert_select "#years-1970-skating .py-body", text: /Daetz.*Bauknecht/
+    assert_select "#years-1970-park a[href='https://www.newspapers.com/image/293727620/']"
+    assert_select "#years-1971-parade", text: /Donald Taddy was to help his father/
+    assert_select "#years-1971-command .py-body", text: /installed Loren Loiselle/
+    assert_select "#years-2023-taps .py-body", text: /police honor guard.*VFW Post 1248 and American Legion Post 165/
   end
 
   private

@@ -1,7 +1,7 @@
 <section id="collection" class="ph-collection" tabindex="-1" aria-labelledby="collection-title">
   <div class="ph-collection-body">
     <div class="ph-collection-header">
-      <h2 id="collection-title"><%= single ? "Chapter sources" : "Photographs and documents" %></h2>
+      <h2 id="collection-title"><%= local_assigns[:title] || (single ? "Chapter sources" : "Photographs and documents") %></h2>
       <% if single %>
         <%= link_to "Search the full collection", history_path(anchor: "collection") %>
       <% else %>
@@ -29,7 +29,7 @@
           <select name="chapter" aria-controls="ph-results">
             <option value="">All chapters</option>
             <% PostHistory::STORIES.each do |story| %>
-              <%= tag.option story.label, value: story.slug %>
+              <%= tag.option story.label, value: story.slug, data: { related: story.related.join(" ") } %>
             <% end %>
           </select>
         </label>
@@ -55,7 +55,7 @@
           <details class="ph-source-details">
             <summary><%= source.text ? "Notes and text" : "Item notes" %></summary>
             <div class="ph-description">
-              <p class="ph-credit"><%= source.credit %></p>
+              <p class="ph-credit"><%= history_credit(source) %></p>
               <p><%= source.note %></p>
               <% if source.text %>
                 <h3><%= source.heading %></h3>
@@ -69,7 +69,11 @@
         </li>
       <% end %>
     </ul>
-    <p class="ph-no-results" hidden>No matching items. Try a surname on its own or clear the filters.</p>
+    <p class="ph-no-results" hidden>
+        No matching items. Try a surname on its own or clear the filters.
+        <%= link_to "Browse reports by year", history_explore_path(anchor: "years"),
+              data: { reports_by_year: PostYears::FIRST_IN_YEAR.join(" ") } %>
+      </p>
     <div class="ph-collection-footer">
       <a href="#post-history">Back to top ↑</a>
       <% unless single %><a href="#collection">Back to search ↑</a><% end %>

@@ -1,7 +1,7 @@
 # Curated records for the public site draft. No dependency on the private catalog.
 module PostHistory
   Source = Data.define(:id, :kind, :date, :title, :credit, :alt, :note,
-    :width, :height, :heading, :text, :chapter) do
+    :width, :height, :heading, :text, :chapter, :page_url, :detail) do
     def image = "history/#{id}.webp"
     def thumbnail = "history/#{id}-small.webp"
   end
@@ -16,7 +16,8 @@ module PostHistory
   STORIES = YAML.safe_load_file(Rails.root.join("config/post_history.yml")).fetch("chapters").map do |chapter|
     data = chapter.symbolize_keys
     data[:sources] = data.fetch(:sources).map do |source|
-      Source.new(**{ heading: nil, text: nil, chapter: data.fetch(:slug) }.merge(source.symbolize_keys))
+      defaults = { heading: nil, text: nil, chapter: data.fetch(:slug), page_url: nil, detail: nil }
+      Source.new(**defaults.merge(source.deep_symbolize_keys))
     end.freeze
     Story.new(**{ related: [] }.merge(data))
   end.freeze

@@ -1,4 +1,8 @@
 <nav class="ph-toc" aria-label="History chapters">
+  <%= link_to history_explore_path(anchor: "years"), class: "ph-year-link", data: { turbo: false } do %>
+    <span>Browse </span><%= PostYears::REPORTS.first.fetch(:id).first(4) %>–<%= PostYears::REPORTS.last.fetch(:id).first(4) %>
+    <%= render "public_site/history/icon", name: :link %>
+  <% end %>
   <details class="ph-picker" open>
     <summary>
       <span><%= render "public_site/history/icon", name: :list %> Contents</span>
@@ -14,8 +18,8 @@
       <% end %>
     </ol>
   </details>
-  <a href="#collection" class="ph-search-link">
+  <a href="#collection" class="ph-search-link" aria-label="Search the collection">
     <%= render "public_site/history/icon", name: :search %>
-    <span>Search <span class="ph-wide">the </span>collection</span>
+    <span>Search <span class="ph-wide">the </span><span class="ph-long">collection</span></span>
   </a>
 </nav>

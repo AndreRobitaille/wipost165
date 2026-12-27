@@ -5,17 +5,18 @@
       <h1><a href="#see-start">Explore Post 165 history</a></h1>
       <nav aria-label="Ways to explore">
         <a href="#see-map" data-map-entry><%= render "public_site/history/icon", name: :map %> 1954 map</a>
+        <a href="#years" data-years-entry>By year</a>
         <a href="#see-stories"><%= render "public_site/history/icon", name: :list %> All stories</a>
         <%= link_to history_path do %>
-          <span>Read the timeline</span><%= render "public_site/history/icon", name: :link %>
+          <span>Timeline</span><%= render "public_site/history/icon", name: :link %>
         <% end %>
       </nav>
     </header>
 
     <div class="px-overview">
       <div class="px-doors">
-        <% [["airman", "Military service", "Jack Anderberg’s 28 missions", "Meet the airman"],
-            ["walsh-field", "Around Two Rivers", "July snow at Walsh Field", "Where did the snow come from?"]].each do |key, group, title, action| %>
+        <% [["membership-night", "Inside the Post · 1958", "What brought a veteran back?", "Look around the table"],
+            ["wall-2019", "Two Rivers · 2019", "The flags beside the truck", "When The Wall That Heals passed through"]].each do |key, group, title, action| %>
           <% print = PostExploration.cover_for(key) %>
           <a class="px-door px-door-<%= key %>" href="#see-<%= key %>">
             <%= image_tag print.image, width: print.width, height: print.height, alt: "", fetchpriority: "high" %>
@@ -27,6 +28,19 @@
           </a>
         <% end %>
       </div>
+      <a href="#years-1999-book" class="px-book">
+        <span class="px-book-photos">
+          <% %w[day-book open-book].each do |id| %>
+            <% print = PostHistory.source(id) %>
+            <%= image_tag print.thumbnail, width: print.width, height: print.height, alt: "", decoding: "async" %>
+          <% end %>
+        </span>
+        <span class="px-book-title">
+          <span class="px-kicker">The Post scrapbook · 1999 and 2026</span>
+          <span>The book Pat Day wanted Two Rivers to see</span>
+        </span>
+        <span class="px-door-action">Compare the pages <span aria-hidden="true">→</span></span>
+      </a>
       <%= render "public_site/history/directory" %>
     </div>
 
@@ -36,11 +50,12 @@
         <%= render "public_site/history/experience", story: story %>
       <% end %>
     </div>
+    <%= render "public_site/history/years" %>
   </post-explore>
 
-  <%# Reuse the original reader. Without scripts every story and source link still works. %>
-  <div hidden data-explorer-index>
-    <%= render "public_site/history/collection", sources: PostHistory::SOURCES, single: true %>
+  <%# A copied #source-… address can also reveal its document without the dialog. %>
+  <div data-explorer-index>
+    <%= render "public_site/history/collection", sources: PostHistory::SOURCES, single: true, title: "Selected document" %>
   </div>
   <%= render "public_site/history/viewer" %>
 </post-history>

@@ -1,7 +1,7 @@
 <div class="px-roster">
   <% people.each_with_index do |person, i| %>
     <section id="see-<%= person[:id] %>" data-person="<%= person[:id] %>" tabindex="-1">
-      <p class="px-kicker"><%= story[:id] == "city-hall" ? "City Hall · 1956" : "Community House · 1946" %></p>
+      <p class="px-kicker"><%= story.fetch(:roster_label) %></p>
       <h3 tabindex="-1"><%= person[:name] %></h3>
       <p class="px-body"><%= person[:description] %></p>
       <a class="px-follow" href="#see-<%= person[:to] %>"><%= person[:link] %> <span aria-hidden="true">→</span></a>
