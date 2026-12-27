@@ -1,6 +1,6 @@
 # History of Post 165
 
-December 27, 2026 · Fieldwork review following v5
+December 27, 2026 · The scrapbook and later accounts from Two Rivers
 
 These stories start with the Post’s scrapbook and draw on local newspapers,
 Army records, council minutes and other accounts from Two Rivers.

@@ -15,9 +15,11 @@ daily life in Two Rivers meet. A visitor on **About the Post** should see
 
 Keep the chronological sidebar, direct links to people and events,
 searchable collection and enlarged view that returns readers to their
-place. The history page introduces the source once near the opening.
-“These stories draw on a scrapbook kept by Post 165 in Two Rivers.”
-Keep that qualification off About.
+place. Use `PublicSiteHelper::HISTORY_SCOPE` for the short source note
+on History. Keep it off About. On Explore, preserve the direct paths
+from the 1954 map, By year and All stories back to the timeline.
+Use the printed date of a report and identify the date of its
+photograph separately when they differ.
 
 Andre requested plain local-history prose and the original photographs.
 Identify people, places, dates and the source of an account. Keep the
