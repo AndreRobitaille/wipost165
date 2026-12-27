@@ -725,13 +725,37 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "#source-joint-officers .ph-transcription", text: /Stueck.*Wisniewski.*Crabb.*sheepshead/
   end
 
-  test "the Wisconsin Sons supplied the dogs and a local Legion member arranged the visit" do
+  test "the Wall escort leads from the photographs in Two Rivers to the names on Panel 38E" do
+    get history_explore_path
+    assert_select "#see-wall-2019 .px-action[href='#see-wall-escort']"
+    assert_select "#see-wall-escort .px-body", text: /Patty Schnorr.*riders.*1968/
+    assert_select "#see-wall-escort [data-open-record=wall-neighbors][data-region]"
+    assert_select "#see-wall-escort .px-notes a[href*='wbay.com']"
+    assert_select "#see-wall-escort .px-follow[href='#see-vietnam-panel']"
+    assert_select "#years-2019-wall a[href='#see-wall-2019']", text: /motorcycle escort/
+
+    get history_story_path("vietnam")
+    assert_select "article a[data-open-record=wall-neighbors]", text: /Joshua Clark/
+    assert_select "article", text: /Patty Schnorr.*Chapter 731/m
+  end
+
+  test "the council's five poppy stops and the Memorial Day program remain separate events" do
+    get history_explore_path
+    assert_select "#see-buddy-poppy-council .px-body", text: /five stops.*Post 1248.*Post 165/
+    assert_select "#years-2023-poppies .py-body", text: /VFW Post 1248.*American Legion Post 165/
+    assert_select "#years-2024-roll .py-body", text: /planned to read 62 names/
+    assert_select "#source-poppies-council .ph-credit a[href$='#page=3']"
+  end
+
+  test "the Wisconsin Sons supplied the dogs and the Post 165 family visited the children" do
     get history_story_path("operation-alf")
     assert_select "article img[alt*='stuffed dog']"
-    assert_match(/Wisconsin Sons.*Stephens picked up.*Post 165 family/, css_select("article").sole.text.squish)
+    assert_match(/Mark Grams.*Post 165 family.*Wisconsin Sons.*back at school/i, css_select("article").sole.text.squish)
     assert_select "#source-alf-visit .ph-credit a[href$='#page=10']"
     get history_explore_path
     assert_select "#see-operation-alf a[href='#see-alf-children']"
+    assert_select "#see-alf-children .px-body", text: /Wisconsin Sons.*stuffed dogs.*school/
+    assert_select "#years-2023-family .py-body", text: /Post 165 family.*Wisconsin Sons/
     assert_select "#see-alf-children a[href='#see-blue-star']"
   end
 

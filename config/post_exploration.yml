@@ -410,8 +410,8 @@ references:
   wallclark:
     label: "Joshua Clark · Herald Times Reporter, September 12, 2019, p. A1"
     url: "https://www.newspapers.com/image/602406154/"
-  wallstephens:
-    label: "Kati Anderson interviews PJ Stephens · WBAY, September 10, 2019"
+  wallnews:
+    label: "Kati Anderson · The Wall That Heals in Manitowoc · WBAY, September 10, 2019"
     url: "https://www.wbay.com/content/news/The-Wall-That-Heals-on-display-in-Manitowoc-this-week--559997141.html"
   wallhost:
     label: "Loana Hoylman · The VVA Veteran, November/December 2019"
@@ -967,7 +967,7 @@ stories:
       - id: buddy-poppy-council
         time: "Two Rivers City Council · May 15, 2023"
         heading: "The same two grocery stores"
-        text: "VFW representative Pamela Stephens offered poppies to the City Council. Its minutes named Post 1248 and Post 165. Look at the planned stops. Pick ’n Save, Piggly Wiggly and Shoreline Credit Union had all been on the list in 2019, too."
+        text: "The May 2023 City Council minutes list five stops for VFW Post 1248 and American Legion Post 165. Pick ’n Save and Piggly Wiggly were both on the 2019 list, too. So was Shoreline Credit Union."
         image: poppies-council
         via: poppies23
         also: poppies2019
@@ -1763,18 +1763,18 @@ stories:
         cite: wall-neighbors
         via: wallroute
         also: wallclark
-        references: [wallstephens]
-        prompt: "What did the Post commander remember that day?"
+        references: [wallnews]
+        prompt: "Who answered the call for flags?"
         follow: [vietnam-memorial, Six Two Rivers families at the 1985 dedication]
-      - id: wall-stephens
-        time: "September 10, 2019 · The commander’s words"
-        heading: "Why PJ Stephens enlisted"
-        text: "Post 165 commander PJ Stephens told WBAY she was in junior high when she saw how returning Vietnam veterans were treated. Her determination that “those Vietnam vets would be accepted” helped lead her to enlist."
+      - id: wall-escort
+        time: "Two Rivers · September 10, 2019"
+        heading: "The view from the curb"
+        text: "At lower right, Patty Schnorr of Two Rivers waves an American flag. At left, the riders lead the truck carrying a replica of the Vietnam Veterans Memorial. On the Wall in Washington, two men Post 165 honored together in 1968 share a panel."
         image: wall-neighbors
         detail: { label: "See the riders and Patty Schnorr waving a flag", bounds: [4, 1720, 1556, 519] }
-        via: wallstephens
-        also: wallclark
-        references: [wallhost]
+        via: wallclark
+        also: wallhost
+        references: [wallnews, marchpost68, wallpanel]
         follow: [vietnam-panel, Two names on Panel 38E in Washington]
     links:
       - to: "gonias"
@@ -2285,16 +2285,16 @@ stories:
       - id: "operation-alf"
         time: "Two Rivers · December 2023"
         heading: "Ten hours from Tennessee"
-        text: "At a restaurant in Two Rivers, Air Force retiree Pam Stephens ran into Post 165 member Mark Grams and his daughter. A tornado had hit her neighborhood while her husband was deployed. She’d made the drive with three children, two cats and a dog."
+        text: "After a tornado hit her Tennessee neighborhood, Kim drove home to Two Rivers with three children, two cats and a dog. Her husband was deployed with the Army. Her father, Mark Grams, was a retired Marine gunnery sergeant and a member of Post 165."
         image: "alf-pup"
         cite: "alf-visit"
         via: "alfpost"
         also: "alfstorm"
-        prompt: "Who did Stephens call on?"
+        prompt: "What did the children tell their classmates?"
       - id: "alf-children"
         time: "Post 165 and the Wisconsin Sons"
-        heading: "What the children told their classmates"
-        text: "Stephens, a local Legion member, called the Wisconsin Sons of The American Legion. They supplied stuffed dogs. She picked them up and arranged for the Post 165 family to visit. Back at school, the children bragged about how many people had come to see them."
+        heading: "A visit from the Post 165 family"
+        text: "The Wisconsin Sons of The American Legion supplied stuffed dogs through Operation A.L.F. When the children got back to school, they bragged about how many people had come to give them their dogs."
         image: "alf-visit"
         cite: "alf-pup"
         via: "alfpost"

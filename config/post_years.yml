@@ -1170,7 +1170,7 @@ reports:
     image: wall-2019
     caption: "Joshua Clark, USA TODAY NETWORK-Wisconsin, Herald Times Reporter, September 12, 2019, p. A1"
     document: [wall-neighbors, See all three front-page photographs]
-    stop: [wall-2019, The flags and the commander’s words]
+    stop: [wall-2019, The Post’s colors and the motorcycle escort]
     chapter: vietnam
     follow: [1968-plea, Dean Hirvela wrote about families waiting at home]
   - id: 2020-wayside
@@ -1235,10 +1235,10 @@ reports:
     date: May 15, 2023
     label: Poppies
     title: Poppies at City Hall
-    body: Pamela Stephens offered poppies to members of the Two Rivers City Council. The minutes name both VFW Post 1248 and American Legion Post 165. That month shoppers could look for the volunteers at Pick ’n Save, Piggly Wiggly and three other stops in town.
+    body: Poppies came to the Two Rivers City Council nine days before the sale was due to begin. The minutes name VFW Post 1248 and American Legion Post 165. Shoppers could look for volunteers at Pick ’n Save, Piggly Wiggly and three other stops in town.
     records:
       - [poppies23, Two posts, The minutes name the posts and list five locations for May 24–29.]
-      - [poppies24, The following spring, The city identified Stephens as a Legion member and offered council members another opportunity to donate.]
+      - [poppies24, The following spring, Council members could make a donation for a poppy at the May 6 meeting.]
       - [poppies25, A visit from the Auxiliary, In 2025 the council adopted a Poppy Day proclamation.]
     chapter: buddy-poppies
     stop: [buddy-poppies, A poppy for the city manager in 1987]
@@ -1258,10 +1258,10 @@ reports:
     date: December 2023
     label: An Army family
     title: Ten hours from Tennessee
-    body: A tornado hit their neighborhood while their father was deployed. Three children came to Two Rivers with their mother. Legion member Pam Stephens arranged a visit from the Post 165 family and picked up stuffed dogs from the Wisconsin Sons of The American Legion.
+    body: After a tornado struck their Tennessee neighborhood, three children came to Two Rivers with their mother. Their father was deployed with the Army. The Post 165 family paid a visit, and the children received stuffed dogs from the Wisconsin Sons of The American Legion.
     image: alf-visit
     caption: Badger Legionnaire, February/March 2024, p. 10
-    stop: [operation-alf, How a chance meeting led to the visit]
+    stop: [operation-alf, What the children told their classmates]
     chapter: operation-alf
     follow: [2003-visit, A visit to the parents of a Navy captain]
   - id: 2024-courthouse
@@ -1289,7 +1289,7 @@ reports:
     date: May 27, 2024
     label: Honor roll
     title: The names before the parade
-    body: Post 165’s Pamela Stephens told the City Council to expect bells at 8:30 and the parade at nine. The city and the Post planned to read 62 names at the Soldiers Monument. Two Rivers police officers attended the bell ceremony and presented the colors that morning.
+    body: The Memorial Day program called for bells at 8:30 and the parade at nine. The city and Post 165 planned to read 62 names at the Soldiers Monument. Two Rivers police officers attended the bell ceremony and presented the colors that morning.
     records:
       - [roll24, At the Soldiers Monument, The paper gives the size of the roll and separates this service from the noon one at Vietnam Veterans Park.]
       - [police24, From the police color guard, The officers described the bells before the parade.]

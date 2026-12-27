@@ -125,6 +125,12 @@ without publisher calls. The query string cannot select a source file.
 
 ### Editing the history
 
+Start with the [standing instructions](../AGENTS.md#post-history-and-public-copy).
+Review the same event in the timeline, the individual chapter, Explore,
+By year and the source viewer. Preserve historical transcriptions and scans.
+If a frame address changes, resolve the old fragment in `showStop` before
+lookup. Use the current address in the page and in new links.
+
 1. Check the [fact notes](public-page-facts.md#7-about-the-post) and record
    the evidence for new claims. Preserve uncertainty about dates and
    attribution beside the relevant passage. The long read, its description
