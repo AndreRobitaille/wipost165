@@ -1,8 +1,9 @@
 # History of Post 165
 
-December 27, 2026 · Approved for publication
+December 27, 2026 · The scrapbook and later accounts from Two Rivers
 
-These stories draw on a scrapbook kept by Post 165 in Two Rivers.
+These stories start with the Post’s scrapbook and draw on local newspapers,
+Army records, council minutes and other accounts from Two Rivers.
 Keep the page title and navigation independent of the source collection.
 The first audience is veterans who have yet to visit the Post. Neighbors
 should also find familiar places and events in the history of Two Rivers.
@@ -13,7 +14,31 @@ should also find familiar places and events in the history of Two Rivers.
   history** at `/history/explore` and to the timeline at `/history`.
   The namesake section links to Burns’s postcard. His chapter remains
   available at `/history#robert-e-burns`.
-- **Explore Post 165 history** opens with military service and Walsh Field.
+- **Explore Post 165 history** opens with a 1958 discussion about
+  membership and the Post’s colors beside The Wall That Heals in 2019.
+  Below the photographs, compare the newspaper picture of Pat Day
+  holding the Big Book of Facts in 1999 with the same pages today.
+  Open John Mezera’s advice at `/history/explore#see-service-officer`
+  or the Sports Show tank at `/history/explore#see-sports-show`.
+  At `/history/explore#see-charter-call` read two invitations and find
+  the council motion five columns away on the second page.
+  At `/history/explore#see-allen-flag` read the flag paragraph, follow
+  the Post to the depot and compare the Army card with the wedding
+  notice and obituaries at `/history/explore#see-allen-records`.
+  From `/history/explore#see-sons-dinner` follow Dickie Anderley to
+  the gavel his father gave the Post.
+- **Vietnam** at `/history#vietnam` links a 1966 invitation to the words
+  of the Sons’ commander in 1968 and the 1985 memorial in Two Rivers.
+  Enter from the Gonia story, the Claytons or the cemetery account.
+  The March 1968 account leads to two entries on the Wisconsin casualty
+  list. The service officer’s name in a 1960 caption leads to his
+  Veterans Day advice in 1968 and the ceremony at the park in 1985.
+- **By year** at `/history/explore#years` gives a second route through
+  the later decades. Try `#years-1968-museum` followed by
+  `#years-2025-subfest`. The finder at `#years-find` accepts a topic,
+  name, decade or year. Reports and comparison pictures are ordinary
+  links without scripts. The timeline sidebar remains chronological.
+- **Find a story** in the directory or open a photograph.
   Search **All stories** for a person, place or unit. At
   `/history/explore#see-community-house-culligan`, follow Clarence Culligan
   from the Community House photograph to the City Hall detail ten years
@@ -24,7 +49,8 @@ should also find familiar places and events in the history of Two Rivers.
   at Walsh Field. The map gives approximate locations and links to the
   original USGS sheet. Its local image is separate from the collection.
 - **Washington High** at `/history/explore#see-map-school` links to
-  Edgar Hetue’s Pearl Harbor account and two classmates from 13th Street.
+  Badger Boys State, Edgar Hetue’s Pearl Harbor account and two
+  classmates from 13th Street.
   At `/history/explore#see-thirteenth`, follow George Watson to his company
   or compare the reports at `/history/explore#see-thirteenth-pallbearers`.
   The portraits show Roy Krenke and George Watson. The funeral reports
@@ -52,16 +78,16 @@ photograph or document with its caption. Keep uncertain dates and attributions
 visible beside the claim. The [fact notes](../../public-page-facts.md#7-about-the-post)
 record how the sources support each account.
 
-## Publication and review
+## Editorial practice
 
-The Post cleared the reviewed web renditions and readings for publication,
-including the historical addresses and lists in the selection. The master
-archive stays separate and read-only. Keep original scans, the working
-catalog, raw transcription files and current membership lists private.
-Check rights, attribution, visible details and embedded metadata for each
-addition.
-The [local instructions](../../development.md#post-history) describe the
-asset and export boundaries.
+Select a passage for what it shows about the Post. Credit the paper,
+issue date, page and provider and link the page. A photograph of an
+earlier occasion needs its own date. Use a meeting notice for what
+was planned and a follow-up for what happened. The
+[editing guide](../../development.md#editing-the-history) describes
+the image pairs, reading text, close-ups and linked records.
+
+## Earlier v5 review and screenshots
 
 The private preview is a fixed copy of rendered pages and their assets.
 Its `/review` address sends a temporary, uncached redirect to `/history`.
@@ -77,7 +103,7 @@ not serve the screenshots or working files.
 | Navy photograph | `edition-pearl-harbor-channel-{desktop,mobile}.png` |
 | 13th Street | `edition-{thirteenth,thirteenth-pallbearers}-{desktop,mobile,compact}.png` |
 
-## Local verification on December 27
+## Earlier v5 verification on December 27
 
 The two menus passed keyboard, focus, touch, skip link and Back checks.
 The layout checks covered 43 widths from 320 to 1920 pixels per edition.

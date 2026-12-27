@@ -1,4 +1,4 @@
-<p>In September 1945 the Post welcomed <%= render "public_site/history/link", id: "eleven-inducted", label: "eleven veterans of World War II" %> into its membership. John Mezera, who had served as Post commander in 1928, conducted the program.</p>
+<p>In September 1945 the Post welcomed <%= render "public_site/history/link", id: "eleven-inducted", label: "eleven veterans of World War II" %> into its membership. <%= link_to "John Mezera", single ? history_story_path("service-officer") : "#service-officer" %>, who had served as Post commander in 1928, conducted the program.</p>
 
 <p>The next summer the city and town of Two Rivers planned a reception at the Hamilton Community House for some 600 returning veterans. The <%= render "public_site/history/link", id: "welcome", label: "August 3, 1946, edition of the Two Rivers Reporter" %> announced music by the Hamilton Band and barbershop singing by the Inter-City Quartet. Each veteran was to receive a pocket piece to commemorate the occasion.</p>
 

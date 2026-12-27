@@ -1,6 +1,6 @@
 <% source = PostHistory.source(id) %>
 <figure class="ph-figure <%= local_assigns[:style] %>">
-  <%= link_to image_path(source.image), class: "ph-picture", data: { open_record: id },
+  <%= link_to image_path(source.image), class: "ph-picture", data: { open_record: id, region: source.detail&.fetch(:bounds)&.join(" ") },
         aria: { label: "Enlarge #{source.title}" } do %>
     <%= image_tag (local_assigns[:small] ? source.thumbnail : source.image),
           width: source.width, height: source.height, alt: source.alt,
@@ -8,5 +8,5 @@
           fetchpriority: local_assigns[:priority] ? "high" : nil, decoding: "async" %>
     <span class="ph-enlarge"><%= render "public_site/history/icon", name: :expand %></span>
   <% end %>
-  <figcaption><%= caption %></figcaption>
+  <figcaption><%= local_assigns[:caption] || history_credit(source) %></figcaption>
 </figure>

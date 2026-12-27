@@ -95,6 +95,14 @@ class PostHistory extends HTMLElement {
       if (links[current].hasAttribute("aria-current")) return
       links.forEach(link => link.removeAttribute("aria-current"))
       links[current].setAttribute("aria-current", "location")
+      // Keep the active year in view without moving the article or taking focus.
+      if (!narrow.matches && picker.open && !picker.contains(document.activeElement)) {
+        const list = picker.querySelector("ol")
+        const box = list.getBoundingClientRect()
+        const active = links[current].getBoundingClientRect()
+        if (active.top < box.top) list.scrollTop += active.top - box.top
+        if (active.bottom > box.bottom) list.scrollTop += active.bottom - box.bottom
+      }
     }
     const schedule = () => { this.frame ||= requestAnimationFrame(highlight) }
     this.listen(window, "scroll", schedule, { passive: true })
@@ -106,13 +114,17 @@ class PostHistory extends HTMLElement {
     const form = this.querySelector(".ph-filters")
     if (!form) return
     form.hidden = false
+    const reports = this.querySelector("[data-reports-by-year]")
+    const dated = reports.dataset.reportsByYear.split(" ")
     const apply = () => {
       const fields = new FormData(form)
       const terms = normalize(fields.get("q")).split(" ").filter(Boolean)
       const type = fields.get("kind")
       const chapter = fields.get("chapter")
+      // Chapter sources include documents shared with other chapters.
+      const related = form.elements.chapter.selectedOptions[0]?.dataset.related?.split(" ") || []
       this.filtered = this.all.filter(item => {
-        const match = (!type || type === item.kind) && (!chapter || item.chapter === chapter)
+        const match = (!type || type === item.kind) && (!chapter || item.chapter === chapter || related.includes(item.id))
           && terms.every(term => item.index.includes(term))
         item.node.hidden = !match
         matchedExcerpt(item, terms)
@@ -122,6 +134,12 @@ class PostHistory extends HTMLElement {
       const total = this.all.length
       this.querySelector("[data-count]").textContent = n === total ? total + " items" : n + " of " + total + " items"
       this.querySelector(".ph-no-results").hidden = n > 0
+      if (!n) {
+        const year = fields.get("q").trim()
+        const match = year.length === 4 && dated.find(id => id.startsWith(year + "-"))
+        reports.hash = match ? "#years-" + match : "#years"
+        reports.textContent = match ? "See reports from " + year : "Browse reports by year"
+      }
     }
     this.listen(form, "input", apply)
     this.listen(form, "change", apply)
@@ -150,12 +168,12 @@ class PostHistory extends HTMLElement {
       this.returnTo = anchor
       this.returnY = scrollY
       this.order = anchor.closest("[data-record]") ? this.filtered : this.all
-      const story = anchor.closest("[data-story]")
+      const story = anchor.closest("[data-story], [data-year-report]")
       if (story) {
         const records = [...story.querySelectorAll("[data-open-record]")].map(link => link.dataset.openRecord)
         this.order = [...new Set(records)].map(id => this.items.get(id)).filter(Boolean)
       }
-      this.choose(item, true)
+      this.choose(item, true, anchor.dataset.region?.split(" ").map(Number))
     })
     this.listen(dialog, "cancel", event => { event.preventDefault(); this.closeReader() })
     this.listen(dialog, "click", event => {
@@ -181,7 +199,7 @@ class PostHistory extends HTMLElement {
     })
 
     this.observer = new ResizeObserver(() => {
-      if (dialog.open && this.current) this.fit(this.widthMode)
+      if (dialog.open && this.current) this.fit(this.widthMode, this.region)
     })
     this.observer.observe(this.pan)
     this.setupPan()
@@ -189,11 +207,11 @@ class PostHistory extends HTMLElement {
 
   // Only the first choice creates a browser entry. Paging through the viewer
   // changes the current address, so Back always returns to the reading place.
-  choose(item, first) {
+  choose(item, first, region) {
     const method = first ? "pushState" : "replaceState"
     const state = { ...history.state, postHistoryViewer: first || Boolean(history.state?.postHistoryViewer) }
     history[method](state, "", "#source-" + item.id)
-    this.show(item)
+    this.show(item, region)
   }
 
   showFromAddress() {
@@ -228,7 +246,7 @@ class PostHistory extends HTMLElement {
     if (item) this.choose(item, false)
   }
 
-  show(item) {
+  show(item, region) {
     this.current = item
     const dialog = this.dialog
     const index = this.order.indexOf(item)
@@ -243,17 +261,31 @@ class PostHistory extends HTMLElement {
     this.photo.src = item.url
     if (!dialog.open) dialog.showModal()
     dialog.querySelector(".ph-info").scrollTop = 0
-    this.fit()
+    this.fit(false, region)
   }
 
-  fit(width = false) {
+  fit(width = false, region = null) {
     this.widthMode = width
+    this.region = region
     const { width: w, height: h } = this.current
     const available = Math.max(1, this.pan.clientWidth - 24)
     this.base = Math.min(available / w, Math.max(1, this.pan.clientHeight - 24) / h, 1.5)
     this.maximum = Math.max(5, 2 / this.base, available / (w * this.base))
-    this.resize(width ? available / (w * this.base) : 1)
-    this.pan.scrollTo(0, 0)
+    if (region) {
+      // Coordinates refer to the full, unaltered image. Fit restores the whole page.
+      const [x, y, rw, rh] = region
+      const scale = Math.min(available / rw, Math.max(1, this.pan.clientHeight - 24) / rh)
+      this.resize(scale / this.base)
+      const pane = this.pan.getBoundingClientRect()
+      const photo = this.photo.getBoundingClientRect()
+      this.pan.scrollBy(
+        photo.left + (x + rw / 2) * photo.width / w - pane.left - pane.width / 2,
+        photo.top + (y + rh / 2) * photo.height / h - pane.top - pane.height / 2
+      )
+    } else {
+      this.resize(width ? available / (w * this.base) : 1)
+      this.pan.scrollTo(0, 0)
+    }
   }
 
   resize(factor) {
@@ -267,6 +299,7 @@ class PostHistory extends HTMLElement {
 
   zoom(factor, x, y) {
     this.widthMode = false
+    this.region = null
     const bounds = this.pan.getBoundingClientRect()
     const before = this.photo.getBoundingClientRect()
     x ??= bounds.left + bounds.width / 2
@@ -322,6 +355,7 @@ class PostExplore extends HTMLElement {
     this.targets = new Map([...this.querySelectorAll("[data-stop], [data-person]")].map(node => ["#" + node.id, node]))
     this.visited = new Set()
     this.setupMap()
+    this.setupYears()
     this.setupIndex()
     this.querySelectorAll(".px-mount nav").forEach(nav => {
       nav.hidden = false
@@ -335,7 +369,7 @@ class PostExplore extends HTMLElement {
       if (event.target.matches(".px-chooser select")) this.go("#see-" + event.target.value, true)
     })
     this.listen(this, "click", event => {
-      const link = event.target.closest("a[href^='#see-']")
+      const link = event.target.closest("a[href^='#see-'], a[href^='#years']")
       if (!link || event.defaultPrevented || event.button !== 0 || this.modified(event)) return
       event.preventDefault()
       if (link.hash === "#see-stories" || link.hash === "#see-start") this.clearQuery()
@@ -361,7 +395,7 @@ class PostExplore extends HTMLElement {
     this.listen(window, "hashchange", () => {
       if (location.hash.startsWith("#source-")) return
       if (this.hash !== location.hash) {
-        const restore = (this.page || !this.map.hidden) && ["", "#see-start", "#see-stories"].includes(location.hash)
+        const restore = (this.page || !this.map.hidden || !this.years.hidden) && ["", "#see-start", "#see-stories"].includes(location.hash)
         this.showStop(location.hash)
         if (restore && Number.isFinite(this.overviewY)) {
           cancelAnimationFrame(this.frame)
@@ -387,9 +421,184 @@ class PostExplore extends HTMLElement {
   }
 
   go(hash, keepControl = false) {
-    if (!this.entrance.hidden && (this.targets.has(hash) || this.places.has(hash))) this.overviewY = scrollY
+    if (!this.entrance.hidden && (this.targets.has(hash) || this.places.has(hash) || this.byDate.has(hash))) this.overviewY = scrollY
     if (location.hash !== hash) history.pushState({ ...history.state, postHistoryViewer: false }, "", hash)
     this.showStop(hash, keepControl)
+  }
+
+  setupYears() {
+    this.years = this.querySelector("#years")
+    this.yearEntry = this.querySelector("[data-years-entry]")
+    this.reports = [...this.years.querySelectorAll("[data-year-report]")]
+    this.byDate = new Map(this.reports.map(node => ["#" + node.id, node]))
+    this.byDate.set("#years", this.byDate.get("#years-" + this.years.dataset.start))
+    this.picker = this.years.querySelector(".py-dates select")
+    this.decade = this.years.querySelector(".py-jump select")
+    this.setupYearSearch()
+    this.decade.hidden = false
+    this.listen(this.decade, "change", () => {
+      const group = this.picker.querySelector('optgroup[label="' + this.decade.value + '"]')
+      this.go("#years-" + group.querySelector("option").value, true)
+    })
+    this.listen(this.picker, "change", () => this.go("#years-" + this.picker.value, true))
+    this.years.querySelectorAll("[data-step]").forEach(button => {
+      this.listen(button, "click", () => this.stepYear(Number(button.dataset.step), true))
+    })
+    this.years.querySelector(".py-dates").hidden = false
+    // When leaving for a chapter or an issue, preserve the actual link for Back.
+    this.listen(this.years, "click", event => {
+      const link = event.target.closest(".py-actions a[href^='/history#'], .py-evidence a, .py-image figcaption a")
+      if (!link || event.defaultPrevented || this.modified(event) || event.button !== 0) return
+      history.replaceState({ ...history.state, reportReturn: [this.picker.value, link.href] }, "")
+    })
+    this.listen(this.years, "keydown", event => {
+      if (!this.finder.hidden || this.modified(event) || event.target.closest("select") || event.defaultPrevented) return
+      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return
+      event.preventDefault()
+      this.stepYear(event.key === "ArrowRight" ? 1 : -1)
+    })
+  }
+
+  setupYearSearch() {
+    const button = this.years.querySelector("[data-find-report]")
+    const finder = this.years.querySelector(".py-search")
+    const input = finder.querySelector("input")
+    const clear = finder.querySelector("button[type=reset]")
+    const presets = finder.querySelectorAll(".py-terms button")
+    const count = finder.querySelector("[aria-live]")
+    const list = finder.querySelector("ol")
+    const back = finder.querySelector("[data-return-report]")
+    // The picker supplies the printed labels and decade of each account.
+    const options = new Map([...this.picker.options].map(option => [option.value, option]))
+    const searchable = value => normalize(value)
+      .replace(/\b(?:world war|ww) ?(ii|i|1|2)\b/g, (_, war) => ["i", "1"].includes(war) ? "ww1" : "ww2")
+    const rows = [...list.querySelectorAll("a")].map(link => {
+      const report = this.byDate.get(link.hash)
+      const option = options.get(report.dataset.yearReport)
+      const label = option.textContent.split("·").at(-1).trim()
+      const subject = link.dataset.subject
+      const title = link.querySelector("small").textContent + " " + link.querySelector("strong").textContent
+      const text = [...report.querySelectorAll(".py-body, figcaption, .py-pair p, .py-evidence")]
+        .map(node => node.textContent).join(" ").replace(/\s+/g, " ").trim()
+      const index = searchable(title + " " + text)
+      const topic = index + " " + searchable(subject)
+      return { link, text, label, subject, index, topic, decade: option.parentElement.label, title: searchable(title),
+        all: topic + " " + searchable(label), excerpt: link.querySelector(".py-excerpt") }
+    })
+    const filter = () => {
+      const query = searchable(input.value)
+      const words = query.split(" ").filter(Boolean)
+      const decade = words.find(word => /^\d{3}0s$/.test(word))
+      const terms = words.filter(word => word !== decade)
+      const visible = rows.filter(row => {
+        const match = (!decade || decade === row.decade) && terms.every(word => row.all.includes(word))
+        row.link.parentElement.hidden = !match
+        if (!match) return false
+        const prefix = terms.every(w => row.index.includes(w)) ? "" :
+          (terms.every(w => row.topic.includes(w)) ? row.subject : row.label) + " · "
+        const text = prefix + row.text
+        const body = text.toLowerCase()
+        const phrase = terms.join(" ").replace(/\bww1\b/g, "world war i").replace(/\bww2\b/g, "world war ii")
+        const word = phrase.length > 1 && body.includes(phrase) ? phrase :
+          terms.find(w => w.length > 1 && !row.title.includes(w) && body.includes(w))
+        const index = word ? body.indexOf(word) : 0
+        const start = index < 36 ? 0 : text.indexOf(" ", index - 36) + 1
+        const end = text.indexOf(" ", Math.max(start + 88, index + (word?.length || 0)))
+        const excerpt = (start ? "…" : "") + text.slice(start, end < 0 ? undefined : end) + (end < 0 ? "" : "…")
+        if (word) {
+          const mark = document.createElement("mark")
+          mark.textContent = text.slice(index, index + word.length)
+          const at = index - start + Number(start > 0)
+          row.excerpt.replaceChildren(excerpt.slice(0, at), mark, excerpt.slice(at + word.length))
+        } else row.excerpt.textContent = excerpt
+        return true
+      })
+      presets.forEach(item => item.setAttribute("aria-pressed", String(normalize(item.textContent) === query)))
+      clear.hidden = !input.value
+      finder.querySelector(".py-empty").hidden = visible.length > 0
+      count.textContent = visible.length ? visible.length + (visible.length === 1 ? " report" : " reports") + " · Newest first" : "No matching reports"
+      if (finder.getBoundingClientRect().top < -1) finder.scrollIntoView({ block: "start", behavior: "instant" })
+    }
+    button.hidden = false
+    this.listen(button, "click", event => {
+      if (this.modified(event)) return
+      back.setAttribute("href", location.hash)
+      this.findFocus = null
+    })
+    this.listen(input, "input", filter)
+    this.listen(finder.querySelector("form"), "submit", event => {
+      event.preventDefault()
+      list.querySelector("li:not([hidden]) a")?.click()
+    })
+    this.listen(finder.querySelector("form"), "reset", event => {
+      event.preventDefault()
+      input.value = ""
+      filter()
+      input.focus()
+    })
+    presets.forEach(item => this.listen(item, "click", () => {
+      input.value = item.getAttribute("aria-pressed") === "true" ? "" : item.textContent
+      filter()
+    }))
+    this.listen(finder, "keydown", event => {
+      if (event.key !== "Escape") return
+      event.preventDefault()
+      if (input.value) input.form.reset()
+      else back.click()
+    })
+    this.listen(list, "click", event => {
+      if (!this.modified(event)) this.findFocus = event.target.closest("a")
+    })
+    this.openYearSearch = () => {
+      this.entrance.hidden = true
+      if (!count.textContent) filter()
+      const focus = this.findFocus || (matchMedia("(pointer: fine)").matches ? input : finder.querySelector("h2"))
+      focus.focus({ preventScroll: true })
+      this.frame = requestAnimationFrame(() => {
+        this.years.scrollIntoView({ behavior: "instant", block: "start" })
+        if (this.findFocus) this.findFocus.scrollIntoView({ behavior: "instant", block: "nearest" })
+      })
+    }
+    this.finder = finder
+  }
+
+  stepYear(delta, keepControl = false) {
+    const next = this.reports[this.picker.selectedIndex + delta]
+    if (next) this.go("#" + next.id, keepControl)
+  }
+
+  showYear(report, keepControl, initial) {
+    this.entrance.hidden = true
+    this.reports.forEach(node => { node.hidden = node !== report })
+    this.picker.value = report.dataset.yearReport
+    this.decade.value = this.picker.selectedOptions[0].parentElement.label
+    const list = this.years.querySelector(".py-index nav")
+    list.querySelector("[aria-current]")?.removeAttribute("aria-current")
+    const active = list.querySelector('a[href="#' + report.id + '"]')
+    active.setAttribute("aria-current", "location")
+    this.years.querySelectorAll("[data-step]").forEach(button => {
+      const adjacent = this.reports[this.picker.selectedIndex + Number(button.dataset.step)]
+      button.setAttribute("aria-disabled", String(!adjacent))
+    })
+    const heading = report.querySelector("h3")
+    this.years.querySelector("[role=status]").textContent = keepControl ? report.querySelector(".px-kicker").textContent + " · " + heading.textContent : ""
+    const [id, href] = history.state?.reportReturn || []
+    const returning = initial && id === this.picker.value && performance.getEntriesByType("navigation")[0]?.type === "back_forward"
+    const previous = returning && [...report.querySelectorAll("a")].find(link => link.href === href)
+    if (!keepControl) (previous || heading).focus({ preventScroll: true })
+    this.frame = requestAnimationFrame(() => {
+      const box = list.getBoundingClientRect()
+      const link = active.getBoundingClientRect()
+      const distance = link.top - box.top
+      if (initial || distance < -link.height || distance > box.height + link.height) {
+        list.scrollTop += distance - (box.height - link.height) / 2
+      } else if (link.top < box.top) list.scrollTop += distance
+      else if (link.bottom > box.bottom) list.scrollTop += link.bottom - box.bottom
+      if (previous) return previous.scrollIntoView({ block: "nearest", behavior: "instant" })
+      const top = this.querySelector(".px-heading").offsetHeight
+      const start = innerHeight - top > 540 ? this : this.years
+      start.scrollIntoView({ block: "start", behavior: "instant" })
+    })
   }
 
   showStop(hash, keepControl = false, initial = false) {
@@ -404,7 +613,15 @@ class PostExplore extends HTMLElement {
 
     this.hash = hash
     this.page = page
-    this.parentElement.toggleAttribute("data-exploring", hash.startsWith("#see-"))
+    const report = this.byDate.get(hash)
+    const finding = hash === "#years-find"
+    this.finder.hidden = !finding
+    this.years.querySelector(".py-index").hidden = finding
+    this.years.querySelector(".py-accounts").hidden = finding
+    this.years.hidden = !report && !finding
+    if (report || finding) this.yearEntry.setAttribute("aria-current", "location")
+    else this.yearEntry.removeAttribute("aria-current")
+    this.parentElement.toggleAttribute("data-exploring", Boolean(report) || finding || hash.startsWith("#see-"))
     this.stage.hidden = !story
     this.entrance.hidden = Boolean(story)
     this.articles.forEach(article => { article.hidden = article !== story })
@@ -421,6 +638,8 @@ class PostExplore extends HTMLElement {
         this.placeNames.find(node => node.querySelector('a[href="#see-' + story.dataset.story + '"]'))
       this.mapEntry.setAttribute("href", nearby ? "#" + nearby.id : "#see-map")
     } else this.mapEntry.setAttribute("href", "#see-map")
+    if (finding) return this.openYearSearch()
+    if (report) return this.showYear(report, keepControl, initial)
     if (!story) {
       if (!hash.startsWith("#see-")) return
       const home = hash === "#see-stories" ? this.directory : this
@@ -446,7 +665,7 @@ class PostExplore extends HTMLElement {
       if (!samePhoto) {
         const photo = page.querySelector(".px-print img")
         const from = turning ? "perspective(900px) rotateY(-84deg)" : "scale(.99)"
-        photo.animate([{ opacity: .35, transform: from }, { opacity: 1, transform: "none" }],
+        photo?.animate([{ opacity: .35, transform: from }, { opacity: 1, transform: "none" }],
           { duration: turning ? 470 : 290, easing: "ease-out" })
       }
     }
@@ -542,7 +761,7 @@ class PostExplore extends HTMLElement {
         const heading = content.querySelector("h2, h3").textContent
         const time = content.querySelector(".px-kicker").textContent
         const body = content.querySelector(".px-body").textContent
-        const caption = node.querySelector(".px-comparison")?.textContent || ""
+        const caption = node.querySelector(".px-comparison, .px-records")?.textContent || ""
         const frame = node.closest("[data-stop]")
         const pictures = [...frame.querySelectorAll(".px-print figcaption [data-open-record]")]
         const names = pictures.map(pic => [normalize(pic.textContent), thumbnails.get(pic.dataset.openRecord)])

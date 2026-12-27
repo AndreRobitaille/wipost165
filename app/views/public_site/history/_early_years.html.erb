@@ -1,11 +1,19 @@
-<%= render "public_site/history/figure", id: "history-signers", style: "ph-side",
-      caption: "The first officers and 32 charter signers, as listed in The Reporter and Chronicle, November 9, 1934.",
-      eager: single, priority: single %>
 <p>In November 1919, veterans in Two Rivers were discussing whether to join the American Legion in Manitowoc. A <%= render "public_site/history/link", id: "twenty-ago", label: "local newspaper column" %> recalled their decision to organize a post here.</p>
+<p>Only six men were left on the local roll of the Grand Army of the Republic. Who would carry on the Civil War veterans’ Memorial Day work? A committee had the forms for a Legion charter and asked veterans to meet at eight on November 20 in the City Council Chamber. “Be sure to be there and bring another service man with you.”</p>
+
+<%= render "public_site/history/figure", id: "history-signers", style: "ph-side",
+      caption: "The first officers and 32 charter signers, as listed in The Reporter and Chronicle, November 9, 1934." %>
 <p>Post historian E. Ellingboe credited Newman E. Nash with securing the charter. Ellingboe dated the grant to January 12, 1920. A note on the back of a <a href="https://search.library.wisc.edu/digital/ARYAVYN6ARA22P8X">photograph of charter members</a> says they received it on January 20. Members elected Nash their first commander on March 4.</p>
+<p>On March 29 at eight in the evening, Post 165 planned to discuss war risk insurance, bonuses and compensation at the high school auditorium. The invitation went out to every local veteran, “whether a member of the Legion or not.”</p>
 
-<p>On Memorial Day that spring, Post 165 took over the ceremonies that veterans of the Grand Army of the Republic had conducted. In August and September 1921, the bodies of local servicemen buried in France came home to Two Rivers. Post members conducted the military funerals.</p>
+<div class="ph-pair ph-notices">
+  <%= render "public_site/history/figure", id: "charter-call", eager: single, priority: single %>
+  <%= render "public_site/history/figure", id: "high-school-invitation", eager: single %>
+</div>
+<p>The same page of <i>The Reporter</i> carried the <%= render "public_site/history/link", id: "memorial-motion", label: "City Council’s March 16 motion" %>. Mayor Currens had appointed two aldermen to work with him and the Post on Memorial Day. Post 165 took over the ceremonies the Civil War veterans had conducted.</p>
+<p class="ph-note"><%= link_to "Read the two invitations and the council motion", history_explore_path(anchor: "see-charter-call"), data: { turbo: false } %></p>
 
+<p>In June 1921, members met <%= link_to "William Allen’s casket at the depot", single ? history_story_path("allen-flag") : "#allen-flag" %>. Ellingboe recalled many more military funerals that August and September as the bodies of local servicemen buried in France came home to Two Rivers.</p>
 <p>In 1934, for the first time, no member of the Grand Army of the Republic could attend the Memorial Day exercises. The last local member was ill. After his death, the Post took custody of the Civil War veterans’ flag.</p>
 
 <%= content_tag(single ? :h2 : :h3, "Meeting places in Two Rivers", class: "ph-subheading") %>

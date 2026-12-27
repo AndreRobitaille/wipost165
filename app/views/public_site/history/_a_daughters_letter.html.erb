@@ -9,3 +9,8 @@
 </blockquote>
 
 <p>The editors printed her letter on the <%= render "public_site/history/link", id: "edition-1949", label: "front page" %>. On that same page they introduced <%= render "public_site/history/link", id: "marie-lintereur", label: "Marie Lintereur" %>, the new president of the Two Rivers Auxiliary. Lintereur’s column called on readers to help disabled veterans and their families.</p>
+
+<%= render "public_site/history/figure", id: "poppy-window", style: "ph-side",
+      caption: "An American Legion Auxiliary banner hangs behind the sign asking people to wear a poppy. The photograph is undated." %>
+<p>Farther down the page, Post 165 listed Heber Clayton as chairman of its poppy sale. In 1953 <%= render "public_site/history/link", id: "gonia-aux-1953", label: "Auxiliary president Betty Gonia" %> explained how her unit used the proceeds. The poppies that volunteers sold helped pay for veterans’ rehabilitation and child welfare.</p>
+<p class="ph-note"><%= link_to "Find the poppy sale on the front page", history_explore_path(anchor: "see-postcard-unit"), data: { turbo: false } %> or <%= link_to "see how two posts and the VFW Auxiliary worked together in 1987", history_explore_path(anchor: "see-buddy-poppies"), data: { turbo: false } %>.</p>

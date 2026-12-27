@@ -30,10 +30,12 @@
 
   <div class="px-pages">
     <% frames.each_with_index do |frame, i| %>
-      <% print = PostHistory.source(frame[:image]) %>
+      <% print = frame[:image] && PostHistory.source(frame[:image]) %>
       <div class="px-page" id="see-<%= frame[:id] %>" data-stop="<%= frame[:id] %>" tabindex="-1">
         <figure class="px-print">
-          <% if frame[:paired] %>
+          <% if frame[:records] %>
+            <%= render "public_site/history/records", records: frame[:records] %>
+          <% elsif frame[:paired] %>
             <%= render "public_site/history/paired", frame: frame, print: print %>
           <% else %>
             <% if people %>
@@ -45,9 +47,10 @@
               <% end %>
             <% end %>
             <figcaption>
-              <span><%= print.credit %></span>
-              <%= link_to image_path(print.image), data: { open_record: print.id } do %>
-                <%= render "public_site/history/icon", name: :expand %> View original
+              <span><%= history_credit(print) %></span>
+              <% detail = frame[:detail] || print.detail %>
+              <%= link_to image_path(print.image), data: { open_record: print.id, region: detail&.fetch(:bounds)&.join(" ") } do %>
+                <%= render "public_site/history/icon", name: :expand %> <%= detail ? detail.fetch(:label) : "View original" %>
               <% end %>
             </figcaption>
           <% end %>
@@ -81,10 +84,11 @@
             <details class="px-notes">
               <summary>Sources <%= render "public_site/history/icon", name: :down %></summary>
               <ul>
-                <% [print.id, frame[:cite], frame[:alsoRecord]].compact.uniq.each do |id| %>
+                <% [frame[:image], frame[:cite], frame[:alsoRecord]].compact.uniq.each do |id| %>
                   <li><%= render "public_site/history/link", id: id, label: PostHistory.source(id).title %></li>
                 <% end %>
-                <% [frame[:via], frame[:also]].compact.each do |id| %>
+                <% records = frame.fetch(:records, []).pluck(:source) %>
+                <% [*records, frame[:via], frame[:also], *frame[:references]].compact.uniq.each do |id| %>
                   <% reference = PostExploration::REFERENCES.fetch(id.to_sym) %>
                   <li><%= link_to reference[:label], reference[:url] %></li>
                 <% end %>

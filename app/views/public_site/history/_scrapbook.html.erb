@@ -3,8 +3,10 @@
 <%= render "public_site/history/figure", id: "scrapbook", style: "ph-dedication", eager: single, priority: single,
       caption: "The dedication credits Shekosky with making and donating the covers and cardboard pages." %>
 
-<p>A letter from the following winter tells how members set aside records for the Post’s history. At a Post meeting they heard a letter from Mrs. Staples and asked that it be kept. On January 9, 1941, Adjutant Alfred O. Allie forwarded it to William Hoefert.</p>
+<p>A letter from the following winter tells how members set aside records for the Post’s history. At a Post meeting they heard a letter from Mrs. Staples and asked that it be kept. On January 9, 1941, Adjutant Alfred O. Allie <%= render "public_site/history/link", id: "hoefert-letter", label: "forwarded it" %> to William Hoefert.</p>
 <blockquote>
   <p>“Will you therefore see that it becomes part of the history of our local organization.”</p>
   <cite>Alfred O. Allie to William Hoefert, January 9, 1941</cite>
 </blockquote>
+
+<p class="ph-note"><%= link_to "See the book in Pat Day’s hands in 1999 and find the same pages today", history_explore_path(anchor: "years-1999-book"), data: { turbo: false } %>.</p>

@@ -24,7 +24,7 @@ module PublicSiteHelper
     [ "two-rivers-harbor-illustration.webp", "1536w" ]
   ].freeze
   DOCUMENT_TITLE = "American Legion Post 165, Two Rivers".freeze
-  HISTORY_SCOPE = "These stories draw on a scrapbook kept by Post 165 in Two Rivers.".freeze
+  HISTORY_SCOPE = "These stories draw on Post 165’s scrapbook, local newspapers and public records.".freeze
   SHARING_IMAGE_URL = "#{PUBLIC_ORIGIN}/sharing/post-165-v1.jpg".freeze
   SHARING_IMAGE_ALT = "The American Legion logo on the left, beside Post 165 and Two Rivers on the right, on a blue background.".freeze
   # Static public pages. Upcoming public event URLs are added from the feed.
@@ -43,7 +43,7 @@ module PublicSiteHelper
       "events" => "Public occasions over the next three months. Find a date and make a plan. Your first time here? A public event is a good way to get to know us.",
       "visit" => "Start with a public event—it’s a good way to get to know us. We meet the first Tuesday of each month at 6:30 p.m. at the Manitowoc Rifle & Pistol Club.",
       "about" => "Veterans at American Legion Post 165 in Two Rivers, Wisconsin, support fellow veterans and their families, honor military service and serve the community.",
-      "history_explore" => "Explore how military service shaped Two Rivers through photographs, letters and stories from Robert E. Burns American Legion Post 165.",
+      "history_explore" => "Photographs, letters and newspaper accounts show how Post 165 helped veterans and brought neighbors together in Two Rivers.",
       "history" => HISTORY_SCOPE,
       "contact" => "Questions about a first visit, membership, or getting involved? Mailing address: American Legion Post 165, PO Box 11, Two Rivers, WI 54241.",
       "membership" => "Interested in joining? Learn who’s eligible for the American Legion and how membership works at Post 165 in Two Rivers.",
@@ -58,6 +58,10 @@ module PublicSiteHelper
   COMING_SOON_DESCRIPTION = "Website coming soon. Robert E. Burns American Legion Post 165, Two Rivers, Wisconsin. We’re preparing our new website. Please check back soon.".freeze
   V2_HOME_WITH_PEOPLE = "Veterans. Neighbors. Good company. A few faces to know before you walk in. Meet someone, or see what’s coming up.".freeze
   V2_HOME_WITHOUT_PEOPLE = "Get to know your local American Legion Post. Plan a first visit, or see what’s coming up.".freeze
+
+  def history_credit(source)
+    link_to_if(source.page_url, source.credit, source.page_url)
+  end
 
   def public_document_title
     heading = public_page_heading

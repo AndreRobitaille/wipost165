@@ -1,5 +1,29 @@
 # Project handoff
 
+## December 27, 2026 — Two Rivers and the Post through 2026
+
+Start at [Explore](https://wipost165.org/history/explore). The two photographs
+lead to a 1958 membership meeting and the 2019 visit of The Wall That Heals.
+[By year](https://wipost165.org/history/explore#years) opens with the 1999
+photograph of Pat Day holding the Post’s book. Compare it with the pages
+in the collection. Visitors can also enter by year, name, place or subject.
+The [timeline](https://wipost165.org/history) retains the chapter links
+from the first release.
+
+The release has 100 dated accounts, 14 comparisons, 51 stories, 44 chapters
+and 263 source images. These are overlapping ways into the same collection.
+Keep the existing report IDs, frame IDs, chapter slugs and source IDs when
+adding to it. Some years have several reports and others have none.
+The [editing guide](development.md#editing-the-history) identifies the
+owning files. Record who took each action, especially where the Post,
+the Auxiliary, the Sons, the VFW and the city worked together. Keep a
+proposal distinct from the work that followed.
+
+For a quick regression check, open `#years-1968-panel` on the explorer,
+enlarge both records, then follow `#see-vietnam` through to the memorial.
+Check the date picker, search, Back and the ordinary links without scripts.
+Keep original scans and working research in the Post’s private archive.
+
 ## December 27, 2026 — History of Post 165
 
 The history speaks first to veterans who have yet to visit the Post and

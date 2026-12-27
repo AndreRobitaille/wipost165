@@ -1,0 +1,9 @@
+<dl class="px-records">
+  <% records.each do |record| %>
+    <% reference = PostExploration::REFERENCES.fetch(record.fetch(:source).to_sym) %>
+    <div>
+      <dt><%= link_to reference.fetch(:label), reference.fetch(:url) %></dt>
+      <dd><%= record.fetch(:summary) %></dd>
+    </div>
+  <% end %>
+</dl>

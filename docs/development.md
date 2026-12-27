@@ -152,14 +152,24 @@ without publisher calls. The query string cannot select a source file.
    frame, check the thumbnail against that frame. Search results should
    show the matched image and restore the story cover when cleared.
    Check paired images against both captions and the two original records.
+   The By year reader uses `config/post_years.yml`. Keep each report ID
+   stable (for example, `1999-book`) and file the entry in date order.
+   Several accounts can share a year. The first entry is the year’s
+   destination. Link to the relevant chapter and a specific stop, give
+   dates to photographs independently of the event, and distinguish a
+   notice from a report of what happened. Use `follow` for a related
+   account. Each `pairs` crop uses the same full-image coordinates as
+   the document viewer. Check the picker at 320 pixels, the finder,
+   Back, a direct `#years-…` link and the native list without scripts.
 4. Map locations live in `config/post_exploration_places.yml`. Each
    `#see-map-…` destination links to one or more stories. Check both
    the location and the label against the map’s SVG viewBox. Keep the
    1954 map separate from the collection and its image pairs.
-5. Preserve full framing, useful alternative text, source attribution and
-   readable captions. The master archive is private and separate. Use
-   approved web renditions only. Keep the catalog, raw transcriptions,
-   current membership lists, personal contacts and complete scans private.
+5. Select historically relevant clippings and federal records for focused,
+   credited display regardless of provider, and link existing hosted clips
+   so readers can see the evidence. Include useful alternative text and a
+   reading of the passage. Preserve the printed wording and put corrections
+   in the note. Keep the working catalog separate from served assets.
 6. Run `rails-check test test/integration/post_history_test.rb` and `bin/ci`.
    Check both editions, direct links, keyboard focus, Back, reduced motion,
    no-script reading, phone layouts and image enlargement. Inspect the rendered pages and
@@ -167,13 +177,15 @@ without publisher calls. The query string cannot select a source file.
 
 ### History assets and review
 
-The Post approved the December 27 selection for publication, including
-the historical addresses and lists in the selected material. The checked-in
-`app/assets/images/history/` directory holds a full WebP and a small WebP for
-each record plus the map. The readings live in `config/post_history.yml`.
-Check rights, attribution, visible details and metadata for additions
-before adding them to this public repository. Keep private review files
-out of the asset tree.
+For each document the reader expects a full WebP and a small WebP in
+`app/assets/images/history/`. The map is separate. In `config/post_history.yml`
+add `page_url` to link a credit to its original page. A source or story frame
+can give a `detail` with a short `label` and `bounds` in full-image pixels
+(left, top, width, height). Use a frame detail when two stories point to
+different parts of a page. Check the rectangle, Fit and the native image
+link on a phone. Use `records` for a frame comparing short accounts with
+links to the individual documents. The `references` list adds further links
+to Sources. The working image register belongs outside the asset tree.
 
 Production and the Sites exporter use `public/assets`. Development and test
 each use their own manifest under `tmp/assets` so a production build cannot

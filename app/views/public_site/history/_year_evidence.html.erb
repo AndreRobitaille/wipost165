@@ -1,0 +1,12 @@
+<div class="py-evidence">
+  <% entry.fetch(:records).each do |ref, title, description| %>
+    <% citation = PostYears::REFERENCES.fetch(ref.to_sym) %>
+    <div>
+      <%= link_to citation.fetch(:url) do %>
+        <strong><%= title %> <%= render "public_site/history/icon", name: :link %></strong>
+        <span><%= citation.fetch(:label) %></span>
+      <% end %>
+      <p><%= description %></p>
+    </div>
+  <% end %>
+</div>
