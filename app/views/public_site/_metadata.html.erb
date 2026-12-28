@@ -6,21 +6,25 @@
 <%= tag.link rel: "canonical", href: public_canonical_url %>
 <%= render "public_site/icons" %>
 <% if public_page_indexable? %>
-  <%= tag.meta property: "og:title", content: public_document_title %>
+  <% preview = history_sharing_image %>
+  <% title = history_detail_page? ? public_page_heading : public_document_title %>
+  <% image = preview ? "#{PublicSiteHelper::PUBLIC_ORIGIN}#{preview.path}" : PublicSiteHelper::SHARING_IMAGE_URL %>
+  <% alt = preview ? preview.alt : PublicSiteHelper::SHARING_IMAGE_ALT %>
+  <%= tag.meta property: "og:title", content: title %>
   <%= tag.meta property: "og:description", content: public_page_description %>
   <%= tag.meta property: "og:url", content: public_canonical_url %>
-  <meta property="og:type" content="website">
+  <%= tag.meta property: "og:type", content: history_detail_page? ? "article" : "website" %>
   <%= tag.meta property: "og:site_name", content: PublicSiteHelper::DOCUMENT_TITLE %>
   <meta property="og:locale" content="en_US">
-  <%= tag.meta property: "og:image", content: PublicSiteHelper::SHARING_IMAGE_URL %>
+  <%= tag.meta property: "og:image", content: image %>
   <meta property="og:image:type" content="image/jpeg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <%= tag.meta property: "og:image:alt", content: PublicSiteHelper::SHARING_IMAGE_ALT %>
+  <%= tag.meta property: "og:image:alt", content: alt %>
   <meta name="twitter:card" content="summary_large_image">
-  <%= tag.meta name: "twitter:title", content: public_document_title %>
+  <%= tag.meta name: "twitter:title", content: title %>
   <%= tag.meta name: "twitter:description", content: public_page_description %>
-  <%= tag.meta name: "twitter:image", content: PublicSiteHelper::SHARING_IMAGE_URL %>
-  <%= tag.meta name: "twitter:image:alt", content: PublicSiteHelper::SHARING_IMAGE_ALT %>
+  <%= tag.meta name: "twitter:image", content: image %>
+  <%= tag.meta name: "twitter:image:alt", content: alt %>
 <% end %>
 <%= public_google_tag %>

@@ -16,6 +16,40 @@ behavior](../../development.md#post-history) and [how to submit and review
 a contribution](../../history-contributions.md). The December 27 notes below
 describe the earlier index, still available with the index view.
 
+## Timeline review, December 28, 2026
+
+A reader scanning dates should be able to tell what the Post did and
+recognize a person, place or occasion before opening a chapter. The local
+revision has 25 chapters in the continuous timeline and 21 in More stories.
+All 44 original chapter addresses and 268 source records remain available.
+
+- Keep turning points, local traditions and concrete examples of service
+  in the main account. A single encounter can qualify. John Mezera's advice
+  to a veteran too ill to work shows what a service officer did. The visit
+  to an Army family after a tornado shows what the Post could do for the
+  children of a deployed parent.
+- Use More stories for a particular photograph, meeting, recognition or
+  family connection that a reader might seek by name. The portraits of
+  eight past commanders and the photograph of Robert Broucek receiving
+  his Legion card are examples. The account of the five Hamilton men
+  belongs here too. Hamilton made the tribute. The Post kept the clippings.
+- Give a date its own place when people will remember a separate occasion.
+  The 1966 invitation to veterans now links to `#vietnam-memorial` for
+  the 1985 dedication and `#wall-escort` for the 2019 motorcycle escort.
+  The reports and photographs retain their own dates and credits.
+- Name the part someone can recognize. “Memorial Drive” became “How
+  Memorial Drive got its name” and “The drill team” became “Three state
+  titles for the drill team.” Check the short label in Contents and the
+  full title on the chapter page.
+
+Local Chromium checks covered both editions at 320, 390, 960 and 1366 CSS
+pixels, with scripts disabled at 320 and 1366. Keyboard selection, direct
+links into collapsed stories, Back from a chapter and a photograph,
+empty search and reset passed. At 640 CSS pixels with a 2× device scale,
+Tab reached the first link and Escape returned focus to Contents.
+Desktop and phone captures are in the local `tmp/timeline-review/` directory.
+The [browser checks](../../development.md#post-history) use a loopback preview.
+
 ## Reading and navigation
 
 - **About the Post** appears before Contact. It links to **Explore Post 165

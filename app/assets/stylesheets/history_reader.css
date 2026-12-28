@@ -168,7 +168,7 @@ body:has(#history-reader dialog[open]) { overflow: hidden; }
 #history-reader.hr dialog::backdrop { background: #061c30bc; }
 #history-reader.hr dialog .line h2 { flex: 1; min-width: 180px; font-size: 30px; }
 #history-reader.hr dialog .line { flex-wrap: nowrap; }
-#history-reader.hr #sharebox input { display: block; width: 100%; margin: 8px 0 18px; }
+#history-reader.hr #sharebox textarea { display: block; width: 100%; margin-top: 8px; }
 #history-reader.hr #enlarged[open] {
   width: 98vw;
   max-height: 98dvh;

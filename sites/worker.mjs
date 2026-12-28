@@ -281,6 +281,12 @@ export function createWorker(templates, { fetcher = (...args) => fetch(...args),
         headers['Content-Type'] = 'application/json; charset=utf-8';
         return respond(templates.history.catalog);
       }
+      // The noindex preview uses its existing reader and fragment bookmarks.
+      const item = path.match(/^\/history\/explore\/((?:see|source|years)-[a-z0-9-]+)$/);
+      if (item && templates.history.items.includes(item[1])) {
+        headers.Location = '/history/explore#' + item[1];
+        return respond('', 302);
+      }
       const batch = path.match(/^\/history\/explore\/stories\/([1-9]\d{0,4})$/);
       if (batch) {
         const cards = templates.history.cards[Number(batch[1]) - 1];

@@ -1,7 +1,7 @@
 // Keep opening History cheap. The first three stories are already on the page.
 // Request another three only when the bottom of the last card is visible.
 const root = document.querySelector("#history-reader")
-const home = root.querySelector("#history-home")
+const home = (root.querySelector("template")?.content || root).querySelector("#history-home")
 const list = home.querySelector("#history-list")
 const search = home.querySelector("form")
 const skip = home.querySelector(".skip-list")
@@ -18,7 +18,9 @@ let opening = false
 
 function enhance(container) {
   for (const link of container.querySelectorAll("a[data-path]")) {
-    link.href = "#history/" + link.dataset.path
+    link.href = link.dataset.path.startsWith("story/")
+      ? root.dataset.explore + "/" + link.dataset.path.replace(/^story\//, "see-")
+      : "#history/" + link.dataset.path
   }
 }
 
@@ -100,7 +102,7 @@ async function showHome(state, initial) {
 
 // Load the searchable text and item viewer on the first visit to an item or
 // search. Keep the existing cards when returning, even from a long list.
-async function openCollection(hash) {
+async function openCollection(target) {
   if (opening) return
   opening = true
   root.setAttribute("aria-busy", "true")
@@ -115,19 +117,20 @@ async function openCollection(hash) {
     ])
     if (!response.ok) throw new Error()
     const catalog = await response.json()
-    if (hash) {
+    if (target) {
       saveHome()
-      history.pushState({ parent: "#history" }, "", hash)
+      history.pushState({ parent: "#history" }, "", target)
     }
-    module.mount(catalog, { root, showHome, saveHome, skipToFooter, initial: !hash })
+    module.mount(catalog, { root, showHome, saveHome, skipToFooter, initial: !target })
     firstVisit.abort()
     loadingNote.hidden = true
   } catch {
     loadingNote.hidden = false
     loadingNote.firstElementChild.textContent = "We couldn’t open the reader. Try again or use the full index."
     const link = loadingNote.querySelector("a")
-    const target = hash || location.hash
-    link.href = root.dataset.index + (/^#(see-|years|source-)/.test(target) ? target : "")
+    const bookmark = target?.startsWith(root.dataset.explore + "/") ? "#" + target.split("/").pop() :
+      target || location.hash || "#" + root.dataset.item
+    link.href = root.dataset.index + (/^#(see-|years|source-)/.test(bookmark) ? bookmark : "")
     link.hidden = false
     loadingNote.focus()
   } finally {
@@ -141,7 +144,7 @@ home.addEventListener("click", (event) => {
   const link = event.target.closest("a[data-path]")
   if (!link || event.ctrlKey || event.metaKey || event.altKey || event.shiftKey || event.button) return
   event.preventDefault()
-  openCollection(link.hash)
+  openCollection(link.getAttribute("href"))
 }, options)
 search.addEventListener("submit", (event) => {
   event.preventDefault()
@@ -160,7 +163,7 @@ window.addEventListener("popstate", () => {
 }, options)
 
 function hasItem() {
-  return location.hash && !["#history", "#main-content", "#table-content", "#see-start"].includes(location.hash)
+  return root.dataset.item || (location.hash && !["#history", "#main-content", "#table-content", "#see-start"].includes(location.hash))
 }
 
 // Skip past the site navigation without discarding the current item's fragment.

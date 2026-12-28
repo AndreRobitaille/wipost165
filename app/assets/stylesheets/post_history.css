@@ -36,7 +36,7 @@
 #post-history [tabindex="-1"]:focus { outline: none; }
 #post-history .ph-icon { flex: 0 0 auto; vertical-align: middle; }
 #post-history .ph-visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-#post-history :is(.ph-chapter, .ph-collection) { scroll-margin-top: 22px; }
+#post-history :is(.ph-chapter, .ph-collection), #post-history #more-stories { scroll-margin-top: 22px; }
 
 /* Keep the lettering on the stone wall above the formation. */
 #post-history .ph-hero { position: relative; isolation: isolate; background: #142331; color: white; }
@@ -67,7 +67,7 @@
 
 /* Index and article column */
 #post-history .ph-layout {
-  display: grid; grid-template-columns: clamp(200px, 18.75vw, 254px) minmax(0, 1fr);
+  display: grid; grid-template-columns: clamp(245px, 23vw, 324px) minmax(0, 1fr);
   gap: clamp(40px, 5.4vw, 85px);
   padding: clamp(34px, 3.3vw, 52px) var(--ph-pad) 0;
   align-items: start;
@@ -88,14 +88,18 @@
 #post-history .ph-picker ol { list-style: none; margin: 11px 0; }
 #post-history .ph-toc a { min-height: 41px; text-decoration: none; color: var(--ph-ink); }
 #post-history .ph-picker a {
-  display: grid; grid-template-columns: 4ch 1fr; align-items: center; gap: 14px;
+  display: grid; grid-template-columns: 4ch 1fr; align-items: baseline; gap: 14px;
   padding: 8px 3px 8px 13px; font-variant-numeric: tabular-nums;
-  line-height: 1.35; border-left: 3px solid transparent;
+  line-height: 1.35; text-wrap: balance; border-left: 3px solid transparent;
 }
 #post-history .ph-picker a span { color: var(--ph-muted); }
 #post-history .ph-picker a:hover { background: #eff4f7; }
 #post-history .ph-picker a[aria-current] { color: var(--ph-navy); font-weight: 700; border-color: var(--ph-red); }
 #post-history .ph-picker a[aria-current] span { color: var(--ph-red); }
+#post-history .ph-picker .ph-more-link {
+  display: flex; align-items: center; margin-top: 8px; border-top: 1px solid var(--ph-rule);
+  color: var(--ph-blue); font-weight: 700; min-height: 48px;
+}
 #post-history .ph-toc :is(a, summary):focus-visible { outline-offset: -3px; }
 #post-history .ph-search-link {
   display: flex; align-items: center; gap: 10px; color: var(--ph-blue);
@@ -133,7 +137,24 @@
 #post-history .ph-references ul { list-style: none; margin: 6px 0; }
 #post-history .ph-references li { padding: 6px 0; }
 #post-history .ph-references li span { margin-left: 12px; font-size: 13px; color: var(--ph-muted); }
-#post-history .ph-reading article:last-of-type .ph-references { border: 0; }
+#post-history .ph-reading > article:last-of-type .ph-references { border: 0; }
+
+#post-history #more-stories { margin: 36px 0 64px; }
+#post-history #more-stories-title { margin-bottom: 22px; }
+#post-history .ph-extra { border-top: 1px solid var(--ph-rule); }
+#post-history .ph-extra > summary {
+  display: flex; align-items: baseline; gap: 16px; padding: 14px 4px;
+  color: var(--ph-blue); font-weight: 700; line-height: 1.4; list-style: none;
+}
+#post-history .ph-extra-year { color: var(--ph-muted); font-variant-numeric: tabular-nums; font-weight: 400; }
+#post-history .ph-extra-title { text-wrap: pretty; }
+#post-history .ph-extra > summary svg { margin-left: auto; align-self: center; }
+#post-history .ph-extra > summary:hover { background: #eff4f7; }
+#post-history .ph-extra[open] > summary svg { transform: rotate(180deg); }
+#post-history .ph-extra[open] > summary { margin-bottom: 16px; }
+#post-history .ph-extra:not([open]) .ph-extra-close,
+#post-history .ph-extra[open] :is(.ph-extra-year, .ph-extra-title) { display: none; }
+#post-history .ph-extra .ph-references { border: 0; }
 
 /* Archival views retain the proportions of the originals. */
 #post-history .ph-figure { margin: 28px 0 32px; }
@@ -309,9 +330,8 @@ html:has(#post-history dialog[open]) { overflow: hidden; }
   }
   #post-history .ph-picker summary span svg { display: block; }
   #post-history .ph-picker a { font-size: 16px; min-height: 44px; }
-  #post-history .ph-chapter { scroll-margin-top: 72px; }
-  /* Allow the sticky contents bar to leave the page without covering the final source links. */
-  #post-history .ph-reading article:last-of-type .ph-references { padding-bottom: 64px; }
+  #post-history :is(.ph-chapter, #more-stories) { scroll-margin-top: 72px; }
+  #post-history .ph-extra > summary { gap: 10px; scroll-margin-top: 62px; }
   #post-history .ph-collection { scroll-margin-top: 0; }
   #post-history[data-ready]:not(.ph-single) .ph-collection { min-height: 100svh; }
   #post-history .ph-hero-frame { min-height: clamp(290px, 42vw, 375px); }
@@ -419,7 +439,7 @@ html:has(#post-history dialog[open]) { overflow: hidden; }
   text-decoration: none; cursor: pointer; text-align: center;
 }
 #post-history .ph-actions svg, #post-history .ph-back svg { flex: none; margin: 0; }
-#post-history .ph-actions button, #sharebox a { background: #00467f; color: white; border-color: #00467f; }
+#post-history .ph-actions button, #sharebox .primary { background: #00467f; color: white; border-color: #00467f; }
 #post-history .ph-actions :is(a,button):hover, #post-history .ph-share:hover, #sharebox :is(button, a):hover {
   background: #002e55; color: white;
 }
@@ -435,7 +455,7 @@ html:has(#post-history dialog[open]) { overflow: hidden; }
 #post-history + #sharebox .share-options > * { flex: 1 1 146px; }
 #post-history + #sharebox h2 { font: 400 28px/1.2 Georgia, serif; margin: 0; }
 #post-history + #sharebox p { margin: 16px 0; }
-#post-history + #sharebox input { display: block; width: 100%; padding: 9px; font: inherit; box-sizing: border-box; }
+#post-history + #sharebox textarea { display: block; width: 100%; padding: 9px; font: inherit; box-sizing: border-box; }
 @media (max-width: 500px) {
   #post-history :is(.ph-entry, .ph-back) a { padding: 7px; font-size: 14px; min-height: 52px; }
   #post-history .ph-add, #post-history .ph-entry a:last-child { max-width: 45%; }

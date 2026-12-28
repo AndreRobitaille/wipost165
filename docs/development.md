@@ -131,17 +131,27 @@ their original addresses. Reserve `explore` and `contribute` before the chapter
 route. History rendering works without the publisher. The [contribution
 guide](history-contributions.md) covers intake, private review and manual publication.
 
+Share uses the chapter address or `/history/explore/:item`, for example
+`/history/explore/see-corps-connie`. Rails serves the selected item and its
+metadata before JavaScript loads. The reader still opens older bookmarks
+with fragments. `HistoryItem#share` supplies the headline, short excerpt and
+public URL for the device share sheet, Copy message and email. Copy link
+keeps just the address. Contribution keys and original targets stay unchanged.
+
 For a local browser check, start Rails on loopback with preview data and make
 Playwright and Chromium available. Run the following from this checkout,
 adjusting the port and Chromium path if needed.
 
 ```sh
 HISTORY_CHECK_ORIGIN=http://127.0.0.1:3167 CHROME_BIN=/usr/bin/chromium node test/browser/history_reader.cjs
+HISTORY_CHECK_ORIGIN=http://127.0.0.1:3167 CHROME_BIN=/usr/bin/chromium node test/browser/history_timeline.cjs
 ```
 
-The check starts at the home page, loads every story in batches and exercises
+The reader check starts at the home page, loads every story in batches and exercises
 search, sharing, correction links, Back and document zoom at three widths.
-It blocks external requests and form posts. Exercise actual submissions only
+The timeline check covers the two lists, direct bookmarks, Back and filtering
+with a separate pass for bookmarks and navigation without scripts.
+Both block external requests and form posts. Exercise actual submissions only
 against an isolated members test service with synthetic contact details.
 
 ### Editing the history
@@ -160,7 +170,12 @@ lookup. Use the current address in the page and in new links.
 2. Use the reviewed editorial data in `config/post_history.yml` and the
    `PostHistory` model. Keep each slug stable for the chronology fragment,
    About links and individual page. Use a concise introduction suitable
-   for metadata. Set `updated` when the copy changes. In
+   for metadata. Write a short `label` for Contents and a `title` that
+   identifies the subject even when shared on its own. Set `timeline: true`
+   to include the chapter in the continuous chronology. Other chapters open
+   individually in More stories. Both lists share the search index and
+   sources. See the [selection examples](design/2026-12-history/README.md#timeline-review-december-28-2026).
+   Set `updated` when the copy changes. In
    `PublicPageRevisions` adjust the dates for About, the explorer and the history index
    when their text changes. The sitemap and static templates use the same
    `PostHistory::STORIES` list. Use `PostHistory::SOURCES` to count the
@@ -214,6 +229,13 @@ link on a phone. Use `records` for a frame comparing short accounts with
 links to the individual documents. The `references` list adds further links
 to Sources. The working image register belongs outside the asset tree.
 
+Install ImageMagick (`magick` or `convert`) for `bin/ci` and asset compilation.
+Precompilation runs `bin/rails history:previews` to build 1200×630 JPEGs in
+`public/assets/history-cards/` from public WebPs. Keep the illustrated record
+on the page in sync with `HistoryPreview::CHAPTER_COVERS` when a chapter uses
+a different image from its first source. Accounts without their own illustration
+use a card with the headline and date.
+
 Production and the Sites exporter use `public/assets`. Development and test
 each use their own manifest under `tmp/assets` so a production build cannot
 mask subsequent local edits. The adapter tests generate an isolated copy
@@ -232,7 +254,8 @@ reader uses its story title. The document title is
 `American Legion Post 165, Two Rivers`. A self-referencing canonical URL uses
 `https://wipost165.org` and omits query strings, including V2 recognition context.
 Indexable pages include matching Open Graph and X/Twitter large-image card tags,
-with a shared public 1200×630 JPEG, dimensions, MIME type, and image description.
+with a 1200×630 JPEG, dimensions, MIME type and image description. History uses
+the selected item’s preview. Other pages use the shared site image.
 The homepage provides `WebSite` JSON-LD for Google's site name, with the Post's
 `Organization` as its publisher. Indexable pages include that Organization block.
 Event pages add `Event` JSON-LD from the fields already shown on the page.

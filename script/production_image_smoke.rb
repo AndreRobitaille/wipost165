@@ -73,6 +73,15 @@ Rails.configuration.x.public_site_edition = "v1"
   end
   checks << { edition: "v1", path: path, history_assets: files.size }
 end
+request.get "/history/explore/see-corps-connie"
+verify!(request.response.status == 200, "Shared History item unavailable")
+card = Nokogiri::HTML(request.response.body).at_css('meta[property="og:image"]')
+verify!(card&.[]("content") == "https://wipost165.org#{HistoryPreview.image("corps-community-house").path}",
+  "Wrong shared photograph")
+HistoryPreview.all.each do |preview|
+  path = preview.path
+  verify!(Rails.public_path.join(path.delete_prefix("/")).size?, "Missing History preview #{path}")
+end
 request.get "/history/explore/stories/2"
 verify!(request.response.status == 200 && Nokogiri::HTML(request.response.body).css("a.portrait").size == 3, "Missing second batch")
 request.get "/history/explore/catalog"

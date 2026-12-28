@@ -1742,6 +1742,7 @@ stories:
         prompt: "Whom did Shedivy represent in 1985?"
         follow: [pioneers-route, Luke Taddy as marshal on Memorial Day in 1971]
       - id: "vietnam-memorial"
+        chapter: vietnam-memorial
         time: "Two Rivers · Memorial Day, May 27, 1985"
         heading: "A memorial for six Two Rivers men"
         text: "Their families attended the unveiling at Vietnam Veterans Memorial Park. The American Legion, Veterans of Foreign Wars, Disabled American Veterans and their auxiliaries bought the monument together."
@@ -1756,6 +1757,7 @@ stories:
         prompt: "Who lined the route of The Wall That Heals in 2019?"
         references: [shedivyservice]
       - id: wall-2019
+        chapter: wall-escort
         time: "Two Rivers · September 10, 2019"
         heading: "The flags beside the truck"
         text: "Post 165 and other Two Rivers groups asked neighbors to bring flags. As The Wall That Heals passed through town, Joshua Clark caught the Legion colors and a POW/MIA flag beside the truck. The motorcycle escort led it to Manitowoc."
@@ -1767,6 +1769,7 @@ stories:
         prompt: "Who answered the call for flags?"
         follow: [vietnam-memorial, Six Two Rivers families at the 1985 dedication]
       - id: wall-escort
+        chapter: wall-escort
         time: "Two Rivers · September 10, 2019"
         heading: "The view from the curb"
         text: "At lower right, Patty Schnorr of Two Rivers waves an American flag. At left, the riders lead the truck carrying a replica of the Vietnam Veterans Memorial. On the Wall in Washington, two men Post 165 honored together in 1968 share a panel."

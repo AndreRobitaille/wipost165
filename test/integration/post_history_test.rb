@@ -306,6 +306,8 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   test "flag plans, the dedication and joint purchase have distinct newspaper pages" do
     pages = %w[292841512 292843959 292843989].map { |id| "https://www.newspapers.com/image/#{id}/" }
     get history_story_path("vietnam")
+    assert_select "article a[href=?]", history_story_path("vietnam-memorial"), text: /1985/
+    get history_story_path("vietnam-memorial")
     article = css_select("article").sole
     pages.each { |url| assert article.at_css("a[href='#{url}']"), url }
     text = article.text.squish
@@ -316,6 +318,8 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     get history_explore_path(view: "index")
     assert_select "#see-park-banners .px-follow[href='#see-vietnam-memorial']"
     assert_select "#see-vietnam-memorial .px-kicker", text: /May 27, 1985/
+    assert_select "#see-vietnam-memorial .px-chapter[href=?]", history_path(anchor: "vietnam-memorial")
+    assert_select "#years-1985-memorial a[href=?]", history_path(anchor: "vietnam-memorial")
     assert_equal pages, css_select("#see-vietnam-memorial .px-records dt a").pluck("href")
     assert_select "#see-vietnam-memorial .px-records dd", text: /planned more than 800/
     assert_select "#see-vietnam-memorial .px-body", text: /Vietnam Veterans Memorial Park.*auxiliaries bought the monument together/
@@ -542,8 +546,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "main #collection", count: 1
     slugs = STORIES.map(&:slug)
     assert_select "#collection [data-record]", count: PostHistory::SOURCES.size
-    assert_equal slugs, css_select("nav [data-section]").pluck("data-section")
-    assert_equal slugs, css_select("main article.ph-chapter").pluck("id")
+    assert_equal slugs.sort, css_select("main article.ph-chapter").pluck("id").sort
     assert_equal STORIES.map(&:year).sort, STORIES.map(&:year)
     assert_equal slugs.uniq, slugs
     %w[robert-e-burns early-years memorial-drive gavel snow-festival bugles a-daughters-letter
@@ -557,6 +560,28 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
       links = css_select("main article[id='#{story.slug}'] details a[data-open-record]")
       assert_equal story.references.map(&:id), links.pluck("data-open-record")
     end
+  end
+
+  test "the timeline and more stories are separate reading lists with descriptive links" do
+    get history_path
+    timeline = PostHistory::TIMELINE.map(&:slug)
+    extras = PostHistory::MORE_STORIES.map(&:slug)
+    assert_equal timeline, css_select(".ph-reading > article").pluck("id")
+    assert_equal timeline + [ "more-stories" ], css_select(".ph-picker [data-section]").pluck("data-section")
+    assert_equal extras, css_select("#more-stories details:not([open]) > article").pluck("id")
+    assert_equal STORIES.map(&:slug).sort, (timeline + extras).sort
+    assert_equal %w[robert-e-burns early-years], timeline.first(2)
+    %w[december-meeting city-manager service-certificates].each { |slug| assert_includes extras, slug }
+    assert_select ".ph-picker a[href='#memorial-drive']", text: /1928.*Memorial Drive.*name/m
+    assert_select ".ph-picker a[href='#drill-team']", text: /1930.*state titles.*drill team/m
+    assert_select ".ph-picker a[href='#vietnam-memorial']", text: /1985.*six men.*Vietnam/m
+    assert_select ".ph-picker a[href='#wall-escort']", text: /2019.*The Wall That Heals/m
+    assert_select ".ph-picker a[href='#more-stories']", text: /More stories/
+    assert_select "#more-stories .ph-extra-title", text: /City Manager Robert Broucek.*Legion card/
+    PostHistory::TIMELINE.each do |story|
+      assert_equal "#{story.year} #{story.label}", css_select(".ph-picker a[href='##{story.slug}']").sole.text.squish
+    end
+    assert_equal PostHistory::MORE_STORIES.map(&:title), css_select("#more-stories .ph-extra-title").map(&:text)
   end
 
   test "native document links and expandable notes are present before the search and reader load" do
@@ -630,6 +655,10 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
           assert_select "meta[name=description][content=?]", story.intro
           assert_select "main h1", text: story.title
           assert_select "main .ph-back a[href=?]", history_path(anchor: story.slug)
+          sequence = story.timeline ? PostHistory::TIMELINE : PostHistory::MORE_STORIES
+          index = sequence.index(story)
+          neighbors = [ (sequence[index - 1] if index.positive?), sequence[index + 1] ].compact
+          assert_equal neighbors.map(&:path), css_select(".ph-previous-next a[rel]").pluck("href")
           assert_select "main .ph-back a[href=?]", history_contribution_path
           assert_select "main .ph-actions a[href='#collection']"
           assert_select "main .ph-actions a[href=?]", history_contribution_path(kind: "fix", item: "chapter-#{story.slug}")
@@ -775,8 +804,14 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "#see-wall-escort .px-notes a[href*='wbay.com']"
     assert_select "#see-wall-escort .px-follow[href='#see-vietnam-panel']"
     assert_select "#years-2019-wall a[href='#see-wall-2019']", text: /motorcycle escort/
+    assert_select "#years-2019-wall a[href=?]", history_path(anchor: "wall-escort")
+    assert_select "#see-wall-2019 .px-chapter[href=?]", history_path(anchor: "wall-escort")
+    assert_select "#see-wall-escort .px-chapter[href=?]", history_path(anchor: "wall-escort")
 
     get history_story_path("vietnam")
+    assert_select "article a[href=?]", history_story_path("wall-escort"), text: /2019/
+    assert_select "#source-wall-neighbors"
+    get history_story_path("wall-escort")
     assert_select "article a[data-open-record=wall-neighbors]", text: /Joshua Clark/
     assert_select "article", text: /Patty Schnorr.*Chapter 731/m
   end
@@ -998,6 +1033,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "article p", text: /September 1968.*plans to contact.*service officer Joe Shedivy Jr/
     assert_select "article p", text: /assigned.*Shedivy and Luke Taddy.*coffee/
     assert_select "article a[href=?]", history_explore_path(anchor: "years-1970-skating")
+    get history_story_path("vietnam-memorial")
     assert_select "article p", text: /City Council president Joseph Shedivy Jr.*accepted it for Two Rivers/
   end
 

@@ -76,7 +76,7 @@
             <%= link_to stop.last, "#see-#{stop.first}" %>
           <% end %>
           <%= link_to history_path(anchor: story.slug) do %>
-            In the timeline · <%= story.label %> <%= render "public_site/history/icon", name: :link %>
+            <%= story.timeline ? "In the timeline" : "More stories" %> · <%= story.label %> <%= render "public_site/history/icon", name: :link %>
           <% end %>
           <a class="py-follow" href="#years-<%= other %>">
             <% if (id = PostYears::BY_ID.fetch(other)[:image]) %>

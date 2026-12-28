@@ -314,6 +314,14 @@ ownership, publication consent, withdrawal, and maintenance before implementatio
 
 ## Session record
 
+### December 28 — Post history timeline
+
+The [timeline review](design/2026-12-history/README.md#timeline-review-december-28-2026)
+covers the selection, chapter titles, two newly dated accounts and browser checks.
+New chapters join More stories unless an editor selects them for the timeline.
+The [History reader](development.md#post-history) shares a headline, excerpt
+and direct link. Each item has its own social preview.
+
 ### December 28 — History navigation and submissions
 
 Use the [audience guide](HISTORY_AUDIENCE.md) for future changes. The combined

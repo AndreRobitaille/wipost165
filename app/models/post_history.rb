@@ -6,11 +6,11 @@ module PostHistory
     def thumbnail = "history/#{id}-small.webp"
   end
 
-  Story = Data.define(:slug, :year, :label, :title, :intro, :sources, :related) do
+  Story = Data.define(:slug, :year, :timeline, :label, :title, :intro, :sources, :related) do
     def references = sources + related.map { |id| PostHistory.source(id) }
     def path = "/history/#{slug}"
     def to_param = slug
-    def updated = "2026-12-27"
+    def updated = "2026-12-28"
   end
 
   STORIES = YAML.safe_load_file(Rails.root.join("config/post_history.yml")).fetch("chapters").map do |chapter|
@@ -19,9 +19,10 @@ module PostHistory
       defaults = { heading: nil, text: nil, chapter: data.fetch(:slug), page_url: nil, detail: nil }
       Source.new(**defaults.merge(source.deep_symbolize_keys))
     end.freeze
-    Story.new(**{ related: [] }.merge(data))
+    Story.new(**{ timeline: false, related: [] }.merge(data))
   end.freeze
 
+  TIMELINE, MORE_STORIES = STORIES.partition(&:timeline).each(&:freeze)
   SOURCES = STORIES.flat_map(&:sources).freeze
   BY_ID = SOURCES.index_by(&:id).freeze
 

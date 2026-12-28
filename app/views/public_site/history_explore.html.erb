@@ -1,23 +1,32 @@
 <%= javascript_import_module_tag "history_reader" %>
 <div id="history-reader" class="hr" data-turbo="false" data-catalog="<%= history_catalog_path %>"
+     data-explore="<%= history_explore_path %>" data-item="<%= @history_item&.key %>"
+     data-home-title="<%= PublicSiteHelper::PAGE_HEADINGS.fetch("history_explore") %> – <%= PublicSiteHelper::DOCUMENT_TITLE %>"
      data-contribute="<%= history_contribution_path %>" data-index="<%= history_explore_path(view: "index") %>">
   <div class="bound" id="reader-note" role="status" tabindex="-1" hidden>
     <span>Opening history…</span> <%= link_to "Browse the full index", history_explore_path(view: "index"), hidden: true %>
   </div>
   <div id="main" tabindex="-1">
+    <% if @history_item %>
+      <%= render "public_site/history/shared_item", item: @history_item %>
+      <%# Keep the home cards inert until the reader returns to the list. %>
+      <template>
+    <% end %>
     <div class="bound" id="history-home">
-      <noscript>
-        <%# Old bookmarks include fragment identifiers, which never reach the server. %>
-        <div class="history-bookmarks">
-          <% HistoryItem.all.each_value do |item| %>
-            <% next if item.key.start_with?("chapter-") %>
-            <a id="<%= item.key %>" href="?view=index#<%= item.key %>">Open <%= item.title %></a>
-          <% end %>
-          <% %w[see-map see-stories years years-find].each do |section| %>
-            <a id="<%= section %>" href="?view=index#<%= section %>">Open this section</a>
-          <% end %>
-        </div>
-      </noscript>
+      <% unless @history_item %>
+        <noscript>
+          <%# Old bookmarks include fragment identifiers, which never reach the server. %>
+          <div class="history-bookmarks">
+            <% HistoryItem.all.each_value do |item| %>
+              <% next if item.key.start_with?("chapter-") %>
+              <a id="<%= item.key %>" href="?view=index#<%= item.key %>">Open <%= item.title %></a>
+            <% end %>
+            <% %w[see-map see-stories years years-find].each do |section| %>
+              <a id="<%= section %>" href="?view=index#<%= section %>">Open this section</a>
+            <% end %>
+          </div>
+        </noscript>
+      <% end %>
       <div class="welcome">
         <h1>Our history</h1>
         <form role="search" hidden>
@@ -70,6 +79,7 @@
         <%= link_to "Browse all stories", history_explore_path(view: "index", anchor: "see-stories"), class: "control", id: "all-stories" %>
       </section>
     </div>
+    <% if @history_item %></template><% end %>
   </div>
   <%= render "public_site/history/share" %>
   <dialog id="enlarged" aria-labelledby="photo-title"></dialog>

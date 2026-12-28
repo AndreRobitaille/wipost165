@@ -3,7 +3,7 @@ import { shareHistory } from "history_share";
 // This module is loaded once, when someone opens the collection. Only the
 // Post's own chapter partials contain markup. Escape search terms and data.
 export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial }) {
-  const homeTitle = document.title;
+  const { homeTitle, explore } = root.dataset;
   const $ = (s, container = root) => container.querySelector(s);
   const $$ = (s, container = root) => [...container.querySelectorAll(s)];
   const esc = (v) =>
@@ -31,6 +31,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     locales = byId(places);
   const ref = { ...references, ...years.references };
   const data = new Map();
+  const routes = new Map();
   const spell = (str) =>
     String(str || "")
       .normalize("NFD")
@@ -57,6 +58,8 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
   const add = (item) => {
     item.key = item.type + "/" + item.id;
     item.path = (["photo", "document"].includes(item.type) ? "source" : item.type) + "/" + item.id;
+    item.address = new URL(item.share.url).pathname;
+    routes.set(item.address, item.path);
     item.norm = normalize(item.title);
     item.search = normalize([item.title, item.date, item.body, item.extra].join(" "));
     item.words = new Set(item.search.split(" "));
@@ -74,6 +77,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
       }[f.id];
       add({
         type: "story",
+        share: f.share,
         id: f.id,
         title: f.heading,
         date: f.time,
@@ -94,6 +98,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     for (const p of s.people || []) {
       add({
         type: "person",
+        share: p.share,
         id: p.id,
         title: p.name,
         date: s.frames[0].time,
@@ -107,10 +112,11 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     }
   }
   for (const p of places)
-    add({ type: "place", id: p.id, title: p.name, date: p.where, body: p.text, image: p.links[0].image });
+    add({ type: "place", id: p.id, title: p.name, date: p.where, body: p.text, image: p.links[0].image, share: p.share });
   for (const r of years.reports)
     add({
       type: "report",
+      share: r.share,
       id: r.id,
       title: r.title,
       date: r.date,
@@ -123,6 +129,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
   for (const c of chapters)
     add({
       type: "chapter",
+      share: c.share,
       id: c.id,
       title: c.title,
       date: String(c.year),
@@ -135,6 +142,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
   for (const o of sources)
     add({
       type: o.kind === "Photograph" ? "photo" : "document",
+      share: o.share,
       id: o.id,
       title: o.title,
       date: o.date,
@@ -145,7 +153,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
       chapter: o.chapter,
     });
   const rows = [...data.values()];
-  const href = (path) => "#" + view + (path ? "/" + path : "");
+  const href = (path) => data.get(path)?.address || "#" + view + (path ? "/" + path : "");
   const link = (path, body, cls = "") =>
     '<a class="' + cls + '" href="' + esc(href(path)) + '">' + body + "</a>";
   const findPath = (q = "", type = "", decade = "", page = 1) => {
@@ -330,18 +338,6 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
       .filter((x) => ref[x])
       .map((id) => '<p><a href="' + esc(ref[id].url) + '">' + esc(ref[id].label) + "</a></p>");
     return [...sourceLinks, ...citations].join("");
-  }
-  function publicURL(i) {
-    const base = "https://wipost165.org/history";
-    if (i.c) return base + "/" + i.id;
-    if (i.o) return base + "/explore#source-" + i.id;
-    if (i.type === "place") return base + "/explore#see-map-" + i.id;
-    return base + "/explore#" + (i.r ? "years-" : "see-") + i.id;
-  }
-  async function share(i) {
-    const label = displayTitle(i);
-    const title = (i.type === "person" ? label + " · " + i.s.title : label) + " · Post 165, Two Rivers";
-    return shareHistory(title, publicURL(i));
   }
   function zoom(id, entry = current, bounds) {
     const box = $("#enlarged"),
@@ -843,24 +839,26 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     const shown = $("#history-list")?.childElementCount;
     history.replaceState({ ...history.state, y: scrollY, focus, expanded, shown }, "");
   }
-  function visit(hash, replace = false, turn = false) {
-    const context = { parent: route ? location.hash : "#history", parentLabel: contextLabel() };
+  function visit(target, replace = false, turn = false) {
+    const here = current?.address || location.hash || "#history";
+    const context = { parent: here, parentLabel: contextLabel() };
+    const address = routes.has(target) ? target : explore + target;
     const state = history.state || {};
     savePosition();
-    if (turn && hash === state.previous) return history.back();
+    if (turn && target === state.previous) return history.back();
     if (turn)
       history.pushState(
         {
           parent: state.parent,
           parentLabel: state.parentLabel,
-          previous: location.hash,
+          previous: here,
           depth: (state.depth || 1) + 1,
         },
         "",
-        hash,
+        address,
       );
-    else if (replace) history.replaceState({ parent: state.parent, parentLabel: state.parentLabel }, "", hash);
-    else history.pushState(context, "", hash);
+    else if (replace) history.replaceState({ parent: state.parent, parentLabel: state.parentLabel }, "", address);
+    else history.pushState(context, "", address);
     render();
   }
   // Accept the existing links from About and the timeline, including the year
@@ -884,10 +882,14 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     pendingList = null;
     $("#status").textContent = "";
     for (const dialog of $$("dialog[open]")) dialog.close();
-    const [path, parameters] = incomingPath(location.hash).split("?");
+    const address = routes.get(location.pathname);
+    const [path, parameters] = (location.hash ? incomingPath(location.hash) : address || "").split("?");
     route = path;
     query = new URLSearchParams(parameters);
     current = data.get(route);
+    // Resolve old bookmarks and the first selection from the home cards
+    // without adding a second Back stop. Lists and searches stay local.
+    if (current && current.address !== location.pathname) history.replaceState(history.state, "", current.address);
     const main = $("#main");
     if (!route) {
       showHome(restore && history.state, initial);
@@ -906,6 +908,11 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
                 ? book(route)
                 : '<div class="column"><h1>We couldn’t find that page</h1>' + searchForm() + "</div>";
     main.innerHTML = backBar() + content;
+    // Chapter HTML also contains links generated by the timeline. Keep
+    // Open in new tab and Copy link on the same URL as the Share button.
+    if (current?.c) {
+      for (const link of $$('a[href^="#history/"]', main)) link.href = href(incomingPath(link.hash));
+    }
     document.title = ($("h1")?.textContent || "History") + " · Post 165, Two Rivers";
     const state = restore && history.state;
     if (state?.expanded) $$("#main details").forEach((d, n) => (d.open = !!state.expanded[n]));
@@ -924,9 +931,11 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     history.back();
   }
   function protectDialog(box) {
-    if (!box.open || history.state?.overlay) return;
+    // Sharing an enlarged record stacks the share sheet over the viewer.
+    // Give both their own Back stop, including on phones.
+    if (!box.open || history.state?.overlay === box.id) return;
     dialogOrigin = location.href;
-    history.pushState({ ...history.state, overlay: true }, "");
+    history.pushState({ ...history.state, overlay: box.id }, "");
     box.addEventListener("close", leaveOverlay, { once: true });
   }
   function restore() {
@@ -955,13 +964,15 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
       return enlarge(el.dataset.print);
     if ("dismiss" in a) return el.closest("dialog").close();
     if ("share" in a) {
-      await share(a.share ? data.get(a.share) : current);
+      await shareHistory((a.share ? data.get(a.share) : current).share);
       return protectDialog($("#sharebox"));
     }
     if ("zoom" in a) return enlarge(a.zoom, a.bounds);
     if ("return" in a) return history.go(-(history.state?.depth || 1));
+    const target = el.getAttribute("href");
+    const path = routes.get(target);
     if (
-      !el.getAttribute("href")?.startsWith("#history") ||
+      (!path && !target?.startsWith("#history")) ||
       e.ctrlKey ||
       e.metaKey ||
       e.altKey ||
@@ -970,7 +981,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     )
       return;
     e.preventDefault();
-    visit(el.hash, false, !!el.closest(".turn") || !!(current?.p && el.hash.startsWith("#history/person/")));
+    visit(target, false, !!el.closest(".turn") || !!(current?.p && path?.startsWith("person/")));
   });
   root.addEventListener("submit", (e) => {
     if (e.target.getAttribute("role") !== "search") return;

@@ -1,13 +1,13 @@
 <%= javascript_import_module_tag "post_history" %>
 <% story = @history_story %>
-<% stories = PostHistory::STORIES %>
+<% stories = story.timeline ? PostHistory::TIMELINE : PostHistory::MORE_STORIES %>
 <% index = stories.index(story) %>
-<post-history data-public-history="<%= PublicSiteHelper::PUBLIC_ORIGIN %>/history" data-contribute="<%= history_contribution_path %>"
+<post-history data-contribute="<%= history_contribution_path %>"
               class="history ph-single" data-turbo="false" id="post-history">
   <div class="ph-story-wrap">
     <nav class="ph-back" aria-label="Post history">
       <%= link_to history_path(anchor: story.slug) do %>
-        <%= render "public_site/history/icon", name: :back %> Back to timeline
+        <%= render "public_site/history/icon", name: :back %> <%= story.timeline ? "Back to timeline" : "Back to more stories" %>
       <% end %>
       <%= link_to history_contribution_path, class: "ph-add" do %>
         <%= render "public_site/history/icon", name: :plus %> Add a photo or story
@@ -25,6 +25,8 @@
         <%= link_to history_story_path(following), rel: "next" do %>
           <small><%= following.year %> →</small><%= following.label %>
         <% end %>
+      <% elsif story.timeline %>
+        <%= link_to "More stories →", history_path(anchor: "more-stories"), class: "ph-all" %>
       <% else %>
         <%= link_to history_path(anchor: "collection"), class: "ph-all" do %>
           All photographs and documents →

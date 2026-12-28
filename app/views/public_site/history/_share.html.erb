@@ -3,11 +3,13 @@
     <h2 id="share-heading">Share this item</h2>
     <button type="button" data-close-share>Close</button>
   </div>
-  <p data-share-label></p>
+  <p><strong data-share-label></strong></p>
+  <p data-share-snippet></p>
   <div class="share-options">
-    <a class="control primary" data-mail>Open email app</a>
-    <button type="button" data-copy>Copy link</button>
+    <button type="button" class="primary" data-copy-message>Copy message</button>
+    <button type="button" data-copy-link>Copy link</button>
+    <a class="control" data-mail>Open email app</a>
   </div>
   <p role="status"></p>
-  <label hidden>Link to this item<input readonly id="link-copy"></label>
+  <label hidden>Text to copy<textarea readonly rows="5"></textarea></label>
 </dialog>

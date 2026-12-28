@@ -42,7 +42,8 @@
     <ul class="ph-grid" role="list" id="ph-results">
       <% sources.each do |source| %>
         <li id="source-<%= source.id %>" data-record="<%= source.id %>" data-chapter="<%= source.chapter %>" data-kind="<%= source.kind %>"
-            data-width="<%= source.width %>" data-height="<%= source.height %>">
+            data-width="<%= source.width %>" data-height="<%= source.height %>"
+            data-sharing="<%= HistoryItem.find("source-#{source.id}").share.to_json %>">
           <%= link_to image_path(source.image), data: { open_record: source.id }, class: "ph-select" do %>
             <span class="ph-thumb">
               <%= image_tag source.thumbnail, alt: source.alt, loading: "lazy", decoding: "async",

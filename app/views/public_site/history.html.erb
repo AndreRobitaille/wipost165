@@ -1,5 +1,5 @@
 <%= javascript_import_module_tag "post_history" %>
-<post-history data-public-history="<%= PublicSiteHelper::PUBLIC_ORIGIN %>/history" data-contribute="<%= history_contribution_path %>"
+<post-history data-contribute="<%= history_contribution_path %>"
               class="history" data-turbo="false" id="post-history">
   <nav class="ph-actions ph-entry" aria-label="Post history">
     <%= link_to history_explore_path do %>
@@ -29,9 +29,24 @@
   <div class="ph-layout">
     <%= render "public_site/history/contents" %>
     <div class="ph-reading">
-      <% PostHistory::STORIES.each do |story| %>
+      <% PostHistory::TIMELINE.each do |story| %>
         <%= render "public_site/history/section", story: story, single: false %>
       <% end %>
+      <section id="more-stories" aria-labelledby="more-stories-title" tabindex="-1">
+        <h2 id="more-stories-title">More stories</h2>
+        <% PostHistory::MORE_STORIES.each do |story| %>
+          <%# Keep the bookmarked article inside the disclosure so fragment links open it natively. %>
+          <details class="ph-extra">
+            <summary>
+              <span class="ph-extra-year"><%= story.year %></span>
+              <span class="ph-extra-title"><%= story.title %></span>
+              <span class="ph-extra-close">Close story<span class="ph-visually-hidden">, <%= story.title %></span></span>
+              <%= render "public_site/history/icon", name: :down %>
+            </summary>
+            <%= render "public_site/history/section", story: story, single: false %>
+          </details>
+        <% end %>
+      </section>
     </div>
   </div>
   <%= render "public_site/history/collection", sources: PostHistory::SOURCES, single: false %>

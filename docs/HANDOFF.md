@@ -1,5 +1,18 @@
 # Project handoff
 
+## December 28, 2026 — History sharing and timeline selection
+
+Open a [shared item](https://wipost165.org/history/explore/see-corps-connie) by its permanent
+address. Check the headline, description and image in the original HTML
+with launch settings enabled. [Development notes](development.md#post-history)
+cover sharing, older bookmarks and generating the preview images.
+
+At `/history`, Contents follows the main chronology. Its final link opens
+[More stories](design/2026-12-history/README.md#timeline-review-december-28-2026).
+Check a former chapter link such as `/history#city-manager` with scripts off.
+The Vietnam chapter links to the dedication in 1985 and the escort in 2019.
+Keep the existing source IDs and the full search catalog across both lists.
+
 ## December 28, 2026 — History reader and private review
 
 Start with **History** in the main menu. The reader opens at

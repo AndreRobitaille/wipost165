@@ -18,8 +18,11 @@ module HistoryReader
     @catalog ||= JSON.generate(
       chapters: PostHistory::STORIES.map { |story| chapter(story) },
       sources: PostHistory::SOURCES.map { |source| print_record(source) },
-      places: PostExploration::PLACES, stories: PostExploration::STORIES,
-      references: PostExploration::REFERENCES, years: PostYears::DATA,
+      places: with_shares(PostExploration::PLACES, "see-map"),
+      stories: PostExploration::STORIES.map do |story|
+        story.merge(frames: with_shares(story[:frames], "see"), people: with_shares(story[:people], "see")).compact
+      end,
+      references: PostExploration::REFERENCES, years: PostYears::DATA.merge(reports: with_shares(PostYears::REPORTS, "years")),
       map: image_path("history/two-rivers-1954.webp")
     ).freeze
   end
@@ -29,7 +32,14 @@ module HistoryReader
   end
 
   def self.print_record(source)
-    source.to_h.merge(image: image_path(source.image), thumbnail: image_path(source.thumbnail))
+    source.to_h.merge(image: image_path(source.image), thumbnail: image_path(source.thumbnail),
+      share: HistoryItem.find("source-#{source.id}").share)
+  end
+
+  # Keep the snippet next to its original for compression. Sharing must be
+  # synchronous with the click to open a device's share sheet.
+  def self.with_shares(records, prefix)
+    records&.map { |record| record.merge(share: HistoryItem.find("#{prefix}-#{record[:id]}").share) }
   end
 
   # Reuse the chapter partials to keep wording, credits and source links in sync.
@@ -45,7 +55,7 @@ module HistoryReader
       anchor["href"] = "#history/#{target}" if target
       anchor.css("img").each { |image| image["loading"] = "lazy" }
     end
-    { id: story.slug, title: story.title, intro: story.intro, year: story.year,
+    { id: story.slug, title: story.title, intro: story.intro, year: story.year, share: HistoryItem.find("chapter-#{story.slug}").share,
       html: page.at_css("article").inner_html.strip,
       plain: page.text.squish, sources: story.references.map(&:id) }
   end
@@ -58,9 +68,10 @@ module HistoryReader
     when %r{\A/history/explore#see-(.+)\z} then "story/#{$1}"
     when %r{\A/history/explore#years-(.+)\z} then "report/#{$1}"
     when %r{\A/history#source-(.+)\z} then "source/#{$1}"
-    when %r{\A/history#(.+)\z}, %r{\A/history/([a-z0-9-]+)\z} then "chapter/#{$1}"
+    when %r{\A(?:/history)?#([a-z0-9-]+)\z}, %r{\A/history/([a-z0-9-]+)\z}
+      "chapter/#{$1}" if PostHistory.find($1)
     end
   end
 
-  private_class_method :image_path, :print_record, :chapter, :destination
+  private_class_method :image_path, :print_record, :with_shares, :chapter, :destination
 end
