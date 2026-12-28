@@ -37,7 +37,7 @@
 :is(#launch, #company) .pa-intro p { max-width: 62ch; font-size: clamp(17px, 1.38vw, 20px); line-height: 1.55; }
 :is(#launch, #company) .pa-intro .post-actions { margin-top: 6px; row-gap: 0; }
 :is(#launch, #company) .pa-invitation {
-  display: grid; grid-template-columns: 47% 53%; isolation: isolate;
+  position: relative; display: grid; grid-template-columns: 47% 53%; isolation: isolate;
   background: var(--pa-navy); color: white; overflow: hidden;
 }
 :is(#launch, #company) .pa-photo { position: relative; min-height: min(39vw, 570px); }
@@ -179,22 +179,22 @@
 }
 
 :is(#launch, #company) .pa-intro { border-bottom: 1px solid var(--post-rule); }
-:is(#launch, #company) a.pa-invitation { color: white; text-decoration: none; }
-:is(#launch, #company) a.pa-invitation:focus-visible { outline: 4px solid #fbc861; outline-offset: -4px; }
-:is(#launch, #company) a.pa-invitation:hover #explore-history { background: white; }
-:is(#launch, #company) a.pa-invitation #explore-history {
+/* Let the photograph and caption open History too, while the link has a short spoken name. */
+:is(#launch, #company) #explore-history::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+:is(#launch, #company) #explore-history:focus-visible { outline: 4px solid #fbc861; outline-offset: 3px; }
+:is(#launch, #company) .pa-invitation #explore-history {
   display: inline-flex; align-items: center; gap: 10px; min-height: 48px; font: 700 1rem/1.35 "Launch Noto Sans", Arial, sans-serif;
 }
-:is(#launch, #company) a.pa-invitation .pa-overline { margin: 32px 0 7px; }
+:is(#launch, #company) .pa-invitation .pa-overline { margin: 32px 0 7px; }
 @media (max-width: 750px) {
-  :is(#launch, #company) a.pa-invitation .pa-invitation-body { display: contents; }
-  :is(#launch, #company) .post-about-page a.pa-invitation h2 {
+  :is(#launch, #company) .pa-invitation .pa-invitation-body { display: contents; }
+  :is(#launch, #company) .post-about-page .pa-invitation h2 {
     grid-row: 1; padding: 11px 5.25% 7px; margin: 0; font-size: clamp(28px, 8vw, 36px); max-width: none;
   }
-  :is(#launch, #company) a.pa-invitation #explore-history { grid-row: 2; width: auto; margin: 0 5.25% 16px; padding: 10px 12px; gap: 6px; }
-  :is(#launch, #company) a.pa-invitation #explore-history span { font-size: 1.3em; }
-  :is(#launch, #company) a.pa-invitation .pa-photo { grid-row: 3; }
-  :is(#launch, #company) a.pa-invitation .pa-photo img { aspect-ratio: 2.2; object-position: 50% 81%; }
-  :is(#launch, #company) a.pa-invitation .pa-overline { margin: 17px 5.25% 5px; }
-  :is(#launch, #company) a.pa-invitation p:last-child { font-size: 1rem; margin: 0 5.25% 21px; }
+  :is(#launch, #company) .pa-invitation #explore-history { grid-row: 2; width: auto; margin: 0 5.25% 16px; padding: 10px 12px; gap: 6px; }
+  :is(#launch, #company) .pa-invitation #explore-history span { font-size: 1.3em; }
+  :is(#launch, #company) .pa-invitation .pa-photo { grid-row: 3; }
+  :is(#launch, #company) .pa-invitation .pa-photo img { aspect-ratio: 2.2; object-position: 50% 81%; }
+  :is(#launch, #company) .pa-invitation .pa-overline { margin: 17px 5.25% 5px; }
+  :is(#launch, #company) .pa-invitation p:last-child { font-size: 1rem; margin: 0 5.25% 21px; }
 }
