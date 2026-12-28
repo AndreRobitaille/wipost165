@@ -1,10 +1,12 @@
 # Each image is an individual view. Dates on clippings may be publication dates.
 # In transcriptions, square brackets mark editorial additions and uncertain readings.
+# Use timeline: true for chapters in the continuous account. Other chapters appear in More stories.
 chapters:
   - slug: robert-e-burns
     year: 1918
-    label: "Robert E. Burns"
-    title: "Robert E. Burns"
+    timeline: true
+    label: "Robert E. Burns, our namesake"
+    title: "Robert E. Burns writes home from France"
     intro: "Robert E. Burns of Two Rivers served in Company H, 127th Infantry. His daughter’s letter tells how her family remembered the Post named for him."
     sources:
       - id: burns
@@ -117,8 +119,9 @@ chapters:
           World War Casualty
   - slug: early-years
     year: 1920
-    label: "The charter"
-    title: "The founding of Post 165"
+    timeline: true
+    label: "Post 165 gets its charter"
+    title: "Two Rivers veterans secure a charter for Post 165"
     intro: "Two Rivers veterans secured a charter in January 1920. In March, Post 165 invited local veterans, including nonmembers, to discuss insurance, bonuses and compensation."
     sources:
       - id: charter-call
@@ -325,8 +328,9 @@ chapters:
           E. Ellingboe, Historian.
   - slug: memorial-drive
     year: 1928
-    label: "Memorial Drive"
-    title: "The elms along Memorial Drive"
+    timeline: true
+    label: "How Memorial Drive got its name"
+    title: "How the elms gave Memorial Drive its name"
     intro: "Post 165 wrote to families in Two Rivers for help planting elms along the new road to Manitowoc. The requested donation was a quarter."
     sources:
       - id: tree-motion
@@ -530,8 +534,9 @@ chapters:
           Currently, only three of the large trees remain near Two Rivers.
   - slug: drill-team
     year: 1930
-    label: "The drill team"
-    title: "The state champion drill team"
+    timeline: true
+    label: "Three state titles for the drill team"
+    title: "The Post’s drill team wins three straight state titles"
     intro: "The Two Rivers team won three straight state titles at Wausau, Kenosha and Sheboygan. Photographs show the men on parade and in formation."
     related: [flag, flag-caption, clayton-owen, richard-walters, gonia-1958, forest-salute]
     sources:
@@ -732,8 +737,8 @@ chapters:
           The event came to an impressive conclusion with the sounding of “Taps” by Director Lueck of the Hamilton Band.
   - slug: gavel
     year: 1933
-    label: "Anderley’s gavel"
-    title: "Frank Anderley’s gavel"
+    label: "Frank Anderley’s oak gavel"
+    title: "Two stories behind Frank Anderley’s oak gavel"
     intro: "At the end of his term as commander in 1933, Frank Anderley gave Post 165 an oak gavel made in Two Rivers. Two accounts differ on where the wood came from."
     related: [history-continuation, history-long-column]
     sources:
@@ -814,8 +819,9 @@ chapters:
           Anderley was employed at the Hamilton Manufacturing Company and was granted permission to have the two gavels made and finished there.
   - slug: snow-festival
     year: 1938
-    label: "The Snow Festival"
-    title: "The July Snow Festival"
+    timeline: true
+    label: "July snowball fights at the Snow Festival"
+    title: "July snowball fights at the Post’s Snow Festival"
     intro: "Post 165 brought snow to Walsh Field in July. Local photographers recorded the drum corps, the crowds and a snowball fight under the lights."
     sources:
       - id: snow
@@ -1101,8 +1107,9 @@ chapters:
         page_url: "https://www.newspapers.com/image/1028269762/"
   - slug: allen-flag
     year: 1940
-    label: "William Allen’s flag"
-    title: "The flag that came home with William Allen"
+    timeline: true
+    label: "William Allen’s flag from France"
+    title: "William Allen’s sister leaves his flag to Post 165"
     intro: "In June 1921 Post members escorted William Allen’s body from the Two Rivers depot. His sister later left the Post the flag that came with him."
     related: [roll-entry]
     sources:
@@ -1134,8 +1141,8 @@ chapters:
           Robert E. Burns
   - slug: scrapbook
     year: 1940
-    label: "The scrapbook"
-    title: "Frank Shekosky and the scrapbook"
+    label: "Frank Shekosky’s handmade scrapbook pages"
+    title: "Frank Shekosky makes the covers and pages for the Post scrapbook"
     intro: "Frank P. Shekosky of Hamilton Manufacturing made the covers and cardboard pages that hold the Post’s photographs, letters and clippings."
     related: [hoefert-letter]
     sources:
@@ -1171,8 +1178,8 @@ chapters:
           At the time of his death he was in charge of the printing department at the Hamilton plant here. His employment at the plant dates back 30 years.
   - slug: wartime-two-rivers
     year: 1941
-    label: "Wartime Two Rivers"
-    title: "From Washington High to Pearl Harbor"
+    label: "Edgar Hetue at Pearl Harbor"
+    title: "Edgar Hetue at Pearl Harbor and Jack Anderberg over Europe"
     intro: "A sailor on the USS Phoenix and an airman stationed in England told the Two Rivers paper what they remembered when they came home on leave."
     related: [watson, watson-george, forest-salute]
     sources:
@@ -1297,8 +1304,9 @@ chapters:
           The pile there is steadily growing as local citizens make their contributions.
   - slug: bugles
     year: 1943
-    label: "The bugle corps"
-    title: "Bugles for an Army battalion"
+    timeline: true
+    label: "An Army battalion asks for bugles"
+    title: "An Army battalion asks Two Rivers for help finding bugles"
     intro: "Three letters to William Kapitz trace a request from Camp Gordon, Georgia, to the arrival of bugles at Fort Jackson, South Carolina."
     related: [rain-service, tribute-mothers]
     sources:
@@ -1482,8 +1490,8 @@ chapters:
           “I want to express my thanks to the veteran musicians of the community who are so faithfully carrying on for the young men who have left us for the service,” said Director Lueck. “A number rejoined the band at the advent of the war and they have helped considerably in keeping the band in existence.”
   - slug: hamilton
     year: 1944
-    label: "Hamilton’s five"
-    title: "The five men Hamilton remembered"
+    label: "Five Hamilton workers lost in World War II"
+    title: "Hamilton remembers five men lost in World War II"
     intro: "Hamilton Manufacturing honored five men who died in World War II. The local paper followed their service from the Gilbert Islands to Normandy."
     sources:
       - id: hamilton-five
@@ -1670,8 +1678,9 @@ chapters:
           Born in the town of Montpelier, Kewaunee county March 1, 1921 Ornie Boettcher was brought to this city by his parents at the age of seven. He attended the local schools and after leaving school had been employed at the Hamilton Manufacturing company up to the time of his induction.
   - slug: homecoming
     year: 1946
-    label: "Returning veterans"
-    title: "Veterans return to Two Rivers"
+    timeline: true
+    label: "World War II veterans come home"
+    title: "World War II veterans come home to Two Rivers"
     intro: "The city and town of Two Rivers planned a welcome for returning World War II veterans. A photograph records the Post’s initiation later that year."
     sources:
       - id: eleven-inducted
@@ -1759,8 +1768,9 @@ chapters:
           Others in the picture are, left to right, Peter J. Beitzel, Manitowoc county commander; C. K. Wettengal, state personnel director for the Veterans Administration; Jack L. Spore, state department adjutant; J. S. Piechoneski, Green Bay regional personnel director for the VA; Commander Culligan; L. C. De Bruin, Green Bay regional director for the VA; Commander Rose; Gil Stordock, Wausau regional director for the VA; Morry De Wein, state department sergeant-at-arms; Edgar Paulsen, sixth district commander.
   - slug: service-officer
     year: 1946
-    label: "John W. Mezera"
-    title: "A veteran came to John Mezera for advice"
+    timeline: true
+    label: "John Mezera helps veterans file claims"
+    title: "John Mezera advises a veteran too ill to work"
     intro: "A young veteran had missed weeks of work. In his newspaper column, Post 165 service officer John W. Mezera explained what he told him."
     related: [eleven-inducted]
     sources:
@@ -1921,8 +1931,8 @@ chapters:
         detail: { label: "Read the decision after the inspections", bounds: [14, 237, 980, 276] }
   - slug: forest-view
     year: 1947
-    label: "Forest View"
-    title: "From Omaha Beach to Forest View"
+    label: "Roy Krenke’s burial at Forest View"
+    title: "Roy Krenke and the Watson brothers come home to Forest View"
     intro: "Roy Krenke came home to Two Rivers three years after D-Day. A later photograph shows the Post’s color guard near his grave."
     sources:
       - id: krenke-rites
@@ -2058,8 +2068,8 @@ chapters:
           The firing squad to the right of Lorenz Lueck from left are: Owen Clayton, Joseph Shedivy Jr., Al Malley Jr., Richard Walters and Ben Braley. The color guard in background from left are Heber Clayton, Peter J. Beitzel, Ade Walters and Edward Ellingboe. Post Commander Earl Daetz and daughter Brenda Rae, 4, are at left. (Photo by staff photographer)
   - slug: sports-show
     year: 1948
-    label: "The Sports Show"
-    title: "A water tank in the Community House gym"
+    label: "A water tank for the Sports Show"
+    title: "A duck named Don dives in the Community House gym"
     intro: "Post 165 members built a portable tank for the 1948 Sports Show in Two Rivers. Milwaukee anglers cast into inner tubes and retrievers chased a diving duck."
     related: [handshake-wall]
     sources:
@@ -2115,8 +2125,8 @@ chapters:
           KURT MUELLER and His Dogs
   - slug: a-daughters-letter
     year: 1949
-    label: "Annette Burns Brien"
-    title: "Annette Burns Brien’s letter"
+    label: "A letter from Robert Burns’s daughter"
+    title: "Robert Burns’s daughter writes to the Post about her father"
     intro: "In October 1949, Robert Burns’s daughter wrote from Mohawk, New York, to the American Legion post in Two Rivers that bore her father’s name."
     sources:
       - id: annette-excerpt
@@ -2290,8 +2300,9 @@ chapters:
           The members of the Legion Auxiliary donate their time in selling these poppies.
   - slug: claytons
     year: 1952
-    label: "The Claytons"
-    title: "Heber and Owen Clayton"
+    timeline: true
+    label: "Two Post commanders in the Clayton family"
+    title: "Heber Clayton and his son Owen both led Post 165"
     intro: "Owen Clayton helped give a dinner for the fathers of the Sons of the American Legion. Twelve years later Post 165 elected him commander in the same building."
     related: [memorial-44-report, forest-salute, mem-anderley]
     sources:
@@ -2352,8 +2363,8 @@ chapters:
         height: 1405
   - slug: post-commanders
     year: 1954
-    label: "Post commanders"
-    title: "Eight past commanders"
+    label: "Eight World War II veterans who led the Post"
+    title: "Portraits of eight Post commanders who served in World War II"
     intro: "The 1954 Veterans Day edition of the Two Rivers Reporter pictured eight past commanders who had served in World War II."
     related: [edition-1949, flag, committees-1954, schaden-members]
     sources:
@@ -2549,8 +2560,8 @@ chapters:
           COMMANDER—Lawrence Gonia, above, is commander of the Forty et Eight which has just completed another successful year. Gonia is a World War II veteran and son of a former commander of the organization, Laddie Gonia.
   - slug: veterans-day
     year: 1956
-    label: "Veterans Day"
-    title: "Eleven o’clock at City Hall"
+    label: "Veterans Day at City Hall"
+    title: "Ten men at City Hall for the Veterans Day salute"
     intro: "A World War II captain commanded the detail and a World War I veteran sounded taps outside Two Rivers City Hall in November 1956."
     sources:
       - id: flag
@@ -2599,8 +2610,8 @@ chapters:
           This entire ceremony will take place in front of the City Hall.
   - slug: walters
     year: 1956
-    label: "Ade and Richard Walters"
-    title: "A father on his son’s committee"
+    label: "The Walters family plans Memorial Day"
+    title: "Ade Walters serves on his son’s Memorial Day committee"
     intro: "For years Ade Walters put together Two Rivers’ Memorial Day program. When his son Richard took the chair, Ade’s name stayed on the list."
     related: [committees-1954, flag-caption, anderson-install, forest-salute]
     sources:
@@ -2664,9 +2675,9 @@ chapters:
           […] Donald Walters, Richard Walters, […]
   - slug: cards-by-air
     year: 1957
-    label: "The membership flight"
-    title: "The membership cards went by air"
-    intro: "How did a Two Rivers membership card get to state headquarters? Two airport photographs, thirteen years apart, have Peter Beitzel in the lineup."
+    label: "Membership cards go by plane"
+    title: "Two Rivers sends its Legion membership cards by plane"
+    intro: "Peter Beitzel took membership cards to the airport for the Wisconsin Legion. Two photographs show him there thirteen years apart."
     related: [flag-caption]
     sources:
       - id: membership-photo-57
@@ -2739,8 +2750,8 @@ chapters:
           on Armistice Day, November 11, 1947.
   - slug: march-of-dimes
     year: 1957
-    label: "March of Dimes"
-    title: "Who picked up the canisters?"
+    label: "March of Dimes collections"
+    title: "The Post collects March of Dimes canisters across Two Rivers"
     intro: "Post 165 distributed scores of March of Dimes canisters in Two Rivers. The veterans were also responsible for picking them up again."
     related: [flag-caption, lawrence-gonia-1954]
     sources:
@@ -2811,8 +2822,8 @@ chapters:
         text: "1961    March of Dimes"
   - slug: membership-night
     year: 1958
-    label: "A night at the Post"
-    title: "What brought a veteran back?"
+    label: "The Post’s membership drives"
+    title: "How the Post recruited veterans and kept them coming back"
     intro: "Orville Schaden wanted every new member to have something worth doing. His own name appears four times on the committee list."
     related: [schaden-1954, edition-1954, statue-bath, forest-salute]
     sources:
@@ -2939,8 +2950,9 @@ chapters:
           Because of the slight difference in the receipts in a campaign which was spirited to the end, the eight losing team members will be required to push the victorious octette in wheelbarrows secured from the city, from the Washington high school to the public square.
   - slug: auxiliary-toys
     year: 1959
-    label: "The Legion Auxiliary"
-    title: "The Auxiliary’s toy collection at the Community House"
+    timeline: true
+    label: "Over 300 attend the Auxiliary conference"
+    title: "More than 300 gather at the Community House for the Legion Auxiliary conference"
     intro: "The Two Rivers unit expected 200 people at its district conference. More than 300 came. A staff photographer caught four of the women looking over the toys."
     related: [sons-hosts, joint-officers]
     sources:
@@ -2996,8 +3008,9 @@ chapters:
           Two Rivers, Wisconsin.
   - slug: boys-state
     year: 1959
-    label: "Badger Boys State"
-    title: "A judge from Washington High"
+    timeline: true
+    label: "Washington High at Boys State"
+    title: "A Washington High junior becomes a judge at Badger Boys State"
     intro: "Post 165 sponsored Robert Koprowski at Badger Boys State. After serving as a judge in a model city, he reported back at two meetings in Two Rivers."
     related: [culligan-1954, handshake-wall]
     sources:
@@ -3104,8 +3117,8 @@ chapters:
         page_url: "https://www.newspapers.com/image/571865453/"
   - slug: city-manager
     year: 1960
-    label: "At the Community House"
-    title: "The city manager’s Legion card"
+    label: "The city manager joins Post 165"
+    title: "City Manager Robert Broucek receives his Legion card"
     intro: "Robert Broucek came to talk about how Two Rivers was run. At the same meeting, Post 165 gave the Navy veteran his membership card."
     related: [handshake-wall, flag-caption]
     sources:
@@ -3136,8 +3149,9 @@ chapters:
           CITY MANAGER JOINS LEGION — City Manager Robert L. Broucek of Two Rivers, speaker at a joint meeting of the Robert E. Burns Post No. 165 and the Auxiliary at the J. E. Hamilton Community House, Two Rivers, Tuesday night, was presented with a membership card upon his affiliation with the former group. He is a Navy veteran. The presentation was made by Peter J. Beitzel, past president and program chairman. Broucek spoke on the city manager form of government and its advantages in municipal administration. He also told of the city’s vast public works program, including the construction of a sewer river crossing over the West Twin. From left are Walter Czechanski, post commander; Broucek, Beitzel, and Mrs. Walter Czechanski, Auxiliary commander. (Photo by staff photographer.)
   - slug: lakefront
     year: 1965
-    label: "Drum and bugle corps"
-    title: "Sons and daughters in the drum and bugle corps"
+    timeline: true
+    label: "Squadron 165’s drum and bugle corps"
+    title: "Sons and daughters march in Squadron 165’s drum and bugle corps"
     intro: "Meet the young musicians of Squadron 165 in Two Rivers, from the 1936 parade to the drum and bugle corps at the J. E. Hamilton Community House, circa 1969."
     related: [sal-may-1936, sons-braun, sons-leaders, drill-team, first-sons]
     sources:
@@ -3224,8 +3238,9 @@ chapters:
         text: "Pictured above Eldred Vanderbloemen, left, and James Mezera, have been color guards of the Sons of the American Legion drum and bugle corps since its organization."
   - slug: vietnam
     year: 1966
-    label: "Vietnam"
-    title: "Post 165 and the Vietnam War"
+    timeline: true
+    label: "An invitation to Vietnam veterans"
+    title: "Post 165 invites Vietnam-era veterans to join"
     intro: "In 1966 the Post invited a new generation of veterans to join. Two years later the commander of the Sons wrote about the parents waiting at home."
     related: [postcard-address, shimulunas-post, sons-planning, forest-salute]
     sources:
@@ -3310,8 +3325,8 @@ chapters:
           Vice Pres. 4.
   - slug: december-meeting
     year: 1966
-    label: "A December meeting"
-    title: "Wednesday night at the VFW Center"
+    label: "The Post’s Veterans Day newspaper"
+    title: "How Post 165 put together the Veterans Day paper"
     intro: "On December 7, 1966, Post 165 had a county bowling win to report, a group of editors to thank and a comrade to remember."
     related: [ellingboe-1954, committees-1954, edition-1954, history-continuation, flight-committee, frances-wisniewski, wisniewski-1956]
     sources:
@@ -3377,8 +3392,8 @@ chapters:
           1918    ARMISTICE DAY EDITION    1953
   - slug: sons-convention
     year: 1970
-    label: "The Sons host Wisconsin"
-    title: "Three state officers from Two Rivers"
+    label: "The Sons host their state convention"
+    title: "The Sons of the American Legion hold their state convention in Two Rivers"
     intro: "The Sons of the American Legion at Post 165 brought their second annual Wisconsin convention to Two Rivers. Three of the hosts came away with state offices."
     related: [sons-leaders, sons-dinner, culligan-boys]
     sources:
@@ -3426,8 +3441,9 @@ chapters:
           Members of the American Legion Auxiliary, under the chairmanship of Mrs. William Dufano, prepared the convention meal.
   - slug: pioneers-rest
     year: 1971
-    label: "Pioneers Rest"
-    title: "From Washington Street to Pioneers Rest"
+    timeline: true
+    label: "Gold Star mothers on Memorial Day"
+    title: "Gold Star mothers lay the Memorial Day wreath in Two Rivers"
     intro: "Before Post 165 marched on Memorial Day in 1971, Frances Wisniewski laid a wreath. Six years later another Gold Star mother laid the wreath and her son welcomed the crowd."
     related: [joint-officers, forest-salute, memorial-44-report]
     sources:
@@ -3611,10 +3627,18 @@ chapters:
         width: 1400
         height: 934
         detail: { label: "See the tablets beyond the flame", bounds: [64, 245, 1272, 268] }
+  - slug: vietnam-memorial
+    year: 1985
+    timeline: true
+    label: "A memorial for six men lost in Vietnam"
+    title: "Six families attend the dedication of the Vietnam memorial"
+    intro: "On Memorial Day in 1985, the families of six Two Rivers men who died in Vietnam gathered for the unveiling at Vietnam Veterans Memorial Park."
+    related: [shimulunas-post, wreath-plan-1986]
+    sources: []
   - slug: armory
     year: 1987
-    label: "Armory dance"
-    title: "An Armory dance and a nursing scholarship"
+    label: "The Armory dance and nursing scholarships"
+    title: "A veterans’ dance at the Armory and the Post’s nursing scholarships"
     intro: "At the Two Rivers Armory on May 9, 1987, the Bob Kuether orchestra played for the veterans’ dance. One of the door prizes was a quilt from Mrs. Amos Benninghouse."
     related: [junior-rotarians]
     sources:
@@ -3668,8 +3692,9 @@ chapters:
         page_url: "https://www.newspapers.com/image/1029143897/"
   - slug: buddy-poppies
     year: 1987
-    label: "Buddy Poppies"
-    title: "Who the Buddy Poppies helped"
+    timeline: true
+    label: "Buddy Poppies help veterans"
+    title: "How the Buddy Poppy sale helped veterans in town and in hospitals"
     intro: "Catherine Naidl pinned the first poppy on the Two Rivers city manager. After the sale she wrote to the paper to tell neighbors where their donations went."
     related: [graves-1986]
     sources:
@@ -3713,8 +3738,8 @@ chapters:
         height: 286
   - slug: hamilton-firemen
     year: 1988
-    label: "Three firefighters"
-    title: "Three citations for Two Rivers firefighters"
+    label: "Post 165 honors three firefighters"
+    title: "Post 165 honors three firefighters who helped a Hamilton worker"
     intro: "Post 165 honored the three men who used a defibrillator to help a Hamilton Industries employee."
     related: [wiesner-award]
     sources:
@@ -3732,9 +3757,10 @@ chapters:
         page_url: "https://www.newspapers.com/image/1029097417/"
   - slug: big-book
     year: 1999
-    label: "The Big Book of Facts"
-    title: "The book Pat Day wanted Two Rivers to see"
-    intro: "In a newspaper photograph, Commander Pat Day has Post 165’s Big Book of Facts open to a portrait of five men. Twenty-seven years later, you can turn to the very same pages."
+    timeline: true
+    label: "Pat Day opens the Post scrapbook"
+    title: "Pat Day opens the Post scrapbook to a photograph from 1921"
+    intro: "A newspaper photograph shows Pat Day holding the Post’s Big Book of Facts. Compare the open scrapbook in his hands with the same pages photographed in 2026."
     related: [scrapbook, shekosky, snow]
     sources:
       - id: day-book
@@ -3899,8 +3925,9 @@ chapters:
         text: Historic Picture of Five World War Commanders Is Post Award
   - slug: blue-star
     year: 1999
-    label: "Blue Star banners"
-    title: "A Blue Star in the window"
+    timeline: true
+    label: "Blue Star banners for military families"
+    title: "The Post and the Elks bring Blue Star banners to military families"
     intro: "In 1999 Post 165 and Two Rivers Elks Lodge 1380 joined forces to put Blue Star banners in the windows of local military families."
     related: [phonograph-launch]
     sources:
@@ -4044,9 +4071,10 @@ chapters:
           The Two Rivers Elks/Legion established their Blue Star Banner program in 1999 in order to provide Blue Star Banners to parents and spouses of active duty military personnel and to help revive this American tradition.
   - slug: vets-club
     year: 2017
-    label: "The Vets Club"
-    title: "Where would Post 165 meet next?"
-    intro: "The VFW was closing the Vets Club on Polk Street. The Legion needed another room. Commander Sprang had a place in mind and an invitation for veterans who hadn’t joined."
+    timeline: true
+    label: "A new meeting place after the Vets Club"
+    title: "Post 165 plans a move from the Vets Club to the Armory"
+    intro: "When the VFW closed the Vets Club to the public, Commander Harlan Sprang said Post 165 would meet at the National Guard Armory in Two Rivers."
     related: [high-school-invitation]
     sources:
       - id: club-room
@@ -4132,11 +4160,20 @@ chapters:
         heading: "On the building"
         text: |-
           Therefore, in August, 1943, the Veterans moved their belongings to the remodeled Coast Guard building, donated to them by the United States Government.
+  - slug: wall-escort
+    year: 2019
+    timeline: true
+    label: "Escorting The Wall That Heals"
+    title: "The motorcycle escort for The Wall That Heals in Two Rivers"
+    intro: "Photographer Joshua Clark caught the riders, the flags of Post 165 and neighbors along the route as the Vietnam memorial replica passed through Two Rivers."
+    related: [wall-2019, wall-neighbors]
+    sources: []
   - slug: combined-guard
     year: 2022
-    label: "Honor guard"
-    title: "Two posts stand together on Memorial Day"
-    intro: "The invitation went to City Hall. A week after the parade, a comment from someone in the crowd reached the council."
+    timeline: true
+    label: "The Memorial Day parade returns"
+    title: "Two Rivers brings back the full Memorial Day program"
+    intro: "After a two-year interruption, the city and Post 165 brought back the full Memorial Day program. A photograph shows the joint Legion and VFW honor guard."
     related: [memorial-43-report]
     sources:
       - id: guard-invitation
@@ -4270,8 +4307,9 @@ chapters:
           firing of riffles
   - slug: operation-alf
     year: 2023
-    label: "An Army family"
-    title: "An Army family comes home to Two Rivers"
+    timeline: true
+    label: "A visit to an Army family after a tornado"
+    title: "After a tornado, three children get a visit from the Post"
     intro: "Three children came to Two Rivers after a tornado hit their neighborhood in Tennessee. The Post 165 family paid them a visit with stuffed dogs from the Wisconsin Sons."
     sources:
       - id: alf-pup
@@ -4299,8 +4337,8 @@ chapters:
           The children went back to school bragging about how many people arrived to present them their ALF dogs!
   - slug: youth-government
     year: 2024
-    label: "At the courthouse"
-    title: "A seat in a Manitowoc County courtroom"
+    label: "Youth Government Day at the courthouse"
+    title: "Two Rivers students visit the courthouse for Youth Government Day"
     intro: "Post 165 and Auxiliary Unit 165 joined students from Two Rivers and across Manitowoc County for Youth Government Day at the courthouse."
     sources:
       - id: county-courtroom
@@ -4319,8 +4357,9 @@ chapters:
           On April 16, 107 students from throughout Manitowoc County participated in Youth Government Day at the County Court House. Students were from the Kiel, Manitowoc Lincoln, Mishicot, Roncalli, Two Rivers and Valders high schools while there was also representatives available from Legion Post 88 – Manitowoc, Post 165 – Two Rivers, Post 199 – Reedsville, Post 477 – St Nazianz, Sons of the American Legion Squadron 477, and Auxiliary Unit 165.
   - slug: park-banners
     year: 2024
-    label: "The park banners"
-    title: "Eight banners in Central Park East"
+    timeline: true
+    label: "Memorial banners in Central Park East"
+    title: "Eight memorial banners go up in Central Park East"
     intro: "American Legion Post 165 and VFW Post 1248 funded eight banners carrying the names of Two Rivers residents who died in war."
     related: [memorial-43-report]
     sources:
@@ -4351,8 +4390,8 @@ chapters:
           At the ceremony we had the privilege of presenting our nation’s color.
   - slug: car-show
     year: 2024
-    label: "The car show"
-    title: "The guard at the Post’s car show"
+    label: "The honor guard at the Post’s car show"
+    title: "The Legion and VFW present the colors at the Walsh Field car show"
     intro: "A Labor Day weekend photograph shows the combined honor guard of Legion Post 165 and VFW Post 1248 presenting the colors in Two Rivers."
     sources:
       - id: car-show-guard
@@ -4373,8 +4412,8 @@ chapters:
           Photo submitted by Post 165 Chaplin and Honor Guard Captain Dean Hirvela.
   - slug: service-certificates
     year: 2026
-    label: "Years of service"
-    title: "Thirty years and fifty years"
+    label: "Havlichek and Mott earn service awards"
+    title: "Post 165 honors Howard Havlichek for 30 years and Richard Mott for 50"
     intro: "Two photographs in the Wisconsin Legion paper show Post 165 Commander Kurt Carlson recognizing Howard Havlichek and Richard Mott."
     sources:
       - id: service-certificates
@@ -4407,8 +4446,9 @@ chapters:
           The Two Rivers American Legion Post 165 recently awarded World War II certificates to Richard Mott and Alfred Debauche. They were presented by Commander Rick Henrickson.
   - slug: wiesner
     year: 2026
-    label: "Melissa Wiesner"
-    title: "A nomination from Two Rivers"
+    timeline: true
+    label: "Melissa Wiesner wins a national police award"
+    title: "The American Legion names Melissa Wiesner Law Enforcement Officer of the Year"
     intro: "Post 165 nominated Two Rivers Assistant Police Chief Melissa Wiesner for a Wisconsin award. In Louisville she received the American Legion’s national honor."
     sources:
       - id: wiesner-award

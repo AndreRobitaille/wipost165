@@ -75,6 +75,7 @@ templates = { "pages" => pages, "home" => {}, "calendar" => {}, "details" => {},
 # stays on the Rails site. The read-only adapter never receives a write token.
 templates["history"] = {
   "index" => render_page.call("/history/explore?view=index").to_html,
+  "items" => HistoryItem.all.keys.grep(/\A(?:source|see|years)-/),
   "catalog" => HistoryReader.catalog,
   "cards" => HistoryReader::CARDS.each_slice(HistoryReader::BATCH).map do |cards|
     PublicSiteController.render(partial: "public_site/history/cards", locals: { cards: cards })

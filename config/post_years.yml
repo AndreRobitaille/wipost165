@@ -833,15 +833,15 @@ reports:
     follow: [1985-memorial, Six families at a Memorial Day dedication]
   - id: 1985-memorial
     date: May 27, 1985
-    label: Memorial park
-    title: Six families at the unveiling
+    label: Vietnam memorial
+    title: Six families at the Vietnam memorial dedication
     body: The families of six Two Rivers men who died in Vietnam came to the dedication at Vietnam Veterans Memorial Park. The American Legion, VFW, Disabled American Veterans and their auxiliaries had bought the monument together.
     records:
       - [flagsplaced, Before Memorial Day, A photograph shows members of Post 165 and Disabled American Veterans checking where flags should go.]
       - [dedication, The unveiling, People walked up to the stone and touched it.]
       - [monument, Who paid for the stone, A local business donated the engraving and artwork. The city landscaped the site.]
     stop: [vietnam-memorial, Follow the Memorial Day accounts]
-    chapter: vietnam
+    chapter: vietnam-memorial
     follow: [2019-wall, The Legion colors beside a traveling memorial]
   - id: 1985-dance
     date: October 26–27, 1985
@@ -1168,14 +1168,14 @@ reports:
     follow: [1959-ripon, The week Koprowski served as a judge]
   - id: 2019-wall
     date: September 10, 2019
-    label: The Wall
+    label: The Wall That Heals
     title: The Wall That Heals passes through Two Rivers
     body: "Post 165 and other groups asked neighbors to bring flags along the route. The Legion colors and a POW/MIA flag reached out over the street as the truck went by. Vietnam Veterans of America Chapter 731 hosted the replica of the Vietnam Veterans Memorial at the Manitowoc County Expo Center."
     image: wall-2019
     caption: "Joshua Clark, USA TODAY NETWORK-Wisconsin, Herald Times Reporter, September 12, 2019, p. A1"
     document: [wall-neighbors, See all three front-page photographs]
     stop: [wall-2019, The Post’s colors and the motorcycle escort]
-    chapter: vietnam
+    chapter: wall-escort
     follow: [1968-plea, Dean Hirvela wrote about families waiting at home]
   - id: 2020-wayside
     date: December 7, 2020

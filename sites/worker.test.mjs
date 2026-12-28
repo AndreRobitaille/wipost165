@@ -104,6 +104,9 @@ test('About and the main menu open the reader, which requests cards and public s
   const home = await request('/history/explore', never);
   assert.match(home.html, /\/assets\/history_reader-[\w-]+\.css/);
   assert.match(home.html, /import "history_reader"/);
+  const item = await request('/history/explore/see-corps-connie', never);
+  assert.equal(item.response.headers.get('Location'), '/history/explore#see-corps-connie');
+  assert.equal((await request('/history/explore/see-unknown', never)).response.status, 404);
   assert.equal(home.html.match(/class="portrait"/g).length, 3);
   const more = await request('/history/explore/stories/2', never);
   assert.equal(more.html.match(/class="portrait"/g).length, 3);
@@ -154,9 +157,14 @@ test('the chronology, collection and individual pages are available without the 
     assert.ok(readFileSync(join(root, 'dist/client', asset)).length > 0, asset);
   }
   const stories = Object.keys(templates.pages).filter(path => path.startsWith('/history/') && path !== '/history/explore');
-  const sections = Array.from(index.html.matchAll(/data-section="([^"]+)"/g), match => '/history/' + match[1]);
-  assert.deepEqual(stories.slice().sort(), sections.sort());
-  assert.ok(stories.includes('/history/drill-team'));
+  const sections = Array.from(index.html.matchAll(/data-section="([^"]+)"/g), match => match[1]);
+  assert.equal(sections.pop(), 'more-stories');
+  const [timeline, more] = index.html.split('<section id="more-stories"');
+  const chapters = html => Array.from(html.matchAll(/<article class="ph-chapter [^"]+" id="([^"]+)"/g), match => match[1]);
+  assert.deepEqual(chapters(timeline), sections);
+  assert.ok(sections.includes('drill-team'));
+  assert.ok(chapters(more).includes('city-manager'));
+  assert.deepEqual(stories.slice().sort(), [...sections, ...chapters(more)].map(slug => '/history/' + slug).sort());
   for (const path of stories) {
     assert.ok(index.html.includes(`id="${path.slice('/history/'.length)}"`), path);
     const { response, html } = await request(path, never);

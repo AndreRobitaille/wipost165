@@ -72,6 +72,19 @@ class PostHistory extends HTMLElement {
   setupContents() {
     const picker = this.querySelector(".ph-picker")
     if (!picker) return
+
+    // Back restores a scroll position. Restore the open stories that gave it that position.
+    const extras = [...this.querySelectorAll(".ph-extra")]
+    const slug = details => details.querySelector("article").id
+    const remember = () => {
+      const openStories = extras.filter(details => details.open).map(slug)
+      history.replaceState({ ...history.state, openStories }, "")
+    }
+    for (const details of extras) {
+      if (history.state?.openStories?.includes(slug(details))) details.open = true
+      this.listen(details, "toggle", remember)
+    }
+
     const narrow = window.matchMedia("(max-width: 930px)")
     const layout = () => { picker.open = !narrow.matches }
     layout()
@@ -163,8 +176,8 @@ class PostHistory extends HTMLElement {
     this.listen(this, "click", async event => {
       const button = event.target.closest("[data-share-title]")
       if (!button) return
-      const title = button.dataset.shareTitle + " · Post 165, Two Rivers"
-      const box = await shareHistory(title, button.dataset.shareUrl)
+      const { shareTitle: title, shareText: text, shareUrl: url } = button.dataset
+      const box = await shareHistory({ title, text, url })
       if (!box) return
       history.pushState({ ...history.state, sharing: true }, "")
       const close = () => {
@@ -280,8 +293,10 @@ class PostHistory extends HTMLElement {
     dialog.querySelector("[data-act=next]").disabled = index === this.order.length - 1
     dialog.querySelector("#ph-record-title").textContent = item.title
     const share = dialog.querySelector("[data-share-title]")
-    share.dataset.shareTitle = item.title
-    share.dataset.shareUrl = this.dataset.publicHistory + "#source-" + item.id
+    const { title, text, url } = JSON.parse(item.node.dataset.sharing)
+    share.dataset.shareTitle = title
+    share.dataset.shareText = text
+    share.dataset.shareUrl = url
     for (const link of dialog.querySelectorAll("[data-contribute]")) {
       const args = new URLSearchParams({ kind: link.dataset.contribute, item: "source-" + item.id })
       link.href = this.dataset.contribute + "?" + args

@@ -94,8 +94,9 @@
                 <% end %>
               </ul>
             </details>
-            <%= link_to history_path(anchor: frame[:chapter] || story[:chapter]), class: "px-chapter" do %>
-              In the timeline <%= render "public_site/history/icon", name: :link %>
+            <% chapter = PostHistory.find(frame[:chapter] || story[:chapter]) %>
+            <%= link_to history_path(anchor: chapter.slug), class: "px-chapter" do %>
+              <%= chapter.timeline ? "In the timeline" : "Read the chapter" %> <%= render "public_site/history/icon", name: :link %>
             <% end %>
           </footer>
         </div>

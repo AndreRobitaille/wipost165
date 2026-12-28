@@ -1,0 +1,21 @@
+<%# Readable before the catalog arrives and when scripting is unavailable. %>
+<div class="bound returns">
+  <%= link_to "Back to history", history_explore_path, class: "control" %>
+</div>
+<article class="<%= item.image ? "bound spread-page" : "column" %>">
+  <div class="title-block"><h1><%= item.headline %></h1></div>
+  <% if (print = item.image) %>
+    <div class="photos">
+      <figure>
+        <%= link_to image_path(print.image), class: "mount" do %>
+          <%= image_tag print.image, alt: print.alt, width: print.width, height: print.height, fetchpriority: "high" %>
+        <% end %>
+        <figcaption><%= history_credit(print) %></figcaption>
+      </figure>
+    </div>
+  <% end %>
+  <div class="reading">
+    <p class="account"><%= item.text %></p>
+    <%= link_to "View in the full index", history_explore_path(view: "index", anchor: item.key), class: "control" %>
+  </div>
+</article>

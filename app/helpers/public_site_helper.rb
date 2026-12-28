@@ -63,6 +63,12 @@ module PublicSiteHelper
     link_to_if(source.page_url, source.credit, source.page_url)
   end
 
+  def history_share_button(story, **options)
+    share = HistoryItem.find("chapter-#{story.slug}").share
+    tag.button "Share", type: "button", hidden: true, **options,
+      data: { share_title: share[:title], share_text: share[:text], share_url: share[:url] }
+  end
+
   def public_document_title
     heading = public_page_heading
     return DOCUMENT_TITLE if heading.blank?
@@ -78,6 +84,7 @@ module PublicSiteHelper
     return @profile.introduction.to_s.squish.truncate(150) if @profile
     return event_meta_description if @event
     return @history_story.intro if @history_story
+    return @history_item.snippet if @history_item
     return "Send a photograph, document, memory or correction about Post 165 to the Post for review." if contribution_page?
 
     edition = public_site_v1? ? "v1" : "v2"
@@ -89,9 +96,21 @@ module PublicSiteHelper
     when "person" then @profile ? person_path(@profile) : request.path
     when "event" then @event ? event_path(@event) : request.path
     when "history_story" then @history_story&.path || request.path
+    when "history_explore" then @history_item&.share_path || request.path
     else request.path
     end
     "#{PUBLIC_ORIGIN}#{path}"
+  end
+
+  def history_sharing_image
+    return @history_item.preview if @history_item
+    return HistoryItem.find("chapter-#{@history_story.slug}").preview if @history_story
+    return HistoryPreview.image("braun-group") if action_name == "history"
+    HistoryPreview.image("snow-throw") if action_name == "history_explore"
+  end
+
+  def history_detail_page?
+    action_name == "history_story" || (action_name == "history_explore" && request.path_parameters.key?(:item))
   end
 
   def public_website_schema
@@ -251,13 +270,14 @@ module PublicSiteHelper
 
   def public_page_heading
     return "Website coming soon" if Rails.configuration.x.public_site_coming_soon
-    return "History page unavailable" if @page_error == :not_found && action_name == "history_story"
+    return "History page unavailable" if @page_error == :not_found && history_detail_page?
     return "That page isn’t here" if @page_error == :not_found
     return "Please check back shortly" if @page_error == :unavailable
     return if action_name == "home"
     return "Meet #{@profile.name}" if @profile
     return @event.title if @event
     return @history_story.title if @history_story
+    return @history_item.headline if @history_item
     return "Add to Post 165 history" if contribution_page?
 
     PAGE_HEADINGS.fetch(action_name)
@@ -268,7 +288,7 @@ module PublicSiteHelper
   end
 
   def not_found_description
-    return "This page is unavailable. The history of Post 165 includes a chronology, photographs and records." if action_name == "history_story"
+    return "This page is unavailable. The history of Post 165 includes a chronology, photographs and records." if history_detail_page?
 
     if public_site_v1?
       "That page isn’t here. Visit the public calendar or contact the Post for current information."

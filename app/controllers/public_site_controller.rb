@@ -48,6 +48,12 @@ class PublicSiteController < ApplicationController
   def history; end
 
   def history_explore
+    if (key = request.path_parameters[:item])
+      @history_item = HistoryItem.find(key)
+      return not_found unless @history_item && !key.start_with?("chapter-")
+      return
+    end
+
     @history_index = params[:view] == "index"
     render :history_index if @history_index
   end

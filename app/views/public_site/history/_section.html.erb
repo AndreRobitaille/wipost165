@@ -8,7 +8,7 @@
     <%= content_tag(single ? :h1 : :h2, story.title, id: "title-#{story.slug}") %>
     <% if single %>
       <div class="ph-actions">
-        <button type="button" hidden data-share-title="<%= story.title %>" data-share-url="<%= PublicSiteHelper::PUBLIC_ORIGIN %><%= story.path %>">Share</button>
+        <%= history_share_button(story) %>
         <%= link_to "Suggest a correction", history_contribution_path(kind: "fix", item: "chapter-#{story.slug}") %>
         <a href="#collection">Sources <span aria-hidden="true">↓</span></a>
       </div>
@@ -27,7 +27,7 @@
           <% end %>
         </ul>
       </details>
-      <button type="button" class="ph-share" hidden data-share-title="<%= story.title %>" data-share-url="<%= PublicSiteHelper::PUBLIC_ORIGIN %><%= story.path %>">Share</button>
+      <%= history_share_button(story, class: "ph-share") %>
       <%= link_to history_story_path(story), class: "ph-direct", aria: { label: "Open #{story.title} on its own page" } do %>
         Open chapter <%= render "public_site/history/icon", name: :link %>
       <% end %>

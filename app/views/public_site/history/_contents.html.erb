@@ -9,13 +9,16 @@
       <%= render "public_site/history/icon", name: :down %>
     </summary>
     <ol role="list">
-      <% PostHistory::STORIES.each do |story| %>
+      <% PostHistory::TIMELINE.each do |story| %>
         <li>
           <a href="#<%= story.slug %>" data-section="<%= story.slug %>">
             <span><%= story.year %></span> <%= story.label %>
           </a>
         </li>
       <% end %>
+      <li><a href="#more-stories" data-section="more-stories" class="ph-more-link">
+        More stories (<%= PostHistory::MORE_STORIES.size %>)
+      </a></li>
     </ol>
   </details>
   <a href="#collection" class="ph-search-link" aria-label="Search the collection">

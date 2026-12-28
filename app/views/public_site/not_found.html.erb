@@ -1,5 +1,5 @@
 <section>
-  <% if action_name == "history_story" %>
+  <% if history_detail_page? %>
     <h1>History page unavailable</h1>
     <p class="body-copy"><%= link_to "History of Post 165", history_path, class: "main-action" %></p>
     <p class="quiet-link"><%= link_to "Photographs and records", history_path(anchor: "collection") %></p>
