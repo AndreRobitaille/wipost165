@@ -24,7 +24,7 @@ module PublicSiteHelper
     [ "two-rivers-harbor-illustration.webp", "1536w" ]
   ].freeze
   DOCUMENT_TITLE = "American Legion Post 165, Two Rivers".freeze
-  HISTORY_SCOPE = "These stories draw on Post 165’s scrapbook, local newspapers and public records.".freeze
+  HISTORY_DESCRIPTION = "Read about Robert E. Burns, how Memorial Drive got its name and the Sons’ drum and bugle corps in Two Rivers, Wisconsin.".freeze
   SHARING_IMAGE_URL = "#{PUBLIC_ORIGIN}/sharing/post-165-v1.jpg".freeze
   SHARING_IMAGE_ALT = "The American Legion logo on the left, beside Post 165 and Two Rivers on the right, on a blue background.".freeze
   # Static public pages. Upcoming public event URLs are added from the feed.
@@ -44,7 +44,7 @@ module PublicSiteHelper
       "visit" => "Start with a public event—it’s a good way to get to know us. We meet the first Tuesday of each month at 6:30 p.m. at the Manitowoc Rifle & Pistol Club.",
       "about" => "Veterans at American Legion Post 165 in Two Rivers, Wisconsin, support fellow veterans and their families, honor military service and serve the community.",
       "history_explore" => "Photographs, letters and newspaper accounts show how Post 165 helped veterans and brought neighbors together in Two Rivers.",
-      "history" => HISTORY_SCOPE,
+      "history" => HISTORY_DESCRIPTION,
       "contact" => "Questions about a first visit, membership, or getting involved? Mailing address: American Legion Post 165, PO Box 11, Two Rivers, WI 54241.",
       "membership" => "Interested in joining? Learn who’s eligible for the American Legion and how membership works at Post 165 in Two Rivers.",
       "help" => "For questions about veterans benefits, start with the Manitowoc County Veteran Services Office. The Post’s contact channels are not emergency services."
@@ -78,6 +78,7 @@ module PublicSiteHelper
     return @profile.introduction.to_s.squish.truncate(150) if @profile
     return event_meta_description if @event
     return @history_story.intro if @history_story
+    return "Send a photograph, document, memory or correction about Post 165 to the Post for review." if contribution_page?
 
     edition = public_site_v1? ? "v1" : "v2"
     PAGE_DESCRIPTIONS.dig(edition, action_name) || PAGE_DESCRIPTIONS.dig("v1", action_name)
@@ -143,8 +144,11 @@ module PublicSiteHelper
     "tel:#{public_contact_phone.to_s.gsub(/[^+0-9]/, '')}"
   end
 
+  def contribution_page? = controller_name == "history_contributions"
+
   # Keep the external Google library off the initial rendering path.
   def public_google_tag
+    return if contribution_page?
     id = Rails.configuration.x.ga4_measurement_id.to_s.strip
     return unless id.match?(PublicSiteEnv::GA4_MEASUREMENT_ID)
 
@@ -179,12 +183,18 @@ module PublicSiteHelper
 
   def launch_page_stylesheet
     return "event_actions" if launch_event_page?
+    return "history_contribution" if contribution_page?
+    return "history_reader" if action_name == "history_explore" && !@history_index
     return "post_history" if post_history_page?
     return "post_pages" if %w[about membership help].include?(action_name)
     "why_legion" if action_name == "why_legion"
   end
 
   def public_site_javascript
+    if contribution_page?
+      return safe_join([ tag.meta(name: "turbo-visit-control", content: "reload"),
+        javascript_include_tag("history_contribution", type: "module") ])
+    end
     # The document reader owns its fragment history. Turbo restoration would
     # fetch a fresh page on Back and discard the active search and focus.
     if post_history_page?
@@ -248,6 +258,7 @@ module PublicSiteHelper
     return "Meet #{@profile.name}" if @profile
     return @event.title if @event
     return @history_story.title if @history_story
+    return "Add to Post 165 history" if contribution_page?
 
     PAGE_HEADINGS.fetch(action_name)
   end

@@ -1,0 +1,27 @@
+<section id="hc-files">
+  <h2 id="hc-file-title"><%= @kind == "photos" || @contribution.fields["basis"] == "scan" ? "Photos or documents" : "Supporting files (optional)" %></h2>
+  <p>Include a clear copy of the whole photo or page. Keep private contact details and sensitive records out of the files.</p>
+  <small id="hc-formats">Up to five JPEG, PNG, WebP or PDF files. Up to 15 MB each and 30 MB total.</small>
+  <div id="hc-picker" hidden>
+    <label class="hc-picker-button"><span>Choose files</span>
+      <input type="file" multiple accept="<%= HistoryContribution::FILE_TYPES.keys.join(",") %>" aria-describedby="hc-formats error-files hc-file-count">
+    </label>
+    <span role="status" id="hc-file-count"></span>
+  </div>
+  <p class="hc-error" id="error-files" role="alert"><%= @contribution.errors[:files].first %></p>
+  <% HistoryContribution::MAX_FILES.times do |n| %>
+    <details class="hc-attachment" data-slot="<%= n %>" <%= "open" if @contribution.rows.key?(n.to_s) || (n.zero? && @kind == "photos") %>>
+      <summary>File <%= n + 1 %></summary>
+      <div class="hc-file-heading">
+        <strong></strong>
+        <button type="button" data-remove hidden>Remove</button>
+      </div>
+      <%= file_field_tag "contribution[attachments][#{n}][file]", id: "f-file_#{n}", accept: HistoryContribution::FILE_TYPES.keys.join(","), aria: { label: "File #{n + 1}", describedby: "error-file_#{n}" } %>
+      <small class="hc-error" id="error-file_<%= n %>"><%= @contribution.errors["file_#{n}"].first %></small>
+      <%= history_field "caption", "What does this file show?", "Describe the people, the occasion or the passage that matters.", slot: n %>
+      <%= history_field "origin", "Where did you get it?", "Name the photographer, album, author or publication.", slot: n %>
+      <%= history_field "license", "Why can the Post publish this file?", options: HistoryContribution::LICENSES, slot: n %>
+      <%= history_field "rights", "Whom should we credit for this file?", "Name the creator. If someone else owns it, include how they gave permission or the terms for reuse.", slot: n %>
+    </details>
+  <% end %>
+</section>

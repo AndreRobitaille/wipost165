@@ -22,6 +22,11 @@ Rails.application.routes.draw do
   get "about", to: "public_site#about", as: :about
   get "history", to: "public_site#history", as: :history
   get "history/explore", to: "public_site#history_explore", as: :history_explore, format: false
+  get "history/explore/stories/:page", to: "history_reader#cards", as: :history_cards,
+    constraints: { page: /[1-9][0-9]{0,4}/ }, format: false
+  get "history/explore/catalog", to: "history_reader#catalog", as: :history_catalog, format: false
+  get "history/contribute", to: "history_contributions#new", as: :history_contribution, format: false
+  post "history/contribute", to: "history_contributions#create", format: false
   get "history/:slug", to: "public_site#history_story", as: :history_story, format: false
   get "contact", to: "public_site#contact", as: :contact
   get "membership", to: "public_site#membership", as: :membership

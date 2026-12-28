@@ -117,25 +117,46 @@ PUBLIC_SITE_EDITION=v1 PUBLIC_SITE_PREVIEW=1 PUBLIC_SITE_COMING_SOON=0 \
   GA4_MEASUREMENT_ID='' bin/rails server -b 127.0.0.1 -p 3167
 ```
 
-About links to `/history/explore` using `#explore-history` and separately to
-`/history`. The **History** footer link opens the long read. The explicit
-explorer route precedes `/history/:slug`. Reserve `explore` when adding
-chapters. All three history actions use `post_history` assets and render
-without publisher calls. The query string cannot select a source file.
+The main menu, footer and About photo open `/history/explore`. The server
+renders the lead photograph and three cards. The reader requests the next three
+from `/history/explore/stories/:page` as the last card reaches the bottom of
+the screen. Searching or visiting an item loads `/history/explore/catalog` once.
+The catalog reuses the public models and chapter partials. Search runs locally.
+Test the name of a person in a photograph, a place and a year with multiple
+accounts. Use Back to check the selected filter, visible cards, position and focus.
+
+The full index at `/history/explore?view=index` preserves native anchors and
+works without scripts. The timeline at `/history` and individual chapters keep
+their original addresses. Reserve `explore` and `contribute` before the chapter
+route. History rendering works without the publisher. The [contribution
+guide](history-contributions.md) covers intake, private review and manual publication.
+
+For a local browser check, start Rails on loopback with preview data and make
+Playwright and Chromium available. Run the following from this checkout,
+adjusting the port and Chromium path if needed.
+
+```sh
+HISTORY_CHECK_ORIGIN=http://127.0.0.1:3167 CHROME_BIN=/usr/bin/chromium node test/browser/history_reader.cjs
+```
+
+The check starts at the home page, loads every story in batches and exercises
+search, sharing, correction links, Back and document zoom at three widths.
+It blocks external requests and form posts. Exercise actual submissions only
+against an isolated members test service with synthetic contact details.
 
 ### Editing the history
 
 Start with the [standing instructions](../AGENTS.md#post-history-and-public-copy).
 Review the same event in the timeline, the individual chapter, Explore,
 By year and the source viewer. Preserve historical transcriptions and scans.
-If a frame address changes, resolve the old fragment in `showStop` before
+If a frame address changes, resolve the old fragment in both the combined reader and the full index before
 lookup. Use the current address in the page and in new links.
 
 1. Check the [fact notes](public-page-facts.md#7-about-the-post) and record
    the evidence for new claims. Preserve uncertainty about dates and
-   attribution beside the relevant passage. The long read, its description
-   and the discovery summary share `PublicSiteHelper::HISTORY_SCOPE`.
-   Keep this source note off About and avoid a fixed date range.
+   attribution beside the relevant passage. The timeline metadata and
+   discovery summary use `PublicSiteHelper::HISTORY_DESCRIPTION`. Keep
+   this description out of the page body. Avoid a fixed date range.
 2. Use the reviewed editorial data in `config/post_history.yml` and the
    `PostHistory` model. Keep each slug stable for the chronology fragment,
    About links and individual page. Use a concise introduction suitable

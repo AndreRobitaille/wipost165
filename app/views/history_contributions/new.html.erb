@@ -1,0 +1,142 @@
+<section id="history-contribution" class="hc" data-turbo="false">
+  <%= contribution_return %>
+  <header>
+    <h1><%= @target ? (@kind == "fix" ? "Suggest a correction" : "Identify someone in this photo") : "Add to Post 165 history" %></h1>
+    <% unless @target %><p>We welcome material about Post 165, its Auxiliary and the Sons in Two Rivers.</p><% end %>
+  </header>
+
+  <%= form_with scope: :contribution, url: history_contribution_path, id: "contribution", local: true, multipart: true do |form| %>
+    <%= form.hidden_field :request_id, value: @contribution.fields["request_id"] %>
+    <%= form.hidden_field :kind, id: "hc-kind", value: @kind %>
+    <div class="hc-trap" aria-hidden="true"><%= form.label :website, "Leave blank" %><%= form.text_field :website, autocomplete: "off", tabindex: -1 %></div>
+    <% if @target %>
+      <%= form.hidden_field :item, value: @target.key %>
+      <%= form.hidden_field :fixed, value: "1" %>
+    <% else %>
+      <h2 class="hc-prompt">What would you like to add?</h2>
+      <nav class="hc-types" aria-label="Type of contribution">
+        <% HistoryContributionsHelper::TYPES.each do |key, type| %>
+          <%= link_to history_contribution_path(kind: key), data: { kind: key }, aria: { current: @kind == key ? "true" : nil } do %>
+            <span><strong><%= type[:label] %></strong><small><%= type[:accepts] %></small></span>
+          <% end %>
+        <% end %>
+      </nav>
+    <% end %>
+
+    <div class="hc-body">
+      <aside>
+        <h2>What you’ll need</h2>
+        <ul>
+          <% HistoryContributionsHelper::TYPES.each do |key, type| %>
+            <% type[:needs].each do |text| %>
+              <%= tag.li text, data: { kinds: key }, hidden: @kind != key %>
+            <% end %>
+          <% end %>
+          <%= tag.li "Have a clear photo or scan ready.", data: { kinds: "photos" }, hidden: @kind != "photos" %>
+          <%= tag.li "Files are optional unless you rely on one as evidence. Each needs a caption, source, permission and credit.", data: { kinds: "story fix identify" }, hidden: @kind == "photos" %>
+          <li>Up to five JPEG, PNG, WebP or PDF files. Each can be up to 15 MB, with a total of 30 MB.</li>
+          <li>Give your full name and email for follow-up questions. A phone number is optional.</li>
+          <li>Choose a public credit. Only send material the Post may publish.</li>
+        </ul>
+        <p>We can’t research leads or identify unexplained photos. Please include what you know and how you know it.</p>
+        <div class="hc-example">
+          <strong>Made-up example</strong>
+          <% HistoryContributionsHelper::TYPES.each do |key, type| %>
+            <%= tag.p type[:example], data: { kinds: key }, hidden: @kind != key %>
+          <% end %>
+        </div>
+      </aside>
+      <div class="hc-questions">
+        <div class="hc-error" role="alert" tabindex="-1" id="hc-problems"><%= @message %><% if @message && @contribution.rows.present? %> Select your files again before sending.<% end %></div>
+
+        <% if @target %>
+          <section class="hc-reference">
+            <h2><%= @target.title %></h2>
+            <% if @target.image %>
+              <%= link_to image_path(@target.image.image), target: "_blank", rel: "noopener", data: { zoom: true } do %>
+                <%= image_tag @target.image.thumbnail, alt: @target.image.alt %>
+                <%= render "public_site/history/icon", name: :expand %> Enlarge
+              <% end %>
+            <% end %>
+            <% if @kind == "fix" %>
+              <details>
+                <summary>Read current wording</summary>
+                <p><%= @target.text %></p>
+                <% if @target.key.start_with?("source-") && @target.image.text.present? %>
+                  <p><%= @target.image.text %></p>
+                <% end %>
+                <%= link_to "Open the original item in a new tab", @target.path, target: "_blank", rel: "noopener" %>
+              </details>
+            <% end %>
+          </section>
+        <% else %>
+          <%= tag.fieldset data: { kinds: "fix identify" }, hidden: %w[photos story].include?(@kind), disabled: %w[photos story].include?(@kind) do %>
+            <legend>Which item on this site?</legend>
+            <div class="hc-field" hidden id="hc-search">
+              <label for="hc-lookup">Find it by name, place or year</label>
+              <input id="hc-lookup" type="search" maxlength="140">
+            </div>
+            <div class="hc-field">
+              <%= label_tag "f-item", "Choose the matching item" %>
+              <%= select_tag "contribution[item]", history_item_options, id: "f-item", prompt: "Choose one", required: true, aria: { describedby: "error-item" } %>
+              <small class="hc-error" id="error-item"><%= @contribution.errors[:item].first %></small>
+              <a id="hc-original" target="_blank" rel="noopener" hidden>Open this item in a new tab</a>
+            </div>
+          <% end %>
+        <% end %>
+        <%= tag.fieldset data: { kinds: "fix" }, hidden: @kind != "fix", disabled: @kind != "fix" do %>
+          <legend>What needs correcting?</legend>
+          <%= history_field "before", "What does it say now?", "Quote the words or describe the mistake." %>
+          <%= history_field "change", "What should it say instead?" %>
+        <% end %>
+        <%= tag.fieldset data: { kinds: "identify" }, hidden: @kind != "identify", disabled: @kind != "identify" do %>
+          <legend>Who do you recognize?</legend>
+          <%= history_field "who", "What was the person’s name?", "Use the name they went by at the time." %>
+          <%= history_field "spot", "Where are they in the photo?", "Give the row and position, counting from the left, or a nearby detail." %>
+        <% end %>
+        <%= tag.fieldset data: { kinds: "photos story" }, hidden: %w[fix identify].include?(@kind), disabled: %w[fix identify].include?(@kind) do %>
+          <legend>About the occasion</legend>
+          <%= history_field "when", "When was it?", "Include a year. If it’s a guess, say why." %>
+          <%= history_field "where", "Where was it?", "Give the building, street or other landmark and the town." %>
+          <%= history_field "people", "Who was there?", "Give names and roles, or the group and activity if names are unknown." %>
+          <%= history_field "post", "How was Post 165 involved?", "Which member, group or event connects this to the Post?" %>
+          <%= tag.fieldset data: { kinds: "story" }, hidden: @kind != "story", disabled: @kind != "story" do %>
+            <%= history_field "account", "What happened?", "Describe what people did in your own words." %>
+          <% end %>
+        <% end %>
+        <section>
+          <h2>How you know</h2>
+          <%= history_field "basis", "Where did you get this information?", options: HistoryContribution::SOURCES %>
+          <%= history_field "evidence", "What confirms it?", "Give a firsthand memory, a family account or a record we can check." %>
+        </section>
+        <%= render "attachments" %>
+        <section>
+          <h2>Your contact information</h2>
+          <p>Post 165 may contact you with follow-up questions. These details stay private. You choose what readers see below.</p>
+          <%= history_field "full_name", "Full name (required)", autocomplete: "name" %>
+          <%= history_field "email", "Email address (required)", type: :email, autocomplete: "email" %>
+          <%= history_field "phone", "Phone number (optional)", type: :tel, autocomplete: "tel" %>
+        </section>
+        <section>
+          <h2>Public credit and permission</h2>
+          <%= history_field "credit", "What name should readers see?", "Use your name, a family name or “Anonymous”. This only affects the public credit." %>
+          <%= history_check "permission", "I give Post 165 permission to publish my words and have permission to share every file for publication." %>
+          <%= history_check "complete", "I’ve included the details a volunteer needs to check my contribution." %>
+        </section>
+        <section>
+          <p>Your contribution goes to Post 165 for private review. A volunteer decides what to publish.</p>
+          <button type="submit" class="hc-primary">Send to Post 165</button>
+        </section>
+      </div>
+    </div>
+  <% end %>
+  <p id="hc-status" role="status"></p>
+  <template id="hc-confirmation"><%= render "confirmation" %></template>
+  <dialog id="hc-zoom" aria-label="Enlarged item"><button type="button">Close</button><div></div></dialog>
+  <dialog id="hc-discard" aria-labelledby="hc-discard-heading">
+    <h2 id="hc-discard-heading">Leave without sending?</h2>
+    <p>You’ll lose your answers and file selections. Your original files stay on your device.</p>
+    <button type="button" class="hc-primary" data-keep>Keep editing</button>
+    <button type="button" data-discard>Discard</button>
+  </dialog>
+</section>

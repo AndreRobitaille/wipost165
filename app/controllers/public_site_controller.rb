@@ -47,7 +47,10 @@ class PublicSiteController < ApplicationController
 
   def history; end
 
-  def history_explore; end
+  def history_explore
+    @history_index = params[:view] == "index"
+    render :history_index if @history_index
+  end
 
   def history_story
     @history_story = PostHistory.find(params[:slug])

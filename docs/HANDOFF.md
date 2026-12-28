@@ -1,5 +1,22 @@
 # Project handoff
 
+## December 28, 2026 — History reader and private review
+
+Start with **History** in the main menu. The reader opens at
+[Explore](https://wipost165.org/history/explore). Check the story batches,
+old links to photographs and people, search, Back, Share and the
+[contribution workflow](history-contributions.md). Accepted material still
+requires editing and a public site release. Keep the two applications'
+credentials separate. The older entries below describe earlier releases.
+
+## December 28, 2026 — Who uses the site
+
+Read the [History audience guide](HISTORY_AUDIENCE.md) for work on Post
+history and the [public website audience guide](AUDIENCE.md) for the rest
+of the site. The December 27 entries describe the original editorial
+priority. People with personal ties to Two Rivers may be History's broadest
+audience, including those who moved away. Audience sizes remain unknown.
+
 ## December 27, 2026 — Two Rivers and the Post through 2026
 
 Start at [Explore](https://wipost165.org/history/explore). The two photographs
@@ -39,7 +56,8 @@ at `/history/explore#see-community-house-culligan` or turn Burns’s card at
 `/history/explore#see-postcard`. The chronology now includes
 `wartime-two-rivers`, `hamilton`, `forest-view` and `veterans-day`. Derive
 chapter and record totals from the model. The map is a separate reference.
-The source note belongs on History.
+The December 28 copy review removed the general source note from the pages.
+Keep citations and photo credits with the material they describe.
 
 The [editorial record](public-page-facts.md#7-about-the-post) resolves the
 namesake and distinguishes the charter grant from its receipt. See the

@@ -5,8 +5,16 @@ December 27, 2026 · The scrapbook and later accounts from Two Rivers
 These stories start with the Post’s scrapbook and draw on local newspapers,
 Army records, council minutes and other accounts from Two Rivers.
 Keep the page title and navigation independent of the source collection.
-The first audience is veterans who have yet to visit the Post. Neighbors
-should also find familiar places and events in the history of Two Rivers.
+The original brief put veterans who have yet to visit the Post first.
+For current work, read [who reads History](../../HISTORY_AUDIENCE.md).
+Readers may come for a person, place or memory with little prior
+knowledge of the Post.
+
+The December 28 combined reader puts History in the main menu and follows
+the lead photograph with a growing list of stories. See [reader
+behavior](../../development.md#post-history) and [how to submit and review
+a contribution](../../history-contributions.md). The December 27 notes below
+describe the earlier index, still available with the index view.
 
 ## Reading and navigation
 

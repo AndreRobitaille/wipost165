@@ -1,5 +1,15 @@
 # LegionPostTools companion work queue
 
+## CP-05 — Private History review · December 28, 2026
+
+The [submission workflow](history-contributions.md) uses a purpose-specific
+authenticated intake on the members site. It sends new contributions to
+the Commander for private review. History remains manually edited in this
+repository. The existing read-only publishing interface is unchanged.
+Release and verify the members endpoint before enabling the public form.
+[LegionPostTools issue 238](https://github.com/AndreRobitaille/LegionPostTools/issues/238)
+covers the future integrated publishing request.
+
 October 7 staged-launch scope: CP-01's event eligibility/private-field exclusion,
 CP-03 event lifecycle, and their CP-04 provenance remain V1 launch dependencies.
 CP-02's story/portrait/consent evidence moves to V2 while V1 disables those routes.
@@ -133,7 +143,7 @@ editing. Do not design future officer/photo APIs merely because they are possibl
 Use this format, assigning the next CP number:
 
 ```text
-CP-05 — Short outcome
+CP-06 — Short outcome
 Status / date:
 Public task and visitor/editor need:
 Why companion-owned data is needed:

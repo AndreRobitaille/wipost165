@@ -1,14 +1,93 @@
-# Veteran audiences in Two Rivers
+# Who uses the Post 165 public website?
 
-October 8, 2026. The primary audience is veterans who might value knowing other
-veterans in Two Rivers, including people who have not yet decided the Legion is
-for them. Help them see a reason to belong, then reduce the uncertainty of meeting
-us. Fellowship is enough reason to participate. Community service is an option.
+The primary audience is veterans who might value knowing other veterans in
+Two Rivers, including people still deciding whether the Legion is for them.
+Help them see a reason to belong and understand what a first visit would be
+like. Fellowship is enough reason to participate. Community service is an option.
 
-The three relationships to Two Rivers below come from the owner's audience
-description. Their possible motivations and hesitations are working hypotheses
-for content and visitor review, not findings about every person in a group.
-Read alongside [Purpose](PURPOSE.md) and [Post members](POST_MEMBERS.md).
+The same veteran might visit on Monday to find help for a family member,
+on Friday to confirm a brat fry and months later to consider joining.
+Each visit has a purpose of its own. Someone who came for a phone number
+may have everything they need after a few seconds.
+
+For people drawn here by a photograph, a family name or the history of
+Two Rivers, read [Who reads the history of Post 165?](HISTORY_AUDIENCE.md).
+Someone who discovers the Post through History may be entirely satisfied
+with what they learned about their hometown.
+
+This guide builds on the owner's October 8, 2026 description of veterans'
+ties to the city. The wider audience descriptions were added December 28, 2026.
+Treat the situations and questions as hypotheses for review. We haven't
+measured how many people visit for each reason. See also [Purpose](PURPOSE.md),
+[Post members](POST_MEMBERS.md) and [Community](COMMUNITY.md).
+
+## What brings people here
+
+### A veteran deciding whether to come
+
+*Would I enjoy an evening with these people?*
+
+A veteran with a full calendar may welcome the company and hesitate at
+the prospect of another commitment. Someone arriving alone may wonder
+who will say hello. A woman veteran reading about a couple's visit may
+be the one considering membership. Let readers picture themselves taking
+part without assuming their age, service experience or role in a household.
+Their [ties to Two Rivers](#three-relationships-to-the-city) can affect
+what they hope to find here.
+
+### A partner, relative or friend making plans
+
+*Can we go together, and what will we be walking into?*
+
+One person may be checking an invitation before sending it to another.
+They need to know what happens, whether guests or children can attend that
+occasion and what to expect at the location. The person who needs to know
+about steps or parking may be the one who receives the link. Each should
+be able to make their own decision about going.
+
+### A veteran or family member looking for help
+
+*Can I ask someone here even if I've never joined?*
+
+Someone stuck partway through a benefits question may have already told
+their story several times. A relative may simply want a reliable number
+to pass along. The Post's Service Officer can be a first contact for any
+veteran. Explain where to start, what the Post can do and when another
+office handles the next step. Respect the person's privacy and keep the
+[confirmed limits of the role](public-page-facts.md#9-veteran-help) clear.
+
+### A neighbor going to a public event
+
+*Is it still happening, and where do I go?*
+
+A resident may have heard about the car show from a coworker or seen
+part of an announcement on Facebook. Someone already on their way may
+just be checking the time or a change of location on a phone. A familiar
+annual event can bring the same person back year after year with little
+interest in membership. Attending, inviting a neighbor or buying lunch
+can be how they choose to support the Post.
+
+### Someone trying to reach or work with the Post
+
+*Who can answer this for me?*
+
+A family asking about funeral honors, a teacher planning an observance
+and a neighbor offering help may all start with the same question. They
+should be able to make an inquiry without knowing officer titles. Give
+them a public way to reach the volunteers and be candid about what still
+needs arranging. An account of last year's ceremony can establish past
+participation. Only the people involved can confirm a new request.
+
+### Members and veterans ready to join, transfer or renew
+
+*I already know what I want to do. How does it work at Post 165?*
+
+A new arrival who belonged to another Post may already know the Legion
+well. A current member may be checking renewal arrangements, looking for
+the members site or sending a public invitation to a friend. They're
+likely to care about the distinction between national and local membership,
+the accuracy of local details and how the Post represents their work.
+Keep internal business and private member information on the members site.
 
 ## Three relationships to the city
 
@@ -74,7 +153,7 @@ instant friendships, a named host, or a recurring social gathering we do not
 actually provide. A retirement or empty nest may be relevant; recent arrivals
 can also be working, raising children, or already connected through other groups.
 
-## What these audiences share
+## What veterans in these three situations may share
 
 All three may want company, mutual support, continuity with military life, or
 something worthwhile to support. These are possibilities, not duties. Someone
@@ -92,35 +171,26 @@ to select a resident category or present a hierarchy of locals and newcomers.
 Use “residents” or “veterans in Two Rivers” when including everyone. Local pride
 and an open welcome need to be visible together.
 
-## Implications for the site
+## Welcoming veterans
 
-The proposed **Why the Legion?** page should help a reader understand what
+The **Why the Legion?** page should help a reader understand what
 membership could add to their life before asking them to attend. Lead with
 connection, company and being known. Explain mutual helpfulness, opportunities
-to contribute when someone wants to, and the wider Legion mission. Keep national
-advocacy distinct from services actually provided by this Post; assistance that
-is available to nonmembers must not become an implied membership benefit.
+to contribute when someone wants to, and the wider Legion mission. Distinguish
+national advocacy from what this Post does locally. Be explicit about help
+available to nonmembers.
 
-Use this knowledge to shape tone, imagery and the welcome. Do not recite the
-three life histories or explain the reader’s likely motives back to them. The
-owner rejected that literal approach on October 8: it felt like audience research
-published as marketing. Recognition should come through a felt invitation, not
-an explanation of why someone in their category might value the Post.
-Established residents need reasons to deepen existing connections; newcomers need reasons to believe
-new connections are possible. Neither needs to be portrayed as deficient.
+Use this knowledge to shape tone, imagery and the welcome. On October 8 the
+owner rejected an invitation that explained people's likely motives back to
+them. It felt like audience research published as marketing. Established
+residents may want to deepen existing connections. Newcomers may want to
+know how they could make a first one. Give both a reason to feel welcome.
 
-Home should briefly establish why this could be worth someone's time and link
-to that explanation. Events provides concrete opportunities; First visit helps
-someone picture arrival; Membership covers eligibility and the joining process.
-About supplies local examples and history. The proposed primary navigation is
-Home, Why the Legion?, Events, First visit, Contact. Membership, About and Veteran
-help remain useful secondary resources with links where relevant.
-
-The existing homepage and Membership heading move quickly to events and meetings.
-The next content pass should address the missing reason to care, while keeping
-meeting-based joining instructions accurate. V2's approved personal introductions
-can later show different paths into the Post through consenting members' own
-experiences. Do not invent those experiences for V1.
+Someone may first meet the Post through an event, a conversation about
+veteran help or a family photograph. Explain the particular occasion or
+service in its own right. When a reader wants to know more about belonging,
+real examples of fellowship and an honest account of arrival can help
+them decide whether to visit.
 
 ## Using the civic audience reference
 
@@ -129,7 +199,7 @@ context about longstanding connections, reputation, the meaning of “local,”
 plain language and quick scanning. Its civic concerns and editorial approach
 serve a different purpose. Do not import assumptions about political distrust,
 resistance to development, age distribution, or preferred involvement into
-veteran outreach. The owner's three-group framing governs this brief.
+veteran outreach.
 
 ## Reviewing the invitation
 

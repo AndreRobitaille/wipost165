@@ -198,6 +198,15 @@ public DNS confirmed the new apex; this session cannot certify when preparation
 was saved or that all previous caches had expired. Do not change DNS again as
 part of deploying the coming-soon page.
 
+### History intake
+
+The public production credentials also contain a purpose-specific
+`history_intake_token` shared with the members intake. The publishing
+credential remains read-only. Provision the intake token on both sides using
+the projects’ separate encrypted credentials. Deploy the members endpoint
+first. After deploying this site, run the [validation-only check](history-contributions.md#operational-boundary)
+through the existing release session. Never create live test submissions.
+
 ## Verification and rollback
 
 Verify the exact running public container revision, both proxy hostname routes,

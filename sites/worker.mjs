@@ -276,6 +276,25 @@ export function createWorker(templates, { fetcher = (...args) => fetch(...args),
         if (env.ASSETS) return env.ASSETS.fetch(request);
         return respond('Not found', 404);
       }
+      if (path === '/history/explore' && url.searchParams.get('view') === 'index') return respond(templates.history.index);
+      if (path === '/history/explore/catalog') {
+        headers['Content-Type'] = 'application/json; charset=utf-8';
+        return respond(templates.history.catalog);
+      }
+      const batch = path.match(/^\/history\/explore\/stories\/([1-9]\d{0,4})$/);
+      if (batch) {
+        const cards = templates.history.cards[Number(batch[1]) - 1];
+        return cards ? respond(cards) : respond('Not found', 404);
+      }
+      if (path === '/history/contribute') {
+        const form = new URL('https://wipost165.org/history/contribute');
+        for (const name of ['kind', 'item']) {
+          const value = url.searchParams.get(name);
+          if (/^[a-z0-9-]{1,120}$/.test(value || '')) form.searchParams.set(name, value);
+        }
+        headers.Location = form.href;
+        return respond('', 302);
+      }
       if (Object.hasOwn(templates.pages, path)) return respond(templates.pages[path]);
       // Preserve links shared from the earlier static deployment.
       if (path.endsWith('.html') && ['/events', ...Object.keys(templates.pages)].includes(path.slice(0, -5))) {

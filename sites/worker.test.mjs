@@ -95,13 +95,27 @@ test('static pages and blocked routes never fetch publisher content', async () =
   assert.equal((await request('/events', never, { request: { method: 'POST' } })).response.status, 405);
 });
 
-test('About offers the history explorer and a direct link to the chronology', async () => {
+test('About and the main menu open the reader, which requests cards and public search data separately', async () => {
   const never = () => { throw new Error('Unexpected publisher request'); };
   const about = await request('/about', never);
   const main = about.html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)[1];
-  assert.match(main, /<a\b(?=[^>]*\bid="explore-history")(?=[^>]*\bhref="\/history\/explore")[^>]*>/);
-  assert.match(main, /href="\/history"/);
-  const explorer = await request('/history/explore', never);
+  assert.match(main, /<a\b(?=[^>]*\bclass="pa-invitation")(?=[^>]*\bhref="\/history\/explore")[^>]*>/);
+  assert.match(main, /Browse photos and stories/);
+  const home = await request('/history/explore', never);
+  assert.match(home.html, /\/assets\/history_reader-[\w-]+\.css/);
+  assert.match(home.html, /import "history_reader"/);
+  assert.equal(home.html.match(/class="portrait"/g).length, 3);
+  const more = await request('/history/explore/stories/2', never);
+  assert.equal(more.html.match(/class="portrait"/g).length, 3);
+  assert.doesNotMatch(more.html, /story\/corps-photo/);
+  assert.equal((await request('/history/explore/stories/999', never)).response.status, 404);
+  const catalog = await request('/history/explore/catalog', never);
+  assert.match(catalog.response.headers.get('content-type'), /application\/json/);
+  assert.ok(JSON.parse(catalog.html).stories.some(s => s.id === 'walsh-field'));
+  const contribute = await request('/history/contribute?kind=fix&item=see-corps-photo&extra=discard', never);
+  assert.equal(contribute.response.headers.get('Location'), 'https://wipost165.org/history/contribute?kind=fix&item=see-corps-photo');
+  assert.equal((await request('/history/contribute', never, { request: { method: 'POST' } })).response.status, 405);
+  const explorer = await request('/history/explore?view=index', never);
   assert.equal(explorer.response.status, 200);
   assert.match(explorer.html, /<title>Explore Post 165 history/);
   assert.match(explorer.html, /\/assets\/post_history-[\w-]+\.css/);

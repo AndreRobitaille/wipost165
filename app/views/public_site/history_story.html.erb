@@ -2,13 +2,16 @@
 <% story = @history_story %>
 <% stories = PostHistory::STORIES %>
 <% index = stories.index(story) %>
-<post-history class="history ph-single" data-turbo="false" id="post-history">
+<post-history data-public-history="<%= PublicSiteHelper::PUBLIC_ORIGIN %>/history" data-contribute="<%= history_contribution_path %>"
+              class="history ph-single" data-turbo="false" id="post-history">
   <div class="ph-story-wrap">
     <nav class="ph-back" aria-label="Post history">
       <%= link_to history_path(anchor: story.slug) do %>
-        <%= render "public_site/history/icon", name: :back %> History of Post 165
+        <%= render "public_site/history/icon", name: :back %> Back to timeline
       <% end %>
-      <a href="#collection">Sources <span aria-hidden="true">↓</span></a>
+      <%= link_to history_contribution_path, class: "ph-add" do %>
+        <%= render "public_site/history/icon", name: :plus %> Add a photo or story
+      <% end %>
     </nav>
     <%= render "public_site/history/section", story: story, single: true %>
     <nav class="ph-previous-next" aria-label="Other chapters">
@@ -32,3 +35,4 @@
   <%= render "public_site/history/collection", sources: story.references, single: true %>
   <%= render "public_site/history/viewer" %>
 </post-history>
+<%= render "public_site/history/share" %>
