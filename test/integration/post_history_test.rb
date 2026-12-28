@@ -63,7 +63,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
       Rails.configuration.x.public_site_preview = true
       get about_path
       assert_response :success
-      assert_select "main a.pa-invitation[href=?] #explore-history", history_explore_path, text: /Browse photos and stories/, count: 1
+      assert_select "main section.pa-invitation[aria-labelledby=pa-heading] a#explore-history[href=?]", history_explore_path, text: /Browse photos and stories/, count: 1
       assert_operator response.body.index('id="about-community"'), :<, response.body.index('id="pa-heading"')
       assert_select "main a[href=?]", history_explore_path(anchor: "see-postcard")
       assert_select "main img[alt][src=?]", image_path_for(PostHistory.source("burns").image)

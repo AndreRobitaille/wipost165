@@ -284,7 +284,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
             "%;top:" +
             y +
             '%" aria-label="' +
-            esc(p.name) +
+            (n + 1) + ". " + esc(p.name) +
             '">' +
             (n + 1) +
             "</a>"

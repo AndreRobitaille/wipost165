@@ -43,18 +43,20 @@
     </section>
   </div>
 
-  <%= link_to history_explore_path, class: "pa-invitation", aria: { labelledby: "pa-heading explore-history" }, data: { turbo: false } do %>
+  <section class="pa-invitation" aria-labelledby="pa-heading">
     <% print = PostHistory.source("flag") %>
     <div class="pa-photo">
       <%= image_tag print.image, alt: print.alt, width: print.width, height: print.height, loading: "lazy" %>
     </div>
     <div class="pa-invitation-body">
       <h2 id="pa-heading">Post 165 history</h2>
-      <span id="explore-history">Browse photos and stories <span aria-hidden="true">→</span></span>
+      <%= link_to history_explore_path, id: "explore-history", data: { turbo: false } do %>
+        Browse photos and stories <span aria-hidden="true">→</span>
+      <% end %>
       <p class="pa-overline">City Hall &nbsp;·&nbsp; Veterans Day, 1956</p>
       <p>At far left, Pat Culligan, a captain in World War II, led the detail. At far right, World War I veteran Lorenz Lueck sounded taps.</p>
     </div>
-  <% end %>
+  </section>
 
   <div class="post-about-body">
     <section class="post-service post-namesake" aria-labelledby="about-burns">

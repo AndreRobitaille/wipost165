@@ -99,7 +99,7 @@ test('About and the main menu open the reader, which requests cards and public s
   const never = () => { throw new Error('Unexpected publisher request'); };
   const about = await request('/about', never);
   const main = about.html.match(/<main\b[^>]*>([\s\S]*?)<\/main>/)[1];
-  assert.match(main, /<a\b(?=[^>]*\bclass="pa-invitation")(?=[^>]*\bhref="\/history\/explore")[^>]*>/);
+  assert.match(main, /<a\b(?=[^>]*\bid="explore-history")(?=[^>]*\bhref="\/history\/explore")[^>]*>/);
   assert.match(main, /Browse photos and stories/);
   const home = await request('/history/explore', never);
   assert.match(home.html, /\/assets\/history_reader-[\w-]+\.css/);

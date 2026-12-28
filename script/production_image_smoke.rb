@@ -55,7 +55,7 @@ Rails.configuration.x.public_site_edition = "v1"
   verify!(request.response.status == 200, "#{path} did not render in the image")
   html = Nokogiri::HTML(request.response.body)
   if path == "/about"
-    verify!(html.at_css('a.pa-invitation[href="/history/explore"] #explore-history'), "Missing history link")
+    verify!(html.at_css('.pa-invitation a#explore-history[href="/history/explore"]'), "Missing history link")
   elsif path == "/history/explore"
     verify!(html.css("#history-list a.portrait").size == 3, "Wrong initial story count")
     verify!(html.at_css('#history-reader a[href="/history/contribute"]'), "Missing contribution link")

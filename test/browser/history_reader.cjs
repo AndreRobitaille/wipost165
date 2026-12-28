@@ -72,6 +72,11 @@ async function check(browser, width) {
   assert.equal(await page.getAttribute("[data-add=fix]", "href"), "/history/contribute?kind=fix&item=see-corps-connie")
   assert.equal(await page.getAttribute("[data-add=identify]", "href"), "/history/contribute?kind=identify&item=source-corps-community-house")
 
+  const pins = await page.locator(".picture a.pin").evaluateAll(links =>
+    links.map(link => [link.textContent.trim(), link.getAttribute("aria-label")]))
+  assert.ok(pins.length > 0)
+  for (const [number, name] of pins) assert.ok(name.startsWith(number + ". "))
+
   await page.evaluate(() => {
     window.shared = []
     Object.defineProperty(navigator, "share", { configurable: true, value: async data => window.shared.push(data) })
@@ -109,6 +114,15 @@ async function check(browser, width) {
   await page.goto(reader + "#history/find?q=nonezzzzzz")
   await page.waitForSelector(".nothing")
   assert.match(await page.innerText("main"), /No matches/)
+  await page.goto(site.origin + "/about")
+  const invitation = page.getByRole("link", { name: "Browse photos and stories", exact: true })
+  assert.equal(await invitation.count(), 1)
+  const picture = page.locator(".pa-invitation img")
+  await picture.scrollIntoViewIfNeeded()
+  const bounds = await picture.boundingBox()
+  await page.mouse.click(bounds.x + bounds.width / 2, bounds.y + bounds.height / 2)
+  await page.waitForURL(reader)
+  await page.waitForSelector("#look")
   assert.deepEqual(errors, [])
   await page.close()
   console.log(width + "px — full story list, navigation, sharing, correction targets, form return and document zoom passed")
