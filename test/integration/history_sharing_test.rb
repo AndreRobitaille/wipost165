@@ -68,6 +68,17 @@ class HistorySharingTest < ActionDispatch::IntegrationTest
     end
   end
 
+  test "chapter links in the reader open the same accounts as the timeline" do
+    chapters = JSON.parse(HistoryReader.catalog).fetch("chapters")
+    vietnam = chapters.find { |chapter| chapter.fetch("id") == "vietnam" }
+    %w[vietnam-memorial wall-escort].each do |slug|
+      assert_includes vietnam.fetch("html"), %(href="#history/chapter/#{slug}")
+    end
+    chapters.each do |chapter|
+      refute_match(/href="#(?!history\/)/, chapter.fetch("html"), chapter.fetch("id"))
+    end
+  end
+
   test "an account without an illustration has a dated headline card, never a photo from another occasion" do
     %w[years-1954-rain see-lakefront chapter-vietnam-memorial].each do |key|
       item = HistoryItem.find(key)

@@ -68,7 +68,8 @@ module HistoryReader
     when %r{\A/history/explore#see-(.+)\z} then "story/#{$1}"
     when %r{\A/history/explore#years-(.+)\z} then "report/#{$1}"
     when %r{\A/history#source-(.+)\z} then "source/#{$1}"
-    when %r{\A/history#(.+)\z}, %r{\A/history/([a-z0-9-]+)\z} then "chapter/#{$1}"
+    when %r{\A(?:/history)?#([a-z0-9-]+)\z}, %r{\A/history/([a-z0-9-]+)\z}
+      "chapter/#{$1}" if PostHistory.find($1)
     end
   end
 
