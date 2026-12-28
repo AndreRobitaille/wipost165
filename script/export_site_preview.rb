@@ -71,6 +71,15 @@ SitesTemplateContent.event = template_event
 static_paths = PublicSiteHelper::SITEMAP_PATHS - %w[/ /events]
 pages = static_paths.to_h { |route| [ route, render_page.call(route).to_html ] }
 templates = { "pages" => pages, "home" => {}, "calendar" => {}, "details" => {}, "errors" => {} }
+# Only public reader material belongs in a preview. Contribution handling
+# stays on the Rails site. The read-only adapter never receives a write token.
+templates["history"] = {
+  "index" => render_page.call("/history/explore?view=index").to_html,
+  "catalog" => HistoryReader.catalog,
+  "cards" => HistoryReader::CARDS.each_slice(HistoryReader::BATCH).map do |cards|
+    PublicSiteController.render(partial: "public_site/history/cards", locals: { cards: cards })
+  end
+}
 templates["errors"]["404_history"] = render_page.call("/history/missing", status: 404).to_html
 templates["event_map_prefixes"] = PublicSiteHelper::EVENT_MAP_PREFIXES
 templates["non_map_locations"] = PublicSiteHelper::NON_MAP_LOCATIONS.map(&:source)

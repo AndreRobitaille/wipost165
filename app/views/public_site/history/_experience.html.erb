@@ -104,7 +104,6 @@
   </div>
 
   <nav class="px-branches" aria-label="Stories related to <%= story[:title] %>">
-    <p>Follow a connection</p>
     <% story[:links].each do |link| %>
       <% cover = link[:image] ? PostHistory.source(link[:image]) : PostExploration.cover_for(link[:to]) %>
       <a href="#see-<%= link[:to] %>">

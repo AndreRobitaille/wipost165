@@ -28,12 +28,19 @@
         <% end %>
         <div class="launch-post">ROBERT E. BURNS <strong>POST 165</strong><span>Two Rivers, Wisconsin</span></div>
         <nav class="launch-nav" aria-label="Main navigation">
-          <%= link_to "Home", root_path, aria: { current: action_name == "home" ? "page" : nil } %>
-          <%= link_to "Why the Legion?", why_legion_path, aria: { current: action_name == "why_legion" ? "page" : nil } %>
-          <%= link_to "Events", events_path, aria: { current: launch_event_page? ? "page" : nil } %>
-          <%= link_to "First visit", visit_path, aria: { current: action_name == "visit" ? "page" : nil } %>
-          <%= link_to "About the Post", about_path, aria: { current: action_name == "about" ? "page" : nil } %>
-          <%= link_to "Contact", contact_path, aria: { current: action_name == "contact" ? "page" : nil } %>
+          <span class="nav-part">
+            <%= link_to "Home", root_path, aria: { current: action_name == "home" ? "page" : nil } %>
+            <%= link_to "Why the Legion?", why_legion_path, aria: { current: action_name == "why_legion" ? "page" : nil } %>
+            <%= link_to "Events", events_path, aria: { current: launch_event_page? ? "page" : nil } %>
+          </span>
+          <span class="nav-part">
+            <%= link_to "First visit", visit_path, aria: { current: action_name == "visit" ? "page" : nil } %>
+            <%= link_to about_path, aria: { current: action_name == "about" ? "page" : nil } do %>
+              About<span class="long-about"> the Post</span>
+            <% end %>
+            <%= link_to "History", history_explore_path, data: { turbo: false }, aria: { current: post_history_page? ? "page" : nil } %>
+            <%= link_to "Contact", contact_path, aria: { current: action_name == "contact" ? "page" : nil } %>
+          </span>
         </nav>
       </header>
       <main id="main-content" class="launch-main <%= "launch-interior" unless action_name == "home" %>" tabindex="-1">
@@ -47,7 +54,7 @@
         <div><%= link_to "Service doesn’t end with a uniform.", about_path, class: "launch-service" %><p>Robert E. Burns American Legion Post 165 · Two Rivers, Wisconsin</p></div>
         <nav aria-label="More about the Post">
           <%= link_to "About the Post", about_path %>
-          <%= link_to "History", history_path, data: { turbo: false } %>
+          <%= link_to "History", history_explore_path, data: { turbo: false } %>
           <%= link_to "Membership", membership_path %>
           <%= link_to "Veteran help", veteran_help_path %>
           <%= link_to "Members site ↗", "https://members.wipost165.org/" %>

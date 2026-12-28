@@ -32,13 +32,18 @@ social hurdle between looking at a website and walking into a gathering.
 
 ## Who we are designing for
 
+The [public website audience guide](AUDIENCE.md) covers the different
+reasons people reach the Post. [History readers](HISTORY_AUDIENCE.md)
+also include people whose strongest connection is to a family, a place or
+an occasion in Two Rivers.
+
 The primary audience is veterans in Two Rivers, including people who have not
 yet decided the Legion would add something to their lives. The owner's October 8
-[audience framing](AUDIENCE.md) considers veterans who grew up here and returned,
-those who chose the city years ago, and recent arrivals. Their existing local
-connections differ. Explain why belonging could matter before asking them to
-come to a meeting; fellowship is a sufficient reason, with community service
-available to those who want it.
+[audience framing](AUDIENCE.md#three-relationships-to-the-city) considers
+veterans who grew up here and returned, those who chose the city years ago,
+and recent arrivals. Their existing local connections differ. Explain why
+belonging could matter before asking them to come to a meeting. Fellowship
+is a sufficient reason, with community service available to those who want it.
 
 These are scenarios from the discussion, not demographic research or categories
 visitors must select. One person may fit several, or none.

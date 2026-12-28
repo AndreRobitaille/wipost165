@@ -47,7 +47,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
       assert_response :success
       menu = edition == "v1" ? ".launch-nav" : ".quick-nav"
       links = edition == "v1" ? [ root_path, why_legion_path, events_path, visit_path ] : [ events_path ]
-      assert_equal links + [ about_path, contact_path ], css_select("header #{menu} a").pluck("href")
+      assert_equal links + [ about_path, history_explore_path, contact_path ], css_select("header #{menu} a").pluck("href")
       assert_select "header nav[aria-label] a[aria-current=page][href=?]", about_path, text: "About the Post", count: 1
       assert_select "aside.preview-note[aria-label]"
       assert_select ".table-nav a[aria-current]", count: 0
@@ -57,28 +57,28 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     end
   end
 
-  test "About offers the explorer and the continuous history" do
+  test "About puts current programs before the invitation to explore history" do
     %w[v1 v2].each do |edition|
       Rails.configuration.x.public_site_edition = edition
       Rails.configuration.x.public_site_preview = true
       get about_path
       assert_response :success
-      assert_select "main a#explore-history[href=?]", history_explore_path, text: /Explore Post 165 history/, count: 1
-      assert_select "main a[href=?]", history_path, minimum: 1
+      assert_select "main a.pa-invitation[href=?] #explore-history", history_explore_path, text: /Browse photos and stories/, count: 1
+      assert_operator response.body.index('id="about-community"'), :<, response.body.index('id="pa-heading"')
       assert_select "main a[href=?]", history_explore_path(anchor: "see-postcard")
       assert_select "main img[alt][src=?]", image_path_for(PostHistory.source("burns").image)
       assert_select "main a[href=?]", visit_path
       assert_select "main a[href=?]", veteran_help_path
       assert_match(/named for .*Robert E\. Burns of Two Rivers/, css_select("main").sole.text.squish)
-      assert_not_includes css_select("main").sole.text.squish, PublicSiteHelper::HISTORY_SCOPE
+      assert_not_includes css_select("main").sole.text.squish, "These stories draw on"
       assert_no_match(/scrapbook/i, css_select('meta[name="description"]').sole["content"])
-      assert_select "footer a[data-turbo=false][href=?]", history_path, text: "History"
+      assert_select "footer a[data-turbo=false][href=?]", history_explore_path, text: "History"
       assert_select "body script[type=module]", text: /import "post_history"/, count: 0
     end
   end
 
-  test "the explorer offers veterans’ stories and Two Rivers accounts before scripts run" do
-    get history_explore_path
+  test "the full index offers veterans’ stories and Two Rivers accounts before scripts run" do
+    get history_explore_path(view: "index")
     explorer = css_select("post-explore").sole
     assert_equal %w[#see-membership-night #see-wall-2019], explorer.css(".px-door").pluck("href")
     assert_equal PostExploration::GROUPS.values, explorer.css(".px-topic h3").map(&:text)
@@ -87,7 +87,9 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "#see-stories [role=status]"
     assert_select "#see-stories a[href=?]", history_path(anchor: "collection")
     assert_select "post-explore a[href=?]", history_path
-    assert_includes explorer.text.squish, PublicSiteHelper::HISTORY_SCOPE
+    assert_not_includes explorer.text.squish, "These stories draw on"
+    assert_empty explorer.css(".px-branches p")
+    assert_equal "Search all photographs and documents", explorer.at_css(".px-collection-link").text.squish
     assert_equal PostHistory::SOURCES.map(&:id), css_select("[data-explorer-index] [data-record]").pluck("data-record")
 
     stories = explorer.css("[data-story]").index_by { |article| article["data-story"] }
@@ -113,7 +115,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "close readings point into the original images and written records retain direct source links" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-allen-flag a[data-region][data-open-record=manitowoc-visitors]"
     assert_select "#see-gonias a[data-region][data-open-record=edition-1949]"
     assert_select "#see-postcard-unit a[data-region][data-open-record=edition-1949]"
@@ -156,7 +158,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
 
   test "the founding notices and the council motion retain their own readings and page links" do
     stops = { "charter-call" => "charter-call", "open-meeting" => "high-school-invitation", "memorial-motion" => "memorial-motion" }
-    get history_explore_path
+    get history_explore_path(view: "index")
     stops.each do |stop, id|
       item = PostHistory.source(id)
       credit = css_select("#see-#{stop} figcaption span a").sole
@@ -190,7 +192,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
       assert_select "article figcaption a[href=?]", item.page_url, text: item.credit
       assert_equal item.text, css_select("#source-#{id} .ph-transcription").sole.text
 
-      get history_explore_path
+      get history_explore_path(view: "index")
       assert_select "#see-#{chapter} .px-image[data-open-record=?]", id
       assert_select "#see-#{chapter} figcaption a[href=?]", item.page_url, text: item.credit
       assert_select "#see-#{chapter} figcaption [data-region=?]", item.detail.fetch(:bounds).join(" ")
@@ -208,7 +210,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_equal "August 22, 1944", PostHistory.source("watson").date
     assert_includes PostHistory.source("watson").note, "lacks the month"
 
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-allen-records .px-records", text: /lobar pneumonia/
     assert_equal "November 11, 1936", PostHistory.source("roll-entry").date
     assert_select "#see-allen-records .px-notes a[href=?]", PostHistory.source("roll-entry").page_url
@@ -231,7 +233,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "#source-manitowoc-visitors .ph-description", text: /Eva Violet Allen Kabat/
     assert_select "article a[href=?]", history_explore_path(anchor: "see-allen-records")
 
-    get history_explore_path
+    get history_explore_path(view: "index")
     panel = css_select("#see-allen-records").sole
     citations = panel.css(".px-records dt a").pluck("href")
     assert_equal notices, citations.grep(/newspapers/)
@@ -258,7 +260,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "article a[href=?]", history_explore_path(anchor: "see-sons-dinner")
     assert_select "article figure a.ph-picture[data-open-record=sons-dinner]", count: 1
 
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-claytons .px-action[href='#see-sons-dinner']"
     assert_select "#see-sons-dinner .px-kicker", text: /January 18, 1940/
     assert_select "#see-sons-dinner figcaption a[href=?]", photograph.page_url, text: /Reporter Photo/
@@ -286,7 +288,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
       assert_select "article a[href=?]", "https://www.newspapers.com/image/#{id}/"
     end
 
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-gonias .px-follow[href='#see-vietnam']"
     assert_select "#see-claytons .px-follow[href='#see-vietnam-armistice']"
     assert_select "#see-vietnam .px-action[href='#see-vietnam-panel']"
@@ -311,7 +313,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_match(/auxiliaries bought the monument together.*city landscaped.*VFW Post 1248.*accepted it for Two Rivers/, text)
     assert_select "article a[href=?]", history_explore_path(anchor: "see-vietnam-memorial")
 
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-park-banners .px-follow[href='#see-vietnam-memorial']"
     assert_select "#see-vietnam-memorial .px-kicker", text: /May 27, 1985/
     assert_equal pages, css_select("#see-vietnam-memorial .px-records dt a").pluck("href")
@@ -321,7 +323,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "photographs and map locations lead to the Post’s own work" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-city-hall-gonia a[href='#see-gonias']"
     assert_select "#see-city-hall-clayton a[href='#see-claytons-detail']"
     assert_select "#see-map-school a[href='#see-boys-state']"
@@ -340,7 +342,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "numbered photographs have an equivalent name selector, native links and evidence for each person" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-community-house-culligan a[href='#see-city-hall-culligan']"
     PostExploration::STORIES.select { |story| story[:people] }.each do |story|
       group = css_select("#see-#{story[:id]}").sole
@@ -373,7 +375,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "#source-corps-rules .ph-transcription", text: /corps whistle/
     assert_select "#source-corps-memorial-1943 .ph-transcription", text: /Many of the boys are now in the service/
 
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_equal %w[sons-braun corps-community-house], css_select("#see-corps-portraits .px-image").pluck("data-open-record")
     assert_select "#years-1969-green-bay .py-image figcaption", text: /Community House.*circa 1969/
     assert_select "#years-1969-green-bay a[href='#see-corps-photo']"
@@ -381,7 +383,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "Dean’s six identifications preserve the initial and the approximate location on the fourth row" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     names = [ "Connie", "Dean Hirvela", "Roy Hirvela", "Kay", "Jeff S.", "Tim" ]
     assert_equal names, css_select("#see-corps-photo [data-person] h3").map(&:text)
     assert_equal %w[up down up up down side], css_select("#see-corps-photo figure nav a").pluck("data-pointer")
@@ -397,7 +399,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "the 1954 map links every place to a story and stays separate from the collection" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "nav a[href='#see-map']", text: /1954 map/
     assert_select "#see-map img[src=?][alt]", image_path_for("history/two-rivers-1954.webp"), count: 1
     assert_select "#see-map figcaption", text: /Geological Survey.*approximate/m
@@ -419,7 +421,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "Washington High links to the Pearl Harbor account and the Navy photograph keeps its own credit" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-map-school a[href='#see-pearl-harbor']"
     assert_select "#see-pearl-harbor a[href='#see-pearl-harbor-channel']"
     assert_select "#see-pearl-harbor-channel figcaption", text: /U\.S\. Navy.*NH 50766/
@@ -435,7 +437,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "13th Street compares the classmates and identifies only the two pallbearers in both accounts" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-map-school a[href='#see-thirteenth']"
     assert_select "#see-map-forest a[href='#see-thirteenth-pallbearers']"
     watson = PostHistory.source("watson-george")
@@ -479,7 +481,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "article p", text: /Veterans Day observance in November 1960/
     assert_equal photo.text, css_select("#source-forest-salute .ph-transcription").sole.text
 
-    get history_explore_path
+    get history_explore_path(view: "index")
     %w[claytons-detail thirteenth-salute forest-view forest-view-detail].each do |stop|
       assert_select "#see-#{stop} .px-kicker", text: /November 1960/
       assert_select "#see-#{stop} figcaption a[href=?]", photo.page_url, text: photo.credit
@@ -510,7 +512,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     Publishing::Client.stub(:new, -> { raise "The history explorer should not contact the publisher" }) do
       %w[v1 v2].each do |edition|
         Rails.configuration.x.public_site_edition = edition
-        get history_explore_path, params: { person: "example", utm_source: "test" }
+        get history_explore_path, params: { view: "index", person: "example", utm_source: "test" }
         assert_response :success
         assert_equal "no-store", response.headers["Cache-Control"]
         assert_select "title", text: "Explore Post 165 history – #{PublicSiteHelper::DOCUMENT_TITLE}"
@@ -521,21 +523,22 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
         assert_select "a.skip[href=?]", "##{target}", text: "Skip to main content"
         assert_select "##{target}[tabindex='-1']", count: 1
         assert_select "#company .history-content" if edition == "v2"
-        assert_select "footer a[href=?]", history_path, text: "History"
+        assert_select "footer a[href=?]", history_explore_path, text: "History"
         assert_local_material
       end
     end
   end
 
-  test "the chronology has stable anchors, the current scope and the collection" do
+  test "the chronology has a single title, stable anchors and the collection" do
     get history_path
     assert_response :success
     assert_select "link[rel=canonical][href=?]", "#{ORIGIN}/history"
-    assert_select 'meta[name="description"][content=?]', PublicSiteHelper::HISTORY_SCOPE
+    assert_select 'meta[name="description"][content=?]', PublicSiteHelper::HISTORY_DESCRIPTION
     assert_select "main h1", text: "History of Post 165", count: 1
     assert_select ".ph-cover[fetchpriority=high][src=?]", image_path_for(PostHistory.source("braun-group").image)
     assert_select "#robert-e-burns img[src=?][width='1220'][height='1225'][alt]", image_path_for(PostHistory.source("burns").image)
-    assert_includes css_select("main").sole.text.squish, PublicSiteHelper::HISTORY_SCOPE
+    assert_select ".ph-cover-heading p", count: 0
+    assert_not_includes css_select("main").sole.text.squish, "These stories draw on"
     assert_select "main #collection", count: 1
     slugs = STORIES.map(&:slug)
     assert_select "#collection [data-record]", count: PostHistory::SOURCES.size
@@ -627,7 +630,10 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
           assert_select "meta[name=description][content=?]", story.intro
           assert_select "main h1", text: story.title
           assert_select "main .ph-back a[href=?]", history_path(anchor: story.slug)
-          assert_select "main .ph-back a[href='#collection']"
+          assert_select "main .ph-back a[href=?]", history_contribution_path
+          assert_select "main .ph-actions a[href='#collection']"
+          assert_select "main .ph-actions a[href=?]", history_contribution_path(kind: "fix", item: "chapter-#{story.slug}")
+          assert_select "main .ph-actions button[data-share-title=?]", story.title
           assert_equal story.references.map(&:id), css_select("main #collection [data-record]").pluck("data-record")
           assert_includes sitemap, "<loc>#{ORIGIN}#{story.path}</loc><lastmod>#{story.updated}</lastmod>"
           assert_local_material
@@ -637,8 +643,8 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "links within the history and their fragments resolve to unique destinations" do
-    documents = [ about_path, history_explore_path, history_path, *STORIES.map(&:path) ].index_with do |path|
-      get path
+    documents = [ about_path, history_explore_path, history_path, history_contribution_path, *STORIES.map(&:path) ].index_with do |path|
+      get path == history_explore_path ? history_explore_path(view: "index") : path
       assert_response :success
       css_select("main").sole
     end
@@ -718,7 +724,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_match(/Graves Registration and Building/, css_select("article").sole.text)
     assert_match(/finance officer and Earl Daetz as commander/, css_select("article").sole.text)
 
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-membership-tv a[data-region][data-open-record=schaden-members]"
     assert_select "#see-membership-officers a[href$='1028295219/']"
     %w[central-park membership-memory].each do |id|
@@ -728,7 +734,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "the two returning delegates and the county courthouse have their own school and Legion records" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-boys-state .px-image[data-open-record=junior-rotarians]"
     assert_equal %w[koprowski-yearbook rocheleau-yearbook], css_select("#see-boys-state-reports .px-image").pluck("data-open-record")
     assert_select "#see-boys-state-reports .px-body", text: /June 29.*July 7/
@@ -738,7 +744,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "the car show, certificates and nomination lead to the specific public reports" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-car-show a[data-open-record=car-show-guard][data-region]"
     assert_select "#see-car-show a[href='#see-vietnam-armistice']"
     assert_select "#source-car-show-guard .ph-transcription", text: /Photo submitted by Post 165 Chaplin/
@@ -754,7 +760,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "the same installation records the speakers, officers and sheepshead players" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-boys-state-reports a[href='#see-july-cards']"
     assert_select "#see-july-cards .px-notes a[href$='1028288424/']"
     assert_select "#see-july-cards a[href='#see-membership-officers']"
@@ -762,7 +768,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "the Wall escort leads from the photographs in Two Rivers to the names on Panel 38E" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-wall-2019 .px-action[href='#see-wall-escort']"
     assert_select "#see-wall-escort .px-body", text: /Patty Schnorr.*riders.*1968/
     assert_select "#see-wall-escort [data-open-record=wall-neighbors][data-region]"
@@ -776,7 +782,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "the council's five poppy stops and the Memorial Day program remain separate events" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-buddy-poppy-council .px-body", text: /five stops.*Post 1248.*Post 165/
     assert_select "#years-2023-poppies .py-body", text: /VFW Post 1248.*American Legion Post 165/
     assert_select "#years-2024-roll .py-body", text: /planned to read 62 names/
@@ -788,7 +794,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "article img[alt*='stuffed dog']"
     assert_match(/Mark Grams.*Post 165 family.*Wisconsin Sons.*back at school/i, css_select("article").sole.text.squish)
     assert_select "#source-alf-visit .ph-credit a[href$='#page=10']"
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-operation-alf a[href='#see-alf-children']"
     assert_select "#see-alf-children .px-body", text: /Wisconsin Sons.*stuffed dogs.*school/
     assert_select "#years-2023-family .py-body", text: /Post 165 family.*Wisconsin Sons/
@@ -796,7 +802,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "dated reports are complete native links in reading order including multiple accounts in one year" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     ids = PostYears::REPORTS.pluck(:id)
     assert_equal ids.uniq, ids
     assert_equal ids.map { it.first(4) }.sort, ids.map { it.first(4) }
@@ -841,7 +847,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "every document comparison opens the right region of each source and includes a text description" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     pairs = PostYears::REPORTS.filter_map { it[:pair]&.to_sym }.uniq
     assert_equal pairs.sort, PostYears::PAIRS.keys.sort
     PostYears::REPORTS.select { it[:pair] }.each do |report|
@@ -867,7 +873,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "Pat Day’s photograph leads to the same opening and to the slip by the booklet" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select ".px-overview a.px-book[href='#years-1999-book']"
     assert_select "#years-1999-book details.py-pair[open]"
     assert_select "#years-1999-book .py-image [data-open-record=day-book]"
@@ -885,7 +891,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "the Post and Sons are distinct in the two meetings and the cemetery coverage" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-sons-convention .px-body", text: /traveling trophy.*Loyalty Day/
     assert_select "#see-sons-state-officers .px-body", text: /Americanism Trophy.*Achievement Trophy/
     assert_select "#years-1972-invitation .py-body", text: /planned.*November 1/
@@ -898,7 +904,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   test "the report finder uses every dated account and the linked account’s own photograph" do
     %w[v1 v2].each do |edition|
       Rails.configuration.x.public_site_edition = edition
-      get history_explore_path
+      get history_explore_path(view: "index")
       assert_response :success
       assert_select "#years-find nav a", count: PostYears::REPORTS.size
       assert_select "a[data-find-report][href='#years-find'][hidden]", count: 1
@@ -933,7 +939,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "article", text: /Elks revived the custom in 1996.*joined them in 1999.*endorsement came in 2002/m
     assert_select "article a[href='https://www.newspapers.com/image/293371875/']", text: /8–0/
     assert_select "article a[href='https://www.newspapers.com/image/293374523/']", text: /Gerald Wojta/
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-blue-star-behringers .px-image[data-open-record=blue-star-behringers]"
     assert_select "#see-blue-star-city", text: /May 4.*photo illustration/m
     assert_select "#see-blue-star-2010", text: /23 military families.*Wisconsin Blue Star Mothers/m
@@ -950,7 +956,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
       assert_select "#source-#{id}"
     end
     assert_select "article", text: /six Gold Star mothers/i
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-drill-fathers a.px-action[href='#see-drill-rain']"
     assert_select "#see-drill-after-rain a.px-action[href='#see-drill-sons']"
     assert_select "#years-1954-drill .py-pair a[data-open-record=flag]"
@@ -960,7 +966,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "the new speaker took his card on Tuesday and the photograph appeared on Thursday" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-city-manager .px-kicker", text: /February 2, 1960/
     assert_select "#source-broucek-caption a[href='https://www.newspapers.com/image/1028284942/']"
     assert_select "#see-city-manager .px-mount nav a", count: 4
@@ -973,7 +979,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "a memorial and a museum proposal share one meeting report but have different outcomes" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     %w[1968-panel 1968-museum].each do |report|
       assert_select "#years-#{report} a[href='https://www.newspapers.com/image/291589523/']"
     end
@@ -996,7 +1002,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   end
 
   test "the same people appear in different roles in later accounts" do
-    get history_explore_path
+    get history_explore_path(view: "index")
     assert_select "#see-hopson-taps .px-body", text: /Gary Hopson, 11/
     assert_select "#see-hopson-both .px-body", text: /Pioneers Rest.*Patrick Deprey.*Mishicot Road/
     assert_select "#years-1967-patio .py-body", text: /Hirvela.*Gary Hopson.*sergeant at arms/

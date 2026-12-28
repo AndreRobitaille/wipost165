@@ -14,7 +14,7 @@ class PublicPageMetadataTest < ActionDispatch::IntegrationTest
       "/visit" => [ "Visit Us – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "visit"), "We meet the first Tuesday of each month at 6:30 p.m." ],
       "/about" => [ "About the Post – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "about"), "support fellow veterans" ],
       "/history/explore" => [ "Explore Post 165 history – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "history_explore"), "Post 165 helped veterans" ],
-      "/history" => [ "History of Post 165 – #{SITE}", PublicSiteHelper::HISTORY_SCOPE, "Post 165’s scrapbook, local newspapers and public records" ],
+      "/history" => [ "History of Post 165 – #{SITE}", PublicSiteHelper::HISTORY_DESCRIPTION, "how Memorial Drive got its name" ],
       "/contact" => [ "Contact – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "contact"), "Questions about a first visit, membership, or getting involved?" ],
       "/membership" => [ "Membership – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "membership"), "how membership works" ],
       "/veteran-help" => [ "Veteran Help – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "help"), "For questions about veterans benefits, start with the Manitowoc County Veteran Services Office." ]
@@ -26,7 +26,7 @@ class PublicPageMetadataTest < ActionDispatch::IntegrationTest
       "/visit" => [ "Visit Us – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v2", "visit"), "Regular Post meetings are on the first Tuesday of each month at 6:30 p.m." ],
       "/about" => [ "About the Post – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "about"), "support fellow veterans" ],
       "/history/explore" => [ "Explore Post 165 history – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "history_explore"), "Post 165 helped veterans" ],
-      "/history" => [ "History of Post 165 – #{SITE}", PublicSiteHelper::HISTORY_SCOPE, "Post 165’s scrapbook, local newspapers and public records" ],
+      "/history" => [ "History of Post 165 – #{SITE}", PublicSiteHelper::HISTORY_DESCRIPTION, "how Memorial Drive got its name" ],
       "/contact" => [ "Contact – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v2", "contact"), "Questions about coming along, membership, or the Post?" ],
       "/membership" => [ "Membership – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "membership"), "how membership works" ],
       "/veteran-help" => [ "Veteran Help – #{SITE}", PublicSiteHelper::PAGE_DESCRIPTIONS.dig("v1", "help"), "For questions about veterans benefits, start with the Manitowoc County Veteran Services Office." ]

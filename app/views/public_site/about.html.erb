@@ -10,24 +10,6 @@
     </div>
   </header>
 
-  <section class="pa-invitation" aria-labelledby="pa-heading">
-    <% print = PostHistory.source("flag") %>
-    <div class="pa-photo">
-      <%= image_tag print.image, alt: print.alt, width: print.width, height: print.height, fetchpriority: "high" %>
-    </div>
-    <div class="pa-invitation-body">
-      <p class="pa-overline">City Hall &nbsp;·&nbsp; Veterans Day, 1956</p>
-      <h2 id="pa-heading">How veterans shaped Two Rivers</h2>
-      <p>At far left, Pat Culligan, a captain in World War II, led the detail. At far right, World War I veteran Lorenz Lueck sounded taps.</p>
-      <div class="pa-paths">
-        <%= link_to history_explore_path, id: "explore-history", data: { turbo: false } do %>
-          Explore Post 165 history <span aria-hidden="true">→</span>
-        <% end %>
-        <%= link_to "Read the timeline", history_path, class: "pa-read", data: { turbo: false } %>
-      </div>
-    </div>
-  </section>
-
   <div class="post-about-body">
     <section class="post-service" aria-labelledby="about-veterans">
       <h2 id="about-veterans">Veteran services</h2>
@@ -59,7 +41,22 @@
         </div>
       </div>
     </section>
+  </div>
 
+  <%= link_to history_explore_path, class: "pa-invitation", aria: { labelledby: "pa-heading explore-history" }, data: { turbo: false } do %>
+    <% print = PostHistory.source("flag") %>
+    <div class="pa-photo">
+      <%= image_tag print.image, alt: print.alt, width: print.width, height: print.height, loading: "lazy" %>
+    </div>
+    <div class="pa-invitation-body">
+      <h2 id="pa-heading">Post 165 history</h2>
+      <span id="explore-history">Browse photos and stories <span aria-hidden="true">→</span></span>
+      <p class="pa-overline">City Hall &nbsp;·&nbsp; Veterans Day, 1956</p>
+      <p>At far left, Pat Culligan, a captain in World War II, led the detail. At far right, World War I veteran Lorenz Lueck sounded taps.</p>
+    </div>
+  <% end %>
+
+  <div class="post-about-body">
     <section class="post-service post-namesake" aria-labelledby="about-burns">
       <h2 id="about-burns">Why Robert E. Burns?</h2>
       <div class="post-about-copy">

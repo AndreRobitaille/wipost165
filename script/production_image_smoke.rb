@@ -50,23 +50,33 @@ request.https!
 request.get "/up"
 verify!(request.response.status == 200, "Health check failed")
 Rails.configuration.x.public_site_edition = "v1"
-%w[/about /history /history/explore /history/robert-e-burns].each do |path|
+%w[/about /history /history/explore /history/explore?view=index /history/robert-e-burns /history/contribute].each do |path|
   request.get path
   verify!(request.response.status == 200, "#{path} did not render in the image")
   html = Nokogiri::HTML(request.response.body)
   if path == "/about"
-    verify!(html.at_css('a#explore-history[href="/history/explore"]'), "Missing history link")
+    verify!(html.at_css('a.pa-invitation[href="/history/explore"] #explore-history'), "Missing history link")
+  elsif path == "/history/explore"
+    verify!(html.css("#history-list a.portrait").size == 3, "Wrong initial story count")
+    verify!(html.at_css('#history-reader a[href="/history/contribute"]'), "Missing contribution link")
+  elsif path == "/history/contribute"
+    verify!(html.at_css("form#contribution #f-email[required]"), "Missing submission form")
+    verify!(!request.response.body.include?("googletagmanager"), "Tracking on contribution page")
   else
     verify!(html.at_css("post-history #source-burns"), "Missing Burns document on #{path}")
-    verify!(html.at_css("#see-map-school"), "Missing Two Rivers map") if path == "/history/explore"
+    verify!(html.at_css("#see-map-school"), "Missing Two Rivers map") if path == "/history/explore?view=index"
   end
-  files = request.response.body.scan(%r{/assets/(?:history/[\w-]+\.webp|post_history-[\w-]+\.(?:css|js))}).uniq
+  files = request.response.body.scan(%r{/assets/(?:history/[\w-]+\.webp|(?:post_history|history_reader|history_collection|history_share|history_contribution)-[\w-]+\.(?:css|js))}).uniq
   verify!(files.any?, "No history assets on #{path}")
   files.each do |file|
     verify!(Rails.public_path.join(file.delete_prefix("/")).size?, "Missing compiled asset #{file}")
   end
   checks << { edition: "v1", path: path, history_assets: files.size }
 end
+request.get "/history/explore/stories/2"
+verify!(request.response.status == 200 && Nokogiri::HTML(request.response.body).css("a.portrait").size == 3, "Missing second batch")
+request.get "/history/explore/catalog"
+verify!(request.response.status == 200 && JSON.parse(request.response.body).fetch("sources").size == PostHistory::SOURCES.size, "Incomplete history index")
 request.get "/people/synthetic-check"
 verify!(request.response.status == 404, "V1 people route exposed")
 asset = Nokogiri::HTML(request.response.body).at_css('link[rel="stylesheet"]')&.[]("href")

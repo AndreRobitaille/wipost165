@@ -296,11 +296,18 @@ html.event-dialog-open { overflow: hidden; }
   #launch .launch-welcome-copy { font-size: 17px; }
   #launch .launch-help-bar { padding-block: 28px; }
 }
-/* Keep the six links in reading order and align both rows on phones. */
+/* Keep the seven links in reading order on both rows. */
+#launch .launch-nav .nav-part { display: contents; }
+#launch .launch-nav .long-about { white-space: pre; }
+#launch .launch-main:has(#history-reader, #history-contribution) { background: white; }
+@media (min-width: 1001px) and (max-width: 1060px) {
+  #launch .launch-nav { gap: 16px; }
+}
 @media (max-width: 600px) {
-  #launch .launch-nav { display: grid; grid-template-columns: 1fr max-content 1fr; justify-items: start; }
-  #launch .launch-nav a:nth-child(3n + 2) { justify-self: center; }
-  #launch .launch-nav a:nth-child(3n) { justify-self: end; }
+  #launch .launch-nav { flex-direction: column; }
+  #launch .launch-nav .nav-part { display: flex; width: 100%; justify-content: space-between; flex-wrap: wrap; gap: 0 12px; }
+  #launch .launch-nav .long-about { display: none; }
+  #launch .launch-nav a { min-width: 44px; }
 }
 @media (max-width: 360px) {
   #launch .launch-header { padding-inline: 14px; column-gap: 10px; }

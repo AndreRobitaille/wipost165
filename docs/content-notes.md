@@ -58,9 +58,9 @@ The January 1920 grant and receipt accounts refer to different steps. Keep
 the date of the first meeting open. The national organization's 1919 founding
 year cannot establish a local founding date.
 
-The history page states “These stories draw on a scrapbook kept by Post 165
-in Two Rivers.” Keep the source note on History. About introduces the Post’s
-work with veterans and the community and links to both ways of reading.
+Keep source credits with their photographs, documents and accounts. Omit
+generic source summaries from the History pages. About introduces the
+Post’s work with veterans and the community.
 Keep supporting citations with individual claims. The Post approved the
 December 27 selection for publication. Review additions separately.
 

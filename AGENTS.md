@@ -20,10 +20,12 @@ For substantial product, content, or design work, start with `docs/PURPOSE.md`
 review criteria). For implementation, read `docs/development.md` for setup and
 verification. These guides complement the roadmap; they are not hidden task lists.
 
+Read the [public website audience guide](docs/AUDIENCE.md) before making
+product, design, content or communication decisions for the general site.
 Read relevant audience and mission context in `docs/LEGION.md`,
 `docs/POST_MEMBERS.md`, and `docs/COMMUNITY.md` before substantial product,
-design, or communication decisions. These describe the people we serve, not a
-fixed feature list or visual specification. Treat demographic and operational
+design, or communication decisions. These guides describe the people we
+serve and leave the design open. Treat demographic and operational
 claims as context to verify when publishing specific facts.
 
 `docs/DESIGN_NOTES.md`, `docs/content-notes.md`, and `docs/history/` preserve
@@ -35,6 +37,13 @@ because an old document chose differently. Rails and Hetzner are the current
 user-directed choices; the remaining architecture and design are open.
 
 ## Post history and public copy
+
+Before working on Post history, read the
+[History audience guide](docs/HISTORY_AUDIENCE.md).
+This includes research, writing, photographs, navigation, search and reviews.
+Consider what might bring a reader to this particular story and what they
+already know. For work connecting History with the rest of the site, read
+both audience guides.
 
 Before writing for the Post, read the standing editorial instructions in
 `history-editorial.local` or `~/Private/LegionHistory/HISTORY-EDITORIAL.md` on

@@ -1,6 +1,6 @@
 # Public website development roadmap
 
-Updated December 27, 2026. This is the working backlog for future sessions.
+Updated December 28, 2026. This is the working backlog for future sessions.
 It records outcomes and dependencies, not a fixed visual specification. Improve
 the design as we learn; preserve the public/private boundary and coordinate any
 change to the reviewed API contract.
@@ -313,6 +313,15 @@ API request only when the data actually belongs in the companion; establish fiel
 ownership, publication consent, withdrawal, and maintenance before implementation.
 
 ## Session record
+
+### December 28 — History navigation and submissions
+
+Use the [audience guide](HISTORY_AUDIENCE.md) for future changes. The combined
+reader supports search, people, photographs, places and decades. Story lists
+grow on scroll. Preserve old bookmarks, speaker and photo credits, the full
+index and the ability to return to the same spot. The [review
+workflow](history-contributions.md) keeps editorial publication manual.
+The companion tracks integrated publishing in issue 238.
 
 - **2026-12-27 — SITE-07, Squadron 165.** The [local corps chapter and photo review](design/2026-12-history/README.md#squadron-165-review-december-27-2026)
   covers the Community House group portrait, six identifications, the

@@ -22,3 +22,7 @@ Build: `node build.mjs`. Output: `dist/server/index.js` and `dist/client/`.
 Regenerate this checkout from Rails after changing views or assets; use the Sites
 workflow to save and deploy the existing project. The old V2 Site and Hetzner
 production site are separate and are not updated by this build.
+
+The preview serves the History reader, story batches, search catalog and full
+index from the export. Add and correction links open the public Rails site.
+The preview handles no submissions and needs no intake credential.

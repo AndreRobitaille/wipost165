@@ -29,7 +29,7 @@ class PublicDiscovery
       "",
       "## History of Post 165",
       "",
-      PublicSiteHelper::HISTORY_SCOPE,
+      PublicSiteHelper::HISTORY_DESCRIPTION,
       "",
       "- [Explore Post 165 history](#{ORIGIN}/history/explore)",
       "- [History of Post 165](#{ORIGIN}/history)",

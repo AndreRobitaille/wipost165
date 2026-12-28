@@ -1,3 +1,5 @@
+import { shareHistory } from "history_share"
+
 // The server renders every chapter and the index. Enhance the same image links
 // in the text, captions and search results with an accessible document viewer.
 const normalize = text => text.toLowerCase().normalize("NFD")
@@ -47,6 +49,7 @@ class PostHistory extends HTMLElement {
     this.setupSearch()
     this.setupContents()
     this.setupViewer()
+    this.setupSharing()
     this.setAttribute("data-ready", "")
     this.showFromAddress()
     this.listen(window, "hashchange", () => this.showFromAddress())
@@ -155,6 +158,28 @@ class PostHistory extends HTMLElement {
     apply()
   }
 
+  setupSharing() {
+    for (const button of this.querySelectorAll("[data-share-title]")) button.hidden = false
+    this.listen(this, "click", async event => {
+      const button = event.target.closest("[data-share-title]")
+      if (!button) return
+      const title = button.dataset.shareTitle + " · Post 165, Two Rivers"
+      const box = await shareHistory(title, button.dataset.shareUrl)
+      if (!box) return
+      history.pushState({ ...history.state, sharing: true }, "")
+      const close = () => {
+        window.removeEventListener("popstate", back)
+        if (history.state?.sharing) history.back()
+      }
+      const back = () => {
+        box.removeEventListener("close", close)
+        box.close()
+      }
+      box.addEventListener("close", close, { once: true })
+      window.addEventListener("popstate", back, { once: true })
+    })
+  }
+
   setupViewer() {
     const dialog = this.dialog
     this.pan = dialog.querySelector(".ph-pan")
@@ -254,6 +279,14 @@ class PostHistory extends HTMLElement {
     dialog.querySelector("[data-act=prev]").disabled = index === 0
     dialog.querySelector("[data-act=next]").disabled = index === this.order.length - 1
     dialog.querySelector("#ph-record-title").textContent = item.title
+    const share = dialog.querySelector("[data-share-title]")
+    share.dataset.shareTitle = item.title
+    share.dataset.shareUrl = this.dataset.publicHistory + "#source-" + item.id
+    for (const link of dialog.querySelectorAll("[data-contribute]")) {
+      const args = new URLSearchParams({ kind: link.dataset.contribute, item: "source-" + item.id })
+      link.href = this.dataset.contribute + "?" + args
+      link.hidden = link.dataset.contribute === "identify" && item.kind !== "Photograph"
+    }
     dialog.querySelector(".ph-info-date").textContent = item.node.querySelector(".ph-record-date").textContent
     dialog.querySelector("[data-description]").replaceChildren(item.node.querySelector(".ph-description").cloneNode(true))
     dialog.querySelector(".ph-full").href = item.url

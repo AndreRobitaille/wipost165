@@ -5,19 +5,32 @@ brief distilled from the owner's feedback, with practical implementation and
 critique guidance. It is not a claim that every existing screen meets the brief.
 Layout and treatments can evolve; preserve the reasons behind the design.
 
-### December 27, 2026 · History of Post 165
+### December 28, 2026 · History of Post 165
 
-Speak first to veterans who have yet to visit the Post, then to people
-interested in their community’s history. Show where military service and
-daily life in Two Rivers meet. A visitor on **About the Post** should see
-**Explore Post 165 history** and a separate path to the long read. Use
-**History** in the footer for the continuous account.
+Start with [who reads History](HISTORY_AUDIENCE.md). Welcoming veterans
+who have yet to visit is an editorial priority. A reader may also come
+to recognize a classmate, remember someone who served or understand a
+change in their neighborhood. Show where military service and daily life
+in Two Rivers meet.
+
+Use **History** in the main menu and footer. On **About the Post** put
+current programs first and offer one large photo link to History above
+the namesake section. Readers can search or choose photos, places,
+the timeline or a decade. Show the lead and three story cards first.
+Load the next three when the reader reaches the bottom of the last card.
+Keep the earlier cards and position when returning.
+
+Offer a clearly labeled Share button and a correction for the current item.
+Align the add button opposite Back. Make requests for a new name refer to
+the photograph. Put accepted material, the requirements and an example
+before the [contribution form](history-contributions.md).
 
 Keep the chronological sidebar, direct links to people and events,
 searchable collection and enlarged view that returns readers to their
-place. Use `PublicSiteHelper::HISTORY_SCOPE` for the short source note
-on History. Keep it off About. On Explore, preserve the direct paths
-from the 1954 map, By year and All stories back to the timeline.
+place. Give a page one clear title. Keep a subtitle when it helps someone
+choose, understand the subject or use a control. Keep dates and credits beside
+the material they describe. Omit repeated introductions and general source
+summaries. Keep old links into the 1954 map, reports and stories working.
 Use the printed date of a report and identify the date of its
 photograph separately when they differ.
 

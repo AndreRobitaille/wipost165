@@ -1,0 +1,13 @@
+<% cards.each do |id| %>
+  <% story = PostExploration::BY_STOP.fetch(id) %>
+  <% frame = story[:frames].find { |part| part[:id] == id } %>
+  <% print = PostHistory.source(frame[:image] || story[:cover]) %>
+  <% title, date = HistoryReader::FEATURED.fetch(id, [ story[:title], frame[:time] ]) %>
+  <%= link_to history_explore_path(view: "index", anchor: "see-#{id}"), class: "portrait", data: { path: "story/#{id}" } do %>
+    <span class="print"><%= image_tag print.thumbnail, alt: "", width: print.width, height: print.height, loading: "lazy" %></span>
+    <span class="photo-label">
+      <span><small><%= date %></small><strong><%= title %></strong></span>
+      <%= render "public_site/history/icon", name: :next %>
+    </span>
+  <% end %>
+<% end %>

@@ -54,21 +54,17 @@
 }
 :is(#launch, #company) .post-about-page .pa-invitation h2 {
   font: 400 clamp(40px, 4.25vw, 66px)/1.07 Georgia, "Times New Roman", serif;
-  color: white; margin: 14px 0 20px; letter-spacing: -.035em; text-wrap: balance; max-width: 18ch;
+  color: white; margin: 0 0 20px; letter-spacing: -.035em; text-wrap: balance; max-width: 18ch;
 }
-:is(#launch, #company) .post-about-page .pa-invitation h2 + p {
+:is(#launch, #company) .post-about-page .pa-invitation p:last-child {
   max-width: 46ch; font-size: clamp(17px, 1.3vw, 20px); line-height: 1.6; color: white;
 }
-:is(#launch, #company) .pa-paths { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 24px; margin-top: clamp(22px, 2.35vw, 32px); }
-:is(#launch, #company) .pa-paths a { display: inline-flex; gap: 18px; align-items: center; min-height: 44px; font-size: 1rem; font-weight: 700; line-height: 1.35; }
 :is(#launch, #company) #explore-history { padding: 15px 21px; color: var(--pa-navy); background: var(--pa-warm); text-decoration: none; }
 :is(#launch, #company) #explore-history span { font-size: 1.55em; line-height: 1; }
 :is(#launch, #company) #explore-history:hover { background: white; }
-:is(#launch, #company) .pa-paths a:focus-visible { outline: 3px solid white; outline-offset: 4px; }
-:is(#launch, #company) .pa-paths .pa-read { color: white; text-decoration: underline; text-decoration-color: #adc3d3; text-underline-offset: 5px; }
 :is(#launch, #company) .post-burns-portrait { width: 25%; height: auto; float: right; margin: 0 0 15px clamp(16px, 3vw, 26px); }
 :is(#launch, #company) .post-about-page .post-about-copy p { margin: 0; }
-#company .post-about-page .post-about-body { padding-inline: 5.25%; }
+:is(#launch, #company) .post-about-page .post-about-body { padding-inline: 5.25%; }
 @media (max-width: 1000px) {
   :is(#launch, #company) .post-about-page .pa-intro { grid-template-columns: 1fr 1.65fr; gap: 12px 3%; }
   :is(#launch, #company) .pa-invitation-body { padding: 34px 8% 26px; }
@@ -82,10 +78,9 @@
   :is(#launch, #company) .pa-photo { min-height: 0; }
   :is(#launch, #company) .pa-photo img { height: auto; aspect-ratio: 1.79; object-fit: cover; object-position: 50% 78%; }
   :is(#launch, #company) .pa-invitation-body { padding: 26px 6% 24px; }
-  :is(#launch, #company) .post-about-page .pa-invitation h2 { font-size: clamp(33px, 8.6vw, 44px); margin: 10px 0 13px; }
-  :is(#launch, #company) .post-about-page .pa-invitation h2 + p { font-size: 1rem; }
+  :is(#launch, #company) .post-about-page .pa-invitation h2 { font-size: clamp(33px, 8.6vw, 44px); margin: 0 0 13px; }
+  :is(#launch, #company) .post-about-page .pa-invitation p:last-child { font-size: 1rem; }
   :is(#launch, #company) .pa-invitation .pa-overline { font-size: .71rem; letter-spacing: .085em; }
-  :is(#launch, #company) .pa-paths { gap: 5px 18px; margin-top: 17px; }
   :is(#launch, #company) #explore-history { padding: 14px 16px; justify-content: space-between; }
   :is(#launch, #company) .post-burns-portrait { width: min(33%, 130px); }
 }
@@ -183,9 +178,23 @@
   #launch .post-crisis .post-actions { display: grid; justify-self: start; gap: 10px 22px; }
 }
 
+:is(#launch, #company) .pa-intro { border-bottom: 1px solid var(--post-rule); }
+:is(#launch, #company) a.pa-invitation { color: white; text-decoration: none; }
+:is(#launch, #company) a.pa-invitation:focus-visible { outline: 4px solid #fbc861; outline-offset: -4px; }
+:is(#launch, #company) a.pa-invitation:hover #explore-history { background: white; }
+:is(#launch, #company) a.pa-invitation #explore-history {
+  display: inline-flex; align-items: center; gap: 10px; min-height: 48px; font: 700 1rem/1.35 "Launch Noto Sans", Arial, sans-serif;
+}
+:is(#launch, #company) a.pa-invitation .pa-overline { margin: 32px 0 7px; }
 @media (max-width: 750px) {
-  :is(#launch, #company) .pa-invitation .pa-invitation-body { display: flex; flex-direction: column; align-items: flex-start; padding-top: 20px; }
-  :is(#launch, #company) .pa-invitation .pa-invitation-body .pa-paths { order: 1; margin: 4px 0 12px; width: 100%; }
-  :is(#launch, #company) .pa-invitation .pa-invitation-body h2 + p { order: 2; color: #d6e5ed; font-size: .94rem; }
-  :is(#launch, #company) .pa-invitation .pa-photo img { aspect-ratio: 2.2; object-position: 50% 81%; }
+  :is(#launch, #company) a.pa-invitation .pa-invitation-body { display: contents; }
+  :is(#launch, #company) .post-about-page a.pa-invitation h2 {
+    grid-row: 1; padding: 11px 5.25% 7px; margin: 0; font-size: clamp(28px, 8vw, 36px); max-width: none;
+  }
+  :is(#launch, #company) a.pa-invitation #explore-history { grid-row: 2; width: auto; margin: 0 5.25% 16px; padding: 10px 12px; gap: 6px; }
+  :is(#launch, #company) a.pa-invitation #explore-history span { font-size: 1.3em; }
+  :is(#launch, #company) a.pa-invitation .pa-photo { grid-row: 3; }
+  :is(#launch, #company) a.pa-invitation .pa-photo img { aspect-ratio: 2.2; object-position: 50% 81%; }
+  :is(#launch, #company) a.pa-invitation .pa-overline { margin: 17px 5.25% 5px; }
+  :is(#launch, #company) a.pa-invitation p:last-child { font-size: 1rem; margin: 0 5.25% 21px; }
 }

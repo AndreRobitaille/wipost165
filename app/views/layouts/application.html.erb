@@ -23,7 +23,10 @@
           <%= link_to events_path(person_context) do %>
             <span class="quick-label">Find an event ↗</span><span class="quick-short">Events</span>
           <% end %>
-          <%= link_to "About the Post", about_path, aria: { current: action_name == "about" ? "page" : nil } %>
+          <%= link_to about_path, aria: { current: action_name == "about" ? "page" : nil } do %>
+            About<span class="long-about"> the Post</span>
+          <% end %>
+          <%= link_to "History", history_explore_path, data: { turbo: false }, aria: { current: post_history_page? ? "page" : nil } %>
           <%= link_to contact_path(person_context) do %>
             <span class="quick-label">Get in touch ↗</span><span class="quick-short">Contact</span>
           <% end %>
@@ -52,7 +55,7 @@
       </main>
       <footer class="footer">
         <%= link_to "Service doesn’t end with a uniform.", about_path, class: "service-line" %>
-        <nav aria-label="More about the Post"><%= link_to "Why the Legion?", why_legion_path %><%= link_to "History", history_path, data: { turbo: false } %><%= link_to "Veteran help", veteran_help_path %><%= link_to "Membership", membership_path %><%= link_to "Contact", contact_path(person_context) %><%= link_to "Members site ↗", "https://members.wipost165.org/" %><%= link_to "Facebook", post_facebook_url %></nav>
+        <nav aria-label="More about the Post"><%= link_to "Why the Legion?", why_legion_path %><%= link_to "History", history_explore_path, data: { turbo: false } %><%= link_to "Veteran help", veteran_help_path %><%= link_to "Membership", membership_path %><%= link_to "Contact", contact_path(person_context) %><%= link_to "Members site ↗", "https://members.wipost165.org/" %><%= link_to "Facebook", post_facebook_url %></nav>
         <% if preview_mode? %><p class="credits">Placeholder portraits: <a href="https://www.pexels.com/photo/elderly-man-in-gray-long-sleeves-smiling-7322315/">Alena Darmel</a>, <a href="https://www.pexels.com/photo/a-close-up-shot-of-an-elderly-man-smiling-11346735/">Picas Joe</a>, <a href="https://www.pexels.com/photo/professional-portrait-of-smiling-middle-aged-woman-29405854/">Alimi Sandrine</a> / Pexels. Models are not Post members.</p><% end %>
       </footer>
     </div>
