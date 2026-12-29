@@ -5,7 +5,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   STORIES = PostHistory::STORIES
   ORIGIN = PublicSiteHelper::PUBLIC_ORIGIN
   SOURCE_HOSTS = %w[
-    www.amlegionauxwi.org www.dejamartin.com www.lamberteckert.com www.lakeshorefamilyfuneralhomes.com www.virtualwall.org www.wisconsinmaritime.org
+    www.amlegionauxwi.org www.classreport.org www.dejamartin.com www.lamberteckert.com www.lakeshorefamilyfuneralhomes.com www.virtualwall.org www.wisconsinmaritime.org
     www.va.gov www.presidency.ucsb.edu doa.wi.gov www.govinfo.gov www.lesterlibrary.org wilegion.org
     manitowoccountywi.gov my.lwv.org www.mthorebhistory.org
     content.mpl.org www.flickr.com img1.wsimg.com wilenet.widoj.gov wisal.org www.weather.gov
@@ -691,6 +691,14 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
       assert_not file.symlink?
       assert_equal "WEBP", file.binread(12).byteslice(8, 4)
     end
+  end
+
+  test "the June 2023 notice and the Fessler memorial link to their respective sources" do
+    get history_story_path("last-bugle")
+    assert_response :success
+    assert_select "#source-bugle-2023-06 .ph-transcription", text: /Ronald A[.] Gordon +V/
+    assert_select "article a[href*='www.classreport.org/main/selectmessage.asp'][href*='item=356066']", count: 1
+    assert_select "article a[href=?]", history_item_path("source-guard-roster")
   end
 
   test "both editions serve history and individual pages without contacting the publisher" do
