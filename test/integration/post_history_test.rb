@@ -698,7 +698,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_response :success
     assert_select "#source-bugle-2023-06 .ph-transcription", text: /Ronald A[.] Gordon +V/
     assert_select "article a[href*='www.classreport.org/main/selectmessage.asp'][href*='item=356066']", count: 1
-    assert_select "article a[href=?]", history_item_path("source-guard-roster")
+    assert_select "article a[data-open-record=guard-roster]", text: "joint honor guard roster"
   end
 
   test "both editions serve history and individual pages without contacting the publisher" do
