@@ -5107,7 +5107,7 @@ chapters:
           U 741
           Michael Joseph Milecki
           2111 Washington St. Two Rivers Manitowoc Wis.
-          2111 Washington St. Two Rivers Wis.
+          211[1?] Washington St. Two Rivers Wis.
           5863
           47   4   11   1895   Two Rivers Wis.
           Mrs. Isabelle Milecki   2111 Wash. St. Two Rivers
@@ -5124,12 +5124,12 @@ chapters:
         credit: "Selective Service System, Wisconsin Local Board No. 2, Michael Joseph Milecki, reverse · National Archives, via Fold3"
         page_url: "https://www.fold3.com/file/595761374/milecki-michael-joseph-us-wwii-old-mans-draft-registration-cards-1942"
         alt: "The registrar’s signature and handwritten date appear above a rectangular stamp for the local board in Two Rivers."
-        note: "The stamp gives the board’s address on Lake Street. Michael lived on Washington Street."
+        note: "The stamp gives the board’s address on Lake Street. Michael lived on Washington Street. The first letter of the registrar’s surname is unclear."
         heading: Checked boxes, written entries and board stamp
         text: |-
           White   5-6   190   Blue   Brown   Light
           SCAR ON LEFT THUMB
-          Mrs. Fred Reip
+          MRS. FRED [K or R]EIP
           2   Two Rivers Wis
           4-25-42
           LOCAL BOARD NO. 2
@@ -5139,6 +5139,93 @@ chapters:
         original: history-originals/milecki-reverse.jpg
         width: 1149
         height: 1600
+      - id: mike-officers-complete
+        kind: Newspaper
+        date: June 6, 1945
+        title: Michael Milecki elected second vice commander
+        credit: "Post 165 scrapbook · photograph 108, left page · June 6, 1945"
+        alt: "A clipping in two columns with a portrait of Laddie Gonia in the first column and a list of officers below."
+        note: "The report says Tuesday night. The date slip on the clipping gives Wednesday, June 6."
+        width: 826
+        height: 1937
+        heading: The election report
+        text: |-
+          [Date strip] Evening, June 6, 1945
+          Page [covered]
+
+          LADDIE GONIA IS COMMANDER OF POST HERE
+
+          Veteran Legionnaire Named to Succeed Beitzel; Two Sons in Service
+
+          [Photograph] Laddie Gonia
+
+          Laddie J. Gonia, who has a son in the marines and another in the army, both overseas, and active in the affairs of the Rebert E. Burns post 165, American Legion for many years, was elected commander of the organization at its annual election of officers meeting at its quarters in the J. E. Hamilton Community House on Tuesday night. He succeeds Peter J. Beitzel who held the post for the past year.
+
+          Other officers elected were Edward Meissner, first vice commander; Michael Milecki, second vice commander; Walter Kanzelberger, adjutant; John W. Mezera, service officer; Heber Clayton, chaplain; William Kapitz, historian; Raymond Schwers, sergeant at arms; and Norbert Greenwood, assistant sergeant at arms.
+
+          Managed Caging Team
+
+          Elected members to the county council of the Legion were P. J. Beitzel, Laddie Gonia, Walter Kanzelberger, Gary La Fond, and Frank Langer.
+
+          Commander-elect Gonia served in World War I at Camp Shelby, Hattiesburg, Mississippi. He was a member of the crack Robert E. Burns post drill team for many years and was manager of the former champion American Legion basketball team of the Municipal league here until it disbanded for lack of material during the current war.
+
+          Th enext regular meeting of the Legion post will be held at Mishicot Opera Hall, it was announced, with Edward Meissner, Hugo Holst and Emil Spevacek named to take charge of the arrangements.
+
+          Report on Meeting
+
+          Walter Kanzelberger and Heber Clayton, the latter chairman on poppies, gave a report in the Sixth district conference which was held at Oshkosh recently. Also speaking was County Service Officer T. C. E[c?]khart, who reported that he received 10 servicemen discharges in the past week. He also stressed the GI bill.
+
+          Fred Keip, a member of the post, and scoutmaster of the Legion’s Boy Scout troop, reported on the activities of the Scouts, announcing that a Camp-o-Ree will be held at Picnic Hill here on June 16 and 17. Troops to take part include those from this city, Manitowoc, Custerdale, Valders, Rockwood, Reedsville and and Mishicot, comprising most of the 25 troops of the Waumegesako council.
+
+          The troop’s Scoutmaster Keip explained, will arrive after 10 a. m. on Saturday, with the events starting at 3 p. m. on that day. All camps are expected to be completely established before the start of the events, he said. The gathering was told that visitors will be welcome at all times except after taps. Visitors, he said, are not to enter camp sites of patrols.
+
+          Twelve Events
+
+          Scoutmaster Keip said the 12 events will take place, including packcraft, first inspection, campcraft, cookcraft, knots, firebuilding by friction or flint and steel, water boiling contest, nature lure, signaling, first aid, campfire, and final inspection.
+
+          The municipal recreation board, it was explained, will inspect the camp, while all firewood and material for bridge and tower are to be furnished by Ranger Fred Priest of Point Beach state forest. The Senior Scouts are to build a model bridge.
+
+          Useful gifts will be given to all Scouts participating in the event, Keip said. Scoutmasters and troop committeemen are to camp with the Scouts.
+
+          The Court of Honor, Keip indicated, will likely be held on Saturday evening, June 16, at the Camp-o-Ree campfire.
+
+          V . . . —
+      - id: mike-officers
+        kind: Newspaper
+        date: September 4, 1945
+        title: Mike Milecki on the installation program
+        credit: "Post 165 scrapbook · photograph 122, left page · September 4, 1945"
+        alt: "The final paragraph begins with the two vice commanders and continues through the other officers."
+        note: "The paper announced the installation for eight that evening at the Hamilton Community House."
+        width: 389
+        height: 914
+        heading: The installation notice
+        text: |-
+          [Date slip] September 4, 1945
+
+          WILL INSTALL NEW OFFICERS
+          Legion Post’s Installation Tonight; Mezera in Charge
+
+          Laddie Gonia will be installed as the new commander of the Robert E. Burns post 165, American Legion at its annual installation of officers meeting at the J. E. Hamilton Community House at 8 o’clock tonight. He succeeds Peter J. Beitzel.
+
+          Serving as installing officer will be John W. Mezera, a past commander of the post and also past commander of the Sixth district of the Legion. He is the post’s service officer, having served for the past 14 years.
+
+          Other officers to be installed are Edwin Meissner, first vice commander; Mike Milecki, second vice commander; Heber Clayton, chaplain; William Kapitz, historian; Walter Kanzelberger, adjutant; Norbert Greenwood and Raymond Schwers, sergeants-at-arms. John Mezera will again be the service officer.
+      - id: mike-team
+        kind: Newspaper
+        date: November 10, 1954
+        title: The membership committee for 1954–55
+        credit: "Post 165 scrapbook · photograph 91, Veterans Day edition, front page · November 10, 1954"
+        alt: "Michael Milecki’s name follows Roland C. Bleser in a narrow column topped by the word Membership."
+        note: "Orville Schaden chaired the committee. Heber Clayton, a fellow member of the Troop 22 committee in 1946, appears in this list too."
+        width: 488
+        height: 686
+        heading: The membership list
+        text: |-
+          Committees for 1954-1955 Robt. E. Burns Post, Legion
+
+          MEMBERSHIP
+          Orville Schaden, chairman; Clarence Anderson, vice chairman; John Mezera, Roland C. Bleser, Michael Milecki, Walter Johnson, Joseph Richard, Clarence Culligan, Willard Ducat, Walter Kanzelberger, Edward Ellingboe, Heber Clayton, Richard Walters, Charles Plowman, Joseph Menchal, Sam Morella, Earl Mathieson, Lawrence Gonia, Ade Walters and Laddie Gonia.
   - slug: big-book
     year: 1999
     updated: "2026-12-29"

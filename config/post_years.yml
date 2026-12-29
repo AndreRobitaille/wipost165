@@ -1482,6 +1482,7 @@ reports:
       - [caserta, 'Line 123 on May 10, 1918', A red line crosses the entry.]
       - [taormina, 'Line 260 on July 26, 1918', "The same Army number and the same mother’s name appear on an intact entry."]
       - [prinz, The July 1919 return, "The ship arrived at Hoboken ten days before the end of his Army service."]
+      - [shavlik1986, A possible match in Central Park, "The 1986 caption gives the surname as Milecky. The name, place and war fit, but the identification is still open."]
     chapter: milecki
     stop: [milecki, Trace the Army number on the original sheets]
     follow: [2018-berthold, Another Army veteran at Hamilton]
