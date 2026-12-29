@@ -342,6 +342,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
   function zoom(id, entry = current, bounds) {
     const box = $("#enlarged"),
       o = prints[id],
+      original = originalLink(o),
       inFrame = entry && entry.image === id && (entry.p || entry.f);
     box.innerHTML =
       '<div class="tools"><button data-dismiss aria-label="Close enlarged view">' +
@@ -354,7 +355,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
       image(id) +
       '</div><p id="photo-title">' +
       esc((entry?.p ? entry.title + " · " : "") + o.title + " · " + o.date + " · " + o.credit) +
-      "</p>";
+      (original ? " · " + original : "") + "</p>";
     box.showModal();
     const img = $("img", box),
       pane = $(".pan", box);
@@ -758,6 +759,19 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
         : "")
     );
   }
+  function originalLink(o) {
+    if (o.original) {
+      const label = o.original.includes("/history-originals/page-") ? "Open full newspaper page (JPG)" : "Open original scan (JPG)";
+      return `<a class="original" href="${esc(o.original)}">${label}</a>`;
+    }
+    if (o.page_url?.startsWith("https://www.newspapers.com/image/")) {
+      return `<a class="original" href="${esc(o.page_url)}">Open full newspaper page</a>`;
+    }
+    if (o.page_url?.startsWith("https://img1.wsimg.com/") && o.page_url.includes(".pdf#page=")) {
+      return `<a class="original" href="${esc(o.page_url)}">Open full issue (PDF)</a>`;
+    }
+    return "";
+  }
   function credit(o) {
     return `<p class="credit">${o.page_url ? `<a href="${esc(o.page_url)}">${esc(o.credit)}</a>` : esc(o.credit)}</p>`;
   }
@@ -789,7 +803,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     const lead = f?.paired || p;
     const body = `<div class="account"><p>${esc(i.body)}</p>${records(i)}</div>`;
     const citations = o
-      ? credit(o) +
+      ? credit(o) + originalLink(o) +
         (o.text ? disclosure(o.heading || "Read the text", `<p class="transcript">${esc(o.text)}</p>`) : "")
       : disclosure("See original records and sources", evidence(i));
     const identify = group

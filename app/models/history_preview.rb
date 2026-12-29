@@ -6,7 +6,7 @@ class HistoryPreview < Data.define(:key, :source, :headline)
     "memorial-drive" => "appeal", "snow-festival" => "snow-throw", "homecoming" => "handshake-wall",
     "forest-view" => "krenke-procession", "a-daughters-letter" => "annette", "boys-state" => "junior-rotarians",
     "pioneers-rest" => "wreath-1986", "blue-star" => "blue-star-behringers", "combined-guard" => "guard-line",
-    "wall-escort" => "wall-2019", "park-banners" => nil
+    "wall-escort" => "wall-2019", "park-banners" => nil, "last-bugle" => "guard-dent"
   }.freeze
 
   def self.chapter_cover(story)

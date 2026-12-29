@@ -8,6 +8,17 @@
 
 <p>The <%= render "public_site/history/link", id: "closing-taps", label: "program for Memorial Day 2023" %> gave two honor guards different duties. The police would lead the parade. Post 165 and VFW Post 1248 would close the cemetery service with taps and three rounds of fire.</p>
 
+<%= content_tag(single ? :h2 : :h3, "A salute for one veteran", class: "ph-subheading") %>
+<%= render "public_site/history/figure", id: "guard-dent", style: "ph-side", caption: "Wayne Dent at William Ducat’s funeral. Sarah Kloepping, Herald Times Reporter, June 14, 2015." %>
+<p><%= render "public_site/history/link", id: "ducat-portrait", label: "William J. “Duker” Ducat" %> graduated from Washington High and joined the Navy in November 1969. He served three years, followed by twenty in the Navy Reserve. He was 66 when he died at home in Two Rivers on May 27, 2015. His family <%= render "public_site/history/link", id: "ducat-honors", label: "announced a funeral for June 1" %> and military honors by VFW Post 1248 and American Legion Post 165.</p>
+
+<p>At William Ducat’s funeral in Two Rivers, Wayne Dent called the commands. Sarah Kloepping caught him in a salute, the name of the city in gold on his cap. Across the top of the <a href="https://www.newspapers.com/image/109034097/">next page</a>, <%= render "public_site/history/link", id: "guard-nine", label: "nine veterans stand in line" %> among the gravestones.</p>
+<p>Back in 2015 the men of Post 165 and VFW Post 1248 attended 35 to 50 military funerals a year, most of them in Two Rivers. They tried to have nine to twelve volunteers at each one. Sometimes, Harlan Sprang said, he’d known the man for years. That made it hard to <%= render "public_site/history/link", id: "guard-flag", label: "hand over the folded flag" %>.</p>
+<p>The <%= render "public_site/history/link", id: "guard-roster", label: "front page lists twenty volunteers" %>, starting with bugler Don Konop. It names Rick Henrickson as commander of Post 165. By the following July, <%= render "public_site/history/link", id: "trail-supper", label: "a photograph of two commanders" %> put Sprang and Dent together in the back row. Sprang led the Post. Dent led the combined guard.</p>
+<p class="ph-note"><%= link_to "See the guard at the cemetery and the men carrying the colors", history_explore_path(anchor: "see-guard-ducat"), data: { turbo: false } %></p>
+
+<p>In May 2018, <a href="https://www.newspapers.com/image/431735619/">William J. Berthold’s family</a> remembered the Army veteran who drove the Trust Car for the senior center. They asked friends to gather at St. Peter the Fisherman on May 24. Post 165 and the VFW were to give military honors immediately after Mass.</p>
+
 <%= content_tag(single ? :h2 : :h3, "Four flags above the crowd", class: "ph-subheading") %>
 <p>In March 1968 Post 165 <a href="https://www.newspapers.com/image/291589523/">backed a submarine museum in Manitowoc</a>. Commander Luke Taddy urged other veterans’ groups to help. He described a book about the submarines built there and a chance for visitors to step aboard one.</p>
 <p>Manitowoc Shipbuilding built <a href="https://www.wisconsinmaritime.org/collections/submarines/">28 submarines</a> for the Navy during World War II. The boat the museum acquired, USS <i>Cobia</i>, came from <%= render "public_site/history/link", id: "cobia-launch", label: "a shipyard in Groton, Connecticut" %>. A tug <%= render "public_site/history/link", id: "cobia-arrival", label: "brought her into Manitowoc" %> on August 17, 1970.</p>
@@ -20,3 +31,5 @@
       caption: "Two Rivers. The Sons of The American Legion published this photograph in January 2026." %>
 <p>In <a href="https://mccmeetings.blob.core.usgovcloudapi.net/tworivrswi-pubu/MEET-Minutes-400cc9528eaa49bd9e62881eb0f479c0.pdf#page=1">October 2025</a> American Legion Auxiliary Unit 165 asked for volunteers to lay wreaths on veterans’ graves at both city cemeteries. Two days after the first local Wreaths Across America event, Koach <%= render "public_site/history/link", id: "wreaths-thanks", label: "thanked Post 165, VFW Post 1248 and other partners" %>. Along with the ceremony, people had made room to store the wreaths and cleared snow.</p>
 <p class="ph-note"><%= link_to "Compare the invitation with what people saw and heard", history_explore_path(anchor: "see-combined-guard"), data: { turbo: false } %></p>
+
+<p>When Wayne Dent died in January 2026, his family asked people to remember him through the honor guard. <%= link_to "Look for his name in The Last Bugle", single ? history_story_path("last-bugle") : "#last-bugle" %>.</p>

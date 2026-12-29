@@ -261,7 +261,7 @@ references:
     label: "Seehafer News · April 12, 2021"
     url: "https://www.seehafernews.com/2021/04/12/two-rivers-american-legion-post-to-honor-wwi-vets-in-june/"
   procession1971:
-    label: Herald-Times-Reporter · June 1, 1971, p. 2
+    label: Memorial Day Observance at Two Rivers · Manitowoc Herald-Times and Two Rivers Reporter, June 1, 1971, p. 2-M
     url: https://www.newspapers.com/image/291555248/
   salute1977:
     label: Herald-Times-Reporter · May 31, 1977, p. 2
@@ -291,7 +291,7 @@ references:
     label: "Herald Times Reporter · February 28, 1999, p. A-5"
     url: "https://www.newspapers.com/image/291356417/"
   mottofficers:
-    label: "Herald Times Reporter · July 17, 1991, p. 18"
+    label: "Herald Times Reporter · July 17, 1991, p. B-8 (viewer 18)"
     url: "https://www.newspapers.com/image/1029043752/"
   flagburn1990:
     label: "Herald Times Reporter · August 3, 1990, p. A-12"
@@ -734,6 +734,331 @@ references:
   corpsprogram:
     label: "Halftime plans · Herald-Times-Reporter, September 14, 1971, image 13"
     url: "https://www.newspapers.com/image/291550356/"
+  tworiversmen:
+    label: "Two Rivers Men Are Killed in Vietnam Hostile Action · Manitowoc Herald-Times, February 15, 1968, p. 1"
+    url: https://www.newspapers.com/image/291606455/
+  tomtworivers:
+    label: "Two Rivers · Manitowoc Herald-Times and Two Rivers Reporter, February 15, 1968, p. 2-M"
+    url: https://www.newspapers.com/image/291606487/
+  gailaward78:
+    label: "Winning Essays · Herald-Times-Reporter, February 22, 1978, p. 21"
+    url: https://www.newspapers.com/image/291539783/
+  trcondolences:
+    label: "Condolences Expressed · Manitowoc Herald-Times and Two Rivers Reporter, February 20, 1968, p. 2-M"
+    url: https://www.newspapers.com/image/291610253/
+  brefdivision:
+    label: "Edward Joseph Brefczynski · 9th Infantry Division casualty list, page 12 · Fold3"
+    url: "https://www.fold3.com/image/676397401/1966-1970-vietnam-casualties-list-page-12-unit-history-us-9th-infantry-division-1907-2004"
+  trwreath78:
+    label: Wreath Offered · Herald-Times-Reporter, May 30, 1978, p. 1
+    url: https://www.newspapers.com/image/291540508/
+  trspeech78:
+    label: "Greatest memorial dedication · Herald-Times-Reporter, May 30, 1978, p. 2"
+    url: https://www.newspapers.com/image/291540558/
+  wiltgenfront:
+    label: "Floyd N. Wiltgen · Application for Headstone or Marker, February 20, 1949 · Fold3"
+    url: "https://www.fold3.com/image/318915595/wiltgen-floyd-m-page-1-us-headstone-applications-1925-1963"
+  wiltgenback:
+    label: "Holy Cross Cemetery · Permission dated February 21, 1949, reverse of the application · Fold3"
+    url: "https://www.fold3.com/image/318915611/wiltgen-floyd-m-page-2-us-headstone-applications-1925-1963"
+  wiltgenfriday:
+    label: "Wiltgen Rites Here Saturday and Chamber of Commerce notice · The Two Rivers Reporter, February 18, 1949, p. 2"
+    url: https://www.newspapers.com/image/1028128466/
+  wiltgensaturday:
+    label: "Military Rites Held Today for Sgt. Wiltgen · The Two Rivers Reporter, February 19, 1949, p. 2"
+    url: https://www.newspapers.com/image/1028128579/
+  wiltgenpark:
+    label: "Places Wreath at Monument · Manitowoc Herald-Times and Two Rivers Reporter, June 1, 1970, p. T-3"
+    url: https://www.newspapers.com/image/293575087/
+  maryobit:
+    label: "Mary B. Wiltgen · Herald-Times-Reporter, June 26, 1973, p. 3"
+    url: https://www.newspapers.com/image/293666238/
+  chesterobit:
+    label: "Chester J. Wiltgen · Manitowoc Herald-Times and Two Rivers Reporter, October 18, 1971, p. M-11"
+    url: https://www.newspapers.com/image/292093137/
+  dayobit:
+    label: "Patrick Lynchon Day · Herald Times Reporter, March 6, 2012, p. A-3"
+    url: https://www.newspapers.com/image/293418423/
+  walltom:
+    label: "Thomas John Blaha · Panel 38E, line 21, photograph of the inscription · Fold3"
+    url: "https://www.fold3.com/sub-image/48310659/thomas-john-blaha-us-vietnam-veterans-memorial"
+  walled:
+    label: "Edward Joseph Brefczynski · Panel 38E, line 64, photograph of the inscription · Fold3"
+    url: "https://www.fold3.com/sub-image/48310897/edward-joseph-brefczynski-us-vietnam-veterans-memorial"
+  edgrave:
+    label: "Edward J. Brefczynski · Holy Cross Cemetery, Two Rivers, U.S. Veterans Gravesites · Fold3"
+    url: "https://www.fold3.com/record/712207601/brefczynski-edward-j-us-veterans-gravesites-ca1775-2019"
+  floydenlist:
+    label: "Floyd N. Wiltgen · U.S. Army enlistment record, October 15, 1940 · Fold3"
+    url: "https://www.fold3.com/record/85301517/floyd-n-wiltgen-us-wwii-army-enlistment-records-1938-1946"
+  floydroll:
+    label: War Department · Wisconsin, printed page 14, 1946 · Fold3
+    url: "https://www.fold3.com/image/310952157/wisconsin-page-18-us-wwii-army-and-army-air-force-casualty-list-1946"
+  edfuneral:
+    label: "Brefczynski Funeral · Manitowoc Herald-Times and Two Rivers Reporter, February 20, 1968, p. T-7"
+    url: https://www.newspapers.com/image/291610719/
+  edwire:
+    label: "Defense Department Lists Casualties In Vietnam · The Fayetteville Observer, February 26, 1968, p. 5B"
+    url: https://www.newspapers.com/image/1387784367/
+  floydroster:
+    label: "Floyd N. Wiltgen · U.S. Rosters of World War II Dead, image 16252 · Fold3"
+    url: "https://www.fold3.com/image/712953171/us-rosters-of-world-war-ii-dead-1939-1945-page-16252-us-rosters-of-world-war-ii-dead-1939-1945"
+  dayfront:
+    label: "Patrick Lynchon Day · Draft registration, front, October 16, 1940 · Fold3"
+    url: "https://www.fold3.com/image/685601240/day-patrick-lynchon-page-1-us-wwii-draft-registration-cards-1940"
+  dayback:
+    label: "Registrar’s report · Ward 7, Two Rivers, October 16, 1940 · Fold3"
+    url: "https://www.fold3.com/image/685601241/day-patrick-lynchon-page-2-us-wwii-draft-registration-cards-1940"
+  whsspeech79:
+    label: "Grassman gives special salute · Herald-Times-Reporter, May 29, 1979, p. 2"
+    url: https://www.newspapers.com/image/291891071/
+  whsaward79:
+    label: Awards · Herald-Times-Reporter, February 21, 1979, p. 2
+    url: https://www.newspapers.com/image/291820172/
+  whsplan78:
+    label: "Memorial Day plans told for Two Rivers · Herald-Times-Reporter, May 16, 1978, p. 3"
+    url: https://www.newspapers.com/image/291523617/
+  whsplan79:
+    label: "Two Rivers parade will be Monday · Herald-Times-Reporter, May 27, 1979, p. LW-2"
+    url: https://www.newspapers.com/image/291890457/
+  whsband81:
+    label: "Washington High School · Neshotah, 1977, p. 81 · Lester Public Library"
+    url: "https://content.mpl.org/digital/api/collection/LPLTR/id/13318/download#page=85"
+  whsband80:
+    label: "Washington High School · Neshotah, 1977, p. 80 · Lester Public Library"
+    url: "https://content.mpl.org/digital/api/collection/LPLTR/id/13318/download#page=84"
+  tribute80:
+    label: A Tribute · Herald-Times-Reporter, May 27, 1980, front page
+    url: https://www.newspapers.com/image/291949788/
+  market11:
+    label: "Bring worn flags to Two Rivers Farmers Market for disposal · Herald Times Reporter, June 16, 2011, p. A-2"
+    url: https://www.newspapers.com/image/293384109/
+  twoRiversMay2011:
+    label: "Two Rivers City Council Proceedings · Herald Times Reporter, July 6, 2011, p. A-6"
+    url: https://www.newspapers.com/image/293632714/
+  hat64:
+    label: "Two Rivers Delegates at Convention · Manitowoc Herald-Times and Two Rivers Reporter, July 23, 1964, p. M-5"
+    url: https://www.newspapers.com/image/1029206405/
+  whsbadger82:
+    label: "Lori Mellberg · Washington representatives selected for Badger State · Herald-Times-Reporter, April 12, 1982, p. 14"
+    url: https://www.newspapers.com/image/291296341/
+  whsbadger83:
+    label: "John Bunke · State youths chosen · Herald-Times-Reporter, April 25, 1983, p. 9"
+    url: https://www.newspapers.com/image/291497671/
+  whsbadger84:
+    label: "Two Rivers picks Badger Boys · Herald-Times-Reporter, May 29, 1984, p. 13"
+    url: https://www.newspapers.com/image/292152361/
+  whscommencement81:
+    label: "John Rooney · 245 graduated at Two Rivers · Herald-Times-Reporter, June 4, 1981, front page"
+    url: https://www.newspapers.com/image/291965572/
+  parkkennedy:
+    label: "Two Rivers Pays Respects · Two Rivers Reporter, November 26, 1963, p. 14-M"
+    url: https://www.newspapers.com/image/1029194533/
+  parkweiss:
+    label: Kennedy · Herald Times Reporter, November 22, 2013, p. A2
+    url: https://www.newspapers.com/image/109240098/
+  dimesplan61:
+    label: "Organize Dime Drive · Two Rivers Reporter, December 22, 1960, p. 4-M"
+    url: https://www.newspapers.com/image/1028299816/
+  girls61portraits:
+    label: "Two Badger Girl Delegates Are Selected · Two Rivers Reporter, May 5, 1961, p. 6-M"
+    url: https://www.newspapers.com/image/1028276207/
+  girls61election:
+    label: "Local Delegates Are Elected at Girls’ State · Two Rivers Reporter, June 20, 1961, p. 4-M"
+    url: https://www.newspapers.com/image/1028284807/
+  girls61reports:
+    label: "Badger Girls Give Reports at Meeting · Two Rivers Reporter, September 16, 1961, p. 4-M"
+    url: https://www.newspapers.com/image/1029007518/
+  girls61news:
+    label: "Neshotah News · Washington High School, Neshotah, 1962, p. 37 · Lester Public Library"
+    url: "https://content.mpl.org/digital/api/collection/LPLTR/id/11916/download#page=41"
+  salutefront:
+    label: "Sarah Kloepping, A Final Salute · Herald Times Reporter, June 14, 2015, p. 1A"
+    url: https://www.newspapers.com/image/109034095/
+  saluterest:
+    label: Salute · Herald Times Reporter, June 14, 2015, p. 2A
+    url: https://www.newspapers.com/image/109034097/
+  pamnotice:
+    label: "Pamela A. Carlson · The Sheboygan Press, June 7, 2026, p. 4A"
+    url: https://www.newspapers.com/image/1346921198/
+  pamlastbugle:
+    label: "The Last Bugle · Badger Legionnaire, August/September 2026, p. 14"
+    url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/fba36218-fcb5-461d-8dda-abbe9dd53f10/August2026%20Legionnaire%20website.pdf#page=14"
+  kurtlastbugle:
+    label: The Last Bugle · Badger Legionnaire, June/July 2026, p. 14
+    url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/e94daa01-4f23-45d7-837e-a25e38831601/June26%20Legionnaire%20for%20website.pdf#page=14"
+  kurtservice:
+    label: "Kurt D. Carlson · Deja & Martin Funeral Chapels, March 30, 2026"
+    url: https://www.dejamartin.com/obituaries/kurt-carlson
+  kenservice:
+    label: Kenneth K. Cayemberg · Lakeshore Family Funeral Homes
+    url: "https://www.lakeshorefamilyfuneralhomes.com/obituary/Kenneth-Cayemberg"
+  arlandservice:
+    label: Arland E. Avery · Lakeshore Family Funeral Homes
+    url: "https://www.lakeshorefamilyfuneralhomes.com/obituary/Arland-Avery"
+  donservice:
+    label: Donald L. Kuchenbecker · Lakeshore Family Funeral Homes
+    url: "https://www.lakeshorefamilyfuneralhomes.com/obituary/Donald-Kuchenbecker"
+  dentservice:
+    label: Wayne C. “Tuffy” Dent · Deja & Martin Funeral Chapels
+    url: https://www.dejamartin.com/obituaries/wayne-c-dent
+  beckerservice:
+    label: John R. Becker · Deja & Martin Funeral Chapels
+    url: https://www.dejamartin.com/obituaries/john-becker
+  local202410:
+    label: "The Last Bugle · Badger Legionnaire, October/November 2024, p. 14"
+    url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/8e859d27-77e7-4b8b-9d88-9f671f82689d/Oct24%20Legionnaire%20for%20website.pdf#page=14"
+  local202502:
+    label: "The Last Bugle · Badger Legionnaire, February/March 2025, p. 14"
+    url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/e6ae48d5-1484-4140-8501-c9af3888aafe/2025%20Feb%20Edition.pdf#page=14"
+  local202602:
+    label: "The Last Bugle · Badger Legionnaire, February/March 2026, p. 14"
+    url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/5a946dbe-7fee-4f26-9232-94ce6684af82/Feb2026%20LEGION.pdf#page=14"
+  local202604:
+    label: The Last Bugle · Badger Legionnaire, April/May 2026, p. 14
+    url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/8d8c0210-6d91-4d82-8eb2-9dcd4ae2c547/April%20Legionnaire%20Final.pdf#page=14"
+  local202612:
+    label: "The Last Bugle · Badger Legionnaire, December 2026/January 2027, p. 14"
+    url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/aeefceb1-f277-418a-ac3a-6346667d0440/December%202026.pdf#page=14"
+  ducatnotice:
+    label: "William J. “Duker” Ducat · Herald Times Reporter, May 29, 2015, p. 3A"
+    url: https://www.newspapers.com/image/108213201/
+  taddy92:
+    label: "Two Rivers planning Memorial Day activities · Herald Times Reporter, May 24, 1992, p. A-5"
+    url: https://www.newspapers.com/image/1029128247/
+  dayinstallation:
+    label: "Legion installs new officers · Herald Times Reporter, July 19, 1997, p. B-10"
+    url: https://www.newspapers.com/image/1029095320/
+  dayletters:
+    label: "Charlie Mathews, Flag Day brings back memories for Army veteran · Herald Times Reporter, June 14, 2001, p. A1"
+    url: https://www.newspapers.com/image/292239862/
+  daycomrades:
+    label: Flag · Herald Times Reporter, June 14, 2001, p. A8
+    url: https://www.newspapers.com/image/292240112/
+  parade80:
+    label: "Parade to begin Memorial Day activities · Herald-Times-Reporter, May 11, 1980, p. 5"
+    url: https://www.newspapers.com/image/291931958/
+  octmedals:
+    label: "Widow Receives Medals · Manitowoc Herald-Times and Two Rivers Reporter, October 10, 1968, p. M-17"
+    url: https://www.newspapers.com/image/293711540/
+  marilynnotice:
+    label: "Marilyn Brefczynski · Herald Times Reporter, November 30, 2014, p. A3"
+    url: https://www.newspapers.com/image/109215059/
+  expenses64:
+    label: "Two Rivers Council Briefs · Manitowoc Herald-Times and Two Rivers Reporter, June 16, 1964, p. M-5"
+    url: https://www.newspapers.com/image/1029185649/
+  bluelodge:
+    label: "Parents, spouses of military personnel may receive Blue Star Banners on Oct. 25 · Herald Times Reporter, October 16, 2005, viewer page 19"
+    url: https://www.newspapers.com/image/292874607/
+  bluepin:
+    label: "Sandee O’Connell, “Service Star pin connects to the past” · Herald Times Reporter, March 4, 2007, viewer page 2"
+    url: https://www.newspapers.com/image/293039790/
+  bluehome:
+    label: "“Military families honored with Blue Star Banners,” photograph submitted by Joann Mitchell · Herald Times Reporter, October 14, 2007, viewer page 29"
+    url: https://www.newspapers.com/image/293429891/
+  blueforce:
+    label: "“Blue Star Banners,” photograph of Bob Bergeon and Charlotte Fuerbringer · Herald Times Reporter, July 27, 2008, viewer page 20"
+    url: https://www.newspapers.com/image/293454763/
+  companions70:
+    label: "Marching Companions and Lasting Peace Our Challenge, Speaker Says · Manitowoc Herald-Times and Two Rivers Reporter, June 1, 1970, p. T-3"
+    url: https://www.newspapers.com/image/293575087/
+  d4delegates:
+    label: "“Two Rivers sends 4 to Badger Boys, Girls State,” photograph by Tim Swoboda · Herald Times Reporter, June 16, 2000, p. D4"
+    url: https://www.newspapers.com/image/292361086/
+  councilmay07:
+    label: "Two Rivers City Council, May 21, 2007 · Herald Times Reporter, June 14, 2007, viewer page 10"
+    url: https://www.newspapers.com/image/293393069/
+  councilmay08:
+    label: "Two Rivers City Council, May 5, 2008 · Herald Times Reporter, June 20, 2008, p. A-6"
+    url: https://www.newspapers.com/image/293397913/
+  kenvolunteers:
+    label: "The two volunteers · Two Rivers Reporter, June 13, 1951, viewer page 29"
+    url: https://www.newspapers.com/image/1028276465/
+  kendeparture:
+    label: "Volunteers depart for Milwaukee · Two Rivers Reporter, June 14, 1951, viewer page 14"
+    url: https://www.newspapers.com/image/1028276622/
+  kenvisit:
+    label: "A family visit to Fort Leonard Wood · Two Rivers Reporter, August 31, 1951, viewer page 2"
+    url: https://www.newspapers.com/image/1028251491/
+  arnoldassigned:
+    label: "Assigned to Camp Roberts · Two Rivers Reporter, March 5, 1952, viewer page 12"
+    url: https://www.newspapers.com/image/1028245646/
+  arnoldcamp:
+    label: "“County Youths in Camp” · Two Rivers Reporter, April 21, 1952, viewer page 7"
+    url: https://www.newspapers.com/image/1028331745/
+  arnoldhome:
+    label: "Pfc. Arnold Wanek on furlough · Two Rivers Reporter, August 20, 1953, viewer page 9"
+    url: https://www.newspapers.com/image/1028292733/
+  parmaservice:
+    label: John F. Parma · Deja & Martin Funeral Chapels
+    url: https://www.dejamartin.com/obituaries/john-parma
+  hansonservice:
+    label: Alvin B. Hanson · Deja & Martin Funeral Chapels
+    url: https://www.dejamartin.com/obituaries/alvin-b-hanson
+  siebservice:
+    label: Wilmer W. Siebert · Lambert-Eckert Funeral Home
+    url: https://www.lamberteckert.com/obituaries/wilmer-siebert
+  wanekservice:
+    label: Arnold Leo Wanek · Lakeshore Family Funeral Homes
+    url: "https://www.lakeshorefamilyfuneralhomes.com/obituary/ArnoldArnie-Wanek"
+  leeservice:
+    label: Leonide J. LeMaster · Lakeshore Family Funeral Homes
+    url: "https://www.lakeshorefamilyfuneralhomes.com/obituary/LeonideLee-LeMaster"
+  jerryservice:
+    label: Jerome C. Schubring · Lakeshore Family Funeral Homes
+    url: "https://www.lakeshorefamilyfuneralhomes.com/obituary/JeromeJerry-Schubring"
+  local202308:
+    label: "The Last Bugle · Badger Legionnaire, August/September 2023, p. 14"
+    url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/August%20Legionnaire%20Final.pdf#page=14"
+  local202508:
+    label: "The Last Bugle · Badger Legionnaire, August/September 2025, p. 14"
+    url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/2dba4aae-c344-4e63-a98c-b151ee999ed8/Aug2025%20Legionnaire%20Wisconsin.pdf#page=14"
+  shedivycorps:
+    label: Two Rivers Reporter · November 10, 1962, viewer page 13
+    url: https://www.newspapers.com/image/1029001680/
+  parkjohnson:
+    label: Herald-Times-Reporter · May 29, 1973, viewer page 3
+    url: https://www.newspapers.com/image/293797963/
+  villagegreen:
+    label: Herald-Times-Reporter · March 4, 1975, viewer page 5
+    url: https://www.newspapers.com/image/293585091/
+  divisionthree:
+    label: Herald-Times-Reporter · July 15, 1976, viewer page 9
+    url: https://www.newspapers.com/image/293935180/
+  snofesthistory:
+    label: Herald Times Reporter · July 3, 1989, front page
+    url: https://www.newspapers.com/image/1029029115/
+  mileckinotice:
+    label: Herald Times Reporter · April 3, 1995, viewer page 2
+    url: https://www.newspapers.com/image/1029032129/
+  salejoint:
+    label: Herald Times Reporter · May 15, 1996, viewer page 3
+    url: https://www.newspapers.com/image/1029131993/
+  bertholdnotice:
+    label: Herald Times Reporter · May 20, 2018, p. A2
+    url: https://www.newspapers.com/image/431735619/
+  caserta:
+    label: Caserta · May 10, 1918 · line 123 · Fold3
+    url: "https://www.fold3.com/sub-image/621520686/milecki-michael-j-us-army-wwi-transport-service-passenger-lists-1918-1919"
+  taormina:
+    label: Taormina · July 26, 1918 · line 260 · Fold3
+    url: "https://www.fold3.com/sub-image/620955627/milecki-michael-j-us-army-wwi-transport-service-passenger-lists-1918-1919"
+  prinz:
+    label: Prinz Friedrich Wilhelm · July 1919 · line 114 · Fold3
+    url: "https://www.fold3.com/sub-image/625928097/milecki-michael-j-us-army-wwi-transport-service-passenger-lists-1918-1919"
+  mikeleave:
+    label: Demonstration Battalion · February 7, 1919 · Fold3
+    url: "https://www.fold3.com/image/708230943/feb-1919-page-3-us-morning-reports-1912-1939"
+  mikeduty:
+    label: Third Corps · June 6, 1919 · Fold3
+    url: "https://www.fold3.com/image/707971109/jun-1919-page-10-us-morning-reports-1912-1939"
+  mikereg:
+    label: "Michael Joseph Milecki · April 25, 1942 · both sides · Fold3"
+    url: "https://www.fold3.com/file/595761374/milecki-michael-joseph-us-wwii-old-mans-draft-registration-cards-1942"
+  mikedates:
+    label: VA BIRLS death file · Michael Milecki, 1895–1995 · Fold3
+    url: "https://www.fold3.com/record/626988764/michael-milecki-1895-us-veterans-affairs-birls-death-file-1850-2010"
+
 stories:
   - id: "service-officer"
     group: "service"
@@ -965,14 +1290,32 @@ stories:
         prompt: "Where could neighbors find a poppy in 2023?"
         follow: [postcard-poppies, How Betty Gonia described the Legion Auxiliary’s work in 1953]
       - id: buddy-poppy-council
-        time: "Two Rivers City Council · May 15, 2023"
-        heading: "The same two grocery stores"
+        time: Two Rivers City Council · May 15, 2023
+        heading: The same two grocery stores
         text: "The May 2023 City Council minutes list five stops for VFW Post 1248 and American Legion Post 165. Pick ’n Save and Piggly Wiggly were both on the 2019 list, too. So was Shoreline Credit Union."
         image: poppies-council
         via: poppies23
         also: poppies2019
         references: [poppies1993]
         follow: [combined-guard, The two posts on Memorial Day]
+        prompt: What did more than 400 poppies look like on one hat?
+      - id: poppy-hat
+        time: Two Rivers · July 1964
+        heading: Third prize in the Reporter window
+        text: "Mrs. Ted Pagels made the hat for the American Legion Auxiliary with more than 400 poppies. It took third place in Wausau. Back home, the newspaper put it in the window. Auxiliary president Mrs. Clement Wachtel is beside her."
+        image: poppy-hat
+        via: hat64
+        prompt: What two requests reached City Hall in May 2011?
+      - id: council-invitation
+        time: City Council · May 2011
+        heading: Two votes, two weeks apart
+        text: "The council approved four days of poppy sales for the two posts and the VFW Ladies Auxiliary. Two weeks later, it received an invitation from Post 165 to march on Memorial Day. The same newspaper page carries both sets of minutes."
+        image: poppy-vote-2011
+        paired: parade-invitation-2011
+        labels: [May 2 · Permission to sell poppies, May 16 · An invitation to march]
+        cite: parade-invitation-2011
+        via: twoRiversMay2011
+        follow: [pioneers-route, The route to Pioneers Rest]
     links:
       - to: pioneers-graves-1986
         label: "Naidl, Wojta and Day at Pioneers Rest"
@@ -1029,16 +1372,41 @@ stories:
         also: "mottofficers"
         prompt: "Who looked after the membership records?"
         follow: ["pioneers-salute", "Luke Taddy as Memorial Day chairman in 1977"]
-      - id: "adjutant-1998"
-        time: "A letter from Pat Day · August 30, 1998"
-        heading: "“take a little time and visit Clarence.”"
+      - id: adjutant-1998
+        time: A letter from Pat Day · August 30, 1998
+        heading: “take a little time and visit Clarence.”
         text: "The 1991 list names Clarence Shimulunas as adjutant. In 1998 Day thanked him for well over twenty years of looking after members’ dues and records. Then he asked his fellow Legionnaires to go see Clarence at Hamilton Memorial Home."
-        image: "adjutant-1998"
-        via: "adjutant1998"
-        also: "mottofficers"
+        image: adjutant-1998
+        via: adjutant1998
+        also: mottofficers
         references: [veteransday1992]
-        prompt: "What did Dennis Hernet find in the book?"
-        follow: ["pioneers-flags", "Clarence Shimulunas in his Post 165 cap"]
+        prompt: What else did Pat Day do for veterans and their families?
+        follow: [pioneers-flags, Clarence Shimulunas in his Post 165 cap]
+      - id: day-squad
+        time: Patrick Lynchon Day · 1919–2012
+        heading: The commander on the funeral squad
+        text: "Pat Day served in the Army and reached the rank of master sergeant. The obituary beside this portrait tells of his work on the military funeral squad. It lists two awards, the American Legion Go-Getter Award and the Military Funeral Honors Award."
+        image: day-portrait
+        cite: day-book
+        alsoRecord: wreath-1986
+        via: dayobit
+        also: armoryplan
+        references: [flagburn1990, adjutant1998]
+        follow: [pioneers-wreath-1986, Pat Day with Eleanor Shavlik on Memorial Day]
+        prompt: What does the signature on his 1940 card tell us?
+      - id: day-card
+        time: Two Rivers · October 16, 1940
+        heading: Patrick L. Day, age 21
+        text: "The front of Pat Day’s card names his employer, Aluminum Goods, and his father, Charles Thomas Day. Turn it over for the date and the stamp of the Two Rivers board. The card and obituary agree on April 10, 1919. The card gives Croydon as his birthplace and the obituary gives Camberwell."
+        image: day-registration
+        paired: day-registration-back
+        labels: [The signature on the front, The registrar’s date on the back]
+        cite: day-registration-back
+        alsoRecord: day-portrait
+        via: dayfront
+        also: dayback
+        references: [dayobit]
+        prompt: What did Dennis Hernet find in the book?
       - id: "book-weather"
         time: "Two Rivers Reporter · July 24, 1937"
         heading: "Snow tonight at 8:30"
@@ -1322,14 +1690,25 @@ stories:
         also: goniason
         prompt: "Find 165 at the collection table"
       - id: dimes-at-the-table
-        time: "Two photographs marked 1961"
-        heading: "The Post number on the caps"
+        time: Two photographs marked 1961
+        heading: The Post number on the caps
         text: "One picture takes in the whole March of Dimes banner. The other shows the number 165 on the caps of the two men standing behind the table. The sheet on the desk is too faint to read."
         image: dimes-table
         paired: dimes-signing
-        labels: ["The banner", "The caps marked 165"]
+        labels: [The banner, The caps marked 165]
         alsoRecord: dimes-signing
-        follow: ["city-hall-beitzel", "Find Beitzel at City Hall in 1956"]
+        follow: [city-hall-beitzel, Find Beitzel at City Hall in 1956]
+        prompt: Which three names can we check in the paper?
+      - id: dimes-organizers
+        time: December 22, 1960 · Plans for January 1961
+        heading: Eight men and three words
+        text: "Read the caption from left to right. R. A. Doncheck, Laddie Gonia and Peter J. Beitzel are second, sixth and eighth. The same three men made up the Post’s March of Dimes committee in 1957. The county’s posts planned to distribute about 600 canisters. The scrapbook’s two table pictures show a different group."
+        image: 1961-organizers
+        cite: dimes-committee
+        alsoRecord: dimes-table
+        via: dimesplan61
+        also: daetzoffice
+        follow: [city-hall-beitzel, Another place to find Peter Beitzel]
     links:
       - to: gonias
         label: "What the Gonias asked of Post members"
@@ -1528,14 +1907,24 @@ stories:
         cite: "richard-walters"
         prompt: "Where else do the sons’ names turn up?"
         follow: ["claytons-detail", "What Heber and Owen had in common"]
-      - id: "walters-sons"
-        time: "Hamilton Community House · 1936 and 1940"
-        heading: "The boys gave the dinner"
+      - id: walters-sons
+        time: Hamilton Community House · 1936 and 1940
+        heading: The boys gave the dinner
         text: "The first roster of the Sons of the American Legion lists Owen E. Clayton. Near the end, Donald and Richard Walters appear together. Four years later the paper named the three sons who arranged a dinner for the fathers. They were Fred Olien, Owen Clayton and Dick Walters."
-        image: "first-sons"
-        detail: { label: "Read the end of the list", bounds: [22, 1240, 439, 207] }
-        via: "sonsdinner"
-        follow: ["sons-dinner", "See the boys at the table"]
+        image: first-sons
+        detail:
+          label: Read the end of the list
+          bounds: [22, 1240, 439, 207]
+        via: sonsdinner
+        follow: [sons-dinner, See the boys at the table]
+        prompt: What became of the Memorial Day expenses?
+      - id: walters-expenses
+        time: Two Rivers City Council · June 1964
+        heading: A list for City Hall
+        text: "Years after taking charge of the Memorial Day committee, Richard Walters sent a list of expenses to the council. The city put it on file. Look one item higher for the four days in July when Post 165 had a retailer’s license."
+        image: 1964-walters
+        via: expenses64
+        follow: [pioneers-wiltgen, Richard walks beside Mary Wiltgen in 1968]
     links:
       - to: "forest-view"
         label: "The family graves at Forest View"
@@ -1661,13 +2050,28 @@ stories:
         image: "war-certificates"
         via: "certificates2015"
         prompt: "What did the Post honor in 2026?"
-      - id: "service-certificates"
-        time: "Badger Legionnaire · April/May 2026"
-        chapter: "service-certificates"
-        heading: "Thirty years and fifty years"
+      - id: service-certificates
+        time: Badger Legionnaire · April/May 2026
+        chapter: service-certificates
+        heading: Thirty years and fifty years
         text: "Look between the two photographs. The caption names the veterans who received certificates from Post 165 Commander Kurt Carlson. Howard Havlichek, above, was recognized for 30 years of service. Richard Mott, below, for 50."
-        image: "service-certificates"
-        follow: ["membership-tv", "What could compete with a good night on television?"]
+        image: service-certificates
+        follow: [membership-tv, 'What could compete with a good night on television?']
+        prompt: Who else in the Carlson family belonged to Post 165?
+      - id: pam-carlson
+        time: Two Rivers · 2026
+        chapter: service-certificates
+        heading: Pamela Carlson’s 22 years in the Air Force
+        text: "Pamela Carlson earned a degree from Troy State University while serving in the Air Force. She retired as a master sergeant in 2003. In 2026 the Wisconsin Legion paper remembered both Pam and her husband, Kurt, in “The Last Bugle.” Look under 165 Two Rivers. Dorothy E. Ramsey’s name is just above Pam’s."
+        image: carlson-service
+        paired: post-bugle-aug
+        labels: [Pamela A. Carlson, The August and September issue]
+        cite: carlson-notice
+        via: pamnotice
+        also: pamlastbugle
+        references: [kurtlastbugle, kurtservice]
+        follow: [service-certificates, Kurt Carlson presents two certificates]
+        alsoRecord: kurt-bugle
     links:
       - to: "city-hall-gonia"
         label: "Find Lawrence Gonia outside City Hall"
@@ -1679,26 +2083,28 @@ stories:
     chapter: "vietnam"
     cover: "vietnam-membership"
     frames:
-      - id: "vietnam"
-        time: "Post 165 · November 10, 1966"
-        heading: "“You veterans in Two Rivers”"
+      - id: vietnam
+        time: Post 165 · November 10, 1966
+        heading: “You veterans in Two Rivers”
         text: "The Post commander closed his column with an invitation to join. Here on the same page, Wisconsin commander W. H. Emanuel explained what had changed. The Legion had opened membership to veterans of the Vietnam era."
-        image: "vietnam-membership"
-        via: "eligibility"
-        prompt: "Whom did the Post remember in March 1968?"
-      - id: "vietnam-panel"
-        time: "Two Rivers · March 1968"
-        heading: "Two men the Post remembered, one panel in Washington"
-        text: "Post 165 held memorial services for Ed Brefczynski and Tom Blaha, killed in Vietnam two days apart. The newspaper described Blaha as a former Two Rivers resident. His military record lists Madison. Both names are on Panel 38E of the Vietnam Veterans Memorial in Washington."
+        image: vietnam-membership
+        via: eligibility
+        prompt: Whom did the Post remember in March 1968?
+        cite: 1966-heads-auxiliary
+      - id: vietnam-panel
+        time: Two Rivers · March 1968
+        heading: Two men the Post remembered, one panel in Washington
+        text: "Post 165 held memorial services for Ed Brefczynski and Tom Blaha in March. Tom, a former Two Rivers resident, was born here. His Marine Corps record lists Madison. Ed’s Army entry lists Two Rivers. The men died two days apart. Their names share Panel 38E in Washington."
         image: blaha-wisconsin
         paired: brefczynski-wisconsin
-        labels: ["Thomas J. Blaha · Marine Corps", "Edward J. Brefczynski · Army"]
-        cite: brefczynski-wisconsin
+        labels: [Thomas J. Blaha · Marine Corps, Edward J. Brefczynski · Army]
+        cite: blaha-brefczynski
         via: marchpost68
         also: wallpanel
-        references: [wallblaha, wallbrefczynski]
-        prompt: "What did the Post offer veterans coming home?"
+        references: [tomtworivers, trcondolences, wallblaha, wallbrefczynski, walltom, walled, brefdivision, octmedals, marilynnotice]
+        prompt: What did the Post offer veterans coming home?
         follow: [wall-2019, The day the traveling Wall came through Two Rivers]
+        alsoRecord: post-memorial-1968
       - id: "vietnam-shedivy"
         time: "Veterans Day · November 11, 1968"
         heading: "A guide for veterans coming home from Vietnam"
@@ -2002,14 +2408,27 @@ stories:
         via: "claytonelection"
         cite: "owen-1954"
         prompt: "What did the two sons take on together?"
-      - id: "claytons-troop"
-        time: "Two Rivers · November 1952"
-        heading: "The pup tents were still in storage"
+      - id: claytons-troop
+        time: Two Rivers · November 1952
+        heading: The pup tents were still in storage
         text: "When the Post set out to bring Scout Troop 22 back, it still had the troop flags and pup tents. Lawrence Gonia chaired the Scout committee. Owen Clayton, the new Post commander, served on it."
-        image: "troop-reactivated"
-        detail: { label: "Find the camping gear", bounds: [8, 1045, 519, 178] }
-        cite: "lawrence-gonia-1954"
-        prompt: "Where did both Claytons serve together?"
+        image: troop-reactivated
+        detail:
+          label: Find the camping gear
+          bounds: [8, 1045, 519, 178]
+        cite: lawrence-gonia-1954
+        prompt: "Which of the two Claytons was already on the troop charter in 1946?"
+      - id: claytons-mike
+        time: Troop 22 · 1944 to 1946
+        heading: Heber Clayton’s name is on the right
+        text: "The charter names Heber Clayton on the right and Mike Milecki on the left. Two years earlier the paper pictured Milecki in his Post 165 cap and called him troop chairman. By the time of this charter, John Mezera chaired the committee. Mike stayed on to help."
+        image: mike-charter
+        paired: mike-scout
+        labels: [The 1946 charter, Michael Milecki in 1944]
+        cite: mike-program
+        alsoRecord: troop-reactivated
+        prompt: Where did Heber and Owen serve together in 1960?
+        follow: [milecki, Follow Michael Milecki’s Army number from Hoboken]
       - id: "claytons-detail"
         time: "Forest View · November 1960"
         heading: "Two Claytons in one caption"
@@ -2178,16 +2597,16 @@ stories:
     chapter: "pioneers-rest"
     cover: "frances-wisniewski"
     frames:
-      - id: "pioneers-rest"
-        time: "Memorial Day · 1971"
-        heading: "Before the march"
-        text: "Gold Star mother Frances Wisniewski laid a wreath at the Old Soldier Monument before Post 165 marched. The 1956 Veterans Day edition pictured her as Auxiliary president. In her own column, she wrote that “action and not words is what counts.”"
-        image: "frances-wisniewski"
-        cite: "wisniewski-1956"
-        alsoRecord: "tribute-mothers"
-        via: "procession1971"
-        prompt: "Where did the parade go?"
-        follow: ["july-cards", "Find Wisniewski among the card winners in 1959"]
+      - id: pioneers-rest
+        time: East Central Park · May 31, 1971
+        heading: Before the march
+        text: "Luke Taddy escorted Frances Wisniewski to the Old Soldier Monument before he led the Memorial Day parade. She laid the wreath for the Gold Star Mothers. Fifteen years earlier, as Auxiliary president, Wisniewski had written that “action and not words is what counts.”"
+        image: 1971-wreath
+        cite: wisniewski-1956
+        alsoRecord: tribute-mothers
+        via: procession1971
+        prompt: Where did the parade go?
+        follow: [july-cards, Find Wisniewski among the card winners in 1959]
       - id: "pioneers-route"
         time: "Two Rivers · 1971 and 1974"
         heading: "From 18th and Washington to Pioneers Rest"
@@ -2211,27 +2630,66 @@ stories:
         via: "salute1977"
         also: "shimfamily"
         prompt: "Find the two families on the Army list"
-      - id: "pioneers-roll"
-        time: "War Department · 1946"
-        heading: "Two names in the middle column"
+      - id: pioneers-roll
+        time: War Department · 1946
+        heading: Two names in the middle column
         text: "Look for LeRoy C. Shimulunas, Clarence’s brother, near the top. Near the bottom is Frances Wisniewski’s son Joseph. Between them are Frederick and George Watson, the brothers buried together at Forest View."
-        image: "wi-honor-roll"
-        cite: "tribute-mothers"
-        alsoRecord: "shimulunas-missing"
-        via: "wihonor"
-        also: "shimfamily"
-        prompt: "Who gave the closing salute in 1977?"
-        follow: ["forest-view-brothers", "The Watsons at Forest View"]
-      - id: "pioneers-salute"
-        time: "Pioneers Rest · May 30, 1977"
-        heading: "Smoke above the rifles"
+        image: wi-honor-roll
+        cite: tribute-mothers
+        alsoRecord: shimulunas-missing
+        via: wihonor
+        also: shimfamily
+        prompt: Whose name is two lines above Joseph’s?
+        follow: [forest-view-brothers, The Watsons at Forest View]
+      - id: pioneers-wiltgen
+        time: Holy Cross Cemetery · February 1949
+        heading: A mother’s signature the next day
+        text: "Two lines above Joseph Wisniewski is Sgt. Floyd N. Wiltgen. On Saturday, February 19, 1949, Manitowoc AMVETS gave him military honors at Holy Cross Cemetery. His mother, Mary, applied for a flat granite marker on Sunday. Superintendent Leonard Birr signed the back on Monday."
+        image: wiltgen-marker
+        paired: wiltgen-signed
+        labels: [February 20 · Mary signs the front, February 21 · The cemetery gives permission]
+        cite: wiltgen-signed
+        alsoRecord: wiltgen-saturday
+        via: wiltgenfront
+        also: wiltgenback
+        references: [wiltgenfriday, wiltgensaturday, floydroster, floydroll, floydenlist, maryobit]
+        prompt: Where did the photographer find Mary on two Memorial Days?
+      - id: pioneers-wiltgen-park
+        time: Central Park · May 30, 1968 and May 30, 1970
+        heading: Mary Wiltgen at the Old Soldier Monument
+        text: "Mary Wiltgen carried the wreath on the arm of parade marshal Richard Walters in 1968. Two years later Post commander Orville Messman escorted her. This time the photographer stepped back far enough to include the soldier above them."
+        image: wiltgen-1968
+        paired: wiltgen-1970
+        labels: [1968 · Richard Walters, 1970 · Orville Messman]
+        cite: wiltgen-1970
+        alsoRecord: hopson-1968
+        via: maryobit
+        also: chesterobit
+        follow: [hopson-both, Two buglers on Memorial Day in 1968]
+        prompt: Who gave the closing salute in 1977?
+        references: [hopsonboth, wiltgenpark]
+      - id: pioneers-salute
+        time: Pioneers Rest · May 30, 1977
+        heading: Smoke above the rifles
         text: "Albert Malley Jr. directed the Post 165 firing squad. Its salute closed the service. As in 1971, Luke Taddy chaired the program and marshaled the parade."
-        image: "salute-1977"
-        cite: "wreath-1977"
-        via: "salute1977"
-        also: "procession1971"
-        prompt: "Where do Taddy and Shimulunas turn up next?"
-        follow: ["forest-view", "A Veterans Day salute at another cemetery"]
+        image: salute-1977
+        cite: wreath-1977
+        via: salute1977
+        also: procession1971
+        prompt: Who gave her winning speech at Pioneers Rest the next year?
+        follow: [forest-view, A Veterans Day salute at another cemetery]
+      - id: pioneers-gail
+        time: Pioneers Rest · May 29, 1978
+        heading: Gail Brefczynski’s winning speech
+        text: "The 1968 account of Ed Brefczynski’s death names his three daughters, Susan, Lori and Gail. Ten years later Gail Brefczynski, a Washington High senior, gave her winning Voice of Democracy speech at the Memorial Day service Post 165 planned. She called it “My Responsibility to America.”"
+        image: gail-speech
+        cite: gail-awards
+        alsoRecord: blaha-brefczynski
+        via: tworiversmen
+        also: trspeech78
+        references: [gailaward78, whsplan78, trwreath78, octmedals, marilynnotice]
+        follow: [two-speakers, 'From the VFW clubhouse to the cemetery, twice']
+        prompt: "Where did Luke Taddy and Clarence Shimulunas turn up in 1985?"
       - id: "pioneers-flags"
         time: "Before Memorial Day · May 1985"
         heading: "Finding the graves for the flags"
@@ -2311,14 +2769,46 @@ stories:
         alsoRecord: "guard-agenda"
         references: [bells21, parade22]
         prompt: "What did a spectator tell a council member?"
-      - id: "guard-listener"
-        time: "Two Rivers City Council · June 6, 2022"
-        heading: "A message from the crowd"
+      - id: guard-listener
+        time: Two Rivers City Council · June 6, 2022
+        heading: A message from the crowd
         text: "Post 165’s Donald Taddy had invited the city manager to assemble at 8:30 in Central Park. A week after the parade, Councilmember Tracey Koach passed along a spectator’s comment. They’d enjoyed the parade but couldn’t hear the ceremony at the cemetery."
-        image: "guard-invitation"
-        via: "guardlistener"
-        also: "guardvisit"
-        prompt: "What did the Post ask other veterans to back in 1968?"
+        image: guard-invitation
+        via: guardlistener
+        also: guardvisit
+        prompt: Who was the veteran the two posts came to honor?
+      - id: guard-duker
+        time: Two Rivers · May 29, 2015
+        heading: Duker’s family names both posts
+        text: "William J. Ducat had served in the Navy for three years and the Reserves for twenty. His family announced a funeral at St. Peter the Fisherman for June 1. The last sentence of this paragraph names both posts that would provide graveside honors."
+        image: ducat-portrait
+        paired: ducat-honors
+        labels: [William J. Ducat, The funeral announcement]
+        via: ducatnotice
+        prompt: Who called the commands at the cemetery?
+      - id: guard-ducat
+        time: Two Rivers · Published June 14, 2015
+        heading: A salute for William Ducat
+        text: "Wayne Dent called the commands for the Two Rivers Honor Guard. Sarah Kloepping photographed him saluting as fellow veteran William Ducat was laid to rest. In 2015 she reported that volunteers from Post 165 and VFW Post 1248 attended 35 to 50 military funerals a year, most of them in Two Rivers."
+        image: guard-dent
+        via: salutefront
+        also: saluterest
+        cite: trail-supper
+        references: [trailsupper]
+        follow: [trail-supper, "Find Wayne Dent and Harlan Sprang in the back row a year later"]
+        prompt: What made presenting the flag so hard?
+      - id: guard-sprang
+        time: Two Rivers · Published June 14, 2015
+        heading: When the veteran was someone they knew
+        text: "Harlan Sprang told the reporter that he sometimes knew the person he was burying. “That’s when it really gets hard presenting the flag,” he said at William Ducat’s funeral. The guard tried to bring nine to twelve members to each service."
+        image: guard-nine
+        paired: guard-colors
+        labels: [The line at the cemetery, Three flags]
+        via: saluterest
+        also: salutefront
+        prompt: What did the Post ask other veterans to back in 1968?
+        cite: guard-flag
+        alsoRecord: guard-roster
       - id: "museum-support"
         time: "Two Rivers and Manitowoc · 1968–70"
         heading: "Which submarine would visitors see?"
@@ -2424,14 +2914,15 @@ stories:
         via: bluewolf
         also: bluemanitowoc
         prompt: "Whose banner had two stars?"
-      - id: "blue-star-behringers"
-        time: "Published October 22, 2006"
-        heading: "A father between two airmen"
+      - id: blue-star-behringers
+        time: Published October 22, 2006
+        heading: A father between two airmen
         text: "Bob Behringer of Two Rivers stood between his daughter-in-law Katelyn and his son Zachary. Both were serving overseas in the Air Force. The banner Bob received from Post 165 and Elks Lodge 1380 had one star for each of them."
         image: blue-star-behringers
         cite: blue-star-elks
         via: bluebehringers
-        prompt: "Who brought a flag to City Hall?"
+        prompt: Who brought a flag to City Hall?
+        references: [bluelodge, bluepin, bluehome, blueforce]
       - id: "blue-star-city"
         time: "Two Rivers City Hall · 2009"
         heading: "A flag for City Hall"
@@ -2823,9 +3314,9 @@ stories:
         references: [saluteroute, salutecorps]
         prompt: "Who played across town the next year?"
         follow: [lakefront, The sons and daughters in the corps two years earlier]
-      - id: "hopson-both"
-        time: "Two Rivers · Memorial Day 1968"
-        heading: "Two buglers at the same time"
+      - id: hopson-both
+        time: Two Rivers · Memorial Day 1968
+        heading: Two buglers at the same time
         text: "The next year Gary Hopson played taps with the Post 165 detail at Pioneers Rest. At the same time Patrick Deprey played with the VFW detail at the new cemetery on Mishicot Road. Both buglers came from the Sons corps."
         records:
           - source: hopsonboth
@@ -2833,17 +3324,27 @@ stories:
           - source: williamson50
             summary: "In 1969 two more buglers from the corps played taps. Dan Disjardin played at the old cemetery and Richard Wondrash at the new one."
         cite: tribute-mothers
-        prompt: "Who marked fifty Memorial Days in 1969?"
+        prompt: Who marked fifty Memorial Days in 1969?
         follow: [pioneers-rest, Another mother at the monument in 1971]
-      - id: "hopson-williamson"
-        time: "Two Rivers · 1954, 1967 and 1969"
-        heading: "Frank Williamson’s uniform from France"
+        alsoRecord: hopson-1968
+      - id: hopson-williamson
+        time: Two Rivers · 1954, 1967 and 1969
+        heading: Frank Williamson’s uniform from France
         text: "In 1954 Frank Williamson sat with six Gold Star mothers in the uniform he had worn in France. It was his 35th consecutive Memorial Day observance. The paper counted 48 in 1967. At his 50th in 1969 the World War I veteran thanked the crowd."
         image: rain-service
         via: hopsonaccount
         also: drillrain
         references: [williamson50]
         follow: [drill-after-rain, Follow the smaller procession in 1954]
+        prompt: Which two veterans had marched together for 24 years?
+      - id: companions-1970
+        time: Memorial Day · May 30, 1970
+        heading: Twenty-four years and two different uniforms
+        text: "James Grumann and Willard Birr had marched together every Memorial Day in Two Rivers for 24 years. Birr still wore his World War II Army uniform. Grumann, an Air Force veteran, had gone through several uniforms in the reserves. In 1970 rain moved the service indoors. Members of the Sons drum and bugle corps sounded taps."
+        chapter: pioneers-rest
+        image: marchers-1970
+        via: companions70
+        follow: [hopson-both, Two buglers at two cemeteries in 1968]
     links:
       - to: "band"
         label: "Who kept the Hamilton Band playing?"
@@ -3620,3 +4121,340 @@ stories:
         to: "homecoming"
         link: "The veterans who came home"
         source: "state-visit-1946"
+  - id: kennedy-salute
+    group: town
+    title: Two Rivers pays its respects to President Kennedy
+    chapter: kennedy-salute
+    cover: kennedy-park
+    frames:
+      - id: kennedy-salute
+        time: Central Park · November 25, 1963
+        heading: Shortly before noon
+        text: "The men at the right have raised their rifles. Most of the Post 165 drill team and firing squad had served as commander. The caption tells what happened next. Powder from their salute to President John F. Kennedy settled over the monument."
+        image: kennedy-park
+        cite: flag
+        via: parkkennedy
+        prompt: Who gave the eulogy and who sounded taps?
+      - id: kennedy-lueck
+        time: Two Rivers · November 1963
+        heading: A commander and a past commander
+        text: "Don Ryan, the Post commander, gave the eulogy. Lorenz F. Lueck sounded taps. Seven years earlier, the camera had caught Lueck beside another line of rifles. Find the bugler at the far right of this Veterans Day photograph at City Hall."
+        image: flag
+        cite: kennedy-park
+        via: parkkennedy
+        prompt: Which part of the story appeared again fifty years later?
+        follow: [city-hall-lueck, Find Lorenz Lueck at City Hall]
+      - id: kennedy-remembered
+        time: November 22, 2013
+        heading: The last paragraph names Two Rivers
+        text: "For the fiftieth anniversary, the Herald Times Reporter revisited both local observances. In Manitowoc, Post 88 gathered at the courthouse. In Two Rivers the Coast Guard Lifeboat Station supplied the honor guard at the monument in Central Park."
+        image: kennedy-fifty
+        cite: kennedy-park
+        via: parkweiss
+        also: parkkennedy
+        follow: [pioneers-rest, The monument on Memorial Day]
+    links:
+      - to: city-hall
+        label: Post 165 at City Hall
+      - to: forest-view
+        label: The Veterans Day salute at Forest View
+  - id: two-speakers
+    group: town
+    title: Gail Brefczynski and Karen Gagnon speak at Pioneers Rest
+    chapter: pioneers-rest
+    cover: gail-awards
+    frames:
+      - id: two-speakers
+        heading: The first student on the left
+        time: Two Rivers · February 1978
+        text: "At the VFW clubhouse, three Washington High students received savings bonds for their Voice of Democracy essays. Gail Brefczynski is the first student from the left. Lou Ann Linzmeier and Jill Petri stand beside her. It was Post 1248’s contest."
+        image: gail-awards
+        cite: gail-speech
+        via: gailaward78
+        prompt: Where did Gail give her speech three months later?
+      - id: two-speakers-gail
+        time: Memorial Day · May 29, 1978
+        heading: “My Responsibility to America”
+        text: "Frances Wisniewski carried the wreath in Central Park. At Pioneers Rest, Gail gave her winning speech during the program planned by Post 165. Ten years earlier the Post had held memorial services for her father, Ed Brefczynski, and for Tom Blaha."
+        image: wreath-1978
+        paired: 1978-musicians
+        labels: [Frances Wisniewski before the parade, Kim Puls and Pat Taddy at the cemetery]
+        cite: gail-speech
+        alsoRecord: blaha-brefczynski
+        via: trwreath78
+        also: trspeech78
+        references: [whsplan78, tworiversmen, marchpost68, octmedals, marilynnotice]
+        follow: [vietnam-panel, Ed and Tom on Panel 38E]
+        prompt: Who took the microphone the following May?
+      - id: two-speakers-karen
+        time: Memorial Day · May 28, 1979
+        heading: “Why I Care About America”
+        text: "The paper had pictured Karen Gagnon with a savings bond in February. She placed third. In May, Karen spoke at Pioneers Rest. Kim Puls played taps and Pat Taddy sang again. In Washington High’s 1977 yearbook, look for the Raider Band. Karen and Gail are on facing pages, both in the second row."
+        image: karen-awards
+        cite: karen-speech
+        alsoRecord: 1979-leaders
+        via: whsaward79
+        also: whsspeech79
+        references: [whsplan79, whsband80, whsband81]
+        follow: [pioneers-rest, 'Before the parade, a wreath in Central Park']
+    links:
+      - to: vietnam-panel
+        label: The two men the Post remembered
+      - to: hopson-both
+        label: Two buglers at different cemeteries
+  - id: madison-reporters
+    group: town
+    title: Two school reporters run for office at Badger Girls State
+    chapter: boys-state
+    cover: 1961-delegates
+    frames:
+      - id: madison-reporters
+        time: Washington High · May 1961
+        heading: Joan Sonntag and Michele Brice
+        text: "Joan was on the debate team. Michele belonged to the Dramatics Club. Both wrote for the school paper. The Two Rivers Auxiliary and the Past Presidents’ Parley sent them to Badger Girls State in Madison."
+        image: 1961-delegates
+        via: girls61portraits
+        also: girls61news
+        prompt: Which elections did they win?
+      - id: madison-offices
+        time: Madison · June 11–17, 1961
+        heading: Alderman of Cedar, clerk of Babcock County
+        text: "The delegates built seven cities and four counties for the week. Joan won a seat as an alderman in Cedar. Michele won election as clerk of circuit court in Babcock County. In September the Auxiliary heard from both of them."
+        image: 1961-offices
+        paired: 1961-girls-return
+        labels: [June · Election results, September · Reporting back]
+        cite: 1961-girls-return
+        via: girls61election
+        also: girls61reports
+        follow: [student-reporters, Another student reporter tells the story in 1983]
+    links:
+      - to: boys-state
+        label: Two boys report to Rotary and the Post
+      - to: student-reporters
+        label: Three springs at Washington High
+  - id: student-reporters
+    group: town
+    title: A student in the caption becomes the reporter
+    chapter: boys-state
+    cover: 1982-students
+    frames:
+      - id: student-reporters
+        time: Washington High · April 1982
+        heading: Ten students for five places
+        text: "Five delegates and five alternates posed together. Brenda Petri and Linda Dax would represent the school in Madison. Michael Gagnon, Marc Stevens and Lenny Sleger were chosen for Ripon. Look at the last name among the boys listed as alternates."
+        image: 1982-students
+        via: whsbadger82
+        prompt: Where does John Bunke’s name appear a year later?
+      - id: student-byline
+        time: Youth Beat · April 1983
+        heading: John Bunke wrote the next story
+        text: "In 1983 John Bunke explained how his classmates would build a 51st state. The Two Rivers Legion and Auxiliary made the selections. The Rotary and Kiwanis clubs contributed to the cost."
+        image: 1983-byline
+        paired: 1983-delegates
+        labels: [John Bunke’s report, The five delegates in 1983]
+        cite: 1983-delegates
+        alsoRecord: 1982-students
+        via: whsbadger83
+        prompt: Why are there six names for five boys the next spring?
+      - id: student-lockers
+        time: Washington High · May 1984
+        heading: One delegate missing from the picture
+        text: "Terry Larsen and Brian Mott, seated, were Post 165’s delegates. The Rotary Club’s delegate, Paul Christoffel, was absent. The paper names the three standing boys but leaves their roles unstated."
+        image: 1984-boys
+        via: whsbadger84
+        follow: [boys-state-2019, Another pair of sponsors in 2019]
+    links:
+      - to: madison-reporters
+        label: Elections at Girls State in 1961
+      - to: armory-delegates
+        label: Washington High’s delegates in 1992
+  - id: last-bugle
+    group: service
+    title: The Last Bugle reaches Two Rivers
+    chapter: last-bugle
+    cover: guard-dent
+    frames:
+      - id: last-bugle
+        time: Two Rivers · June 2015
+        heading: The man who called the commands
+        text: "Wayne Dent served in both the Army and the National Guard. Back home he helped bring two posts together whenever a family asked for military honors. In this photograph he salutes at the funeral of William Ducat."
+        image: guard-dent
+        via: salutefront
+        also: dentservice
+        prompt: Where did the Wisconsin Legion remember Wayne?
+      - id: bugle-wayne
+        time: April/May 2026
+        heading: Wayne C. Dent, Wilmer Siebert and Jay Fessler
+        text: "Under the name of the city come three names in smaller type. Wayne died in January. His family suggested memorials to the joint honor guard he had helped organize for so many funerals."
+        image: bugle-2026-04
+        via: local202604
+        also: dentservice
+        follow: [guard-ducat, The guard at William Ducat’s funeral]
+        prompt: What can one line tell us about a veteran?
+        references: [siebservice]
+      - id: bugle-officer
+        time: October/November 2024
+        heading: A question beside a police officer’s name
+        text: "The state paper prints WWII under Kenneth K. Cayemberg. His family recalls service in Korea in 1951 and 1952. In June 1951 the local paper reported that he had volunteered. In August the family visited him at Fort Leonard Wood."
+        image: bugle-2024-10
+        via: local202410
+        also: kenservice
+        prompt: Which veteran was pictured at Camp Roberts?
+        references: [kenvolunteers, kendeparture, kenvisit, hansonservice]
+      - id: bugle-wanek
+        time: February/March 2025
+        heading: Arnold Wanek’s furlough
+        text: "Arnold Wanek appears in the back row of a Camp Roberts training picture in 1952. In 1953, after nine and a half months in Korea, he spent a month with his parents in Two Rivers. The name below Arnold’s belongs to Arland Avery, who served in the Navy."
+        image: bugle-2025-02
+        via: local202502
+        also: wanekservice
+        references: [arnoldassigned, arnoldcamp, arnoldhome, arlandservice]
+        prompt: Which man worked for the cemetery department?
+      - id: bugle-parma
+        time: August/September 2023
+        heading: John Parma and the letter K
+        text: "The K in the paper’s key stands for Korea. John Parma served in the Army from 1951 to 1953. His family remembered him working on roads in France. When he retired from Hamilton, he put in fourteen seasons with the city’s cemetery department."
+        image: bugle-2023-08
+        via: local202308
+        also: parmaservice
+        prompt: When did John Becker’s name appear?
+      - id: bugle-becker
+        time: December 2026/January 2027
+        heading: John Becker’s name reached the paper months later
+        text: "John R. Becker graduated from Washington High in 1950 and left for the Air Force. He operated radar in the Philippines. He died in May 2026. His name appeared in the issue that spanned two years."
+        image: bugle-2026-12
+        via: local202612
+        also: beckerservice
+        follow: [pam-carlson, Two other Air Force veterans in the column]
+    links:
+      - to: guard-ducat
+        label: The flags at the cemetery
+      - to: service-certificates
+        label: Two certificates and a Post commander
+  - id: post-offices
+    group: service
+    title: Pat Day, Richard Mott and two lists of officers
+    chapter: post-commanders
+    cover: day-salute
+    frames:
+      - id: post-offices
+        time: July 1991 and July 1997
+        heading: The installing officer becomes commander
+        text: "Look for Pat Day and Richard Mott. Day installed Mott in 1991 and served as service officer. In the second clipping Day is commander and Mott is chaplain. Jon Jindra is finance officer in both."
+        image: mott-1991
+        paired: day-1997
+        labels: [The 1991–92 officers, The 1997–98 officers]
+        via: mottofficers
+        also: dayinstallation
+        prompt: Who would introduce the speakers at the cemetery in 1992?
+      - id: post-offices-taddys
+        time: Two Rivers · May 24, 1992
+        heading: Two Taddys on one program
+        text: "The Sunday paper announced the Rev. Jerome Taddy as the main speaker. In the last column it named Don Taddy, Post chaplain, to give the invocation. Commander Richard Mott would introduce guests. Look for Washington High’s Jeff Pfefferkorn in the first two columns."
+        image: program-1992
+        via: taddy92
+        prompt: How did Pat and Alice stay in touch during the war?
+      - id: day-letters
+        time: Flag Day · June 14, 2001
+        heading: Letters several times a week
+        text: "Pat and Alice Day had just celebrated sixty years of marriage. During the war they went more than three years without hearing each other’s voices. Pat remembered men gathering around the mail carrier. Some read their letters aloud."
+        image: day-salute
+        chapter: big-book
+        via: dayletters
+        prompt: What did Day remember when he put out the flags?
+      - id: day-friends
+        time: The interview continues on page A8
+        heading: A friend he could no longer talk to
+        text: "Day belonged to both Post 165 and VFW Post 1248. He told Charlie Mathews that he choked up when he placed flags for friends on Memorial Day. “You know you’re not going to be able to talk with them,” he said."
+        image: day-interview
+        chapter: big-book
+        via: daycomrades
+        also: dayletters
+        follow: [big-book, Day and the book he wanted everyone to see]
+    links:
+      - to: guard-ducat
+        label: Wayne Dent in the honor guard
+      - to: adjutant-1998
+        label: Day’s letter about Clarence Shimulunas
+  - id: vietnam-medals
+    group: service
+    title: Gail Brefczynski and her father’s medals
+    chapter: vietnam
+    cover: medals-family
+    frames:
+      - id: vietnam-medals
+        time: Two Rivers · October 1968
+        heading: A family gathered around a medal case
+        text: "Army Lt. Col. John Reeves presented Ed Brefczynski’s medals to his widow and children. From the left are Steven, 10, Gail, 8, Susan, 15, Marilyn and Lori, 12. The caption names the Bronze Star and Purple Heart."
+        image: medals-family
+        via: octmedals
+        also: tworiversmen
+        prompt: What did the children remember about Marilyn?
+        follow: [two-speakers, Gail’s speech ten years later]
+      - id: vietnam-marilyn
+        time: A family notice · November 2014
+        heading: The Scrabble Queen
+        text: "Marilyn Gagnon met Eddie Brefczynski at a country dance in Shoto. They married at St. Luke’s in 1953. Their children recalled a mother who raised four children, went back to school and became a legal secretary. She liked crosswords, watercolors and a good game of Scrabble."
+        image: marilyn-family
+        via: marilynnotice
+        also: octmedals
+        follow: [two-speakers-gail, Gail at the cemetery in 1978]
+    links:
+      - to: two-speakers
+        label: Gail gives her speech
+      - to: vietnam-panel
+        label: The men on Panel 38E
+  - id: milecki
+    group: service
+    title: The red line through Michael Milecki’s name
+    chapter: milecki
+    cover: milecki-may
+    frames:
+      - id: milecki
+        time: Hoboken · May 10, 1918
+        heading: A name crossed out
+        text: "Michael Milecki of Two Rivers appears on two lists of soldiers leaving for France. Look down the left margin of this one for 123. A red line runs almost the width of the sheet. Just above it you can still read 2024311."
+        image: milecki-may
+        via: caserta
+        also: mileckinotice
+        prompt: Where does that number appear again?
+      - id: milecki-out
+        time: July 26, 1918
+        heading: At the very bottom
+        text: "The last soldier on the page is Michael J. Milecki of Company B, 49th Infantry. His number matches. So does the address the Army would use to reach his mother, Mary, in Two Rivers. This time the whole line stands."
+        image: milecki-july
+        via: taormina
+        cite: milecki-may
+        prompt: What was happening at five in the morning?
+      - id: milecki-feb
+        time: February 7, 1919
+        heading: A day’s news in the morning report
+        text: "The family said Michael joined a demonstration battalion after the fighting ended. Its clerk typed the names of the men who went on leave at five on February 6. Look in the right column just after Chester Irvin. There is Michael’s number again."
+        image: milecki-leave
+        via: mikeleave
+        also: mikeduty
+        cite: milecki-duty
+        prompt: Which ship brought him home?
+      - id: milecki-home
+        time: July 1919
+        heading: Nine days from Brest to Hoboken
+        text: "The Prinz Friedrich Wilhelm sailed July 5 and reached New Jersey July 14. On line 114 a different number has been struck out. The corrected one belongs to Michael. His Army service ended July 24."
+        image: milecki-return
+        via: prinz
+        also: mikedates
+        prompt: Who would know how to reach him in 1942?
+      - id: milecki-work
+        time: Two Rivers · 1942 to 1995
+        heading: The house at 2111 Washington
+        text: "Michael’s draft card gives the same address, now with Mrs. Isabelle Milecki’s name. Look one line lower for Hamilton Manufacturing. Michael retired in 1960. When he died at 99, his family named both Post 165 and Scout Troop 22 in his obituary."
+        image: milecki-card
+        cite: mike-scout
+        via: mikereg
+        also: mileckinotice
+        follow: [claytons-mike, See Milecki with Heber Clayton on the troop charter]
+        alsoRecord: milecki-reverse
+    links:
+      - to: hamilton
+        label: Men at Hamilton
+      - to: pioneers-wiltgen
+        label: A number on a mother’s application

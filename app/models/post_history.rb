@@ -1,25 +1,24 @@
 # Curated records for the public site draft. No dependency on the private catalog.
 module PostHistory
   Source = Data.define(:id, :kind, :date, :title, :credit, :alt, :note,
-    :width, :height, :heading, :text, :chapter, :page_url, :detail) do
+    :width, :height, :heading, :text, :chapter, :page_url, :detail, :original) do
     def image = "history/#{id}.webp"
     def thumbnail = "history/#{id}-small.webp"
   end
 
-  Story = Data.define(:slug, :year, :timeline, :label, :title, :intro, :sources, :related) do
+  Story = Data.define(:slug, :year, :timeline, :label, :title, :intro, :sources, :related, :updated) do
     def references = sources + related.map { |id| PostHistory.source(id) }
     def path = "/history/#{slug}"
     def to_param = slug
-    def updated = "2026-12-28"
   end
 
   STORIES = YAML.safe_load_file(Rails.root.join("config/post_history.yml")).fetch("chapters").map do |chapter|
     data = chapter.symbolize_keys
     data[:sources] = data.fetch(:sources).map do |source|
-      defaults = { heading: nil, text: nil, chapter: data.fetch(:slug), page_url: nil, detail: nil }
+      defaults = { heading: nil, text: nil, chapter: data.fetch(:slug), page_url: nil, detail: nil, original: nil }
       Source.new(**defaults.merge(source.deep_symbolize_keys))
     end.freeze
-    Story.new(**{ timeline: false, related: [] }.merge(data))
+    Story.new(**{ timeline: false, related: [], updated: "2026-12-28" }.merge(data))
   end.freeze
 
   TIMELINE, MORE_STORIES = STORIES.partition(&:timeline).each(&:freeze)

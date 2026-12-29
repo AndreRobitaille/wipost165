@@ -57,6 +57,13 @@
             <summary><%= source.text ? "Notes and text" : "Item notes" %></summary>
             <div class="ph-description">
               <p class="ph-credit"><%= history_credit(source) %></p>
+              <% if source.original %>
+                <p><%= link_to source.original.start_with?("history-originals/page-") ? "Open full newspaper page (JPG)" : "Open original scan (JPG)", image_path(source.original), class: "ph-original" %></p>
+              <% elsif source.page_url&.start_with?("https://www.newspapers.com/image/") %>
+                <p><%= link_to "Open full newspaper page", source.page_url, class: "ph-original" %></p>
+              <% elsif source.page_url&.start_with?("https://img1.wsimg.com/") && source.page_url.include?(".pdf#page=") %>
+                <p><%= link_to "Open full issue (PDF)", source.page_url, class: "ph-original" %></p>
+              <% end %>
               <p><%= source.note %></p>
               <% if source.text %>
                 <h3><%= source.heading %></h3>

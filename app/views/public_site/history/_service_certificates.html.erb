@@ -1,5 +1,14 @@
 <%= render "public_site/history/figure", id: "service-certificates", style: "ph-side", priority: single, eager: single %>
-<p>The same man stands on the left in both photographs. He’s Kurt Carlson, commander of Post 165.</p>
+<p>The same man stands on the left in both photographs. He’s Kurt Carlson, then commander of Post 165.</p>
 <p>In the top picture he’s handing Howard Havlichek a certificate for 30 years of service. In the bottom one, the certificate is for Richard Mott, for 50 years. Wisconsin’s <i>Badger Legionnaire</i> printed the two photographs together in its April/May 2026 issue.</p>
 <p>In the <%= render "public_site/history/link", id: "war-certificates", label: "photograph published on the last day of 2015" %>, two men hold up framed certificates. The <i>Herald Times Reporter</i> named Richard Mott and Alfred Debauche as the recipients and Post 165 commander Rick Henrickson as the presenter.</p>
 <p class="ph-note"><%= link_to "Read the names between the photographs", history_explore_path(anchor: "see-service-certificates"), data: { turbo: false } %> or <%= link_to "see what Laddie Gonia asked of members in 1957", history_explore_path(anchor: "see-gonias-laddie"), data: { turbo: false } %>.</p>
+
+<%= content_tag(single ? :h2 : :h3, "Two master sergeants in Mishicot", class: "ph-subheading") %>
+<%= render "public_site/history/figure", id: "carlson-service", style: "ph-side ph-narrow", caption: "Pamela A. Carlson. Her portrait ran in The Sheboygan Press on June 7, 2026." %>
+<p>Pamela Hendricks earned a degree from Troy State University while she was in the Air Force. She retired in 2003 as a master sergeant after 22 years. Two years later she married Kurt Carlson in Manitowoc. The couple made their home in Mishicot.</p>
+<p>Kurt, too, had retired as an Air Force master sergeant. In April 1975 he helped fly refugees out of Vietnam aboard C-130s. <a href="https://www.dejamartin.com/obituaries/kurt-carlson">His obituary</a> recalls four years as commander in Two Rivers. He died March 30, 2026, before the issue with the certificate photographs appeared. The caption gives no date for the presentations.</p>
+<p>Pam died June 3. <%= render "public_site/history/link", id: "carlson-notice", label: "Her obituary" %> names Post 165. The Wisconsin Legion paper supplies the town. Look under “165 Two Rivers” in <i>The Last Bugle</i>. In the June and July issue there’s <%= render "public_site/history/link", id: "kurt-bugle", label: "one name, Kurt Carlson" %>. In the next issue there are <%= render "public_site/history/link", id: "post-bugle-aug", label: "two, Dorothy E. Ramsey and Pamela Carlson" %>.</p>
+<p class="ph-note"><%= link_to "See Pam’s portrait beside the state Legion notice", history_explore_path(anchor: "see-pam-carlson"), data: { turbo: false } %></p>
+
+<p class="ph-note"><%= link_to "Find all twelve Two Rivers notices in The Last Bugle", single ? history_story_path("last-bugle") : "#last-bugle" %></p>

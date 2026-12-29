@@ -185,6 +185,8 @@ body:has(#history-reader dialog[open]) { overflow: hidden; }
 #history-reader.hr .tools { justify-content: center; gap: 6px; }
 #history-reader.hr .tools button { min-width: 44px; }
 #history-reader.hr #photo-title { margin: 0; text-align: center; font-size: 14px; }
+#history-reader.hr #photo-title a.original { color: white; text-decoration: underline; }
+#history-reader.hr .reading a.original { display: inline-block; padding-block: 8px; }
 #history-reader.hr .pointer {
   position: absolute;
   inset: 0;
