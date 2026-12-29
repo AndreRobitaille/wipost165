@@ -111,7 +111,7 @@ references:
     label: "Two Rivers Reporter · Nov. 11, 1957, p. 6-M"
     url: "https://www.newspapers.com/image/1028306582/"
   eligibility:
-    label: "Two Rivers Reporter · Nov. 10, 1966, p. 11"
+    label: "Two Rivers Reporter · Nov. 10, 1966, viewer page 11"
     url: "https://www.newspapers.com/image/1029161903/"
   armistice:
     label: "The Reporter and Chronicle · Nov. 9, 1934, p. 8"
@@ -4218,7 +4218,7 @@ stories:
         prompt: Which elections did they win?
       - id: madison-offices
         time: Madison · June 11–17, 1961
-        heading: Alderman of Cedar, clerk of Babcock County
+        heading: Alderman in Cedar, clerk of circuit court in Babcock County
         text: "The delegates built seven cities and four counties for the week. Joan won a seat as an alderman in Cedar. Michele won election as clerk of circuit court in Babcock County. In September the Auxiliary heard from both of them."
         image: 1961-offices
         paired: 1961-girls-return
@@ -4251,7 +4251,7 @@ stories:
         text: "In 1983 John Bunke explained how his classmates would build a 51st state. The Two Rivers Legion and Auxiliary made the selections. The Rotary and Kiwanis clubs contributed to the cost."
         image: 1983-byline
         paired: 1983-delegates
-        labels: [John Bunke’s report, The five delegates in 1983]
+        labels: [John Bunke’s report, Five delegates and five alternates]
         cite: 1983-delegates
         alsoRecord: 1982-students
         via: whsbadger83
