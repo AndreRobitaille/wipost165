@@ -33,6 +33,7 @@ module HistoryReader
 
   def self.print_record(source)
     source.to_h.merge(image: image_path(source.image), thumbnail: image_path(source.thumbnail),
+      original: source.original && image_path(source.original),
       share: HistoryItem.find("source-#{source.id}").share)
   end
 

@@ -5,7 +5,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
   STORIES = PostHistory::STORIES
   ORIGIN = PublicSiteHelper::PUBLIC_ORIGIN
   SOURCE_HOSTS = %w[
-    www.virtualwall.org www.wisconsinmaritime.org
+    www.amlegionauxwi.org www.dejamartin.com www.lamberteckert.com www.lakeshorefamilyfuneralhomes.com www.virtualwall.org www.wisconsinmaritime.org
     www.va.gov www.presidency.ucsb.edu doa.wi.gov www.govinfo.gov www.lesterlibrary.org wilegion.org
     manitowoccountywi.gov my.lwv.org www.mthorebhistory.org
     content.mpl.org www.flickr.com img1.wsimg.com wilenet.widoj.gov wisal.org www.weather.gov
@@ -16,6 +16,63 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     trsnowfest.org woodtype.org worldwartwoveterans.org www.32nd-division.org www.8af.org
     www.atlanticarea.uscg.mil www.history.navy.mil www.manitowoccountyhistory.org
   ].freeze
+
+  test "full scans and publisher pages stay available in the catalog and the native index" do
+    get history_path
+    assert_response :success
+    catalog = JSON.parse(HistoryReader.catalog).fetch("sources").index_by { |entry| entry.fetch("id") }
+    %w[brefczynski-division wiltgen-marker wiltgen-signed wiltgen-roster day-registration day-registration-back milecki-may milecki-july milecki-leave milecki-duty milecki-return milecki-card milecki-reverse].each do |id|
+      item = PostHistory.source(id)
+      assert_equal "history-originals/#{id}.jpg", item.original
+      assert_equal image_path_for(item.original), catalog.fetch(id).fetch("original")
+      assert_select "#source-#{id} a.ph-original[href=?]", image_path_for(item.original)
+      assert_select "#source-#{id} .ph-credit a[href=?]", item.page_url
+    end
+    %w[kennedy-park medals-family day-salute guard-roster].each do |id|
+      item = PostHistory.source(id)
+      assert_equal "history-originals/page-#{item.page_url.split('/').last}.jpg", item.original
+      assert_select "#source-#{id} a.ph-original[href=?]", image_path_for(item.original), text: "Open full newspaper page (JPG)"
+      assert_select "#source-#{id} .ph-credit a[href=?]", item.page_url
+      assert_equal item.text, css_select("#source-#{id} .ph-transcription").sole.text
+    end
+  end
+
+  test "readers can follow the named children, the speaker and the military notices without scripts" do
+    get history_explore_path(view: "index")
+    assert_response :success
+    assert_select "#see-vietnam-medals .px-body", text: /Steven, 10, Gail, 8, Susan, 15/
+    assert_select "#years-1978-brefczynski a[href$='293711540/']"
+    assert_select "#years-1978-brefczynski a[href$='109215059/']"
+    assert_select "#years-1971-parade a[href$='12553/download#page=61']"
+    assert_select "#years-2007-museum a[href$='293039790/']"
+    assert_select "#years-2007-gilbert a[href$='293429891/']"
+    assert_select "#years-2008-fuerbringer a[href$='293454763/']"
+    assert_select "#years-1962-yearbook [data-open-record='1962-annual-group']"
+    assert_select "#years-1977-salute .py-body", text: /Mary Klein/
+    assert_select "#years-1995-milecki a[href*='621520686']"
+    assert_select "#see-milecki .px-body", text: /2024311/
+    assert_select "#years-2026-preparations a[href$='8fad451e1cb54f6584cee1cfdc817d41.pdf#page=2']"
+    assert_select "#years-1991-mott [data-open-record=mott-1991]"
+    assert_select "#years-1997-day [data-open-record=day-1997]"
+    assert_select "#see-guard-duker .px-image[data-open-record=ducat-honors]"
+    assert_select "#years-2015-ducat a[href$='108213201/']"
+    assert_select "#years-2026-becker .py-body", text: /May 26, 2026/
+    assert_select "#years-2026-dent a[href$='wayne-c-dent']"
+    assert_select "#years-2024-cayemberg a[href$='Kenneth-Cayemberg']"
+    assert_select "#years-2011-council [data-open-record=parade-invitation-2011]"
+  end
+
+  test "the memorial column preserves printed service codes and distinguishes the issue date" do
+    get history_story_path("last-bugle")
+    assert_response :success
+    assert_select "article", text: /Korea in 1951 and 1952.*WWII.*disagree/m
+    assert_select "#source-bugle-2026-12 a.ph-original[href$='.pdf#page=14']", text: "Open full issue (PDF)"
+    assert_select "#source-bugle-2024-10 .ph-transcription", text: /Cayemberg\s+WWII/
+    assert_select "#source-bugle-2026-12 .ph-transcription", text: /John R. Becker\s+K/
+    assert_select "#source-post-bugle-aug .ph-transcription", text: /Dorothy E. Ramsey\s+PG\s+Pamela Carlson\s+P/
+    assert_equal "2026-12-29", PostHistory.find("last-bugle").updated
+    assert_equal "2026-12-28", PostHistory.find("early-years").updated
+  end
 
   setup do
     @settings = %i[public_site_edition public_site_preview public_site_coming_soon public_site_launch_ready].index_with do |key|

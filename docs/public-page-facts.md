@@ -19,6 +19,13 @@ That review left the history questions open. The December 27 evidence below
 supersedes those gaps. Dues remain omitted from public pages and metadata at
 the owner's request.
 
+**December 29, 2026 · Post history**
+
+The [dated accounts and source review](history/2026-12-29-two-rivers-research.md)
+connect the Two Rivers papers to military records, yearbooks, city minutes,
+state Legion and Auxiliary publications and family notices. The review records
+the open identifications and explains how the dates were assigned.
+
 **December 27, 2026 · Post history**
 
 [History of Post 165](design/2026-12-history/README.md) draws on the

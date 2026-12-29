@@ -221,7 +221,13 @@ lookup. Use the current address in the page and in new links.
 
 For each document the reader expects a full WebP and a small WebP in
 `app/assets/images/history/`. The map is separate. In `config/post_history.yml`
-add `page_url` to link a credit to its original page. A source or story frame
+add `page_url` to link a credit to its original page.
+When a matching original scan is available, set `original` to the logical path
+of the complete JPEG below `app/assets/images/history-originals/`. Several
+clippings from one page can share `history-originals/page-ID.jpg`. Keep the
+source credit and URL together with the scan. Check both reader modes and
+compare the deployed bytes with the original. Keep notes and search logs
+outside the assets. A source or story frame
 can give a `detail` with a short `label` and `bounds` in full-image pixels
 (left, top, width, height). Use a frame detail when two stories point to
 different parts of a page. Check the rectangle, Fit and the native image

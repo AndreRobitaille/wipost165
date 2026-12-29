@@ -534,6 +534,7 @@ chapters:
           Currently, only three of the large trees remain near Two Rivers.
   - slug: drill-team
     year: 1930
+    updated: "2026-12-29"
     timeline: true
     label: "Three state titles for the drill team"
     title: "The Post’s drill team wins three straight state titles"
@@ -819,6 +820,7 @@ chapters:
           Anderley was employed at the Hamilton Manufacturing Company and was granted permission to have the two gavels made and finished there.
   - slug: snow-festival
     year: 1938
+    updated: "2026-12-29"
     timeline: true
     label: "July snowball fights at the Snow Festival"
     title: "July snowball fights at the Post’s Snow Festival"
@@ -1304,6 +1306,7 @@ chapters:
           The pile there is steadily growing as local citizens make their contributions.
   - slug: bugles
     year: 1943
+    updated: "2026-12-29"
     timeline: true
     label: "An Army battalion asks for bugles"
     title: "An Army battalion asks Two Rivers for help finding bugles"
@@ -1488,6 +1491,22 @@ chapters:
           Beginning his 24th year as director of the band, which he developed into one of the state’s finest musical groups, is Lorenz F. Lueck, who took over the baton from the late Tony Hansen in 1921. Lueck has served continuously as the band’s director.
 
           “I want to express my thanks to the veteran musicians of the community who are so faithfully carrying on for the young men who have left us for the service,” said Director Lueck. “A number rejoined the band at the advent of the war and they have helped considerably in keeping the band in existence.”
+      - id: hopson-1968
+        kind: Photograph
+        date: May 30, 1968
+        title: Gary Hopson beside the Post 165 firing squad
+        credit: "Staff photograph, “Fire Salute” · Manitowoc Herald-Times and Two Rivers Reporter, May 31, 1968, p. M-11"
+        page_url: https://www.newspapers.com/image/293574535/
+        alt: "Gary Hopson stands in a white shirt with his bugle lowered beside a line of men with rifles raised."
+        note: "The caption names two buglers from the Sons of the American Legion. Gary Hopson played at Pioneers Rest. Patrick Deprey played across town with the VFW detail on Mishicot Road."
+        width: 876
+        height: 1195
+        detail:
+          label: Find the bugle beside the rifles
+          bounds: [247, 344, 304, 435]
+        heading: The complete caption
+        text: "FIRE SALUTE — Gary Hopson, son of Mr. and Mrs. James Hopson, blows the traditional taps as members of the Firing Squad from American Legion Post No. 165 finishing firing their blank volleys in salute to the nation’s war dead at the conclusion of the solemn Memorial Day observance at Pioneer’s Rest Cemetery in Two Rivers. A similar salute to the dead by the Firing Squad from VFW Post No. 1248 and the playing of taps by Patrick Deprey, son of Mr. and Mrs. Michael Deprey, was held simultaneously at the new cemetery along Mishicot Road. Both Hopson and Deprey are bugle players in the Sons of the American Legion Drum & Bugle Corps. (Photo by Staff Photographer)"
+        original: history-originals/page-293574535.jpg
   - slug: hamilton
     year: 1944
     label: "Five Hamilton workers lost in World War II"
@@ -2300,6 +2319,7 @@ chapters:
           The members of the Legion Auxiliary donate their time in selling these poppies.
   - slug: claytons
     year: 1952
+    updated: "2026-12-29"
     timeline: true
     label: "Two Post commanders in the Clayton family"
     title: "Heber Clayton and his son Owen both led Post 165"
@@ -2342,16 +2362,15 @@ chapters:
         height: 729
       - id: troop-reactivated
         kind: Newspaper
-        date: "November 10, 1952"
-        title: "Putting Scout Troop 22 back together"
-        credit: "Two Rivers Reporter · Nov. 10, 1952, p. 4–T"
+        date: November 10, 1952
+        title: Putting Scout Troop 22 back together
+        credit: Two Rivers Reporter · Nov. 10, 1952, p. 4–T
         alt: "A report on the Scout committee lists Lawrence Gonia as chairman and Owen Clayton among its members."
-        note: "The story dates the troop’s closing to the start of World War II. Accounts from 1944 and 1945 describe the troop at work. The length of the interruption is uncertain."
+        note: "The story puts the troop’s closing at the start of World War II. The Post’s own paper described the Scouts at work in 1944 and 1945. The scrapbook also holds a one-year charter dated December 31, 1946. When the troop stopped meeting remains an open question."
         width: 537
         height: 1554
-        heading: "Equipment in storage"
-        text: |-
-          […] the old equipment had been stored which includes camp equipment, pup tents, troop flags, etc.
+        heading: Equipment in storage
+        text: "[…] the old equipment had been stored which includes camp equipment, pup tents, troop flags, etc."
       - id: anderson-install
         kind: Newspaper
         date: "July 7, 1955"
@@ -2361,8 +2380,104 @@ chapters:
         note: "The portrait is Anderson’s. Below it, the list identifies John W. Mezera as historian and service officer, followed by Owen Clayton as chaplain."
         width: 403
         height: 1405
+      - id: mike-scout
+        kind: Photograph
+        date: November 10, 1944
+        title: Michael Milecki in his Post 165 cap
+        credit: "The Two Rivers Reporter · “Troop Chairman,” November 10, 1944 · Post 165 scrapbook, photographs 107 and 128"
+        alt: "Michael Milecki wears glasses, a jacket and a tie. The number 165 is embroidered on his Legion cap."
+        note: "The Post saved this portrait twice. The caption gives Milecki a year as troop chairman and names Fred Keip as scoutmaster."
+        width: 380
+        height: 1015
+        detail:
+          label: Look for 165 on Michael’s cap
+          bounds: [82, 200, 228, 184]
+        heading: Troop Chairman
+        text: |-
+          Troop Chairman
+
+          [Cap] 165   WIS[…]
+
+          Michael Milecki, above, who has been active in the Legion post for many years, has just rounded out a year as chairman of the Legion Boy Scout troop. This troop has risen to the very heights of Boy Scout achievement and is ranked as one of the best in Manitowoc county. Legionnaire Milecki is assisted in this work by Fred Keip, who is scoutmaster.
+      - id: mike-program
+        kind: Newspaper
+        date: November 10, 1945
+        title: Troop 22 was about to turn two
+        credit: "Post 165 · Armistice Day edition, Vol. X, No. 1, November 10, 1945, front page · scrapbook photograph 125"
+        alt: "The opening paragraph names Troop 22, scoutmaster Fred Keip and the Legion’s chairman, Michael Milecki."
+        note: "The November issue looked ahead to the troop’s second anniversary in December."
+        width: 583
+        height: 829
+        heading: The full account
+        text: |-
+          Scout Program of Legion Stands Out
+
+          This December the American Legion sponsored Boy Scout Troop No. 22 celebrates its second anniversary. The success of this troop is due to the splendid leadership of its Scoutmaster Fred Keip and also the chairman of this activity for the Legion—Michael Milecki.
+
+          Troop No. 22 has been outstanding in the Manitowoc County Council and its splendid work has been recognized through scouting leaders. All the boys who have been members of this particular group have done a very good job and are continuing to do so. Success in any venture can only be attributed to able leadership and cooperation of its members and this troop has enjoyed both.
+      - id: mike-charter
+        kind: Record
+        date: December 31, 1946
+        title: Who signed on to help Troop 22?
+        credit: "Boy Scouts of America · Troop 22 charter granted to Robert E. Burns Post 165 · Post scrapbook, photograph 117"
+        alt: "The charter names Post 165 above a list of seven committee members. Mike Milecki is third on the left. Heber Clayton is first on the right."
+        note: "John Mezera chaired the committee. Mike Milecki and Heber Clayton served with him. The charter names James Johnson as scoutmaster and Donald Schettl as his assistant."
+        width: 1699
+        height: 2166
+        detail:
+          label: Find the seven committee members
+          bounds: [207, 1004, 1258, 468]
+        heading: The Troop 22 charter
+        text: |-
+          CHARTERED BY CONGRESS   JUNE 15, 1916
+          BOY SCOUTS OF AMERICA
+          BE PREPARED
+
+          TROOP CHARTER
+          GRANTED TO
+          THE ROBERT E. BURNS POST #165, AMERICAN LEGION
+
+          upon its proper application through its duly authorized representative to carry on the Boy Scout Program for
+
+          CHARACTER BUILDING : CITIZENSHIP TRAINING
+
+          subject to the provisions of the Constitution and By-Laws and rules and regulations of the National Council of the Boy Scouts of America for one year.
+
+          BOY SCOUT TROOP
+          #22, TWO RIVERS, WIS.
+
+          TROOP COMMITTEE
+          JOHN MEZERA, CHM’N.
+          FRED KEIP, INST. REP.
+          MIKE MILECKI
+          ROLAND BLESER
+          HEBER CLAYTON
+          WALTER JOHNSON
+          EDWARD KOUTNIK
+
+          SCOUTMASTER
+          JAMES JOHNSON
+
+          ASSISTANT SCOUTMASTERS
+          DONALD SCHETTL
+
+          These officials have been duly certified and are officially registered by the National Council to meet the responsibilities of their respective offices in accordance with the provisions of the Constitution and By-Laws of the Boy Scouts of America.
+
+          IN TESTIMONY WHEREOF the National Council has caused this charter to be signed by its officers and its corporate seal to be affixed.
+
+          DATED DECEMBER 31, 1946
+          625
+
+          [Signatures]
+          Harry S Truman   HONORARY PRESIDENT
+          Herbert Hoover   HONORARY VICE-PRESIDENT
+          [Walter W. Head?]   PRESIDENT
+          James E. West   CHIEF SCOUT
+          Elbert K. Fretwell   CHIEF SCOUT EXECUTIVE
+          [Gold seal, lettering indistinct]
   - slug: post-commanders
     year: 1954
+    updated: "2026-12-29"
     label: "Eight World War II veterans who led the Post"
     title: "Portraits of eight Post commanders who served in World War II"
     intro: "The 1954 Veterans Day edition of the Two Rivers Reporter pictured eight past commanders who had served in World War II."
@@ -2558,6 +2673,80 @@ chapters:
         heading: "The caption"
         text: |-
           COMMANDER—Lawrence Gonia, above, is commander of the Forty et Eight which has just completed another successful year. Gonia is a World War II veteran and son of a former commander of the organization, Laddie Gonia.
+      - id: mott-1991
+        kind: Newspaper
+        date: July 17, 1991
+        title: Pat Day installs Richard Mott
+        credit: "“Legion Post 165 installs commander” · Herald Times Reporter, July 17, 1991, p. B-8"
+        page_url: https://www.newspapers.com/image/1029043752/
+        alt: "A short column names the new officers. A notice about old flags follows the names."
+        note: "The paper calls the two vice officers presidents. In 1997 it used vice commander. Both lists name Clarence Shimulunas as adjutant. Some punctuation in the 1991 list is faint."
+        heading: The installation notice
+        text: |-
+          Legion Post 165 installs commander
+
+          TWO RIVERS — Richard Mott was installed recently as commander of Robert E. Burns American Legion Post 165 for the 1991-92 year in ceremonies conducted by Pat Day, installing officer.
+          Other officers installed were Wayne Dent, senior vice president; Arthur Vogel, junior vice president; Clarence Shimulunas, adjutant; Don Taddy, chaplain; Jon Jindra, finance officer; Luke Taddy, historian; Day, service officer; and Leroy Taddy and Howard Puls, sergeant at arms.
+          Anyone wanting to dispose of old American flags can drop them off at the VFW clubhouse by Aug. 6.
+        width: 399
+        height: 681
+        original: history-originals/page-1029043752.jpg
+      - id: program-1992
+        kind: Newspaper
+        date: May 24, 1992
+        title: The program Richard Mott would help lead
+        credit: "“Two Rivers planning Memorial Day activities” · Herald Times Reporter, May 24, 1992, p. A-5"
+        page_url: https://www.newspapers.com/image/1029128247/
+        alt: "Six columns describe a wreath, a parade and speeches. The last column names Don Taddy and Richard Mott."
+        note: "This is the Sunday announcement for the next day. The two Taddys had different roles. The Rev. Jerome Taddy was to speak and Post chaplain Don Taddy was to give the invocation."
+        detail:
+          label: The chaplain and the commander
+          bounds: [2000, 124, 411, 234]
+        heading: The Sunday announcement
+        text: |-
+          Two Rivers planning Memorial Day activities
+
+          TWO RIVERS — The Robert E. Burns American Legion Post 165 will be coordinating the traditional Memorial Day ceremonies in the city of Two Rivers Monday.
+          The events will open with a Gold Star Mother placing a wreath at the foot of the Old Soldier’s Statue in Central Memorial Park at 9 a.m.
+          A parade to include various bands from the city, veteran and governmental dignitaries and others will proceed to Calvary/Pioneer Rest Cemetery.
+          At the cemetery, the Rev. Jerome Taddy, a military veteran and a native of Two Rivers, will keynote the event.
+          In addition to local dignitaries, Washington High student Jeff Pfefferkorn, winner of the VFW Voice of Democracy Contest, will deliver his winning speech, “Meeting America’s Challenge.”
+          Eleven Gold Star Veterans of Foreign Wars Post 1248 will take time to honor Bruce Parkinson, a teacher at Washington High School, who has been instrumental in promoting the “Voice of Democracy Contest” for many years.
+          A luncheon for the Gold Star Mothers, hosted by the American Legion Post, will be held immediately after the ceremonies in the cemetery.
+          Taddy, who was ordained a Catholic priest in 1960, served two tours of duty in Vietnam and three tours of duty in Germany during his 21 years in the Army. He retired in 1989 with the rank of lieutenant colonel.
+          While in the military, he earned numerous awards and decorations, including the Vietnam Service Medal, Army Commendations Medal, Bronze Star, Air Medal, Meritorious Service Medal, all with oak leaf clusters.
+          Since leaving the military, he has served as pastor of St. Francis Xavier Parish in Brussels and is currently chaplin at the Green Bay Correctional Institution.
+          Prior to joining the military, he served in parishes in Shawano and Green Bay.
+          After the 9 a.m. ceremony at the foot of the Old Soldiers Statue in Central Park, the parade, led by the Two Rivers Coast Guard, will proceed up Washington Street to the ceremonies in the cemetery.
+          Participants in the parade, in addition to the Gold Star mothers, will be commanders and representatives of the Disabled American Veterans, VFW, and the host American Legion, and their auxiliaries; city officials;
+          The Washington High School Band under the direction of Gary Neustadter, Two Rivers Municipal Band under the direction of Glenn Nelson, and the Clarke Middle School Band under the direction of Vernon Schnell;
+          Various Boy Scout, Girl Scout and Cub Scout troops from the city; and the firing squads from both the American Legion and VFW posts, under the direction of Al Malley.
+          The parade will proceed north on Washington Street to 22nd Street, west on 22nd to Forest Avenue and north to the cemetery.
+          At the cemetery, Don Taddy, chaplain of the American Legion Post, will deliver the invocation; post commander Richard Mott will introduce guests and dignitaries.
+          The program will close with the sounding of “Taps” by Leroy Vondrushka and sung by Sharon Suettinger.
+          The Municipal Band will conclude the ceremony with the playing of the national anthem.
+          In the event of inclement weather, all ceremonies will be moved into the Hamilton Community House gym.
+        width: 2412
+        height: 689
+        original: history-originals/page-1029128247.jpg
+      - id: day-1997
+        kind: Newspaper
+        date: July 19, 1997
+        title: Pat Day takes command for 1997–98
+        credit: "“Legion installs new officers” · Herald Times Reporter, July 19, 1997, p. B-10"
+        page_url: https://www.newspapers.com/image/1029095320/
+        alt: "The officer list ends with the time of the monthly meeting and the address of the VFW Clubhouse."
+        note: "Pat Day appears as commander, Wayne Dent as service officer and Richard Mott as chaplain. Compare those names with 1991."
+        heading: The 1997 list
+        text: |-
+          Legion installs new officers
+
+          TWO RIVERS — Patrick Day was recently installed as commander of Robert E. Burns American Legion Post 165 for 1997-98.
+          Other officers installed were Harold Beecher, senior vice commander; Robert Gottinger, junior vice commander; Clarence Shimulunas, adjutant; Wayne Dent, service officer; Jon Jindra, finance officer; Richard Mott, chaplain; and Howard Puls, sergeant at arms.
+          The post meets at 7:30 p.m. the first Wednesday of each month at the VFW Clubhouse, 22nd and Polk streets.
+        width: 786
+        height: 344
+        original: history-originals/page-1029095320.jpg
   - slug: veterans-day
     year: 1956
     label: "Veterans Day at City Hall"
@@ -2610,6 +2799,7 @@ chapters:
           This entire ceremony will take place in front of the City Hall.
   - slug: walters
     year: 1956
+    updated: "2026-12-29"
     label: "The Walters family plans Memorial Day"
     title: "Ade Walters serves on his son’s Memorial Day committee"
     intro: "For years Ade Walters put together Two Rivers’ Memorial Day program. When his son Richard took the chair, Ade’s name stayed on the list."
@@ -2673,6 +2863,27 @@ chapters:
         heading: "From the charter list"
         text: |-
           […] Donald Walters, Richard Walters, […]
+      - id: 1964-walters
+        kind: Newspaper
+        date: June 16, 1964
+        title: Richard Walters’s expense list
+        credit: "Two Rivers Council Briefs · Manitowoc Herald-Times and Two Rivers Reporter, June 16, 1964, p. M-5 via Newspapers.com"
+        page_url: https://www.newspapers.com/image/1029185649/
+        alt: "Two short items mention a July license for Post 165 and the Memorial Day expenses Richard Walters sent to the council."
+        note: "The Post’s four dates are in the first paragraph. The address there belongs to the Spot Bar. Look below the short rule for Richard Walters’s name."
+        width: 275
+        height: 412
+        detail:
+          label: Read the council’s action on the list
+          bounds: [0, 298, 275, 114]
+        heading: The first two council briefs
+        text: |-
+          Two Rivers Council Briefs
+
+          Granted were a Class “B” Retailer’s License to Robert E. Burns Post 165, American Legion, for July 2, 3, 4, and 5 and a Class “B” Alcoholic Beverage License to Norman H. Machut for operation of the Spot Bar, 1811 Washington St.
+
+          A communication from Richard Walters of the American Legion listing expenses for the Memorial Day Celebration was accepted and placed on file.
+        original: history-originals/page-1029185649.jpg
   - slug: cards-by-air
     year: 1957
     label: "Membership cards go by plane"
@@ -2750,6 +2961,7 @@ chapters:
           on Armistice Day, November 11, 1947.
   - slug: march-of-dimes
     year: 1957
+    updated: "2026-12-29"
     label: "March of Dimes collections"
     title: "The Post collects March of Dimes canisters across Two Rivers"
     intro: "Post 165 distributed scores of March of Dimes canisters in Two Rivers. The veterans were also responsible for picking them up again."
@@ -2820,6 +3032,22 @@ chapters:
         height: 1900
         heading: "On the upper border"
         text: "1961    March of Dimes"
+      - id: 1961-organizers
+        kind: Photograph
+        date: Published December 22, 1960
+        title: Eight men planning the January March of Dimes
+        credit: "Staff photograph · Two Rivers Reporter · December 22, 1960, p. 4-M via Newspapers.com"
+        page_url: https://www.newspapers.com/image/1028299816/
+        alt: "Eight men gather around a table of March of Dimes displays. The three large boards they hold read MARCH, OF and DIMES."
+        note: "Read the caption from the bottom of the left column to the top of the right. The three men from Post 165 are R. A. Doncheck, Laddie Gonia and Peter J. Beitzel."
+        width: 829
+        height: 780
+        detail:
+          label: Read the names and the county plan
+          bounds: [7, 618, 819, 155]
+        heading: Organize Dime Drive
+        text: "ORGANIZE DIME DRIVE — American Legionnaires of Manitowoc County posts are making plans for the annual 1961 March of Dimes drive scheduled for the month of January. From left are Louis F. Stark of Manitowoc Post 88, chairman, R. A. Doncheck of Two Rivers Post 165, Ed Anderson of Manitowoc Post 88, Glenroy Kueppen of St. Nazianz Post 477, Walter Rosinsky of Manitowoc Post 88, Laddie Gonia of Two Rivers Post 165, Walter Biesemeyer of Manitowoc Post 88 and Peter J. Beitzel of Two Rivers Post 165. Men of these posts and from posts at Valders, Kiel and Reedsville Jan. 1 will begin distributing approximately 600 cannisters to businesses and factories in the county. (Photo by a staff photographer)"
+        original: history-originals/page-1028299816.jpg
   - slug: membership-night
     year: 1958
     label: "The Post’s membership drives"
@@ -2950,6 +3178,7 @@ chapters:
           Because of the slight difference in the receipts in a campaign which was spirited to the end, the eight losing team members will be required to push the victorious octette in wheelbarrows secured from the city, from the Washington high school to the public square.
   - slug: auxiliary-toys
     year: 1959
+    updated: "2026-12-29"
     timeline: true
     label: "Over 300 attend the Auxiliary conference"
     title: "More than 300 gather at the Community House for the Legion Auxiliary conference"
@@ -3006,8 +3235,46 @@ chapters:
           Mrs. William Du Fano, Pres.
           Robert E. Burns, Unit 165
           Two Rivers, Wisconsin.
+      - id: 2023-membership
+        kind: Record
+        date: August 2023
+        title: The Sixth District’s membership award
+        credit: "American Legion Auxiliary, 2023 State Convention Citations · Wisconsin, August 2023, p. A3"
+        page_url: "https://www.amlegionauxwi.org/_files/ugd/8bea47_6c79b3c84a3e414b8a27dfa1cb570cb2.pdf#page=3"
+        alt: "The membership list names Two Rivers Unit 165 near the right end of the third line below the heading. District 6 continues on the next line."
+        note: "The awards list has one entry for each of eleven districts. Ten are units. The District 9 entry names an individual."
+        width: 807
+        height: 175
+        detail:
+          label: Find the Two Rivers entry and its district
+          bounds: [14, 82, 782, 61]
+        heading: Membership awards at the state convention
+        text: |-
+          Membership – Becky Mueller, Department Chairman
+          11 – Extra-Gnome-inary Awards – awarded to Pewaukee Unit 71, District 1; Fort Atkinson Unit 166, District 2; Lone Rock Unit 383, District 3; Greendale Unit 416, District 4; Milwaukee Unit 448, District 5; Two Rivers Unit 165, District 6; Humbird Unit 320, District 7; Tigerton Unit 329, District 8; Deanna Farley, District 9; Ridgeland Unit 511, District 10; Fifield Unit 532, District 11.
+      - id: 2024-senior-license
+        kind: Record
+        date: June 3, 2024
+        title: The Senior Center’s 70th anniversary
+        credit: Two Rivers City Council minutes, June 3, 2024, p. 4
+        page_url: "https://mccmeetings.blob.core.usgovcloudapi.net/tworivrswi-pubu/MEET-Minutes-813dd6cd6b1746a48c84ae65ac91ec43.pdf#page=4"
+        alt: "Under Applications and Petitions, the entry for Unit 165 sits just below the one for Two Rivers Youth Sports."
+        note: "The council approved the applications as part of the consent agenda. Unit 165 applied for the August celebration in Central Park West."
+        width: 1240
+        height: 242
+        detail:
+          label: Read the two lines naming the Auxiliary
+          bounds: [55, 106, 1179, 69]
+        heading: Applications and Petitions
+        text: |-
+          D. Applications and Petitions
+          1. Temporary Class "B" License for Two Rivers Youth Sports, for Beach Bash located at Neshotah Park, June 28 & 29, 2024
+          2. Temporary Class "B" / "Class B" License for American Legion Auxiliary - Unit 165, for Senior Center 70th Anniversary Celebration at Central Park West, August 7, 2024
+          Recommended Action:
+          Motion to approve the application and authorize issuance of the license
   - slug: boys-state
     year: 1959
+    updated: "2026-12-29"
     timeline: true
     label: "Washington High at Boys State"
     title: "A Washington High junior becomes a judge at Badger Boys State"
@@ -3115,6 +3382,249 @@ chapters:
         heading: "In the list of sponsors"
         text: "Lewis by the American Legion, Robert E. Burns Post 165"
         page_url: "https://www.newspapers.com/image/571865453/"
+      - id: 1961-delegates
+        kind: Photograph
+        date: Published May 5, 1961
+        title: Joan Sonntag and Michele Brice, the Two Rivers delegates
+        credit: "Two Rivers Reporter · May 5, 1961, p. 6-M via Newspapers.com"
+        page_url: https://www.newspapers.com/image/1028276207/
+        alt: "Two portraits side by side, Joan Sonntag on the left and Michele Brice in a white scalloped collar on the right. Both wear glasses."
+        note: "The story below Joan’s portrait identifies both Washington High students as writers for the Neshotah News. The Two Rivers Auxiliary and Past Presidents’ Parley sponsored their week at Badger Girls State."
+        width: 551
+        height: 508
+        heading: The portraits and selection notice
+        text: |-
+          Joan Sonntag
+
+          Michele Brice
+
+          Two Badger Girl Delegates Are Selected
+
+          Delegates from Washington High School, Two Rivers, to the 18th session of Badger Girls’ State June 11-17 on the University of Wisconsin campus, Madison, are Joan Sonntag, daughter of Mr. and Mrs. Roy Sonntag, 1610-28th St., Two Rivers, and Michele Brice, daughter of Mr. and Mrs. Harold Brice, 1915 Emmett St., Two Rivers. They are sponsored by the Two Rivers American Legion Auxiliary and Past Presidents’ Parley.
+
+          Joan is a writer for the Neshotah News and a member of the debate team, National Forensic League, G.A.A., Pep Club, and of the Girls’ High School Choir of Holy Redeemer Church. She is also treasurer of the Junior McDowell Club.
+
+          Michele is a member of the Dramatics Club and G.A.A., has participated in Senior High speech activities and is a feature writer for the Neshotah News.
+
+          Alternates are Betty Richmond and Marsha Anderson.
+        original: history-originals/page-1028276207.jpg
+      - id: 1961-offices
+        kind: Newspaper
+        date: June 20, 1961
+        title: The elections in Cedar and Babcock County
+        credit: "Two Rivers Reporter · June 20, 1961, p. 4-M via Newspapers.com"
+        page_url: https://www.newspapers.com/image/1028284807/
+        alt: "The last paragraph of the election story lists the seven cities and four counties at Badger Girls State, then names the two students and their offices."
+        note: "For one week on the University of Wisconsin campus in Madison, the delegates ran their own governments. They called their counties Babcock, Dewey, Hoard and Fairchild."
+        width: 280
+        height: 669
+        heading: The complete election report
+        text: |-
+          Local Delegates Are Elected at Girls’ State
+
+          Miss Michele Brice, daughter of Mr. and Mrs. Harold Brice, of 1915 Emmett St., Two Rivers, and Miss Joan Sonntag, daughter of Mr. and Mrs. Roy Sonntag, of 1610-28th St., Two Rivers, were elected to county and city offices at Badger Girls’ State on the University of Wisconsin campus, June 11-17.
+
+          More than 100 officials were elected at the municipal government session for the seven mythical cities set up — Ashby, Birch, Maple, Cedar, Elm, Willow Springs and Oakwood. Seventy officials were elected in the state government elections and for the four mythical counties set up — Babcock, Dewey, Hoard and Fairchild. Miss Sonntag was elected alderman of Cedar city and Miss Brice was elected clerk of circuit court of Babcock county.
+        detail:
+          label: Read which offices the students won
+          bounds: [0, 543, 280, 126]
+        original: history-originals/page-1028284807.jpg
+      - id: 1961-girls-return
+        kind: Newspaper
+        date: September 16, 1961
+        title: Two reports at the Auxiliary meeting
+        credit: "Two Rivers Reporter · September 16, 1961, p. 4-M via Newspapers.com"
+        page_url: https://www.newspapers.com/image/1029007518/
+        alt: "The opening paragraph under “Badger Girls Give Reports at Meeting” names Joan Sonntag and Michele Brice."
+        note: "Further down the column the Reporter names the Auxiliary’s delegates to the fall conference in Appleton. President Frances Wisniewski headed the list."
+        width: 279
+        height: 1105
+        heading: The complete meeting report
+        text: |-
+          Badger Girls Give Reports at Meeting
+
+          Reports by girls attending Badger Girls State at Madison, Joan Sonntag and Michele Brice, were given at the regular meeting of the American Legion Auxiliary held Tuesday evening.
+
+          Mrs. Eleanor Dahm reported on the state convention which she and Mrs. Edward Dallman attended.
+
+          Delegates chosen to attend the fall conference to be held Oct. 3 at Appleton are Mrs. Frances Wisniewski, president, Mrs. Edward Dallman, secretary, Mrs. Ted Pagels, rehabilitation chairman and Mrs. Edward Langer, child welfare chairman. Alternates are Mrs. Fred Lintereur, Mrs. Lawrence Crabb, Mrs. Ray Meineke and Mrs. George Sekadlo.
+
+          It was reported that a subscription to the Two Rivers Reporter will be sent to the Wood Veterans Hospital by the auxiliary.
+
+          Members were reminded of the County Council meeting to be held on Oct. 2 at the Two Rivers Veterans of Foreign Wars clubrooms.
+
+          Mrs. Ade Walters was appointed chairman of the membership drive.
+
+          Card game winners were Mrs. Ted Pagels and Mrs. Walter Kempfert, 500; Mrs. Ray Brouchoud and Mrs. Frank Lodel, sheepshead.
+
+          Members of the luncheon committee were Mrs. Clement Wachtel, chairman, Mrs. Earl Stegeman, Mrs. Harvey Stegeman, Mrs. Arthur Stueck, Mrs. James Van Sleet, Mrs. Ade Walters, Mrs. Richard Walters and Mrs. Joseph Vanderbloeman.
+        detail:
+          label: Read the names in the first paragraph
+          bounds: [1, 132, 276, 136]
+        original: history-originals/page-1029007518.jpg
+      - id: 1982-students
+        kind: Photograph
+        date: Published April 12, 1982
+        title: The ten students Washington High chose for Badger State
+        credit: "Dennis Hernet · Herald-Times-Reporter · April 12, 1982, p. 14 via Newspapers.com"
+        page_url: https://www.newspapers.com/image/291296341/
+        alt: "Four girls stand in front of six boys. In each row the delegates are on the left and the alternates on the right."
+        note: "Brenda Petri and Linda Dax were chosen for Madison. Michael Gagnon, Marc Stevens and Lenny Sleger were chosen for Ripon. At the end of the caption the paper names four groups that helped."
+        width: 1168
+        height: 1620
+        detail:
+          label: Find the five alternates
+          bounds: [21, 738, 759, 161]
+        heading: The caption and Lori Mellberg’s report
+        text: |-
+          Staff photo by Dennis Hernet
+
+          BADGER STATE — Two Rivers Washington High School made its selection of persons to represent the school this summer at Badger Boys and Badger Girls State events. In the front row, from the left, are Badger Girls State delegates Brenda Petri and Linda Dax, and alternates Jenny Blaha and Paula Taddy. Standing in the back row are Badger Boys State delegates Michael Gagnon, Marc Stevens, and Lenny Sleger, and alternates Steve Stoltenow, Peter Boulanger and John Bunke. Robert E. Burns Post 165 of the American Legion and the American Legion Auxiliary sponsor the Badger State Programs in Two Rivers. The Two Rivers Rotary Club contributes to the Badger Boys State and Kiwanis Club Contributes to the Badger Girls State programs.
+
+          Washington representatives selected for Badger State
+
+          By LORI MELLBERG
+
+          TWO RIVERS — Five Two Rivers Washington High School students have been chosen to learn more about our government at Badger State in early June.
+
+          At Badger State, they will learn the principles of democracy through the formation of a fictional state.
+
+          Worthy students will act as politicians and will campaign for choice government positions. A governor, senators, legislators, assemblymen, councilmen and committeemen, who will enforce the laws of the state, will be voted into office.
+
+          parties There are two political each in the boys’ and girls’ states, the parties being named the Federalists and the Nationalists.
+
+          Students who attend the Badger State session will come to understand the problems of public officials, their duties and their functions.
+
+          Ripon College will be the site of the boys’ session.
+
+          Two Rivers boys selected for this session include Mike Gagnon, Lenny Sleger and Marc Stevens. Their respective alternates are John Bunke, Peter Boulanger and Steve Stoltenow.
+
+          Selections were made on the basis of leadership, courage, honor, loyalty and service qualifications. Scholarship wasn’t of paramount importance in being selected, but good students were given special consideration.
+
+          The recipients were chosen by the Badger State sponsor, the American Legion Robert E. Burns Post 165 and the Rotary Club, which is a contributor.
+
+          The University of Wisconsin-Madison will be the site of the Badger girls’ session, set to be held June 6-12.
+
+          Brenda Petri and Linda Dax have been chosen to represent Washington High School at the session, while their alternates are Paula Taddy and Jenny Blaha.
+
+          To be considered for selection, the girls must rank in the upper one-third of their class scholastically throughout their junior year.
+
+          Leadership, character, interest in government, citizenship, good health and physical fitness figure high when choices are made.
+
+          The girls are chosen by the Badger State sponsor, the American Legion, and contributor, the Kiwanis Club.
+        original: history-originals/page-291296341.jpg
+      - id: 1983-byline
+        kind: Newspaper
+        date: April 25, 1983
+        title: John Bunke reports for Washington High School
+        credit: "John Bunke · Herald-Times-Reporter · April 25, 1983, p. 9 via Newspapers.com"
+        page_url: https://www.newspapers.com/image/291497671/
+        alt: "John Bunke’s portrait and name appear to the right of the three-line headline “State youths chosen.” His byline is just below."
+        note: "His name appeared in a list of alternates the year before. In this story he describes how delegates would create a state with its own cities and counties."
+        width: 430
+        height: 1296
+        detail:
+          label: Read Bunke’s opening sentence
+          bounds: [1, 368, 428, 90]
+        heading: John Bunke’s report
+        text: |-
+          State youths chosen
+
+          JOHN BUNKE
+
+          By JOHN BUNKE
+
+          Two Rivers
+
+          Washington High School
+
+          TWO RIVERS — Five Two Rivers Washington High School juniors have been selected as delegates to attend a governmental learning experience at Badger State.
+
+          During the week-long program, students will be grouped into mock cities and counties to form a “51st state.” The students will campaign and hold an election to choose students to fill the governmental offices of the mock state.
+
+          Taking the basic laws and forms of procedure of the state of Wisconsin as their guide, students will institute the documents and carry out all the main functions of state government.
+
+          Badger State is annually sponsored by the American Legion. Two Rivers selections are made by the American Legion and Legion Auxiliary of Robert E. Burns Post 165. The Two Rivers Rotary and Kiwanis Clubs are financial contributors.
+
+          Badger Boys State will be held at Ripon College on June 11-18.
+
+          Two Rivers boys chosen include John Richmond, son of Mr. and Mrs. Claude Richmond; Larry Feest, son of Mr. and Mrs. Larry Feest; and Steve Wachtel, son of Mr. and Mrs. Joseph Wachtel. Alternates are Dave Grumann, son of Mr. and Mrs. Robert Grumann; Jeff Lodl, son of Mr. and Mrs. Howard Lodl; and Keith Johnson, son of Mr. and Mrs. William Johnson.
+
+          The University of Wisconsin-Madison will be the site of Badger Girls State on June 5-11.
+
+          Kristine Schultz, daughter of Mr. and Mrs. Charles Schultz and Julie Koeppel, daughter of Mr. and Mrs. Lester Koeppel, have been chosen as Two Rivers delegates. Their alternates are Julie Buehler, daughter of Mr. and Mrs. Kenneth Buehler, and Angie Dowdy, daughter of Mr. and Mrs. Kenneth Dowdy Sr.
+
+          Badger State selections are made on the basis of leadership, courage, honor, loyalty, scholarship and service qualifications.
+        original: history-originals/page-291497671.jpg
+      - id: 1984-boys
+        kind: Photograph
+        date: Published May 29, 1984
+        title: Two Rivers picks Badger Boys
+        credit: "Dennis Hernet · Herald-Times-Reporter · May 29, 1984, p. 13 via Newspapers.com"
+        page_url: https://www.newspapers.com/image/292152361/
+        alt: "Three students stand against the lockers behind Terry Larsen, seated at left in a striped shirt, and Brian Mott, seated at right in plaid."
+        note: "The standing students are Brian Brashaw, Terry Fiedler and Doug Sauve. The Rotary Club’s delegate, Paul Christoffel, was absent."
+        width: 880
+        height: 1308
+        detail:
+          label: Read who sponsored the seated pair
+          bounds: [3, 1100, 872, 207]
+        heading: The complete caption
+        text: |-
+          Two Rivers picks Badger Boys
+
+          Delegates to the Badger Boys States June 17-23 at Ripon College were selected at Washington High School on the basis of scholastic achievement, leadership, character, and involvement in extracurricular activities. Seated are delegates Terry Larsen, left, son of Mr. and Mrs. Donald Besch, and Brian Mott, son of Mr. and Mrs. Richard Mott, sponsored by Robert E. Burns Post 165 of the American Legion. Standing are, from the left, Brian Brashaw, son of Mr. and Mrs. Gerald Brashaw, Terry Fiedler, son of Mr. and Mrs. Eugene Fiedler, and Doug Sauve, son of Mr. and Mrs. Edwin Sauve, and absent was delegate Paul Christoffel, son of Mr. and Mrs. William Christoffel, sponsored by the Two Rivers Rotary Club.
+
+          Staff photo by Dennis Hernet
+        original: history-originals/page-292152361.jpg
+      - id: 1983-delegates
+        kind: Photograph
+        date: April 25, 1983
+        title: Delegates and alternates for Madison and Ripon
+        credit: "Dennis Hernet, “Delegates” · Herald-Times-Reporter, April 25, 1983, p. 9"
+        page_url: https://www.newspapers.com/image/291497671/
+        alt: "Washington High juniors pose for the school page. The caption names five delegates and five alternates."
+        note: "John Bunke wrote the account next to this photograph. He had appeared in the same school’s list of alternates the previous spring."
+        heading: The complete caption
+        text: |-
+          Staff photo by Dennis Hernet
+
+          DELEGATES — Representatives from Washington High School to the Badger Girls State, from the left, are Kristine Schultz and Julie Koeppel, delegates, and Julie Buehler and Angie Dowdy, alternates. Representatives for Badger Boys State are John Richmond, Larry Feest and Steve Wachtel, delegates, and Dave Grumann, Jeff Lodl and Keith Johnson, alternates.
+        width: 1175
+        height: 793
+        detail:
+          label: Read the names of the delegates and alternates
+          bounds: [0, 690, 1175, 103]
+        original: history-originals/page-291497671.jpg
+      - id: 1962-editor
+        kind: Photograph
+        date: 1962 yearbook
+        title: Joan Sonntag on the Editors page
+        credit: "Washington High School, Two Rivers · Neshotah, 1962, p. 95 · Lester Public Library"
+        page_url: "https://content.mpl.org/digital/api/collection/LPLTR/id/11916/download#page=99"
+        alt: "Yearbook portrait of Joan Sonntag smiling, with her name below the picture."
+        note: "Five portraits fill the Editors page. Page 36 gives Joan’s job as organization editor."
+        width: 269
+        height: 381
+        heading: Under the portrait
+        text: Joan Sonntag
+      - id: 1962-annual-group
+        kind: Photograph
+        date: 1962 yearbook
+        title: M. Brice on the yearbook staff
+        credit: "Washington High School, Two Rivers · Neshotah, 1962, p. 36 · Lester Public Library"
+        page_url: "https://content.mpl.org/digital/api/collection/LPLTR/id/11916/download#page=40"
+        alt: "Nine students stand in two rows. Above the picture, M. Brice is the middle name on the second line."
+        note: "Michele Brice’s senior entry on page 78 lists both the Neshotah News and the annual."
+        width: 554
+        height: 449
+        detail:
+          label: Read the two rows of names above the picture
+          bounds: [8, 5, 534, 52]
+        heading: Annual staff
+        text: |-
+          Row 1: J. Becker, B. Richmond, D. Pawlitzke, J. Suhr.
+          Row 2: K. Virnoche, N. Heili, M. Brice, J. Jirikowic, R. Schmitt.
   - slug: city-manager
     year: 1960
     label: "The city manager joins Post 165"
@@ -3147,6 +3657,44 @@ chapters:
         heading: "The caption on the photograph"
         text: |-
           CITY MANAGER JOINS LEGION — City Manager Robert L. Broucek of Two Rivers, speaker at a joint meeting of the Robert E. Burns Post No. 165 and the Auxiliary at the J. E. Hamilton Community House, Two Rivers, Tuesday night, was presented with a membership card upon his affiliation with the former group. He is a Navy veteran. The presentation was made by Peter J. Beitzel, past president and program chairman. Broucek spoke on the city manager form of government and its advantages in municipal administration. He also told of the city’s vast public works program, including the construction of a sewer river crossing over the West Twin. From left are Walter Czechanski, post commander; Broucek, Beitzel, and Mrs. Walter Czechanski, Auxiliary commander. (Photo by staff photographer.)
+  - slug: kennedy-salute
+    year: 1963
+    updated: "2026-12-29"
+    timeline: true
+    label: A salute for President Kennedy
+    title: Two Rivers gathers in Central Park for President Kennedy
+    intro: "Shortly before noon on November 25, 1963, past commanders of Post 165 raised their rifles in Central Park. Don Ryan gave the eulogy and Lorenz Lueck sounded taps."
+    related: [flag, forest-salute]
+    sources:
+      - id: kennedy-park
+        kind: Photograph
+        date: November 25, 1963
+        title: Post 165 fires a salute in Central Park
+        credit: "Staff photograph, “Two Rivers Pays Respects” · Manitowoc Herald-Times and Two Rivers Reporter, November 26, 1963, p. 14-M"
+        page_url: https://www.newspapers.com/image/1029194533/
+        alt: "A line of men raises rifles at the right. Beyond the flags, the figure on the Soldiers’ Monument rises between bare trees."
+        note: "The page shows two cities. The picture above this one shows the Manitowoc ceremony. In the bottom photograph, the line of rifles is in Two Rivers."
+        detail:
+          label: Find Ryan and Lueck in the caption
+          bounds: [424, 726, 394, 116]
+        heading: The complete caption
+        text: "TWO RIVERS PAYS RESPECTS — With Soldier’s Monument in Two Rivers Central Park in the Background, Robert E. Burns Post 165, American Legion drill team and firing squad, made up mostly of past commanders, fired a salute in memory of the late President John F. Kennedy shortly before noon Monday. A detachment from the United States Coast Guard Lifeboat Station at Two Rivers formed an honor guard. Powder from the salutes blanketed the monument. The eulogy was offered by Don Ryan, commander of the Legion post. Lorenz F. Lueck, Legion post past commander, sounded taps. Police officers also participated. (Photo by staff photographer)"
+        width: 826
+        height: 846
+        original: history-originals/page-1029194533.jpg
+      - id: kennedy-fifty
+        kind: Newspaper
+        date: November 22, 2013
+        title: The Two Rivers salute, fifty years later
+        credit: "“Kennedy,” continued from page A1 · Herald Times Reporter, November 22, 2013, p. A2"
+        page_url: https://www.newspapers.com/image/109240098/
+        alt: "The last paragraph names Robert E. Burns Post No. 165, the monument and the Coast Guard Lifeboat Station."
+        note: "The paragraph above this one describes the courthouse ceremony in Manitowoc. The closing lines take the reader north to Two Rivers."
+        heading: The closing paragraph
+        text: "In Two Rivers, the Robert E. Burns Post No. 165 American Legion drill team and firing squad fired a salute in Kennedy’s memory as its members gathered in Central Park near the soldier’s monument to pay their respects. A detachment from the U.S. Coast Guard Lifeboat Station in Two Rivers formed an honor guard."
+        width: 339
+        height: 411
+        original: history-originals/page-109240098.jpg
   - slug: lakefront
     year: 1965
     timeline: true
@@ -3238,11 +3786,12 @@ chapters:
         text: "Pictured above Eldred Vanderbloemen, left, and James Mezera, have been color guards of the Sons of the American Legion drum and bugle corps since its organization."
   - slug: vietnam
     year: 1966
+    updated: "2026-12-29"
     timeline: true
     label: "An invitation to Vietnam veterans"
     title: "Post 165 invites Vietnam-era veterans to join"
     intro: "In 1966 the Post invited a new generation of veterans to join. Two years later the commander of the Sons wrote about the parents waiting at home."
-    related: [postcard-address, shimulunas-post, sons-planning, forest-salute]
+    related: [postcard-address, shimulunas-post, sons-planning, forest-salute, gail-speech]
     sources:
       - id: vietnam-membership
         kind: Newspaper
@@ -3287,26 +3836,36 @@ chapters:
           Above: The American Legion Post No. 165 of Two Rivers lines the route with flags as a motorcycle escort leads “The Wall That Heals” to the Manitowoc County Expo Center Tuesday in Two Rivers.
       - id: blaha-wisconsin
         kind: Record
-        date: "February 8, 1968"
-        title: "Marine Private Thomas John Blaha"
+        date: February 8, 1968
+        title: Marine Private Thomas John Blaha
         credit: "U.S. National Archives · Defense Casualty Analysis System, Vietnam Conflict Extract, Wisconsin, p. 7, Record Group 330"
         page_url: "https://www.archives.gov/files/research/military/vietnam-war/casualty-lists/wi-alpha.pdf#page=7"
         alt: "Near the foot of the list, the Marine Corps entry for Thomas John Blaha gives Madison, Dane County, as home of record."
-        note: "The 1968 meeting account described Tom Blaha as a former Two Rivers resident. The federal list gives his home of record. The two descriptions answer different questions."
+        note: "The 1968 meeting account described Tom Blaha as a former Two Rivers resident. The federal list gives his home of record. The two descriptions answer different questions. Tom Blaha was born in Two Rivers on January 18, 1949. The Marine Corps listed Madison as his home of record. He had turned 19 just three weeks before he died."
         width: 1560
         height: 1884
-        detail: { label: "Read Blaha’s entry, third from the bottom", bounds: [9, 1356, 530, 81] }
+        detail:
+          label: Read Blaha’s entry, third from the bottom
+          bounds: [9, 1356, 530, 81]
+        heading: Thomas John Blaha’s entry
+        text: "BLAHA THOMAS JOHN    MARINE CORPS    PVT    19490118    MADISON    DANE    19680208    Y"
       - id: brefczynski-wisconsin
         kind: Record
-        date: "February 10, 1968"
-        title: "Army Master Sergeant Edward Joseph Brefczynski"
+        date: February 10, 1968
+        title: Army Master Sergeant Edward Joseph Brefczynski
         credit: "U.S. National Archives · Defense Casualty Analysis System, Vietnam Conflict Extract, Wisconsin, p. 9, Record Group 330"
         page_url: "https://www.archives.gov/files/research/military/vietnam-war/casualty-lists/wi-alpha.pdf#page=9"
         alt: "The Army entry for Edward Joseph Brefczynski spans two lines. It gives Two Rivers, Manitowoc County, as home of record."
-        note: "The Post meeting report called him Ed. The middle name is on a line of its own in this federal list."
+        note: "The Post meeting report called him Ed. The middle name is on a line of its own in this federal list. Ed Brefczynski was born on December 15, 1931. He was 36 when he died in Vietnam. Read down a line for his middle name, Joseph."
         width: 1560
         height: 1884
-        detail: { label: "Read both lines of Brefczynski’s entry", bounds: [9, 802, 425, 103] }
+        detail:
+          label: Read both lines of Brefczynski’s entry
+          bounds: [9, 802, 425, 103]
+        heading: Edward Joseph Brefczynski’s entry
+        text: |-
+          BREFCZYNSKI EDWARD    ARMY    MSG    19311215    TWO RIVERS    MANITOWOC    19680210    Y
+          JOSEPH
       - id: copeskey-senior
         kind: Photograph
         date: "1949"
@@ -3323,6 +3882,222 @@ chapters:
           “Champ”     College Prep.
           Boxing 1, 2, 3, 4; Swimming 3, 4;
           Vice Pres. 4.
+      - id: blaha-brefczynski
+        kind: Photograph
+        date: Published February 15, 1968
+        title: Tom Blaha and Ed Brefczynski on the front page
+        credit: "Manitowoc Herald-Times, February 15, 1968, p. 1 · “Two Rivers Men Are Killed in Vietnam Hostile Action”"
+        page_url: https://www.newspapers.com/image/291606455/
+        alt: "Thomas J. Blaha in a checked shirt on the left. Edward J. Brefczynski in Army uniform on the right."
+        note: "The portraits ran side by side. The story begins with Sfc. for Ed. It later reports his posthumous promotion. The last lines on page one continue on page 2-M, where the paper gives Tom’s birthplace and schools. Spellings in the report are retained."
+        width: 577
+        height: 532
+        heading: Front page and continuation on page 2-M
+        text: |-
+          Two Rivers Men Are Killed
+          in Vietnam Hostile Action
+
+          [Portrait captions, left to right]
+          Thomas J. Blaha
+          Edward J. Brefczynski
+
+          TWO RIVERS — A Two Rivers Army sergeant and a former Two Rivers youth, serving in the U. S. Marine Corps, have been reported killed as the result of hostile action in Vietnam.
+
+          Dead are Sfc. Edward J. Brefczynski, 36, of 1924-28th St., and Pvt. Thomas J. Blaha, 19, of Madison, a former Two Rivers resident.
+
+          Sfc. Brefczynski, a career man in the Army, was the fifth Two Rivers casualty reported in the Vietnam conflict. The two deaths brings to seven the number of Two Rivers residents or former residents killed in the conflict.
+
+          Mortar Attack
+
+          According to a telegram received by Sgt. Brefzynski’s wife, the former Marilyn Gagnon, the sergeant was killed Feb. 10 when hit by a metal fragment while in base camp when the camp came under hostile mortar attack.
+
+          She was also informed that he was promoted to master sergeant post humously.
+
+          Presently serving his second tour of duty in Vietnam, Sgt. Brefczynski was with the Ninth Infantry Division based at Da Nang. He previously served in Vietnam from August, 1965, to July, 1966, with the First Cavalry Division.
+
+          Sgt. Brefczynski was born Dec. 15, 1931, at Manitowoc, a son of Vincent Brefczynski and the late Catherine Szymczyk Brefczynski. He attended Manitowoc schools and enlisted in the U. S. Army in April, 1949. He married the former Marilyn Gagnon Jan. 10, 1953, at St. Luke Catholic Church, Two Rivers.
+
+          Served in Korea
+
+          Sgt. Brefczynski served in the Korean conflict from 1950 to 1951; was stationed in Germany from 1954 to 56; in Okinawa from 1958 to 61; and in France from 1962 to 65. His most recent station was Ft. Steward, Ga., from where he left for his Vietnam assignment on Jan. 17, of this year. Sgt. Brefczynski had 18 months to serve before retiring after 20 years of service.
+
+          Survivors include his wife; father; three daughters, Susan, Lori and Gail, all at home; a son, Steven, at home; four brothers, Alois, Norbert, Walter and Gerald, all of Manitowoc; and three sisters, Mrs. Albert Kopidlansky of Taus, Miss Grace Brefczynski of Manitowoc, and Mrs. Nelson Fite of Milwaukee.
+
+          Military funeral services will be conducted at Two Rivers. Klein and Stangel Inc., Funeral Home will handle arrangements.
+
+          Blaha Death
+
+          Word of Pvt. Blaha’s death was received Wednesday by his father and stepmother, Mr. and Mrs. Otto R. Blaha of 621 Pickford St., Madison.
+
+          The family was visited by a representative of the U. S.
+          (Turn to Page 2-M, Col. 2)
+
+          Two Rivers
+          (Continued from Page 1)
+
+          Marine Corps Wednesday afternoon and received a confirming telegram in the evening.
+
+          According to the telegram, Pvt. Blaha died Feb. 8 after sustaining a gunshot wound in the chest while on an operation near Thua Thein.
+
+          Blaha was born Jan. 18, 1949, at Two Rivers, a son of Otto and the late Mary Ann Pieschel Blaha. His mother died Aug. 6, 1964. He lived most of his life at Stoughton and attended schools there and at West Bend and Madison.
+
+          Blaha enlisted in the U. S. Marines for three years Feb. 14, 1966. He underwent basic training at Camp Pendleton, Calif., and was shipped from there to Vietnam Dec. 16. He had been in Vietnam about six weeks.
+
+          Burial at Two Rivers
+
+          Survivors include his father; stepmother, Rose Marie Blaha; two sisters, Mrs. Jerry (Jeanne) King of Stoughton and Miss Lynnette Blaha of Madison; a brother, David, at home; three stepbrothers, Rick Kaja, with the U. S. Marines at the Marine Recruit Depot at San Diego, Calif., and Randall and Rod, both at home; a stepsister, Rita, at home, and his grandparents, Mr. and Mrs. George Pieschel of Two Rivers.
+
+          Funeral services and burial will be in Two Rivers. Arrangements will be handled by the Deja and Martin Funeral Chapels with details to be announced later.
+        original: history-originals/page-291606455.jpg
+      - id: council-1968
+        kind: Newspaper
+        date: February 20, 1968
+        title: Condolences from the Two Rivers City Council
+        credit: "“Condolences Expressed” · Manitowoc Herald-Times and Two Rivers Reporter, February 20, 1968, p. 2-M"
+        page_url: https://www.newspapers.com/image/291610253/
+        alt: "One column names both families and prints the council’s words of sympathy."
+        note: "The council voted unanimously. The resolutions asked the city clerk to convey the city’s condolences to the two families."
+        width: 310
+        height: 1025
+        detail:
+          label: Read how the council voted
+          bounds: [5, 508, 296, 113]
+        heading: Condolences Expressed
+        text: |-
+          Condolences
+          Expressed
+
+          TWO RIVERS — Condolences have been expressed by the City Council to the families of Edward J. Brefczynski and Thomas J. Blaha, servicemen recently killed in Vietnam.
+
+          M-Sgt. Brefczynski, 36, of 1924-28th St., was killed Feb. 10 when he was hit by a metal fragment when the base camp he was in came under hostile mortar attack.
+
+          Pvt. Thomas J. Blaha of Madison, and a former Two Rivers resident, was killed Feb. 8 from a gunshot wound while on a military operation.
+
+          The condolences to the survivors were expressed in the form of resolutions adopted unanimously by the City Council.
+
+          The resolutions note that “it is fitting that the citizens of Two Rivers do not allow the tragic loss of its courageous men to pass without official notice of their condolences to the surviving families.”
+
+          “Be it resolved,” the resolutions further read, “that the City Clerk memorialize these resolutions to the families of the servicemen in the hope that in some small way, reassurance and knowledge be theirs that their sacrifice in the name of our national honor is shared in sympathy by the City of Two Rivers.”
+        original: history-originals/page-291610253.jpg
+      - id: post-memorial-1968
+        kind: Newspaper
+        date: March 12, 1968
+        title: The Post remembered Ed and Tom
+        credit: "“Gives Support to Sub Museum” · Manitowoc Herald-Times and Two Rivers Reporter, March 12, 1968, p. 2-M"
+        page_url: https://www.newspapers.com/image/291589523/
+        alt: "Near the foot of a report about a submarine museum, a paragraph records memorial services for Ed Brefczynski and Tom Blaha."
+        note: "Read just below the two dates for the Sons’ drum and bugle corps. The men are Ed and Tom in this account of the Post’s March meeting."
+        width: 304
+        height: 924
+        detail:
+          label: Find Ed and Tom near the bottom
+          bounds: [5, 733, 295, 115]
+        heading: The complete meeting report
+        text: |-
+          Gives Support
+          to Sub Museum
+
+          TWO RIVERS — The Robert E. Burns Post No. 165, American Legion, has given its support to the proposed Manitowoc Submarine Museum.
+
+          Post Commander Luke Taddy reported on the museum during the post regular March meeting, urging all veterans organizations to support the project.
+
+          He explained that the museum will include a submarine built at Manitowoc and which will be open to the public. A book outlining the history of each submarine built in Manitowoc also will be a part of the project, Taddy said.
+
+          In other action during its meeting, the post agreed to back Casey Jones, present state vice commander, in his campaign for state commander.
+
+          Taddy informed the membership that the Sons of the American Legion Drum and Bugle Corps will appear June 30 at Reedsville and July 14 at New Holstein.
+
+          Memorial services were held for Ed Brefczynski and Tom Blaha, local and former local residents, respectively, who were killed in Vietnam.
+
+          Carl M. Hartlich was introduced to the post as a new Legion member.
+        original: history-originals/page-291589523.jpg
+      - id: brefczynski-division
+        kind: Record
+        date: February 10, 1968
+        title: Edward Joseph Brefczynski in the 9th Infantry Division list
+        credit: "1966–1970 Vietnam Casualties List, page 12 · U.S. 9th Infantry Division unit history, Fold3, image 676397401"
+        page_url: "https://www.fold3.com/image/676397401/1966-1970-vietnam-casualties-list-page-12-unit-history-us-9th-infantry-division-1907-2004"
+        alt: "An alphabetical list of casualties. Edward Joseph Brefczynski appears between Eugene Breeding Jr. and William Robert Brennan."
+        note: "The division lists the rank as MSG. The Two Rivers report explains why its opening lines give another rank. The family learned of his promotion after he died."
+        detail:
+          label: Read the initials MSG and the date
+          bounds: [239, 1143, 759, 56]
+        heading: The line for Edward
+        text: MSG EDWARD JOSEPH BREFCZYNSKI 16317063 10 FEB 1968
+        original: history-originals/brefczynski-division.jpg
+        width: 1236
+        height: 1600
+      - id: medals-family
+        kind: Photograph
+        date: Published October 10, 1968
+        title: Marilyn Brefczynski and her children receive Ed’s medals
+        credit: "Staff photograph, “Widow Receives Medals” · Manitowoc Herald-Times and Two Rivers Reporter, October 10, 1968, p. M-17"
+        page_url: https://www.newspapers.com/image/293711540/
+        alt: "Lt. Col. John Reeves bends over a medal case. Steven, Gail, Susan, their mother and Lori gather around him."
+        note: "The caption gives the children’s ages and spells the family name several ways. The paper’s February report names Marilyn and records Ed’s posthumous promotion. The Thursday caption says the presentation took place Friday."
+        detail:
+          label: Read the names under the photograph
+          bounds: [438, 1031, 435, 150]
+        heading: The caption as printed
+        text: "WIDOW RECEIVES MEDALS — Medals awarded posthumously to the late Sfc. Edward J. Brefczynski were presented to his widow, Mrs. Brefczynski of 1924-28th St., Two Rivers, Friday by Lt. Col. John Reeves of St. Norbert College, West De Pere. Citations granted the career army man since his death, Feb. 10, near Tan An, Vietnam, were the bronze star, purple heart and the President’s citation. The bronze star was given the sergeant for “gallantry in action in dealing with the enemy force in the Republic of Vietnam.” Also presented to Mrs. Brefzynski were medals previously awarded her husband, including the army commendation medal, army occupation medal, national defense service medal with first oak left cluster, Korean service medal, United Nations service medal, Vietnam campaign ribbon, expert badge with rifle bar, and good conduct medal with two bronze loops. Brefzynski was killed while serving with the Ninth Infantry Division during his second tour of duty in Vietnam. Shown accepting the bronze star from Reeves are Berfzynski’s widow and children, from left, Steven, 10, Gail, 8, Susan, 15, Mrs. Brefzynski, and Lori, 12. (Photo by staff photographer)"
+        width: 877
+        height: 1227
+        original: history-originals/page-293711540.jpg
+      - id: marilyn-family
+        kind: Photograph
+        date: Published November 30, 2014
+        title: Marilyn Gagnon Brefczynski
+        credit: "Portrait with “Brefczynski, Marilyn” · Herald Times Reporter, November 30, 2014, p. A3"
+        page_url: https://www.newspapers.com/image/109215059/
+        alt: "Marilyn Brefczynski wears a necklace and smiles for a studio portrait."
+        note: "The family recalled a dance in Shoto and the wedding at St. Luke’s on January 10, 1953. Their closing message includes the names of all four children in the October 1968 photograph. The portrait itself is undated."
+        heading: The family’s notice
+        text: |-
+          Brefczynski, Marilyn
+
+          Our Mom, Marilyn Brefczynski, passed away Tuesday, November 25, 2014. She was born in Two Rivers, WI on October 8, 1933 to Alice and Herman Gagnon and has two older sisters, Delores and Donna and a younger brother, Herman Jr. She met the love of her life, Edward (Eddie) Brefczynski of Manitowoc, WI at a country dance in Shoto. After a brief courtship, they were married at St. Luke’s Church on January 10, 1953. She and Eddie lived in various locations throughout his military career, always returning to Two Rivers between assignments. After our father died on his second tour of duty in Vietnam in 1968, not only did she raise four children on her own but she also returned to school to earn her degree as a legal secretary working for Atty. Thomas Knab until she retired. Mom had a great love of art, literature, and music. She could cut a mean jitterbug, was a wiz at crossword puzzles, dabbled in water colors, and enjoyed being a member of the Lakeshore Palettiers. We all had many wonderful nights playing cards and games, and in our house she was known as the Scrabble Queen. We have had many laughs with her, lots of wonderful home cooked meals together, and special Christmases.
+          Please join our family on Saturday, December 6, 2014 at Klein & Stangel Funeral Home beginning at 10:00 a.m. for a celebration of our Mom’s life. A service of celebration will then be held at 10:30 a.m.
+          In lieu of flowers, donations will be accepted on behalf of Halifax Health Hospice, 3800 Woodbrair Trail, Port Orange, FL, 32129.
+          We dearly miss your warm, bright spirit....sending you our love, Mom...your children, grandchildren and great grandchildren...Susan & Ralf, Lori & Kevin, Steve & Dawn, Gail, Brandon, Jenna & Caleb, Brianna, Jayce, Rylynn Mae and Kinzley Rae. XOXOXOXO
+          Expressions of sympathy may be sent to the family by visiting www.kleinandstangel.com
+          The family would like to extend a special thank you to the staff at Sunny Ridge Assisted Living Facility and the Halifax Health Hospice in Florida for the wonderful care and companionship given to her.
+        width: 327
+        height: 420
+        original: history-originals/page-109215059.jpg
+      - id: 1966-heads-auxiliary
+        kind: Photograph
+        date: Published November 10, 1966
+        title: Beatrice Hirvela, Auxiliary president
+        credit: "Two Rivers Reporter · Post 165 Veterans Day edition, November 10, 1966, viewer page 11 via Newspapers.com"
+        page_url: https://www.newspapers.com/image/1029161903/
+        alt: "Newspaper portrait of Beatrice Hirvela above the caption “Heads Auxiliary.”"
+        note: "The caption calls her Mrs. Roy Hirvela. The column on the left carries her own first name and her invitation to join the Auxiliary."
+        width: 326
+        height: 695
+        detail:
+          label: Read the portrait caption
+          bounds: [0, 545, 325, 148]
+        heading: The signed column and portrait caption
+        text: |-
+          Auxiliary’s President in Member Plea
+
+          By MRS. BEATRICE HIRVELA
+
+          Auxiliary President
+
+          Greetings on this Veteran’s Day from the president of the American Legion Auxiliary. The day is, of course, a solemn one. It is observed in memory of events that are past and men who have departed. But it is not a day for brooding melancholy. It is instead a day of commemoration. And the only commemoration that is worthy of the events and the men is rededication to the ideals and the principles which have made our nation strong.
+
+          This day and this hour were originally set aside in memory of a moment of peace — a moment when the guns were suddenly stilled and a hush settled over the battlefields of one of the greatest wars of history. Up to that point, we had engaged in no conflict of such vast dimensions beyond our shores. In our innocence, for we were still very young, we thought there could never again be such a conflict. And we called this Armistice Day — the day that ended THE World War.
+
+          We can do nothing about our past mistakes other than regret them and learn from them. But it is certain that if we do not learn from them, we are destined to repeat them. And then the sacrifices of the men we honor today would have been in vain. The greatest tribute we are paying today to those men is that we have learned. We understand that it is necessary for free men to be firm and because of that understanding, there is hope in the world today.
+
+          Veterans Day has greater meaning for our country than at any time since the close of the Korean Conflict. The cause of freedom American servicemen are fighting and dying for in Viet Nam has been questioned by numerically small but highly vocal elements throughout our land. While protest marches and draft card burnings give aid and comfort to our enemies in Red China and North Viet Nam and cause confusion at home, there is every evidence that the American servicemen who are carrying on the fight for us in a foreign land understand the cause and believe in the moral propriety of our course there.
+
+          This “Veterans Day” should be a day of rededication to the cause of freedom American servicemen fought for in all our country’s wars. It should be a day of reaffirmation of our resolute support of our country’s commitment in Viet Nam and for the American servicemen who are carrying on the fight for freedom there.
+
+          Now is the time to join The American Legion Auxiliary.
+
+          HEADS AUXILIARY — President of the Robert E. Burns Post 165, American Legion Auxiliary, is Mrs. Roy Hirvela, long active in veterans activities in the community.
   - slug: december-meeting
     year: 1966
     label: "The Post’s Veterans Day newspaper"
@@ -3392,6 +4167,7 @@ chapters:
           1918    ARMISTICE DAY EDITION    1953
   - slug: sons-convention
     year: 1970
+    updated: "2026-12-29"
     label: "The Sons host their state convention"
     title: "The Sons of the American Legion hold their state convention in Two Rivers"
     intro: "The Sons of the American Legion at Post 165 brought their second annual Wisconsin convention to Two Rivers. Three of the hosts came away with state offices."
@@ -3441,6 +4217,7 @@ chapters:
           Members of the American Legion Auxiliary, under the chairmanship of Mrs. William Dufano, prepared the convention meal.
   - slug: pioneers-rest
     year: 1971
+    updated: "2026-12-29"
     timeline: true
     label: "Gold Star mothers on Memorial Day"
     title: "Gold Star mothers lay the Memorial Day wreath in Two Rivers"
@@ -3486,18 +4263,19 @@ chapters:
           you will find that action and not words is what counts.
       - id: wreath-1977
         kind: Newspaper
-        date: "May 31, 1977"
-        title: "A mother at the monument and her son at the cemetery"
+        date: May 31, 1977
+        title: A mother at the monument and her son at the cemetery
         credit: "Herald-Times-Reporter · May 31, 1977, p. 2 via Newspapers.com"
-        page_url: "https://www.newspapers.com/image/293873477/"
+        page_url: https://www.newspapers.com/image/293873477/
         alt: "In the first column the Post commander welcomes the guests. In the third his mother places a wreath at the monument in Central Park."
-        note: "The opening of “Memorial Day warm, sunny.” Read across the three columns to find Post 165 chaplain Dennis Belz, commander Clarence Shimulunas, parade marshal Luke Taddy and Gold Star mother Mrs. Anton Shimulunas."
+        note: "The opening of “Memorial Day warm, sunny.” Read across the three columns to find Post 165 chaplain Dennis Belz, commander Clarence Shimulunas, parade marshal Luke Taddy and Gold Star mother Mrs. Anton Shimulunas. The paper spells Soldier as “Solider.”"
         width: 888
         height: 466
-        detail: { label: "Read about the wreath", bounds: [603, 109, 282, 138] }
-        heading: "From the third column"
-        text: |-
-          The parade was preceded by the placing of a wreath at the foot of the Union Soldier monument in Central Park by Mrs. Anton Shimulunas, Gold Star Mother.
+        detail:
+          label: Read about the wreath
+          bounds: [603, 109, 282, 138]
+        heading: From the third column
+        text: "The parade was preceded by the placing of a wreath at the foot of the Union Solider monument in Central Park by Mrs. Anton Shimulunas, Gold Star Mother."
       - id: shimulunas-missing
         kind: Newspaper
         date: "World War II · undated clipping"
@@ -3627,6 +4405,408 @@ chapters:
         width: 1400
         height: 934
         detail: { label: "See the tablets beyond the flame", bounds: [64, 245, 1272, 268] }
+      - id: 1978-musicians
+        kind: Photograph
+        date: May 29, 1978
+        title: The two musicians at Pioneers Rest
+        credit: "Herald-Times-Reporter · May 30, 1978, p. 2 via Newspapers.com"
+        page_url: https://www.newspapers.com/image/291540558/
+        alt: "At left Kim Puls plays a brass instrument. Pat Taddy stands beside him in a light jacket with a patterned collar."
+        note: "The newspaper identified both musicians again the following Memorial Day. Kim Puls played taps and Pat Taddy sang the national anthem both years."
+        width: 887
+        height: 809
+        detail:
+          label: Read the musicians’ names
+          bounds: [9, 741, 874, 64]
+        heading: Program participants
+        text: "PROGRAM PARTICIPANTS — Kim Puls, left, sounded “Taps” and Pat Taddy sang the national anthem during Memorial Day services Monday in Pioneers Rest Cemetery, Two Rivers."
+        original: history-originals/page-291540558.jpg
+      - id: 1979-leaders
+        kind: Photograph
+        date: Published May 27, 1979
+        title: The drill squad leader, the chaplain and the parade marshal
+        credit: "Paul Koberstein · Herald-Times-Reporter · May 27, 1979, p. LW-2 via Newspapers.com"
+        page_url: https://www.newspapers.com/image/291890457/
+        alt: "From left, Al Malley and Dennis Belz stand on one side of a stone cross and Luke Taddy stands on the other. All three wear veterans’ caps."
+        note: "The paper ran this portrait on Sunday. Monday’s parade was to start at the J. E. Hamilton Community House and end at Pioneers Rest."
+        width: 1178
+        height: 1228
+        detail:
+          label: Read the names of the three men
+          bounds: [9, 1073, 1164, 150]
+        heading: Memorial Day in Two Rivers
+        text: "MEMORIAL DAY IN TWO RIVERS — Leading Two Rivers’ Memorial Day Parade starting 9 a.m. Monday at the J.E. Hamilton Community House will be, from left, Al Malley, American Legion Drill Squad leader, Dennis Belz, chaplain of the Legion Robert E. Burns Post 165, and Luke Taddy, parade marshal. The parade will end at the city cemetery where a program of music and speeches will be held."
+        original: history-originals/page-291890457.jpg
+      - id: 1980-mothers
+        kind: Photograph
+        date: May 26, 1980
+        title: Mrs. Anton Shimulunas and Eleanor Shavlik in Central Park
+        credit: "Herald-Times-Reporter · May 27, 1980, front page via Newspapers.com"
+        page_url: https://www.newspapers.com/image/291949788/
+        alt: "Mrs. Shimulunas stands at left in a dark coat and Mrs. Shavlik at right in a fringed shawl. The wreath rests between them at the foot of the monument."
+        note: "The two women placed the wreath before the parade in Two Rivers. Read the second column of the caption to find Frances Wisniewski at Pioneers Rest."
+        width: 888
+        height: 848
+        detail:
+          label: Find the third Gold Star mother
+          bounds: [453, 705, 434, 142]
+        heading: A tribute
+        text: "A TRIBUTE — Mrs. Anton Shimulunas, left, and Eleanor Shavlik, are pictured with the wreath they placed at the foot of the Old Soldiers Monument in Central Park Monday. The placing of the wreath, a tribute honoring those who have died for their country, began the Memorial Day activities in Two Rivers. Mrs. Shimulunas and Mrs. Shavlik are both Gold Star Mothers, having lost a son in battle. A third Gold Star Mother, Mrs. Frances Wisniewski, participated in ceremonies held at Pioneer’s Rest Cemetery following the parade."
+        original: history-originals/page-291949788.jpg
+      - id: gail-speech
+        kind: Newspaper
+        date: May 30, 1978
+        title: Gail Brefczynski’s Memorial Day speech at Pioneers Rest
+        credit: "“Greatest memorial dedication,” continued from the front page · Herald-Times-Reporter, May 30, 1978, p. 2"
+        page_url: https://www.newspapers.com/image/291540558/
+        alt: "At the bottom of the first column the reporter introduces the Voice of Democracy winner. The top of the second column gives Gail’s name and the title of her speech."
+        note: "Dennis Belz, the Post chaplain, gave the invocation. Luke Taddy introduced the guests. After Gail’s speech came the Legion salute, taps by Kim Puls and the national anthem sung by Pat Taddy."
+        width: 590
+        height: 975
+        detail:
+          label: Read across to the top of the second column
+          bounds: [296, 87, 293, 150]
+        heading: The report on page two
+        text: |-
+          Greatest
+          (Continued from Page 1)
+
+          Rice remarked. “You will not become educated and knowledgeable about our world of today by waiting for someone else to see that you know but by doing it yourself.”
+
+          Some of today’s problems we should concern ourselves with, Rice enumerated, are the energy problem, runaway inflation, the decrease in the number of Americans exercising their right to vote, the SALT talks, terrorism, human rights, the use of chemicals, pollution of air, water and land, crime, the activities of the CIA and FBI and the promotion of the arts.
+
+          “Meet the challenge,” Rice concluded. “Give your life. Prepare to sacrifice, prepare for hard work, prepare for intelligent understanding.”
+
+          “Don’t leave it all to the government—you and I are the government.”
+
+          The program in the cemetery was opened with an invocation by Dennis Belz, chaplain of Robert E. Burns post 165, American Legion, which planned the observance.
+
+          The introduction of dignitaries was carried out by Luke Taddy, chairman.
+
+          Selections were offered by Washington High School band, under the direction of James Sorensen, and the Municipal Band, under the direction of Andy Kashnig.
+
+          The winner of the Voice of Democracy contest, Miss Gail Brefczynski, gave her winning speech, “My Responsibility to America.” She is the daughter of Mrs. Ed Brefczynski and a senior in WHS.
+
+          The program was concluded with the firing of the Salute to the Dead by the American Legion Firing Squad. “Taps” was played by Kim Puls and the national anthem was sung by Pat Taddy.
+
+          The services were preceded by a parade and the laying of a wreath at the Soldier’s Monument in Central Memorial Park by Frances Wisniewski, Gold Star Mother.
+
+          Marching in the parade were the Color Guard from the Coast Guard Station, the WHS band and flag corps, L.B. Clarke Band, Mishicot Veterans of Foreign Wars Drill Squad, Girl Scouts and Boy Scouts, Cub Scouts, the Municipal Band, Veterans of Foreign Wars Drill Squad and American Legion Drill Squad. Following were cars carrying Rice, H.J. Rath, city manager, City Council members, Gold Star Mothers, Commanders of Veterans of Foreign Wars, American Legion and Disabled American Veterans, and presidents of Veterans of Foreign Wars Auxiliary and American Legion Auxiliary.
+        original: history-originals/page-291540558.jpg
+      - id: wiltgen-marker
+        kind: Record
+        date: February 20, 1949
+        title: A flat granite marker for Sgt. Floyd N. Wiltgen
+        credit: "Office of the Quartermaster General · Application for Headstone or Marker, front · Fold3, image 318915595"
+        page_url: "https://www.fold3.com/image/318915595/wiltgen-floyd-m-page-1-us-headstone-applications-1925-1963"
+        alt: "The box for a flat granite marker is checked. An N appears above the crossed-out initial after Floyd’s first name."
+        note: "Fold3 indexes the form under Floyd M. Wiltgen. The corrected initial above the typing is N. The Army number matches the Wisconsin list and the roster. The application gives March 1940 for enlistment. The Army index has an October 15 entry. The two dates need a service record to explain them. The dates on the form would make Floyd 23. The February 17, 1949, report gives his age as 22."
+        width: 1600
+        height: 1034
+        detail:
+          label: Find the N above the earlier initial
+          bounds: [179, 316, 359, 105]
+        heading: Front of the application
+        text: |-
+          [Green handwriting above form, partly illegible, appears to include “Death” and “filed.” Small initials at upper right uncertain. Numerous green verification checks and underlines. Purple diagonal stamp “FLAT GRANITE”.]
+          ORIGINAL
+          WW II
+          APPLICATION FOR HEADSTONE OR MARKER
+          (Please make out and return in duplicate)
+          CHECK TYPE REQUIRED
+          (See Instructions attached)
+          [ ] UPRIGHT MARBLE HEADSTONE
+          [ ] FLAT MARBLE MARKER
+          [X] FLAT GRANITE MARKER
+          [ ] BRONZE MARKER
+          ENLISTMENT DATE   March 1940
+          DISCHARGE DATE   [horizontal line]
+          SERIAL No.   20646678
+          PENSION No.   [horizontal line]
+          EMBLEM (Check one)
+          [X] CHRISTIAN
+          [ ] HEBREW
+          [ ] NONE
+          NAME (Last, First, Middle Initial)   Wiltgen, Floyd [typed initial struck through, looks like M., unclear under marks. N. written above]
+          STATE   Wisconsin
+          RANK   Sgt.
+          COMPANY   Company “E.”
+          U. S. REGIMENT, STATE ORGANIZATION, AND DIVISION   Army
+          127th Inf. Regt., 32nd Div.
+          DATE OF BIRTH (Month, Day, Year)   Nov. 22, 1919
+          DATE OF DEATH (Month, Day, Year)   Jan 4, 1943
+          NAME OF CEMETERY   Holy Cross Cemetery
+          LOCATION (City and State)   Two Rivers Wisconsin
+          SHIP TO (I CERTIFY THE APPLICANT FOR THIS STONE HAS MADE ARRANGEMENTS WITH ME TO TRANSPORT THE STONE FROM THE FREIGHT STATION TO THE CEMETERY)
+          X Leonard Birr Supt
+          (SIGNATURE OF CONSIGNEE)
+          NEAREST FREIGHT STATION (City and State)   Manitowoc Wisconsin
+          POST OFFICE ADDRESS OF CONSIGNEE   1025-24th St. Two Rivers, Wisconsin
+          DO NOT WRITE HERE
+          FOR VERIFICATION   MAR 3 1949
+          ORDERED   COLUMBUS, MISS. MAR 16 1949
+          B/L   [faint numerals crossing rule, 62[8?]1350]
+          SHIPPED   [no legible ship date]
+          I certify this application is submitted for a stone for the unmarked grave of a veteran.
+          I hereby agree to assume all responsibility for the removal of the stone promptly upon arrival at destination, and properly place it at the decedent’s grave at my expense.
+          Mary B. Wiltgen
+          APPLICANT’S SIGNATURE
+          20 Feb 1949
+          DATE OF APPLICATION
+          ADDRESS (Street, City, State)   1810 East St., Two Rivers, Wisc.
+          OQMG FORM 623
+          REV 6 JUL 48
+          IMPORTANT—Complete Reverse Side
+          16—11453–7   GPO
+        original: history-originals/wiltgen-marker.jpg
+      - id: wiltgen-signed
+        kind: Record
+        date: February 21, 1949
+        title: Holy Cross Cemetery approves the marker
+        credit: "Office of the Quartermaster General · Application for Headstone or Marker, reverse · Fold3, image 318915611"
+        page_url: "https://www.fold3.com/image/318915611/wiltgen-floyd-m-page-2-us-headstone-applications-1925-1963"
+        alt: "Superintendent Leonard Birr’s signature and the handwritten date appear below the cemetery’s permission for the marker."
+        note: "Mary signed the front on Sunday. On Monday, Leonard Birr confirmed that the cemetery would permit the marker. His signature also appears on the front as consignee."
+        width: 1600
+        height: 1044
+        detail:
+          label: Find the cemetery signature and date
+          bounds: [152, 437, 1282, 220]
+        heading: Reverse of the application
+        text: |-
+          I HEREBY CERTIFY that the type headstone or marker requested by the applicant will be permitted at the grave.
+          (Be sure you have noted what type is indicated by applicant on form)
+          Leonard Birr
+          (Signature of superintendent, sexton, or caretaker)
+          Date 21 Feb., 1949
+          16—11453–4
+          Return to: OFFICE OF THE QUARTERMASTER GENERAL,
+          MEMORIAL DIVISION,
+          WASHINGTON 25, D. C.
+          [Show-through from front. No second application.]
+        original: history-originals/wiltgen-signed.jpg
+      - id: wiltgen-reburial
+        kind: Newspaper
+        date: February 17, 1949
+        title: Floyd Wiltgen’s return to Two Rivers
+        credit: "Post 165 scrapbook, photograph 106 · The Two Rivers Reporter, February 17, 1949, p. 2"
+        page_url: https://www.newspapers.com/image/1028128307/
+        alt: "A portrait of Sgt. Floyd N. Wiltgen appears in a notice of plans for services at St. Luke’s Church and Holy Cross Cemetery."
+        note: "The notice names Jacob and Mary Wiltgen as Floyd’s parents. On Thursday the paper had yet to name the veterans who would give the military honors. Saturday’s report names Manitowoc AMVETS."
+        width: 760
+        height: 1619
+        detail:
+          label: Find Jacob and Mary Wiltgen
+          bounds: [36, 1440, 365, 133]
+        heading: The report before the funeral
+        text: |-
+          Sgt. Wiltgen to Be Buried Here; Rites Saturday
+          Military Services at Reburial of World War II Veteran
+
+          The body of Sgt. Floyd N. Wiltgen, a native of this city who was killed in action Jan. 4, 1943 in the southwest Pacific, will be returned to this city for reburial Saturday morning, it was disclosed today.
+
+          Military Rites
+
+          Funeral services for Sgt. Wiltgen will be held at 9:30 a. m. Saturday at the Beduhn funeral home and at 10 a. m. at St. Luke’s Catholic church, with the Rt. Rev. Msgr. C. V. Hugo officiating. Military graveside rites will be conducted at Holy Cross cemetery by a veteran’s group, as yet unnamed.
+
+          [Portrait] Sgt. Floyd N. Wiltgen
+
+          The rosary will be recited at the funeral home at 7:45 p. m. Friday.
+
+          Sgt. Wiltgen, who was 22 years old when he died, was born in this city, the son of Jacob and Mary Wiltgen. He attended schools here and left Two Rivers with Company E, Wisconsin national guard in February, 1941.
+
+          He trained at Camp Livingston, La., and while home on furlough in the summer of 1941, married the former Inez Olson. A son, Floyd, Jr., was born to the couple a day before he died.
+
+          Overseas in 1942
+
+          The soldier was sent overseas early in 1942, and after serving for a short time in Australia, was sent with his unit to New Guinea, scene of some of the bloodiest fighting in the war against Japan. According to the commander of his company there, Sgt. Wiltgen met death as a member of a rifle platoon in an attack on several enemy pill-boxes.
+
+          A list of Sgt. Wiltgen’s survivors will be published tomorrow.
+        original: history-originals/page-1028128307.jpg
+      - id: wiltgen-saturday
+        kind: Newspaper
+        date: February 19, 1949
+        title: Military Rites Held Today for Sgt. Wiltgen
+        credit: "The Two Rivers Reporter, February 19, 1949, p. 2, third column"
+        page_url: https://www.newspapers.com/image/1028128579/
+        alt: "The funeral report names the church and cemetery, the veterans who gave military honors and six pallbearers."
+        note: "The first service was at the Beduhn funeral home at 9:30 that morning. The service at St. Luke’s followed at 10."
+        width: 334
+        height: 524
+        detail:
+          label: Who gave the honors at Holy Cross?
+          bounds: [8, 323, 319, 106]
+        heading: Saturday’s report
+        text: |-
+          Military Rites Held
+          Today for Sgt. Wiltgen
+
+          Military funeral rites were held at 10 a. m. this morning for Sgt. Floyd N. Wiltgen, native of this city, whose body was returned here for reburial from a temporary overseas grave.
+
+          Services were held at 9:30 at the Beduhn funeral home chapel, and at 10 a. m. at Saint Luke’s Catholic church, with the Rt. Rev. Msgr. C. V. Hugo officiating. The Manitowoc chapter of Amvets conducted graveside military rites at Holy Cross cemetery.
+
+          Pallbearers were Roland Nelson, George Gates, Kenneth Hetue  Roman Wisniewski, Alfred Gates and Robert Sebanz.
+        original: history-originals/page-1028128579.jpg
+      - id: wiltgen-1968
+        kind: Photograph
+        date: May 30, 1968
+        title: "Mary Wiltgen and Richard Walters at the Old Soldier Monument"
+        credit: "Staff photograph, “Honor War Dead” · Manitowoc Herald-Times and Two Rivers Reporter, May 31, 1968, p. M-11"
+        page_url: https://www.newspapers.com/image/293574535/
+        alt: "Mary Wiltgen carries a wreath on the arm of parade marshal Richard Walters. Members of the honor guard stand on either side."
+        note: "The drill squads of American Legion Post 165 and Veterans of Foreign Wars Post 1248 formed the honor guard in Central Park. The wreath came before the parade."
+        width: 873
+        height: 1245
+        detail:
+          label: See Mary and the wreath
+          bounds: [202, 333, 496, 717]
+        heading: The complete caption
+        text: "HONOR WAR DEAD — Mrs. Mary Wiltgen, a Gold Star Mother, escorted by Richard Walters, parade marshal, lays a wreath at the foot of the Old Soldier Monument in Two Rivers’ Central Park. Flanking the two are an honor guard formed by drill squads from Robert E. Burns American Legion Post No. 165, and Eleven Gold Star Veterans of Foreign Wars Post No. 1248. The wreath laying in an impressive ceremony at Central Park opened the community’s traditional Memorial Day observance, including a parade and solemn ceremonies at Pioneer’s Rest Cemetery. (Photo by Staff Photographer)"
+        original: history-originals/page-293574535.jpg
+      - id: wiltgen-1970
+        kind: Photograph
+        date: May 30, 1970
+        title: Mary Wiltgen returns to the monument with Orville Messman
+        credit: "Staff photograph, “Places Wreath at Monument” · Manitowoc Herald-Times and Two Rivers Reporter, June 1, 1970, p. T-3"
+        page_url: https://www.newspapers.com/image/293575087/
+        alt: "Mary Wiltgen and Post commander Orville Messman stand between two lines of uniformed men. The soldier atop the monument is visible behind them."
+        note: "Two years after the close view of Mary’s wreath, the photographer stepped far enough back to show the full height of the monument and the Post’s drill team and rifle squad."
+        width: 875
+        height: 913
+        detail:
+          label: Find Mary and Commander Messman
+          bounds: [269, 310, 330, 413]
+        heading: The complete caption
+        text: "PLACES WREATH AT MONUMENT — Mrs. Mary Wiltgen, a Two Rivers Gold Star Mother, placed a wreath at the base of Soldier’s Monument in Central Park, Two Rivers, just before the Memorial Day exercises got underway Saturday morning. At her side as she was escorted to the monument by American Legion Post Commander Orville Messman was the drill team and rifle squad of Robert E. Burns Post 165, American Legion. (Photo by staff photographer)"
+        original: history-originals/page-293575087.jpg
+      - id: wiltgen-roster
+        kind: Record
+        date: World War II · 1939–1945
+        title: Floyd N. Wiltgen in the roster of the dead
+        credit: "U.S. Rosters of World War II Dead · Fold3, page 16252, image 712953171"
+        page_url: "https://www.fold3.com/image/712953171/us-rosters-of-world-war-ii-dead-1939-1945-page-16252-us-rosters-of-world-war-ii-dead-1939-1945"
+        alt: "Typewritten rows of names and service numbers. Sgt. Floyd N. Wiltgen is between William G. Wiltfong and Robert C. Wiltgen."
+        note: "The number 20646678 also appears on the Wisconsin casualty list and on the form Mary Wiltgen signed. The final digit in the next column is separate from the number."
+        detail:
+          label: Check the name, rank and serial number
+          bounds: [425, 409, 631, 53]
+        heading: The line for Floyd
+        text: "6300     WILTGEN FLOYD N     SGT     20646678 1     6911     2 1     1"
+        original: history-originals/wiltgen-roster.jpg
+        width: 1600
+        height: 1165
+      - id: gail-awards
+        kind: Photograph
+        date: Published February 22, 1978
+        title: Gail Brefczynski receives a savings bond
+        credit: "Staff photograph, “Winning Essays” · Herald-Times-Reporter, February 22, 1978, p. 21"
+        page_url: https://www.newspapers.com/image/291539783/
+        alt: "Three Washington High students stand between officers at the VFW clubhouse. Gail is the student on the left."
+        note: "The newspaper names three winners. The caption identifies Post 1248 as the contest sponsor. The May report names Gail as the speaker at the service Post 165 planned. The October 1968 caption names Gail as one of Edward Brefczynski’s four children. In May 1978 the paper names her mother."
+        detail:
+          label: Find Gail beside Jerome Nelson
+          bounds: [177, 102, 213, 286]
+        heading: The complete caption
+        text: "WINNING ESSAYS — Awards were presented Tuesday evening in the Veterans of Foreign Wars Clubhouse in Two Rivers to winners of the “Voice of Democracy” essay contest conducted annually by Post 1248. Winners, all students in Washington High School, with Jerome Nelson, post quartermaster, from left were Gail Brefczynski, Lou Ann Linzmeier and Jill Petri. At right were Norman Hartlich, post commander, and Gertrude Scherer, auxiliary president. The winners received United States Savings Bonds."
+        width: 1191
+        height: 891
+        original: history-originals/page-291539783.jpg
+      - id: karen-awards
+        kind: Photograph
+        date: Published February 21, 1979
+        title: Karen Gagnon, Diane Wachtel and Douglas Berg
+        credit: "Staff photograph, “Awards” · Herald-Times-Reporter, February 21, 1979, p. 2"
+        page_url: https://www.newspapers.com/image/291820172/
+        alt: "The three students stand between the two contest co-chairs. Karen Gagnon is the first student from the left."
+        note: "Karen placed third. The caption prints 1242 for the VFW. The 1978 award photograph and the local record identify the Two Rivers VFW as Post 1248. The number below is as printed."
+        detail:
+          label: Find the students and their places
+          bounds: [612, 850, 530, 134]
+        heading: The complete caption
+        text: "AWARDS — Hilard Halstrom, left, co-chairman of the Voice of Democracy contest sponsored by the Two Rivers Veterans of Foreign Wars Post 1242, and Denise Beyer of the VFW Auxiliary, right, co-chairman, presented savings bonds to the top finishers in the essay contest. The subject was “Why I Care About America.” Contest winners are, from the left, Karen Gagnon, third place; Diane Wachtel, second place, and Douglas Berg, first place."
+        width: 1190
+        height: 988
+        original: history-originals/page-291820172.jpg
+      - id: karen-speech
+        kind: Newspaper
+        date: May 29, 1979
+        title: Karen Gagnon speaks after the Memorial Day parade
+        credit: "“Grassman gives special salute” · Herald-Times-Reporter, May 29, 1979, p. 2"
+        page_url: https://www.newspapers.com/image/291891071/
+        alt: "Two columns of type wrap around a portrait of City Manager James Grassman. The last paragraph names the student speaker and two musicians."
+        note: "The ceremony is dated by the Monday parade and Tuesday issue. The other speakers pictured on this page were at the Manitowoc service."
+        detail:
+          label: Read the closing paragraph
+          bounds: [287, 1008, 304, 210]
+        heading: The Two Rivers report
+        text: |-
+          Grassman gives special salute
+
+          TWO RIVERS — An estimated 1,000 persons lined the streets of Two Rivers for the last Memorial Day Parade of the 1970s, and many attended ceremonies following the parade at the City Cemetery.
+
+          City Manager James R. Grassman, guest speaker for the day, saluted “those we are remembering today — whether they died in war or in peace, but especially those who gave their lives for their country.”
+
+          Grassman recounted his two and one-half years stationed in Okinawa during the Vietnam War, where he became accustomed to a lifestyle considerably below the one in the United States, a lifestyle which servicemen in the past have fought to maintain.
+
+          “Two Rivers has not failed to respond when needed,” he added. “It is recorded that 140 men from Two Rivers served in the Civil War out of a population at that time of only 1,300 people. Four men from the city died in that conflict.
+
+          “In World War One, 11 men from the city gave their lives, while on the home front, workers at Hamilton Company were given a contract to build airplane parts, while the Aluminum Goods Company produced millions of canteens, mess kits and cooking utensils used in the war effort.
+
+          “In World War Two, 25 persons from Two Rivers died out of an estimated 600 from the city who served in the armed forces. Those who remained again made a contribution — like the school children who reportedly collected scrap, and the Veterans of Foreign Wars which mailed a monthly newsletter to area servicemen.
+
+          “Workers at the Aluminum Goods Company again used their skills to supply utensils, airplane fuel tanks and other items. At Hamilton the workers produced aluminum ammunition cases, while the Carron Net Company made camouflage nets and Paragon Electric Company made Marine switch boxes and timers.”
+
+          He mentioned similar roles played during the Korean and Vietnam conflicts.
+
+          Karen Gagnon, a student at Two Rivers Washington High School, told the group “Why I Care About America,” and Pat Taddy sang the “Star Spangled Banner,’ with the Municipal Band. Kim Puls sounded taps.
+        width: 591
+        height: 1219
+        original: history-originals/page-291891071.jpg
+      - id: wreath-1978
+        kind: Photograph
+        date: May 29, 1978
+        title: Frances Wisniewski returns to the monument
+        credit: "“Wreath Offered” · Herald-Times-Reporter, May 30, 1978, front page"
+        page_url: https://www.newspapers.com/image/291540508/
+        alt: "Gold Star mother Frances Wisniewski carries a wreath between lines of men in uniform."
+        note: "The paper ran this picture on the front. On page two the account follows the observance to the cemetery."
+        heading: The complete caption
+        text: "WREATH OFFERED — Frances Wisniewski, Gold Star Mother, escorted by Don Belz, past commander of Robert E. Burns Post 165, American Legion, placed this wreath at the foot of Old Soldiers’ Monument in Central Memorial Park in observance of Memorial Day Monday in Two Rivers."
+        width: 1178
+        height: 946
+        original: history-originals/page-291540508.jpg
+      - id: 1971-wreath
+        kind: Newspaper
+        date: May 31, 1971
+        title: Frances Wisniewski and Luke Taddy at the monument
+        credit: "Staff photograph, “WREATH-LAYING” · Manitowoc Herald-Times and Two Rivers Reporter, June 1, 1971, p. 2-M via Newspapers.com"
+        page_url: https://www.newspapers.com/image/291555248/
+        alt: "Frances Wisniewski carries the wreath toward the stone monument. Luke Taddy walks at her side with a line of veterans and flags behind them."
+        note: "Wisniewski represented the Gold Star Mothers. Her escort, Luke Taddy of the American Legion, was chairman of the observance and marshal of the parade. The caption repeats part of the Post’s name."
+        width: 884
+        height: 893
+        detail:
+          label: Read the two names under the photograph
+          bounds: [8, 753, 876, 138]
+        heading: The caption as printed
+        text: "WREATH-LAYING — Mrs. Frances Wisniewski of Two Rivers represents the Gold Star Mothers as she lays the traditional wreath at the Old Soldier Monument in East Central Park, Two Rivers. Escorting her is Luke Taddy of the American Legion. Taddy was Memorial Day chairman and parade marshal. In the background are units of the Robert E. Burns Post 165 of the Legion and Post 165 of the Legion and Post 1248 of the Veterans of Foreign Wars. (Photo by staff photographer)"
+        original: history-originals/page-291555248.jpg
+      - id: marchers-1970
+        kind: Photograph
+        date: Published June 1, 1970
+        title: James Grumann and Willard Birr salute
+        credit: "Staff photograph, “Marching Companions” · Manitowoc Herald-Times and Two Rivers Reporter, June 1, 1970, p. T-3"
+        page_url: https://www.newspapers.com/image/293575087/
+        alt: "James Grumann, left, and Willard Birr face each other in uniform and salute. A table and folding chairs stand behind them."
+        note: "The newspaper counted 24 consecutive years together in Two Rivers Memorial Day parades. Birr still wore his original World War II Army uniform."
+        width: 582
+        height: 1070
+        detail:
+          label: Read about the two uniforms
+          bounds: [4, 883, 578, 187]
+        heading: Marching Companions
+        text: "MARCHING COMPANIONS — Uniforms are different for James (Jimmy) Grumann, left, and Willard Birr, World War II veterans, but the pair has been participating together in Memorial Day parades at Two Rivers for 24 consecutive years. Birr’s Army uniform is the original Army issue of World War II, while Grumann, an Air Force veteran, has had a number of uniforms because of his reserve status. (Photo by staff photographer)"
+        original: history-originals/page-293575087.jpg
   - slug: vietnam-memorial
     year: 1985
     timeline: true
@@ -3637,6 +4817,7 @@ chapters:
     sources: []
   - slug: armory
     year: 1987
+    updated: "2026-12-29"
     label: "The Armory dance and nursing scholarships"
     title: "A veterans’ dance at the Armory and the Post’s nursing scholarships"
     intro: "At the Two Rivers Armory on May 9, 1987, the Bob Kuether orchestra played for the veterans’ dance. One of the door prizes was a quilt from Mrs. Amos Benninghouse."
@@ -3690,8 +4871,22 @@ chapters:
         heading: "In the back row"
         text: "Stacy Rohrer, American Legion Post 165 Nursing Scholarship"
         page_url: "https://www.newspapers.com/image/1029143897/"
+      - id: storzer-award
+        kind: Newspaper
+        date: June 4, 1981
+        title: Liane Storzer’s name on the scholarship list
+        credit: "John Rooney, “245 graduated at Two Rivers” · Herald-Times-Reporter, June 4, 1981, front page"
+        page_url: https://www.newspapers.com/image/291965572/
+        alt: "The name Liane Storzer is followed by American Legion Robert E. Burns Post 165 Scholarship."
+        note: "The list gives the award by name. The paper specified nursing for Stacy Rohrer six years later. No field is given here for Liane."
+        heading: The surrounding entries
+        text: "Richard Rocheleau, Two Rivers Federation of Labor Scholarship; Liane Storzer, American Legion Robert E. Burns Post 165 Scholarship; Randy Usitalo, Two Rivers Professional Police Association Scholarship; Sharon Wichlacz, Two Rivers/Manitowoc Chamber of Commerce Vocational/Technical Grant;"
+        width: 313
+        height: 214
+        original: history-originals/page-291965572.jpg
   - slug: buddy-poppies
     year: 1987
+    updated: "2026-12-29"
     timeline: true
     label: "Buddy Poppies help veterans"
     title: "How the Buddy Poppy sale helped veterans in town and in hospitals"
@@ -3736,6 +4931,52 @@ chapters:
         note: "The list includes Pick ’n Save, Piggly Wiggly, Kwik Trip, Shoreline Credit Union and Patsy’s Highway 42 Mobil/Nicky’s Good Eats & Treats."
         width: 1250
         height: 286
+      - id: poppy-hat
+        kind: Photograph
+        date: July 23, 1964
+        title: Mrs. Ted Pagels models her prizewinning hat
+        credit: "Staff photograph, “Wins State Award” · Two Rivers Reporter, July 23, 1964, p. M-5"
+        page_url: https://www.newspapers.com/image/1029206405/
+        alt: "Mrs. Ted Pagels wears a broad hat of poppies. Auxiliary president Mrs. Clement Wachtel stands beside her."
+        note: "The newspaper print is dark. The column beside the photograph gives the number of poppies and says where the hat went on display."
+        detail:
+          label: Read the printed caption
+          bounds: [0, 731, 830, 132]
+        heading: The caption and the report alongside
+        text: |-
+          WINS STATE AWARD—Mrs. Ted Pagels of 2206 Adams St., Two Rivers, models the poppy hat she made as the entry of the Robert E. Burns Post 165, American Legion Auxiliary, in the state contest held at the recent convention at Wausau. The Two Rivers auxiliary received third place for its hat. Looking on is Mrs. Clement Wachtel, auxiliary president. (Photo by staff photographer).
+
+          [From the adjacent article]
+          The Robert E. Burns Post 165, American Legion Auxiliary, of Two Rivers was awarded third place in the poppy hat contest conducted at the convention. A hat of over 400 poppies was made by Mrs. Ted Pagels of 2206 Adams St., Two Rivers, as the group’s entry. The hat is now on display in the window of the Two Rivers Reporter.
+        width: 831
+        height: 864
+        original: history-originals/page-1029206405.jpg
+      - id: poppy-vote-2011
+        kind: Record
+        date: May 2, 2011
+        title: Four days of poppy sales approved
+        credit: "Two Rivers City Council proceedings, May 2 · Herald Times Reporter, July 6, 2011, p. A-6"
+        page_url: https://www.newspapers.com/image/293632714/
+        alt: "A request from Post 165, Post 1248 and the VFW Ladies Auxiliary is followed by a voice vote."
+        note: "On the printed page the poppy request comes immediately below the Elks’ Flag Day request. The vote gives permission for May 25 through 28."
+        heading: The vote on May 2
+        text: "Request from American Legion Post 165, VFW Post 1248 and VFW Post 1248 Ladies Auxiliary to conduct annual poppy sales May 25-28. Motion by Koach, seconded by Matthews, to approve. Voice vote, motion carried."
+        width: 634
+        height: 79
+        original: history-originals/page-293632714.jpg
+      - id: parade-invitation-2011
+        kind: Record
+        date: May 16, 2011
+        title: Post 165 invites the council to march
+        credit: "Two Rivers City Council proceedings, May 16 · Herald Times Reporter, July 6, 2011, p. A-6"
+        page_url: https://www.newspapers.com/image/293632714/
+        alt: "The invitation from Robert E. Burns Post gives the parade date, followed by a vote to receive and file it."
+        note: "The second set of minutes on the same page records a different action. Attendance cannot be inferred from the vote."
+        heading: The invitation on May 16
+        text: "Invitation from Robert E. Burns Post of the American Legion, for Council Members to participate in the Memorial Day Parade, May 30, 2011. Motion by Krueger, seconded by Taddy, to receive and file. Voice vote, motion carried."
+        width: 638
+        height: 77
+        original: history-originals/page-293632714.jpg
   - slug: hamilton-firemen
     year: 1988
     label: "Post 165 honors three firefighters"
@@ -3755,8 +4996,152 @@ chapters:
         heading: "The award named in the caption"
         text: "American Legion Community Service Citations"
         page_url: "https://www.newspapers.com/image/1029097417/"
+  - slug: milecki
+    year: 1995
+    updated: "2026-12-29"
+    timeline: true
+    label: Michael Milecki of Washington Street
+    title: Michael Milecki and the line through his name
+    intro: "Post 165 member Michael Milecki appears on two lists of soldiers leaving Hoboken in 1918. A red line crosses his name on one. His mother’s address ties both to Two Rivers."
+    related: [mike-scout, mike-charter, mike-program]
+    sources:
+      - id: milecki-may
+        kind: Record
+        date: May 10, 1918
+        title: A line through Michael’s name
+        credit: "U.S. Army Transport Service, Caserta, Hoboken, line 123 · National Archives, via Fold3"
+        page_url: "https://www.fold3.com/sub-image/621520686/milecki-michael-j-us-army-wwi-transport-service-passenger-lists-1918-1919"
+        alt: "A red line passes through the name, rank and emergency contact on row 123, just below the number 2024311."
+        note: "The same mark crosses several rows. The index lists Michael among the passengers. This sheet alone cannot put him on board."
+        detail:
+          label: Find the red line on row 123
+          bounds: [108, 1051, 741, 101]
+        heading: The crossed-out row
+        text: "123   MILECKI, [number struck out] MICHAEL J.   2024311   PVT   INF   MRS MARY MILECKI   MOTHER   2111 WASHINGTON ST., TWO RIVERS, WIS"
+        original: history-originals/milecki-may.jpg
+        width: 921
+        height: 1600
+      - id: milecki-july
+        kind: Record
+        date: July 26, 1918
+        title: The last man on the Taormina sheet
+        credit: "U.S. Army Transport Service, Taormina, Hoboken, Company B, 49th Infantry, line 260 · National Archives, via Fold3"
+        page_url: "https://www.fold3.com/sub-image/620955627/milecki-michael-j-us-army-wwi-transport-service-passenger-lists-1918-1919"
+        alt: "The final typed line gives Michael’s Army number and his mother’s name. Her street address fills the last column."
+        note: "This sheet gives the same number as the May list. Michael’s row remains intact."
+        detail:
+          label: Read the last line
+          bounds: [65, 1246, 775, 74]
+        heading: Line 260
+        text: "MILECKI, MICHAEL J.   2024311   PVT   49th INF   MRS MARY MILECKI   MOTHER   2111 WASHINGTON STREET, TWO RIVERS, WISCONSIN."
+        original: history-originals/milecki-july.jpg
+        width: 899
+        height: 1600
+      - id: milecki-leave
+        kind: Record
+        date: February 7, 1919
+        title: Leave for Private First Class Milecki
+        credit: "U.S. Army morning reports, Company B, Demonstration Battalion, 3rd Corps School, February 1919, image 3 · National Archives, via Fold3"
+        page_url: "https://www.fold3.com/image/708230943/feb-1919-page-3-us-morning-reports-1912-1939"
+        alt: "A table of numbers fills the left half. Milecki appears after Chester Irvin in the typed remarks on the right."
+        note: "Read to the end of the list for the change in status. The remarks are dated a day after the men went on leave."
+        detail:
+          label: Read down to the time of departure
+          bounds: [838, 222, 707, 266]
+        heading: Michael’s entry and the closing words of the list
+        text: |-
+          Pvt.1/Cl Milecki,Michael (2024311)
+          […]
+          fr Duty to absent with leave since
+          5:00 A.M. Feb.6/19.
+        original: history-originals/milecki-leave.jpg
+        width: 1600
+        height: 532
+      - id: milecki-duty
+        kind: Record
+        date: June 6, 1919
+        title: The second man in Company B
+        credit: "U.S. Army morning reports, AEF Rifle, Pistol and Musketry Competition, June 1919, image 10 · National Archives, via Fold3"
+        page_url: "https://www.fold3.com/image/707971109/jun-1919-page-10-us-morning-reports-1912-1939"
+        alt: "Under the 3rd Corps heading, Company B’s paragraph begins with Bishop, then Milecki. The sentence ends on the line below."
+        note: "Michael’s entry records a duty change. His presence on this sheet does not establish that he competed."
+        detail:
+          label: Find Milecki after Bishop
+          bounds: [213, 1190, 1037, 97]
+        heading: Two lines in the Company B paragraph
+        text: |-
+          Pvt. 1cl Milecki 2024311 Michael
+          fr D to SD.
+        original: history-originals/milecki-duty.jpg
+        width: 1600
+        height: 1710
+      - id: milecki-return
+        kind: Record
+        date: July 5–14, 1919
+        title: The passenger list for the trip home
+        credit: "U.S. Army Transport Service, Prinz Friedrich Wilhelm, Brest to Hoboken, line 114 · National Archives, via Fold3"
+        page_url: "https://www.fold3.com/sub-image/625928097/milecki-michael-j-us-army-wwi-transport-service-passenger-lists-1918-1919"
+        alt: "The typist struck out an earlier number, entered 2024311 and gave Mary Milecki’s address at right."
+        note: "The top of the page gives the ship and both dates. The long red stroke runs down the unit column. It does not cross out Michael’s row."
+        detail:
+          label: Read the correction on line 114
+          bounds: [91, 841, 586, 84]
+        heading: Line 114
+        text: "MILECKI MICHAEL J   [number struck out] 2024311   PVT 1/Cl INF   CO B 49TH INF   MRS MARY MILECKI   MOTHER   2111 WASHINGTON STREET TWO RIVERS WISCONSIN"
+        original: history-originals/milecki-return.jpg
+        width: 730
+        height: 1600
+      - id: milecki-card
+        kind: Record
+        date: April 25, 1942
+        title: Michael signs his name at 47
+        credit: "Selective Service System, fourth registration, Wisconsin, Michael Joseph Milecki, front · National Archives, via Fold3"
+        page_url: "https://www.fold3.com/file/595761374/milecki-michael-joseph-us-wwii-old-mans-draft-registration-cards-1942"
+        alt: "The card gives a birthplace of Two Rivers and the name Hamilton Mfg. Co. A large signature runs along the bottom."
+        note: "The index leaves the employer blank. Read the handwriting on line 8. The house number matches the address on all three passenger lists."
+        detail:
+          label: Read the employer’s name and signature
+          bounds: [170, 741, 1325, 260]
+        heading: Entries on the registration card
+        text: |-
+          U 741
+          Michael Joseph Milecki
+          2111 Washington St. Two Rivers Manitowoc Wis.
+          2111 Washington St. Two Rivers Wis.
+          5863
+          47   4   11   1895   Two Rivers Wis.
+          Mrs. Isabelle Milecki   2111 Wash. St. Two Rivers
+          Hamilton Mfg. Co.
+          Two Rivers Manitowoc Wis.
+          Michael J. Milecki
+        original: history-originals/milecki-card.jpg
+        width: 1600
+        height: 1152
+      - id: milecki-reverse
+        kind: Record
+        date: April 25, 1942
+        title: The registrar dates the card
+        credit: "Selective Service System, Wisconsin Local Board No. 2, Michael Joseph Milecki, reverse · National Archives, via Fold3"
+        page_url: "https://www.fold3.com/file/595761374/milecki-michael-joseph-us-wwii-old-mans-draft-registration-cards-1942"
+        alt: "The registrar’s signature and handwritten date appear above a rectangular stamp for the local board in Two Rivers."
+        note: "The stamp gives the board’s address on Lake Street. Michael lived on Washington Street."
+        heading: Checked boxes, written entries and board stamp
+        text: |-
+          White   5-6   190   Blue   Brown   Light
+          SCAR ON LEFT THUMB
+          Mrs. Fred Reip
+          2   Two Rivers Wis
+          4-25-42
+          LOCAL BOARD NO. 2
+          MANITOWOC COUNTY
+          1415 LAKE STREET
+          TWO RIVERS, WISCONSIN
+        original: history-originals/milecki-reverse.jpg
+        width: 1149
+        height: 1600
   - slug: big-book
     year: 1999
+    updated: "2026-12-29"
     timeline: true
     label: "Pat Day opens the Post scrapbook"
     title: "Pat Day opens the Post scrapbook to a photograph from 1921"
@@ -3923,8 +5308,204 @@ chapters:
         detail: { label: "Read which posts could qualify", bounds: [1157, 1390, 597, 264] }
         heading: Newspaper headline
         text: Historic Picture of Five World War Commanders Is Post Award
+      - id: day-portrait
+        kind: Photograph
+        date: Published March 6, 2012
+        title: Patrick Lynchon Day in his Two Rivers Legion cap
+        credit: "Portrait with “Day, Patrick Lynchon” · Herald Times Reporter, March 6, 2012, p. A-3"
+        page_url: https://www.newspapers.com/image/293418423/
+        alt: "Pat Day wears a dark American Legion cap with 165 at the side and Two Rivers across the front."
+        note: "The cap reads Two Rivers and 165. The obituary names Post 165 twice, for his command and for memorial gifts. A separate paragraph names Post 164 and VFW Post 1248 for the planned funeral honors. Who actually performed them remains open."
+        width: 306
+        height: 419
+        detail:
+          label: Read the number on Day’s cap
+          bounds: [20, 20, 227, 151]
+        heading: Patrick Lynchon Day’s obituary
+        text: |-
+          Day, Patrick Lynchon
+
+          Patrick Lynchon Day, age 92, originally of Two Rivers, died Saturday, March 3, 2012 in McKinney, Texas, where he resided for the last three years near his son, Thomas.
+
+          Patrick was born April 10, 1919, in Camberwell, County of London, England, son of Bridget Lynchon. As an infant he was adopted by Charles and Maude Whipp Day. In 1923 the family immigrated to the United States. Pat attended Roosevelt and Koenig Elementary Schools and Washington High School. He was active in athletics, playing football, basketball and baseball. He played with and coached the Two Rivers Ramblers semi-pro football team and played with the Polar Bears baseball team. Later he was a member of the Oldtimers Baseball group. On June 7, 1941, he married Alice Puls at Grace Congregational Church and they had three children. He worked for Eastman Manufacturing Co., Manitowoc, Streu and Cape Construction Companies and operated Pat’s Bar in Two Rivers. In June of 1941, he was drafted into the U. S. Army and attained the rank of Master Sergeant. He was active in the American Legion, VFW and La Societe des 40 Hommes et 8 Chebaux (40/8). He served as Commander of American Legion Post # 165 for several years, served on the honorary military funeral squad and was appointed to the National Membership and Post Activities Committee of the American Legions in recognition for service to the American Legion. He also received the American Legion Go-Getter Award and the Military Funeral Honors Award.
+
+          Survivors include his daughter and son-in-law: Linda (Paul) Antonie, Dunnellon, Fla.; two sons and daughters-in-law: Patrick (Patricia) Day Jr., Eden Prairie, Minn. and Thomas (Brooke) Day, McKinney, Tex.; three grandchildren: Ryan Collier, Alexis Day and Siler Day, McKinney, Tex.; along with several nephews and nieces. Patrick was preceded in death by his wife of 66 years: Alice Day; sisters: Winifred Hansen and Gladys Sharpley and brother: Charles Day Jr.
+
+          Funeral services will be held at 11:00 a.m. on Friday, March 9, 2012, at Grace Congregational United Church of Christ, 2801 Garfield St., Two Rivers. Officiating at the service will be the Rev. Kim Henning with entombment to follow at Knollwood Chapel Mausoleum, Highway 310, Manitowoc. Military honors will be accorded immediately following the service by members of American Legion Post # 164 and V.F.W. Post # 1248 of Two Rivers.
+
+          The family will greet relatives and friends at Grace Congregational United Church of Christ on Friday morning from 10:00 a.m. until the time of service at 11:00 a.m. There will be no Thursday evening visitation.
+
+          Honorary pallbearers are son-in-law: Paul Antonie; grandson: Siler Day; and nephews: Ronald Hansen, Jerald Hansen, Leonard Hansen and Frederick “Buckey” Sharpley.
+
+          In lieu of flowers, memorials in Patrick’s name may be made to the American Legion Robert Burns Post # 165 of Two Rivers, Meals-on-Wheels of Two Rivers or Grace Congregational U.C.C.
+
+          Deja & Martin Funeral Chapels, 1506 18th St., Two Rivers, is assisting the Day family with funeral arrangements
+        original: history-originals/page-293418423.jpg
+      - id: day-registration
+        kind: Record
+        date: October 16, 1940
+        title: Pat Day signs his draft card at 21
+        credit: "Selective Service, D.S.S. Form 1, front · U.S. WWII Draft Registration Cards, Fold3, image 685601240"
+        page_url: "https://www.fold3.com/image/685601240/day-patrick-lynchon-page-1-us-wwii-draft-registration-cards-1940"
+        alt: "Patrick Lynchon Day’s name, address in Two Rivers and job at Aluminum Goods appear above his signature."
+        note: "His full name, father, birth date and city tie this card to the Post commander. The card gives Croydon, England, as his birthplace. His obituary says Camberwell, County of London. Both give April 10, 1919."
+        detail:
+          label: Find the birth date and birthplace
+          bounds: [352, 288, 1218, 248]
+        heading: Front of the card
+        text: |-
+          SERIAL NUMBER    1355                 ORDER NUMBER    77
+          1. NAME (Print)
+          Patrick [First]   Lynchon [Middle]   Day [Last]
+          2. ADDRESS (Print)
+          2014 - 13th Street [Number and street or R.F.D. number]   Two Rivers [Town]   Manitowoc [County]   Wisconsin [State]
+          3. TELEPHONE
+          [Exchange blank]   4951 [Number]
+          4. AGE IN YEARS   21
+          DATE OF BIRTH   April [Mo.]   10 [Day]   1919 [Yr.]
+          5. PLACE OF BIRTH
+          Croydon [Town or county]
+          England [State or country]
+          6. COUNTRY OF CITIZENSHIP
+          England
+          7. NAME OF PERSON WHO WILL ALWAYS KNOW YOUR ADDRESS
+          Mr. [Mr., Mrs., Miss]   Charles [First]   Thomas [Middle]   Day [Last]
+          8. RELATIONSHIP OF THAT PERSON   Father
+          9. ADDRESS OF THAT PERSON
+          2515 - 16th Street [Number and street or R.F.D. number]   Two Rivers [Town]   Manitowoc [County]   Wisconsin [State]
+          10. EMPLOYER’S NAME   Aluminum Goods Mfg. Co.
+          11. PLACE OF EMPLOYMENT OR BUSINESS
+          1509 - 16th Street [Number and street or R.F.D. number]   Two Rivers [Town]   Manitowoc [County]   Wisconsin [State]
+          I AFFIRM THAT I HAVE VERIFIED ABOVE ANSWERS AND THAT THEY ARE TRUE.
+          [Registrant’s signature]   Patrick L. Day
+          REGISTRATION CARD
+          D. S. S. Form 1
+          (over)     16—17105
+        original: history-originals/day-registration.jpg
+        width: 1600
+        height: 1067
+      - id: day-registration-back
+        kind: Record
+        date: October 16, 1940
+        title: The registrar dates the card in Two Rivers
+        credit: "Selective Service, D.S.S. Form 1, reverse · U.S. WWII Draft Registration Cards, Fold3, image 685601241"
+        page_url: "https://www.fold3.com/image/685601241/day-patrick-lynchon-page-2-us-wwii-draft-registration-cards-1940"
+        alt: "The registrar signed above Ward 7 and the date. The stamp of Local Board No. 2 appears below."
+        note: "Day registered in October 1940. His obituary places his call to Army service in June 1941. These are two different events."
+        detail:
+          label: Read the registration date and board stamp
+          bounds: [53, 830, 968, 633]
+        heading: Reverse of the card
+        text: |-
+          REGISTRAR’S REPORT
+          DESCRIPTION OF REGISTRANT
+          RACE  White [check]   Negro   Oriental   Indian   Filipino
+          HEIGHT (Approx.)  5′11 [no clear second mark]
+          WEIGHT (Approx.)  200
+          EYES  Blue [check]   Gray   Hazel   Brown   Black
+          HAIR  Blonde   Red   Brown [check]   Black   Gray   Bald
+          COMPLEXION  Sallow   Light   Ruddy   Dark   Freckled   Light brown [check]   Dark brown   Black
+          Other obvious physical characteristics that will aid in identification [blank]
+          I certify that my answers are true; that the person registered has read or has had read to him his own answers; that I have witnessed his signature or mark; and that all of his answers of which I have knowledge are true, except as follows:
+          [blank]
+          [Signature of registrar]   Doris Wood [best reading of handwriting]
+          Registrar for [Precinct blank]   7 [Ward]   Two Rivers [City or county]   Wisconsin [State]
+          Date of registration   October 16 1940
+          LOCAL BOARD NO. 2
+          Manitowoc County
+          Two Rivers, Wisconsin
+          (STAMP OF LOCAL BOARD)
+          (The stamp of the Local Board having jurisdiction of the registrant shall be placed in the above space.)
+          16—17105
+        original: history-originals/day-registration-back.jpg
+        width: 1068
+        height: 1600
+      - id: market-flags-2011
+        kind: Newspaper
+        date: June 16, 2011
+        title: Worn flags at the farmers market
+        credit: "Lakeshore Update · Herald Times Reporter, June 16, 2011, p. A-2"
+        page_url: https://www.newspapers.com/image/293384109/
+        alt: "The notice gives the time of the Post’s ceremony and explains what the market would do with later donations."
+        note: "The paper announced a ceremony for Saturday, June 18. The market would also collect worn flags throughout the season."
+        heading: The market notice
+        text: |-
+          Bring worn flags to Two Rivers Farmers Market for disposal
+
+          TWO RIVERS — Worn American, state or military flags may be brought to the Two Rivers Farmers Market on Saturday for proper disposal.
+
+          A military retirement ceremony for flags by the American Legion Post No. 165 is scheduled for 11 a.m.
+
+          Flags also may be dropped off at the farmers market throughout the season and will be stored for the annual retirement event.
+
+          Music on Saturday will be provided by the Accordion Club, and Crystal Siemers Peterman, Manitowoc County’s newly crowned Dairy Princess, will make an appearance.
+        width: 341
+        height: 848
+        original: history-originals/page-293384109.jpg
+      - id: day-salute
+        kind: Photograph
+        date: Published June 14, 2001
+        title: Pat Day salutes beneath three flags
+        credit: "Jim Maentanis, HTR · Charlie Mathews, “Flag Day brings back memories for Army veteran,” Herald Times Reporter, June 14, 2001, p. A1"
+        page_url: https://www.newspapers.com/image/292239862/
+        alt: "Army veteran Pat Day raises his right hand in salute. Three flagpoles rise behind him."
+        note: "The interview appeared one week after Pat and Alice’s sixtieth wedding anniversary. The caption announces an event in Manitowoc for that evening."
+        heading: The photograph and front-page interview
+        text: |-
+          Army veteran Pat Day fought in World War II under the flag of United States. He’ll be taking part in Flag Day ceremonies today at 7 p.m. at the Veterans Memorial in Manitowoc.
+
+          Flag Day brings back memories for Army veteran
+          By CHARLIE MATHEWS
+          Herald Times Reporter
+
+          MANITOWOC — For more than three-and-a-half years, Pat Day and his wife, Alice Day (Puls), didn’t stay in touch via cell phone, or any other type of phone.
+          In fact, from April 1942 to November 1945, the Lakeshore newlyweds didn’t once hear the sound of each other’s voice.
+          But they did have pen and paper, and they’d write each other several times a week, though Alice never knew what base in the “Asiatic Pacific Theater” her U.S. Army husband was stationed at.
+          But Pat, who worked with bombs and bullets in ordnance, was certainly in harm’s way and he lost several brothers-in-arms during World War II.
+          Those comrades will bring a tear to Day’s eyes tonight during Flag Day ceremonies beginning at 7 p.m. at the Veterans Memorial, 18th Street and Revere Drive.
+          The festivities will include participation by numerous veterans units, Boy, Girl and Cub scouts. The Clipper City Chordsmen will join the Manitowoc Marine Band for its first summer concert.
+          In case of rain the celebration will be moved indoors to the Citizen Park recreation building one block north.
+          “In order to keep morale up they tried to get the mail through as fast as possible,” said Day, who celebrated his 60th wedding anniversary last week.
+          “When the mailman came everybody would gather round and some of us would read our letters out loud,” recalled Day, who was a half-world away from his wife in Two Rivers.
+          A Washington High School Class of 1939 graduate, Day was working at Eastman Manufacturing when he was drafted.
+          Milwaukee for induction, different forts in the midwest, then to California before getting on a troop carrier crossing the Pacific Ocean to Guam and the Aleutian Islands.
+          See FLAG, A8
+        width: 1061
+        height: 803
+        original: history-originals/page-292239862.jpg
+      - id: day-interview
+        kind: Newspaper
+        date: June 14, 2001
+        title: Pat Day remembers his friends on Memorial Day
+        credit: "Charlie Mathews, “Flag,” continued from A1 · Herald Times Reporter, June 14, 2001, p. A8"
+        page_url: https://www.newspapers.com/image/292240112/
+        alt: "A single newspaper column recalls letters and packages from home and the flags Day placed in memory of friends."
+        note: "Day belonged to both Post 165 and VFW Post 1248 in Two Rivers. His account also recalls the work of military nurses."
+        detail:
+          label: Read Day’s words about the flags
+          bounds: [0, 784, 403, 144]
+        heading: The continuation on A8
+        text: |-
+          FLAG
+          From A1
+
+          Day remembers that some of his fellow G.I.s got something more than letters in the Armed Forces mailbag.
+          “This one group of Italian guys had very smart mothers,” he said. “They’d send cheese rounds and put wine inside.
+          “At Christmas time, after not drinking any alcohol for quite awhile, that stuff really hit the spot.”
+          Day, a member of American Legion Post 165 and Veterans of Foreign Wars 1248, both in Two Rivers, has great respect for the veterans in all United States service branches.
+          “And the nurses did just as good a job as doctors. There should be more recognition for the nurses corps,” he said.
+          He was never injured seriously, “just a nick or, too, nothing to warrant the purple (heart).”
+          But “when we put our flags out at Memorial Day for our lost friends, tears come down my eyes, I choke up. You know you’re not going to be able to talk with them,” Day said.
+          Born in England, Day came to Two Rivers with his foster parents in 1925. Pat and Alice have two sons and daughter, two grandchildren.
+          None of their three children were in the military. “But anybody that wants to get an excellent education after high school, join the military,” Day said.
+          “With all the different electronics and technology today, military training is among the best.”
+          And, now, military personnel can even communicate with spouses and loved ones with more than just letters.
+        width: 406
+        height: 1384
+        original: history-originals/page-292240112.jpg
   - slug: blue-star
     year: 1999
+    updated: "2026-12-29"
     timeline: true
     label: "Blue Star banners for military families"
     title: "The Post and the Elks bring Blue Star banners to military families"
@@ -4071,11 +5652,12 @@ chapters:
           The Two Rivers Elks/Legion established their Blue Star Banner program in 1999 in order to provide Blue Star Banners to parents and spouses of active duty military personnel and to help revive this American tradition.
   - slug: vets-club
     year: 2017
+    updated: "2026-12-29"
     timeline: true
     label: "A new meeting place after the Vets Club"
     title: "Post 165 plans a move from the Vets Club to the Armory"
     intro: "When the VFW closed the Vets Club to the public, Commander Harlan Sprang said Post 165 would meet at the National Guard Armory in Two Rivers."
-    related: [high-school-invitation]
+    related: [high-school-invitation, day-1997]
     sources:
       - id: club-room
         kind: Photograph
@@ -4170,11 +5752,12 @@ chapters:
     sources: []
   - slug: combined-guard
     year: 2022
+    updated: "2026-12-29"
     timeline: true
     label: "The Memorial Day parade returns"
     title: "Two Rivers brings back the full Memorial Day program"
     intro: "After a two-year interruption, the city and Post 165 brought back the full Memorial Day program. A photograph shows the joint Legion and VFW honor guard."
-    related: [memorial-43-report]
+    related: [memorial-43-report, trail-supper]
     sources:
       - id: guard-invitation
         kind: Correspondence
@@ -4305,6 +5888,110 @@ chapters:
           Legion 165 Honor Guard
           closing Taps & 3 rounds of
           firing of riffles
+      - id: guard-dent
+        kind: Photograph
+        date: Published June 14, 2015
+        title: Wayne Dent salutes at William Ducat’s funeral
+        credit: "Sarah Kloepping, HTR Media · “A Final Salute,” Herald Times Reporter, June 14, 2015, p. 1A"
+        page_url: https://www.newspapers.com/image/109034095/
+        alt: "Wayne Dent salutes in a white glove. Two Rivers, Wisconsin, is stitched in yellow on his cap. Two men behind him hold rifles."
+        note: "The front page names the veteran being buried, William Ducat, and identifies Dent as the man who called commands for the Two Rivers Honor Guard."
+        width: 1464
+        height: 1007
+        detail:
+          label: Read the name of the city on his cap
+          bounds: [776, 0, 570, 257]
+        heading: The front-page caption
+        text: "Wayne Dent, command caller for the Two Rivers Honor Guard, salutes as veteran William Ducat is laid to rest at Holy Cross Forest View Cemetery in Two Rivers."
+        original: history-originals/page-109034095.jpg
+      - id: guard-nine
+        kind: Photograph
+        date: Published June 14, 2015
+        title: The guard at the cemetery
+        credit: "HTR Media · “Salute,” Herald Times Reporter, June 14, 2015, p. 2A"
+        page_url: https://www.newspapers.com/image/109034097/
+        alt: "Nine uniformed veterans stand in a line on the grass among the gravestones. Seven rifles rest on the ground."
+        note: "The photograph ran across the second page. The story below it says the Two Rivers guard tried to have nine to twelve volunteers at each funeral."
+        width: 2128
+        height: 804
+        heading: The caption
+        text: "The Two Rivers Honor Guard currently has nearly 20 members who volunteer to attend military funerals for veterans."
+        original: history-originals/page-109034097.jpg
+      - id: guard-colors
+        kind: Photograph
+        date: Published June 14, 2015
+        title: Six members of the Two Rivers Honor Guard
+        credit: "HTR Media · “Salute,” Herald Times Reporter, June 14, 2015, p. 2A"
+        page_url: https://www.newspapers.com/image/109034097/
+        alt: "Six uniformed veterans stand on the grass at the cemetery. Three hold flags, including the American flag."
+        note: "Post 165 and VFW Post 1248 served together. The caption identifies the group. The front page lists the guard’s members."
+        width: 667
+        height: 419
+        heading: The caption
+        text: "The Two Rivers Honor Guard currently has nearly 20 members who volunteer to attend military funerals for veterans."
+        original: history-originals/page-109034097.jpg
+      - id: guard-roster
+        kind: Newspaper
+        date: June 14, 2015
+        title: The twenty names on the front page
+        credit: "“Two Rivers Honor Guard members” · Herald Times Reporter, June 14, 2015, p. 1A"
+        page_url: https://www.newspapers.com/image/109034095/
+        alt: "The list begins with Don Konop, bugler, and ends with Dale Schultz of the Marine Corps."
+        note: "The accompanying story calls the group “nearly 20.” The list has twenty names. It describes the guard as a whole. The paper does not say everyone served at the same funeral."
+        heading: Two Rivers Honor Guard members
+        text: "Don Konop, bugler and Marine Corps veteran; Chris Taddy, Air Force; Bob Bergeon, U.S. Army; Richard Mott, Army/Air Force; Rick Henrickson, Navy, commander of Post 165; Pete Schultz, Army; Ted Taddy, Army Reserve; Doug Albright, Marine Corps; Muzzy Prust, Army; Dean Hirvela, Navy; Paul Schultz, Navy; Guy Holtz, Army; Gerald Schmidt, Army Reserve; Ronald Gordon, Army; Harlan Sprang, National Guard; Wayne Dent, Army; Henry Sturm, Army; John Langman, Coast Guard; Victor Taddy, Navy Seabees; and Dale Schultz, Marine Corps."
+        width: 366
+        height: 668
+        original: history-originals/page-109034095.jpg
+      - id: guard-flag
+        kind: Photograph
+        date: Published June 14, 2015
+        title: The folded flag
+        credit: "HTR Media · “Salute,” Herald Times Reporter, June 14, 2015, p. 2A"
+        page_url: https://www.newspapers.com/image/109034097/
+        alt: "One man holds the folded flag in white gloves. A second man salutes. Mourners stand close behind them."
+        note: "The paper identifies the city. It gives no names in this caption."
+        heading: The caption
+        text: "The American flag is presented to the next of kin at a military funeral held in Two Rivers."
+        width: 691
+        height: 1023
+        original: history-originals/page-109034097.jpg
+      - id: ducat-portrait
+        kind: Photograph
+        date: Published May 29, 2015
+        title: William J. “Duker” Ducat
+        credit: "Portrait with the obituary of William J. Ducat · Herald Times Reporter, May 29, 2015, p. 3A"
+        page_url: https://www.newspapers.com/image/108213201/
+        alt: "William Ducat smiles for a portrait in glasses and a checked shirt."
+        note: "The obituary describes three years in the Navy, followed by twenty in the Reserves. It does not give a date for the portrait."
+        heading: The family notice
+        text: |-
+          Ducat, William J. “Duker”
+
+          William J. “Duker” Ducat, age 66, of 603 22nd St., Two Rivers, died peacefully early Wednesday morning, May 27, 2015 at his home, with his family at his side.
+          Duker was born in Two Rivers on October 7, 1948, son of the late Willard J. “Duke” and Joyce (Koch) Ducat. He attended St. Mark’s Catholic Grade School, and also served as an altar boy at the church for many years, and was a graduate of Washington High School in Two Rivers. He joined the US Navy in Nov. 1969, serving until honorably discharged in Nov. 1972. He then served twenty years in the Navy Reserves. Duker married Joan E. Duescher on October 15, 1977 at St. Paul’s Lutheran Church of Montpelier. He worked for several years at Mirro Aluminum Co., before working as a truck driver/distributor for G. Heileman Brewery. He then owned & operated “Duker’s Depot” for several years, and retired from Eggers Industries in 2011.
+          Duker was an avid deer hunter; he enjoyed playing horseshoes, dartball, bowling, dancing in his garage, making firewood, and loved all Wisconsin Sports - especially the Milwaukee Brewers. He loved spending time with his family, and was a very caring and loving husband & father who was known as a joyful man, always with a smile on his face. Special thanks to Duker’s brother, Warren and his wife, Gaylynn and her sisters for allowing Duker to become the woodsman he was. He enjoyed cutting down trees, bundling the wood, and selling it in his wood shack. He will be greatly missed by his family and many friends.
+          Survivors include his wife, Joan; one daughter and son-in-law, Vanessa and Christopher Penkala of Sheboygan; one brother and sister-in-law, Warren and Gaylynn Ducat of Two Rivers; five sisters and three brothers-in-law, JoAnn and Allen Horack, New Holstein, Julie Ducat, Two Rivers, Janet and Thomas Bauknecht, Two Rivers, Jeanine Holschbach, Menasha, Jerilyn and Brian Waskow, Two Rivers. He is further survived by five brothers-in-law and six sisters-in-law: Kenneth (Nola) Duescher, Marilyn (Otto) Mueller, and Beverly Duescher, all of Luxemburg, James (Patricia) Duescher, Kewaunee, Rev. Steven (Connie) Duescher, California, Roger (Rose) Duescher, Texas; along with many nieces, nephews, other relatives and friends. In addition to his parents, he was preceded in death by his father-in-law and mother-in-law, Harvey and Alida Duescher, and a brother-in-law, Glenn Duescher.
+          Funeral services will be held at 11:00 a.m. Monday, June 1, 2015 at St. Peter the Fisherman Catholic Church, 3201 Mishicot Rd., Two Rivers. Officiating at the Mass of Christian Burial will be Rev. Maurice Mmegbuadimma, with burial to follow in Holy Cross Cemetery, Two Rivers. Military graveside rites will be accorded by members of the VFW Post #1248 and American Legion Post #165 of Two Rivers.
+          Friends may call at the Deja & Martin Funeral Chapels, 1506 18th St. Two Rivers, from 4:00 until 7:30 p.m. Sunday, May 31, 2015. A parish prayer service will conclude the visitation at the funeral home at 7:30 p.m. Sunday, led by Deacon Paul Gleichner. Visitation will continue at the church Monday morning from 9:30 a.m. until 10:45 a.m.
+          Deja & Martin Funeral Chapels of Two Rivers is assisting the family with funeral arrangements.
+          The Ducat family would like to express their sincere appreciation to Dr. Thomas Saphner and the entire staff of the Vince Lombardi Cancer Care Clinic; and to the caregivers of the Aurora at Home Hospice Assoc. for the compassionate care and kindness extended to Duker and his family. We certainly could not have gotten through this difficult time without their wonderful care.
+        width: 317
+        height: 412
+        original: history-originals/page-108213201.jpg
+      - id: ducat-honors
+        kind: Newspaper
+        date: May 29, 2015
+        title: The two posts named in the funeral plans
+        credit: "William J. Ducat, obituary · Herald Times Reporter, May 29, 2015, p. 3A"
+        page_url: https://www.newspapers.com/image/108213201/
+        alt: "The paragraph gives the date of the planned service and the numbers of the two veterans’ posts."
+        note: "His family announced burial at Holy Cross Cemetery. The June 14 front-page caption says Holy Cross Forest View Cemetery. Neither the announcement nor that caption dates the photograph."
+        heading: The announcement
+        text: "Funeral services will be held at 11:00 a.m. Monday, June 1, 2015 at St. Peter the Fisherman Catholic Church, 3201 Mishicot Rd., Two Rivers. Officiating at the Mass of Christian Burial will be Rev. Maurice Mmegbuadimma, with burial to follow in Holy Cross Cemetery, Two Rivers. Military graveside rites will be accorded by members of the VFW Post #1248 and American Legion Post #165 of Two Rivers."
+        width: 349
+        height: 519
+        original: history-originals/page-108213201.jpg
   - slug: operation-alf
     year: 2023
     timeline: true
@@ -4412,6 +6099,7 @@ chapters:
           Photo submitted by Post 165 Chaplin and Honor Guard Captain Dean Hirvela.
   - slug: service-certificates
     year: 2026
+    updated: "2026-12-29"
     label: "Havlichek and Mott earn service awards"
     title: "Post 165 honors Howard Havlichek for 30 years and Richard Mott for 50"
     intro: "Two photographs in the Wisconsin Legion paper show Post 165 Commander Kurt Carlson recognizing Howard Havlichek and Richard Mott."
@@ -4444,6 +6132,95 @@ chapters:
         heading: "The newspaper caption"
         text: |-
           The Two Rivers American Legion Post 165 recently awarded World War II certificates to Richard Mott and Alfred Debauche. They were presented by Commander Rick Henrickson.
+      - id: carlson-service
+        kind: Photograph
+        date: Published June 7, 2026
+        title: Pamela A. Carlson in uniform
+        credit: "Portrait with “Pamela A. Carlson” · The Sheboygan Press, June 7, 2026, p. 4A"
+        page_url: https://www.newspapers.com/image/1346921198/
+        alt: "Pamela Carlson smiles in uniform in front of an American flag."
+        note: "Carlson served in the Air Force for 22 years. Her obituary says she retired in 2003 as a master sergeant. It gives no date for the portrait."
+        width: 321
+        height: 409
+        heading: The notice beside the portrait
+        text: |-
+          Pamela A. Carlson
+
+          MISHICOT - Pamela A. Carlson, age 63, of Mishicot, passed away on Wednesday, June 3, 2026 at Complete Care in Manitowoc.
+
+          Pam was born April 9, 1963 in Green Bay daughter of Mary Marx and the late Jerry Hendricks. She served in the United States Air Force for 22 years and retired in 2003 as a Master Sergeant. During her time in the service she completed a BS degree from Troy State University in 1997 and later MS from Silver Lake college in 2014. She was employed by the Department of Corrections for seven years until her retirement. On April 8, 2005 she married Kurt Carlson in Manitowoc. He preceded her in death March 30, 2026.
+
+          Pam enjoyed spending her days riding her Harley. She was a member of the Combat Vet Motorcycle Association along with her late husband. She was a member of the American Legion Post 165. She was involved with many veteran related activities. Pam was an active member of The Church of Jesus Christ of Latter-Day Saints. She spent a lot of time with the children in the church.
+
+          Pam is survived by two sons: Travis Toberman, FL and Scott Toberman, TN; four grandchildren: Alana, Ava, Truman, and Hadley; four step children: Tim (Regina) Carlson, Aubrey (Jonathan Rodas) Carlson, Rachael Carlson, and Hannah (Ryan) Campion. Six step grandchildren: Bauer, Cadance, Bryce, Bayleigh, Allie, and Jonovan. ; mother: Mary Van Os, Manitowoc; two sisters and one brother: Laurie (Gary) Lindow, Kohler, Duane (Cathy) Hendricks, Manitowoc, and Joanne (Don) Graff, Two Rivers; nieces, nephews, other relatives, and friends also survive. She is preceded in death by her father: Jerry Hendricks; stepmother: Loreen Hendricks; husband: Kurt Carlson; granddaughter: Holly Toberman.
+
+          A celebration of Pam’s life will be held on Wednesday, June 10, 2026 at 11:00 am at The Lakeshore Life Celebration Center, 3613 Waldo Blvd. Visitation will be from 9:00 am until the time of services at 11:00 am. Burial will follow at the VA Cemetery in King, Wisconsin.
+
+          Expressions of sympathy may be made to the family by visiting www.lakeshorefamilyfuneralhomes.com
+
+          Lakeshore Family Funeral Homes, Reinbold & Pfeffer location, is assisting the family with arrangements.
+
+          [Logo] LAKESHORE FAMILY FUNERAL HOMES
+        original: history-originals/page-1346921198.jpg
+      - id: post-bugle-aug
+        kind: Record
+        date: August/September 2026
+        title: Dorothy E. Ramsey and Pamela Carlson
+        credit: "The Last Bugle · Badger Legionnaire, August/September 2026, p. 14"
+        page_url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/fba36218-fcb5-461d-8dda-abbe9dd53f10/August2026%20Legionnaire%20website.pdf#page=14"
+        alt: "Two names appear below 165 Two Rivers. Dorothy E. Ramsey is first and Pamela Carlson is second."
+        note: "The Wisconsin Legion paper grouped its memorial notices by post. The heading gives both the number and the city."
+        width: 666
+        height: 219
+        heading: The Two Rivers entry
+        text: |-
+          165 Two Rivers
+          Dorothy E. Ramsey   PG
+          Pamela Carlson   P
+      - id: kurt-bugle
+        kind: Record
+        date: June/July 2026
+        title: Kurt Carlson in The Last Bugle
+        credit: The Last Bugle · Badger Legionnaire, June/July 2026, p. 14
+        page_url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/e94daa01-4f23-45d7-837e-a25e38831601/June26%20Legionnaire%20for%20website.pdf#page=14"
+        alt: "Kurt Carlson’s name appears beneath the heading 165 Two Rivers."
+        note: "Kurt Carlson is the only name under Two Rivers in this issue. The next issue lists Pamela Carlson and Dorothy E. Ramsey."
+        width: 666
+        height: 150
+        heading: The Two Rivers entry
+        text: |-
+          165 Two Rivers
+          Kurt Carlson   V
+      - id: carlson-notice
+        kind: Newspaper
+        date: Published June 7, 2026
+        title: Pamela A. Carlson of Mishicot
+        credit: "“Pamela A. Carlson” · The Sheboygan Press, June 7, 2026, p. 4A"
+        page_url: https://www.newspapers.com/image/1346921198/
+        alt: "A small American flag beside the notice, with a portrait of Pamela Carlson in uniform at upper right."
+        note: "The family names her post number. The August and September issue of the Badger Legionnaire prints her name under Two Rivers."
+        heading: The full notice
+        text: |-
+          Pamela A. Carlson
+
+          MISHICOT - Pamela A. Carlson, age 63, of Mishicot, passed away on Wednesday, June 3, 2026 at Complete Care in Manitowoc.
+
+          Pam was born April 9, 1963 in Green Bay daughter of Mary Marx and the late Jerry Hendricks. She served in the United States Air Force for 22 years and retired in 2003 as a Master Sergeant. During her time in the service she completed a BS degree from Troy State University in 1997 and later MS from Silver Lake college in 2014. She was employed by the Department of Corrections for seven years until her retirement. On April 8, 2005 she married Kurt Carlson in Manitowoc. He preceded her in death March 30, 2026.
+
+          Pam enjoyed spending her days riding her Harley. She was a member of the Combat Vet Motorcycle Association along with her late husband. She was a member of the American Legion Post 165. She was involved with many veteran related activities. Pam was an active member of The Church of Jesus Christ of Latter-Day Saints. She spent a lot of time with the children in the church.
+
+          Pam is survived by two sons: Travis Toberman, FL and Scott Toberman, TN; four grandchildren: Alana, Ava, Truman, and Hadley; four step children: Tim (Regina) Carlson, Aubrey (Jonathan Rodas) Carlson, Rachael Carlson, and Hannah (Ryan) Campion. Six step grandchildren: Bauer, Cadance, Bryce, Bayleigh, Allie, and Jonovan. ; mother: Mary Van Os, Manitowoc; two sisters and one brother: Laurie (Gary) Lindow, Kohler, Duane (Cathy) Hendricks, Manitowoc, and Joanne (Don) Graff, Two Rivers; nieces, nephews, other relatives, and friends also survive. She is preceded in death by her father: Jerry Hendricks; stepmother: Loreen Hendricks; husband: Kurt Carlson; granddaughter: Holly Toberman.
+
+          A celebration of Pam’s life will be held on Wednesday, June 10, 2026 at 11:00 am at The Lakeshore Life Celebration Center, 3613 Waldo Blvd. Visitation will be from 9:00 am until the time of services at 11:00 am. Burial will follow at the VA Cemetery in King, Wisconsin.
+
+          Expressions of sympathy may be made to the family by visiting www.lakeshorefamilyfuneralhomes.com
+
+          Lakeshore Family Funeral Homes, Reinbold & Pfeffer location, is assisting the family with arrangements.
+
+          [Logo] LAKESHORE FAMILY FUNERAL HOMES
+        width: 1055
+        height: 1558
+        original: history-originals/page-1346921198.jpg
   - slug: wiesner
     year: 2026
     timeline: true
@@ -4461,3 +6238,162 @@ chapters:
         note: "The plaque reads “National Law Enforcement Officer of the Year.” The presentation took place at the American Legion national convention in Louisville, Kentucky."
         width: 980
         height: 525
+  - slug: last-bugle
+    year: 2026
+    updated: "2026-12-29"
+    timeline: true
+    label: The Last Bugle
+    title: The names under “165 Two Rivers”
+    intro: "A few lines in a Wisconsin newspaper lead back to a local police officer, the man who called commands at the cemetery and a radar operator from the class of 1950."
+    related: [guard-dent, guard-roster, kurt-bugle, post-bugle-aug, carlson-service]
+    sources:
+      - id: bugle-2022-08
+        kind: Record
+        date: August/September 2022
+        title: Pamm O. Disjardin
+        credit: "The Last Bugle · Badger Legionnaire, August/September 2022, p. 14"
+        page_url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/August%20LEGION%20internet%20final.pdf#page=14"
+        alt: "The Wisconsin paper lists Pamm O. Disjardin under 165 Two Rivers."
+        note: "The column ends with the Two Rivers notice. The paper prints Pamm with two m’s."
+        width: 506
+        height: 156
+        heading: The Two Rivers entry
+        text: |-
+          165 Two Rivers
+          Pamm O. Disjardin  V
+      - id: bugle-2023-08
+        kind: Record
+        date: August/September 2023
+        title: John Parma
+        credit: "The Last Bugle · Badger Legionnaire, August/September 2023, p. 14"
+        page_url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/August%20Legionnaire%20Final.pdf#page=14"
+        alt: The Wisconsin paper lists John Parma under 165 Two Rivers.
+        note: "John Parma is the only name between the headings for Two Rivers and Sauk City. His family dates his death to June 25, 2022."
+        width: 666
+        height: 156
+        heading: The Two Rivers entry
+        text: |-
+          165 Two Rivers
+          John Parma  K
+      - id: bugle-2024-02
+        kind: Record
+        date: February/March 2024
+        title: Five names under 165 Two Rivers
+        credit: "The Last Bugle · Badger Legionnaire, February/March 2024, p. 14"
+        page_url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/February%2024.pdf#page=14"
+        alt: "The Wisconsin paper lists Robert A. Mueller, Jim Miller, Dale G. Vanlaarhoven, James Tegelman and Brian E. Powell under 165 Two Rivers."
+        note: "Five names appear between the headings for Two Rivers and Fort Atkinson. There is no letter after Brian E. Powell’s name."
+        width: 666
+        height: 460
+        heading: The Two Rivers entry
+        text: |-
+          165 Two Rivers
+          Robert A. Mueller  V
+          Jim Miller  V
+          Dale G. Vanlaarhoven  K
+          James Tegelman  V
+          Brian E. Powell
+      - id: bugle-2024-08
+        kind: Record
+        date: August/September 2024
+        title: Ken Legreve
+        credit: "The Last Bugle · Badger Legionnaire, August/September 2024, p. 14"
+        page_url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/Aug%202024%20Legionnaire%20Wisconsin.pdf#page=14"
+        alt: The Wisconsin paper lists Ken Legreve under 165 Two Rivers.
+        note: "Ken Legreve’s name appears at the foot of the column for Two Rivers."
+        width: 666
+        height: 156
+        heading: The Two Rivers entry
+        text: |-
+          165 Two Rivers
+          Ken Legreve  V
+      - id: bugle-2024-10
+        kind: Record
+        date: October/November 2024
+        title: Alvin B. Hanson and Kenneth K. Cayemberg
+        credit: "The Last Bugle · Badger Legionnaire, October/November 2024, p. 14"
+        page_url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/8e859d27-77e7-4b8b-9d88-9f671f82689d/Oct24%20Legionnaire%20for%20website.pdf#page=14"
+        alt: "The Wisconsin paper lists Alvin B. Hanson and Kenneth K. Cayemberg under 165 Two Rivers."
+        note: "The letters WWII fall on the next line under Kenneth K. Cayemberg. His family describes his work as a combat engineer in Korea in 1951 and 1952. The accounts disagree."
+        width: 666
+        height: 308
+        heading: The Two Rivers entry
+        text: |-
+          165 Two Rivers
+          Alvin B. Hanson  K
+          Kenneth K. Cayemberg
+                                      WWII
+      - id: bugle-2025-02
+        kind: Record
+        date: February/March 2025
+        title: Arnold Wanek and Arland E. Avery
+        credit: "The Last Bugle · Badger Legionnaire, February/March 2025, p. 14"
+        page_url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/e6ae48d5-1484-4140-8501-c9af3888aafe/2025%20Feb%20Edition.pdf#page=14"
+        alt: "The Wisconsin paper lists Arnold Wanek and Arland E. Avery under 165 Two Rivers."
+        note: "Both names carry a K. Arland Avery’s family recalls four years in the Navy and his graduation from Washington High in 1957. The notice gives no dates of service."
+        width: 666
+        height: 218
+        heading: The Two Rivers entry
+        text: |-
+          165 Two Rivers
+          Arnold Wanek  K
+          Arland E. Avery  K
+      - id: bugle-2025-08
+        kind: Record
+        date: August/September 2025
+        title: Leonide Lemaster
+        credit: "The Last Bugle · Badger Legionnaire, August/September 2025, p. 14"
+        page_url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/2dba4aae-c344-4e63-a98c-b151ee999ed8/Aug2025%20Legionnaire%20Wisconsin.pdf#page=14"
+        alt: "The Wisconsin paper lists Leonide Lemaster under 165 Two Rivers."
+        note: "Leonide Lemaster’s name appears without a service abbreviation. A possible match is Air Force veteran Leonide J. LeMaster of Two Rivers, who died July 10, 2025."
+        width: 666
+        height: 156
+        heading: The Two Rivers entry
+        text: |-
+          165 Two Rivers
+          Leonide Lemaster
+      - id: bugle-2026-02
+        kind: Record
+        date: February/March 2026
+        title: Donald L. Kuchenbecker and Jerry Schubring
+        credit: "The Last Bugle · Badger Legionnaire, February/March 2026, p. 14"
+        page_url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/5a946dbe-7fee-4f26-9232-94ce6684af82/Feb2026%20LEGION.pdf#page=14"
+        alt: "The Wisconsin paper lists Donald L. Kuchenbecker and Jerry Schubring under 165 Two Rivers."
+        note: "Donald L. Kuchenbecker is listed before Jerry Schubring. The notices appeared in 2026. Donald died in November 2025."
+        width: 666
+        height: 232
+        heading: The Two Rivers entry
+        text: |-
+          165 Two Rivers
+          Donald L. Kuchenbecker  V
+          Jerry Schubring  V
+      - id: bugle-2026-04
+        kind: Record
+        date: April/May 2026
+        title: Wayne C. Dent, Wilmer Siebert and Jay Fessler
+        credit: The Last Bugle · Badger Legionnaire, April/May 2026, p. 14
+        page_url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/8d8c0210-6d91-4d82-8eb2-9dcd4ae2c547/April%20Legionnaire%20Final.pdf#page=14"
+        alt: "The Wisconsin paper lists Wayne C. Dent, Wilmer Siebert and Jay Fessler under 165 Two Rivers."
+        note: "Wayne C. Dent appears first. A local newspaper had photographed Wayne calling commands for the honor guard in 2015. Wilmer Siebert’s family places his Army service during the Korean conflict. The paper gives V."
+        width: 666
+        height: 308
+        heading: The Two Rivers entry
+        text: |-
+          165 Two Rivers
+          Wayne C. Dent  K
+          Wilmer Siebert  V
+          Jay Fessler  P
+      - id: bugle-2026-12
+        kind: Record
+        date: December 2026/January 2027
+        title: John R. Becker
+        credit: "The Last Bugle · Badger Legionnaire, December 2026/January 2027, p. 14"
+        page_url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/aeefceb1-f277-418a-ac3a-6346667d0440/December%202026.pdf#page=14"
+        alt: "The Wisconsin paper lists John R. Becker under 165 Two Rivers."
+        note: "John R. Becker appears between the Jefferson and Sauk City entries. The date at the top of the page belongs to the issue. His family gives May 26, 2026, as the day he died."
+        width: 666
+        height: 156
+        heading: The Two Rivers entry
+        text: |-
+          165 Two Rivers
+          John R. Becker  K

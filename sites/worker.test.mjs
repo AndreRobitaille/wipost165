@@ -153,7 +153,9 @@ test('the chronology, collection and individual pages are available without the 
   assert.equal(images.size, records.length * 2);
   const scripts = new Set(index.html.match(/\/assets\/post_history-[\w-]+\.(?:js|css)/g));
   assert.equal(scripts.size, 2);
-  for (const asset of [...images, ...scripts]) {
+  const originals = new Set(index.html.match(/\/assets\/history-originals\/[\w-]+\.jpg/g));
+  assert.ok(originals.size >= 6);
+  for (const asset of [...images, ...scripts, ...originals]) {
     assert.ok(readFileSync(join(root, 'dist/client', asset)).length > 0, asset);
   }
   const stories = Object.keys(templates.pages).filter(path => path.startsWith('/history/') && path !== '/history/explore');

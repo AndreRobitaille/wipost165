@@ -7,3 +7,8 @@
   <cite>Doris Dufano, <a href="https://www.newspapers.com/image/1028042155/">Armistice Day Edition, November 10, 1944</a></cite>
 </blockquote>
 <p class="ph-note"><%= link_to "Read the Auxiliary’s plans and see the turnout", history_explore_path(anchor: "see-auxiliary-turnout"), data: { turbo: false } %></p>
+
+<%= content_tag(single ? :h2 : :h3, "The Sixth District, sixty-four years later", class: "ph-subheading") %>
+<p>In July 2023 the Wisconsin Auxiliary honored Two Rivers Unit 165 at its convention in Rothschild. The <%= render "public_site/history/link", id: "2023-membership", label: "name of the membership award" %> takes a little explaining. The state theme was “Get New and Old Members Excited.” Take the initials, leave out “and” and you have GNOME.</p>
+<p>In June 2024, Unit 165 asked the City Council for <%= render "public_site/history/link", id: "2024-senior-license", label: "a temporary license" %> for the Senior Center’s seventieth anniversary party. The celebration took place in Central Park West in August. In 2026 the Wisconsin Auxiliary named <a href="https://www.amlegionauxwi.org/_files/ugd/8bea47_bb089fdc49a740e9ab75a0fb8c6e618f.pdf#page=4">Linda Lefky of Unit 165</a> for a public relations award.</p>
+<p class="ph-note"><%= link_to "Find the unit on three membership lists", history_explore_path(anchor: "years-2023-auxiliary"), data: { turbo: false } %> or <%= link_to "read about the party in the park", history_explore_path(anchor: "years-2024-senior"), data: { turbo: false } %>.</p>
