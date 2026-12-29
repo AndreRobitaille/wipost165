@@ -3797,7 +3797,7 @@ chapters:
         kind: Newspaper
         date: "November 10, 1966"
         title: "Viet Nam Vets Are Accepted"
-        credit: "Two Rivers Reporter · Nov. 10, 1966, p. 11 via Newspapers.com"
+        credit: "Two Rivers Reporter · Nov. 10, 1966, viewer page 11 via Newspapers.com"
         page_url: "https://www.newspapers.com/image/1029161903/"
         alt: "W. H. Emanuel’s column announces that the American Legion has opened membership to Vietnam veterans."
         note: "Wisconsin department commander W. H. Emanuel explains the national change in eligibility. The invitation to Two Rivers veterans appears in the Post commander’s own column on the same page."
@@ -4109,7 +4109,7 @@ chapters:
         kind: Newspaper
         date: "November 10, 1966"
         title: "What came to the commander’s house"
-        credit: "Clarence Shimulunas · Two Rivers Reporter · November 10, 1966, p. 11 via Newspapers.com"
+        credit: "Clarence Shimulunas · Two Rivers Reporter · November 10, 1966, viewer page 11 via Newspapers.com"
         page_url: "https://www.newspapers.com/image/1029161903/"
         alt: "Clarence Shimulunas in his Post cap beside the opening lines of his Veterans Day column."
         note: "On the left, Shimulunas tells how he chose something to share. On the right, his caption credits Post 165 with preparing the Veterans Day edition for years."
@@ -4322,7 +4322,7 @@ chapters:
         kind: Photograph
         date: "November 10, 1966"
         title: "Clarence Shimulunas in his Post 165 cap"
-        credit: "Two Rivers Reporter · November 10, 1966, p. 11 via Newspapers.com"
+        credit: "Two Rivers Reporter · November 10, 1966, viewer page 11 via Newspapers.com"
         page_url: "https://www.newspapers.com/image/1029161903/"
         alt: "Clarence Shimulunas wears dark glasses and a Legion cap embroidered with the number 165."
         note: "This portrait ran beside the local commander’s message. The 1971 and 1985 reports at the cemetery identify him with Disabled American Veterans."
@@ -6348,6 +6348,20 @@ chapters:
         text: |-
           165 Two Rivers
           Pamm O. Disjardin  V
+      - id: bugle-2023-06
+        kind: Record
+        date: June/July 2023
+        title: Ronald A. Gordon
+        credit: "The Last Bugle · Badger Legionnaire, June/July 2023, p. 14"
+        page_url: "https://www.amlegionauxwi.org/_files/ugd/8bea47_10d60ab978fd4f70a9c1450566791d10.pdf#page=14"
+        alt: The entry for 165 Two Rivers gives Ronald A. Gordon’s name followed by a V.
+        note: "Look in the fourth column, between Jefferson and Fort Atkinson. The key gives Vietnam for V. The entry does not give a date of death."
+        width: 666
+        height: 156
+        heading: The Two Rivers entry
+        text: |-
+          165 Two Rivers
+          Ronald A. Gordon  V
       - id: bugle-2023-08
         kind: Record
         date: August/September 2023

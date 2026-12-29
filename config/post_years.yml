@@ -1287,7 +1287,7 @@ reports:
       - [whsbadger84, Two Rivers picks Badger Boys, "Find Dennis Hernet’s photograph on the right. The caption gives June 17–23 as the dates at Ripon."]
     chapter: boys-state
     stop: [student-lockers, 'Which students did the Post sponsor?']
-    follow: [1992-delegates, 'Where did the Post’s delegates sit in 1992?']
+    follow: [1992-delegates, 'Where did the Post’s delegates stand in 1992?']
     image: 1984-boys
     caption: "Terry Larsen and Brian Mott, seated. Dennis Hernet, Herald-Times-Reporter, May 29, 1984, p. 13."
   - id: 1985-memorial
