@@ -22,7 +22,9 @@ async function check(browser, width, scripts) {
     await page.waitForSelector("#" + id)
     const { y } = await page.locator("#" + id).boundingBox()
     assert.ok(y >= (width < 931 && scripts ? 54 : 0) && y < 180, id + " at " + y)
-    assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width)
+    const [content, available] = await page.evaluate(() =>
+      [document.documentElement.scrollWidth, document.documentElement.clientWidth])
+    assert.equal(content, available)
   }
   const backToLink = async id => {
     await page.goBack()
@@ -75,6 +77,28 @@ async function check(browser, width, scripts) {
     await page.waitForSelector(".ph-no-results")
     await page.locator(".ph-filters button[type=reset]").click()
     await page.waitForSelector("#source-burns")
+
+    // A wide clipping needs a horizontal scrollbar as soon as the reader zooms.
+    // Let ResizeObserver run before checking that the enlargement survived.
+    await page.goto(history + "/last-bugle")
+    await page.waitForSelector("#post-history[data-ready]")
+    await page.getByRole("link", { name: "Ronald A. Gordon", exact: true }).click()
+    const viewer = page.locator(".ph-viewer[open]")
+    const clipping = viewer.locator(".ph-pan img")
+    await clipping.evaluate(image => image.decode())
+    const settledWidth = () => clipping.evaluate(async image => {
+      await new Promise(resolve => requestAnimationFrame(() => requestAnimationFrame(resolve)))
+      return image.width
+    })
+    const fitted = await settledWidth()
+    await viewer.getByRole("button", { name: "Zoom in" }).click()
+    const enlarged = await settledWidth()
+    assert.ok(enlarged > fitted, "Expected Zoom in to increase the fitted width of " + fitted + "px, got " + enlarged + "px")
+    assert.ok(await viewer.getByRole("button", { name: "Zoom out" }).isEnabled())
+    await viewer.getByRole("button", { name: "Fit", exact: true }).click()
+    assert.equal(await settledWidth(), fitted)
+    await page.keyboard.press("Escape")
+    await viewer.waitFor({ state: "hidden" })
   }
   assert.deepEqual(errors, [])
   await page.close()
@@ -82,7 +106,10 @@ async function check(browser, width, scripts) {
 }
 
 async function run() {
-  const browser = await chromium.launch({ executablePath: process.env.CHROME_BIN })
+  // Keep real scrollbar gutters on platforms that reserve space for them.
+  const browser = await chromium.launch({
+    executablePath: process.env.CHROME_BIN, ignoreDefaultArgs: ["--hide-scrollbars"]
+  })
   try {
     for (const width of [320, 390, 960, 1366]) await check(browser, width, true)
     for (const width of [320, 1366]) await check(browser, width, false)

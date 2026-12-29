@@ -239,7 +239,9 @@ class PostHistory extends HTMLElement {
     this.observer = new ResizeObserver(() => {
       if (dialog.open && this.current) this.fit(this.widthMode, this.region)
     })
-    this.observer.observe(this.pan)
+    // Zoom can add scrollbars inside a stationary pane. Only refit when
+    // the pane itself changes size, such as on a phone rotation.
+    this.observer.observe(this.pan, { box: "border-box" })
     this.setupPan()
   }
 
@@ -316,13 +318,13 @@ class PostHistory extends HTMLElement {
     this.widthMode = width
     this.region = region
     const { width: w, height: h } = this.current
-    const available = Math.max(1, this.pan.clientWidth - 24)
-    this.base = Math.min(available / w, Math.max(1, this.pan.clientHeight - 24) / h, 1.5)
+    const available = Math.max(1, this.pan.offsetWidth - 24)
+    this.base = Math.min(available / w, Math.max(1, this.pan.offsetHeight - 24) / h, 1.5)
     this.maximum = Math.max(5, 2 / this.base, available / (w * this.base))
     if (region) {
       // Coordinates refer to the full, unaltered image. Fit restores the whole page.
       const [x, y, rw, rh] = region
-      const scale = Math.min(available / rw, Math.max(1, this.pan.clientHeight - 24) / rh)
+      const scale = Math.min(available / rw, Math.max(1, this.pan.offsetHeight - 24) / rh)
       this.resize(scale / this.base)
       const pane = this.pan.getBoundingClientRect()
       const photo = this.photo.getBoundingClientRect()
