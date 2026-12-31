@@ -1,9 +1,17 @@
 <p>In September 1945 the Post welcomed <%= render "public_site/history/link", id: "eleven-inducted", label: "eleven veterans of World War II" %> into its membership. <%= link_to "John Mezera", single ? history_story_path("service-officer") : "#service-officer" %>, who had served as Post commander in 1928, conducted the program.</p>
 
-<p>The next summer the city and town of Two Rivers planned a reception at the Hamilton Community House for some 600 returning veterans. The <%= render "public_site/history/link", id: "welcome", label: "August 3, 1946, edition of the Two Rivers Reporter" %> announced music by the Hamilton Band and barbershop singing by the Inter-City Quartet. Each veteran was to receive a pocket piece to commemorate the occasion.</p>
+<p>The next summer the city and town of Two Rivers planned a reception at the Hamilton Community House for <%= render "public_site/history/link", id: "welcome", label: "about 600 returning veterans" %>. On August 6, 1946, <a href="https://www.newspapers.com/image/1028143302/">more than 750 came</a>. They filled the banquet room and sat at card tables in the auditorium.</p>
 
-<%= render "public_site/history/figure", id: "handshake-wall", style: "ph-centerpiece", priority: single, eager: single,
+<%= render "public_site/history/figure", id: "welcome-servers", style: "ph-centerpiece", priority: single, eager: single,
+      caption: "Al Malley and Henry Schmeichel, at left, served in World War I. On this night they served supper to veterans of World War II. Reporter Photo, August 7, 1946." %>
+
+<p>Men from the Legion and the Veterans of Foreign Wars helped the Community Club and the city council keep the plates full. They served hot dogs, potatoes, beans, salad, pickles, and radishes. <%= render "public_site/history/link", id: "welcome-table", label: "The guests" %> sang along with the Hamilton Band. One family had two veterans at the party. Gerald La Fave and his son Donald had both served in the Pacific.</p>
+
+<p>Women from <i>The Sojourner</i>, the newsletter for people away in uniform, checked the veterans in. Each veteran received a <%= render "public_site/history/link", id: "welcome-token", label: "pocket piece" %> good for two admissions to the Manitowoc County Fair on August 17. Veterans who missed the party could get theirs at City Hall.</p>
+<p class="ph-note"><%= link_to "See the guests and the ticket for two", history_explore_path(anchor: "see-homecoming-supper"), data: { turbo: false } %></p>
+
+<%= render "public_site/history/figure", id: "handshake-wall", style: "ph-centerpiece",
       caption: "Post commander Clarence “Pat” Culligan, left, shakes hands with state commander Walter A. Rose at the J. E. Hamilton Community House in 1946." %>
 
-<p>Later that year state, district and county officers came to the Community House for the initiation of 32 candidates. The <%= render "public_site/history/link", id: "state-visit-1946", label: "December 7 newspaper caption" %> names all ten men in the photograph.</p>
+<p>Later that year state, district, and county officers came to the Community House for the initiation of 32 candidates. The <%= render "public_site/history/link", id: "state-visit-1946", label: "December 7 newspaper caption" %> names all ten men in the photograph.</p>
 <p class="ph-note"><%= link_to "Find the ten men at the Community House", history_explore_path(anchor: "see-community-house"), data: { turbo: false } %></p>

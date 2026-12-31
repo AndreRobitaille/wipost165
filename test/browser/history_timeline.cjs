@@ -11,6 +11,8 @@ async function check(browser, width, scripts) {
     javaScriptEnabled: scripts, reducedMotion: "reduce"
   })
   page.setDefaultTimeout(8000)
+  // With scripting disabled, Chromium loads the entire picture index up front.
+  if (!scripts) page.setDefaultNavigationTimeout(45000)
   await page.route("**/*", route => {
     const request = route.request()
     if (new URL(request.url()).origin === site.origin && request.method() === "GET") return route.continue()

@@ -758,6 +758,7 @@ html:has(#post-history dialog[open]) { overflow: hidden; }
 /* The names follow the source identifications. The coordinates are measured
    against each entire print, including its mount. Never crop these images. */
 #post-history .px-mount { container-type: inline-size; position: relative; width: 100%; }
+#post-history .px-mount-basketball { max-width: calc(var(--px-print-h) * 1197 / 1002); }
 #post-history .px-mount-city-hall { --photo-ratio: 1.1927; max-width: calc(var(--px-print-h) * 2003 / 2389); }
 #post-history .px-mount-community-house { --photo-ratio: .8231; max-width: calc(var(--px-print-h) * 1611 / 1326); }
 #post-history .px-mount-city-manager { --photo-ratio: .8233; max-width: calc(var(--px-print-h) * 2682 / 2208); }

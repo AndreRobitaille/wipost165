@@ -4,10 +4,11 @@
 chapters:
   - slug: robert-e-burns
     year: 1918
+    updated: "2026-12-31"
     timeline: true
     label: "Robert E. Burns, our namesake"
     title: "Robert E. Burns writes home from France"
-    intro: "Robert E. Burns of Two Rivers served in Company H, 127th Infantry. His daughter’s letter tells how her family remembered the Post named for him."
+    intro: "In 1918 a postcard went from France to Two Rivers. Three years later the Army brought Sgt. Robert E. Burns home to Cold Spring, New York."
     sources:
       - id: burns
         kind: Photograph
@@ -117,6 +118,76 @@ chapters:
 
           First
           World War Casualty
+      - id: burns-register
+        kind: Record
+        date: "October 17, 1918"
+        title: "Robert Burns in the Dijon death register"
+        credit: "Archives départementales de la Côte-d’Or · Dijon, 2 E 239/481, acte 1984, vue 19 · Licence Ouverte 2.0 · Accessed December 31, 2026"
+        page_url: "https://archives.cotedor.fr/v2/ark:/71137/4a2e0a66daaad100bf106ffe359a1306"
+        alt: "Handwritten French record with Burns, Robert E., and 30 ans in the margin. Company H, the 127th Infantry, and his Army number appear in the first five lines."
+        note: "The first lines give the hour of his death on October 9. A few lines below, the clerk recorded the morning of October 17, when the city drew up the entry. Look for the same number, 274475, on his Army burial card."
+        width: 1350
+        height: 935
+        heading: "Opening lines translated from French"
+        text: |-
+          On October 9, 1918, at eleven at night, Robert E. Burns, aged thirty, an American sergeant in Company H of the 127th Infantry Regiment, service number 274475, place of birth New York, with no further particulars, died at Hospital 17, Boulevard Voltaire.
+
+          Drawn up on October 17, 1918, at eight in the morning […]
+      - id: burns-burial
+        kind: Record
+        date: "October 10, 1918"
+        title: "Robert E. Burns’s first grave in France"
+        credit: "U.S. Army Graves Registration Service · Burial card 55063, front · National Archives, RG 92, NAID 108997715, image 312"
+        page_url: "https://catalog.archives.gov/medialz/dc-metro/rg-092/6943087/013/6943087-013-0312.jpg"
+        alt: "The Army card names Sgt. Robert E. Burns at the top. His grave number, 58, appears on the left and the cemetery number, 14, on the right."
+        note: "A cross marked his grave in Dijon. The Army listed his sister in Cold Springs, New York. On the back, the clerk typed “Cold Spring.”"
+        width: 2404
+        height: 1506
+        heading: "Entries on the front"
+        text: |-
+          55063     BURNS     274475     Robert E.     319
+          Sgt.     Co. H. 127th Inf.     DWRIA     10/9/18
+          Date of Burial     10/10/18
+          Grave #58, Amer. Exten. Enlisted Plot.
+          French Civil Cty. Des Pejoces, Dijon, Cote D’Or.
+          Cemetery Commune     No. 14
+          Mrs. M.V. Rogee (Sister)
+          Cold Springs, N.Y.
+          Notified Emergency Address     12/27/18
+          Photograph No.     D-19756
+          Cross     Yes
+          Ident. Tags     Buried with body     Yes
+      - id: burns-return
+        kind: Record
+        date: "May 25, 1921"
+        title: "The day Robert E. Burns came home to Cold Spring"
+        credit: "U.S. Army Graves Registration Service · Burial card 55063, reverse · National Archives, RG 92, NAID 108997715, image 313"
+        page_url: "https://catalog.archives.gov/medialz/dc-metro/rg-092/6943087/013/6943087-013-0313.jpg"
+        alt: "The back of Burns’s burial card traces his return aboard the Wheaton. The line for receipt in Cold Spring reads May 25, 1921."
+        note: "Look for the word “Above.” It points back to Mrs. Margaret Lahey, who received his remains in Cold Spring. The space for a reburial in U.S. custody is blank."
+        width: 2404
+        height: 1506
+        heading: "Entries on the back"
+        text: |-
+          REMOVAL PROJECT INFORMATION
+          Body disinterred     2-14-21
+          Arrived at (European port)     Bordeaux     3-5-21
+          Shipped to (U.S. port)     Hoboken     4-30-21     Wheaton
+          Arrived at (U.S. port)     Hoboken     5-18-21
+          Shipped (date)     5-25-21     to (consignee)     Mrs.Margaret Lahey,
+          Cold Spring,NY
+          Received at Destination (date)     5-25-21     by     Above.
+      - id: burns-dijon
+        kind: Photograph
+        date: "May 30, 1919"
+        title: "Flags at the cemetery where Robert Burns was buried in France"
+        credit: "J. Zimmerman, U.S. Army Signal Corps · National Archives, 111-SC-157921, NAID 313160875"
+        page_url: "https://catalog.archives.gov/id/313160875"
+        alt: "Small American flags stand beside rows of white crosses hung with wreaths. A sign on the left reads No. 14, Dijon."
+        note: "Look for 14 on the sign, then find the same number at the right of Burns’s burial card. It identifies the cemetery. We can’t pick out his own cross in this view."
+        width: 2700
+        height: 2130
+        detail: { label: "Read the cemetery sign", bounds: [235, 1030, 390, 295] }
   - slug: early-years
     year: 1920
     timeline: true
@@ -328,6 +399,7 @@ chapters:
           E. Ellingboe, Historian.
   - slug: memorial-drive
     year: 1928
+    updated: "2026-12-31"
     timeline: true
     label: "How Memorial Drive got its name"
     title: "How the elms gave Memorial Drive its name"
@@ -532,13 +604,51 @@ chapters:
         heading: "The last sentence"
         text: |-
           Currently, only three of the large trees remain near Two Rivers.
+      - id: drive-reconsider
+        kind: Newspaper
+        date: "November 21, 1928"
+        title: "County Board Reconsiders Connell Name"
+        credit: "The Two Rivers Reporter and Chronicle, p. 1 via Newspapers.com"
+        page_url: "https://www.newspapers.com/image/1028034127/"
+        alt: "The front-page account names Lorenz Lueck and Lyman Fischer. The last paragraph describes the vote to reconsider."
+        note: "The headline across the full page announced a Legion victory. The report in the right-hand column says the supervisors sent the Connell Drive resolution back for reconsideration."
+        width: 383
+        height: 1755
+        detail: { label: "Read the motion that passed", bounds: [0, 1635, 383, 120] }
+        heading: "The appeal and the vote"
+        text: |-
+          As the result of a protest made by Lorenz Lueck, commander of the Two Rivers post of the American Legion, and Lyman Fischer, district attorney-elect and former post commander here, the Manitowoc county board this morning voted to reconsider the resolution adopted yesterday giving the name of Connell drive to the super-highway between Manitowoc and Two Rivers.
+
+          The Legion leaders, while eulogizing the late Joseph Connell, highway commissioner, in whose honor the name was bestowed yesterday, declared that the Legion post had planted a memorial avenue of trees along the highway, and believed that American Legion Memorial drive would be a more fitting name.
+
+          […]
+
+          Mr. Fischer recalled the beginnings of the Memorial drive project at the time he was post commander. He said that Mr. Connell had promised help with highway trucks in hauling dirt and labor, but that he had died before this aid was given, and the Legion had been forced to carry on the work unaided, at an added cost of $500.
+
+          […]
+
+          After the discussion a motion was made to reconsider, and when that had passed, the original resolution was referred back for reconsideration.
+      - id: drive-editorial
+        kind: Newspaper
+        date: "November 22, 1928"
+        title: "The paper asks for a formal name"
+        credit: "“Memorial Drive,” editorial · The Two Rivers Reporter and Chronicle, p. 5 via Newspapers.com"
+        page_url: "https://www.newspapers.com/image/1028034271/"
+        alt: "An editorial supports the Legion’s appeal and suggests honoring Joseph Connell with a different road."
+        note: "One day after the headline announcing a victory, the editors still hoped the board would give the road the name American Legion Memorial Drive before the session ended."
+        width: 558
+        height: 1185
+        detail: { label: "Read the editors’ request", bounds: [0, 955, 558, 230] }
+        heading: "Last paragraph"
+        text: |-
+          It is to be hoped that the county board, before this session ends, will select another road that may be distinguished by bearing the name of Mr. Connell in honorary remembrance, and will also formally and officially designate the Manitowoc-Two Rivers road the American Legion Memorial Drive.
   - slug: drill-team
     year: 1930
-    updated: "2026-12-29"
+    updated: "2026-12-31"
     timeline: true
     label: "Three state titles for the drill team"
     title: "The Post’s drill team wins three straight state titles"
-    intro: "The Two Rivers team won three straight state titles at Wausau, Kenosha and Sheboygan. Photographs show the men on parade and in formation."
+    intro: "The Two Rivers team won three straight state titles at Wausau, Kenosha, and Sheboygan. Photographs show the men on parade and in formation."
     related: [flag, flag-caption, clayton-owen, richard-walters, gonia-1958, forest-salute]
     sources:
       - id: drill-team
@@ -592,7 +702,7 @@ chapters:
         title: "The Post 165 drill team"
         credit: "Braun Studio"
         alt: "The men stand and kneel in two ranks outside a stone building, flags and drum in the center."
-        note: "The Milwaukee Journal reproduced the photograph on September 23, 1934. The print in the scrapbook includes the studio credit in the lower right corner."
+        note: "The Milwaukee Journal reproduced the photograph on September 23, 1934. The studio credit is in the lower right corner. The University of Wisconsin lists 1936 for another print of this photograph. The newspaper shows it was already in circulation two years earlier."
         width: 1722
         height: 1365
       - id: journal-drill
@@ -820,11 +930,11 @@ chapters:
           Anderley was employed at the Hamilton Manufacturing Company and was granted permission to have the two gavels made and finished there.
   - slug: snow-festival
     year: 1938
-    updated: "2026-12-29"
+    updated: "2026-12-31"
     timeline: true
     label: "July snowball fights at the Snow Festival"
     title: "July snowball fights at the Post’s Snow Festival"
-    intro: "Post 165 brought snow to Walsh Field in July. Local photographers recorded the drum corps, the crowds and a snowball fight under the lights."
+    intro: "Post 165 brought snow to Walsh Field in July. Local photographers recorded the drum corps, the crowds, and a snowball fight under the lights."
     sources:
       - id: snow
         kind: Program
@@ -1107,6 +1217,196 @@ chapters:
         heading: "Manitowoc’s team in 1958"
         text: "The invaders were attired in heavy overcoats, including the fur variety"
         page_url: "https://www.newspapers.com/image/1028269762/"
+      - id: boater-portrait
+        kind: Photograph
+        date: "Undated"
+        title: "A Two Rivers blanket on a lapel"
+        credit: "Post 165 scrapbook, photo 15"
+        alt: "Al Malley, in a straw hat and striped tie, wears a tiny rectangular blanket on the lapel of his dark suit."
+        note: "Look below the striped hatband. The newspaper picture captioned “Malley and Souvenir Blanket” uses a close view of this portrait."
+        width: 826
+        height: 1160
+        heading: "On the lapel, with help from the larger sample"
+        text: |-
+          You Always Need
+          [A Blanket in Two Rivers]
+          [“THE COOLEST SPOT IN WISCONSIN”]
+      - id: blanket-pink
+        kind: Souvenir
+        date: "Undated"
+        title: "The pink blanket in the Post’s scrapbook"
+        credit: "Post 165 scrapbook, photo 16"
+        alt: "Blue script and block letters on a small pink rectangle with frayed edges."
+        note: "The Post saved several versions of the same slogan. On this one, the last two lines slope upward."
+        width: 474
+        height: 614
+        heading: "On the blanket"
+        text: |-
+          You Always Need.
+          A Blanket in Two Rivers
+          “THE COOLEST SPOT
+          IN WISCONSIN”
+      - id: malley-blanket
+        kind: Newspaper
+        date: "Undated"
+        title: "Malley and Souvenir Blanket"
+        credit: "Braun Photo · Post 165 scrapbook, photo 14"
+        alt: "A newspaper picture places a portrait of a man in a straw hat above the lettering on a souvenir blanket."
+        note: "The caption gives only the surname. The July 18, 1939, issue of the Two Rivers Reporter identifies Legionnaire Al Malley."
+        width: 708
+        height: 1025
+        heading: "Caption and credit"
+        text: |-
+          Braun Photo
+          Malley and Souvenir Blanket
+      - id: cool-city
+        kind: Newspaper
+        date: "Third Snow Festival · July 1939"
+        title: "“Cool City” Waits Great “Snow Fete”"
+        credit: "Post 165 scrapbook, photo 12"
+        alt: "A forecast of Saturday snow heads a preview of the Post’s third festival. The souvenir blankets appear near the foot of the first column."
+        note: "Under “And Santa, Too,” the paper describes people already wearing blankets around town."
+        width: 846
+        height: 3219
+        heading: "Just above “Concert at 2 p. m.”"
+        text: |-
+          As evenings in Two Rivers are always cool, the Legion this year is capitalizing on the fact that “You always need a blanket in Two Rivers” and is putting out souvenir blankets for the occasion which carry this legend. Hundreds of local persons are already wearing these blankets and scores of outsiders who come here for the event will wear the blankets which have already been sent to them. No doubt hundreds more of these blankets will be sold to visitors here that evening.
+      - id: festival-blankets
+        kind: Newspaper
+        date: "Third Snow Festival · July 1939"
+        title: "Festival Sidelights"
+        credit: "Post 165 scrapbook, photo 14"
+        alt: "A short column reports on the new drum corps uniforms, souvenir blankets, mosquitoes, and lights on the ice throne."
+        note: "The writer estimated how many blankets were on the field. The clipping names King Eugene and Queen Betty, the royal pair at the third festival."
+        width: 371
+        height: 1354
+        heading: "Between the drum corps and the mosquitoes"
+        text: |-
+          Although the weather was perfect there were about seven thousand blankets in the field. These were the souvenir blankets sold by the Sons of the legion.
+  - slug: legion-basketball
+    year: 1939
+    updated: "2026-12-31"
+    label: "Legion basketball at the Community House"
+    title: "Earl Fronk was at work when the Legion posed for its team photo"
+    intro: "Earl Fronk was at work when the Two Rivers team lined up for the camera. The box score beside the picture gives him two points in the city championship game."
+    related: [mike-officers-complete, edition-1949]
+    sources:
+      - id: lose-crown
+        kind: Photograph
+        date: "April 5, 1940"
+        title: "The Legion lineup in the city championship coverage"
+        credit: "Reporter Photo · “American Legion Loses Crown” · Two Rivers Reporter, April 5, 1940, p. 5 · Post 165 scrapbook, photograph 57"
+        page_url: "https://www.newspapers.com/image/1028123832/"
+        alt: "Six men in basketball uniforms stand beside manager Laddie Gonia. Lawrence Gonia wears number 66. His teammates have the Legion emblem on their shirts."
+        note: "The caption names seven men from left to right and accounts for three more. George Frasch and Earl Fronk were at work. Eddie Lodl was injured."
+        width: 1197
+        height: 1002
+        heading: "American Legion Loses Crown"
+        text: |-
+          THE AMERICAN LEGION
+          —Reporter Photo
+
+          Last year’s champions, the American Legion, fell to Miller’s Service Station team for the second time in the City series to be dethroned from the title. Left to right: John Christensen, Robert Pries, Mark Cope, Martin Kozlowski, Walter Vertz, Lawrence Gonia, Manager Laddie Gonia. Three members of the team could not be present when this picture was taken: Eddie Lodl, injured; George Frasch and Earl Fronk were working at the time.
+      - id: basketball-1939
+        kind: Photograph
+        date: "November 9, 1939"
+        title: "New uniforms for the defending champions"
+        credit: "Photo by Braun · Two Rivers Reporter, November 9, 1939 · Post 165 scrapbook, photograph 53"
+        alt: "Seven men stand behind three in the front row. The man in the middle holds a basketball."
+        note: "The Reporter named Laddie Gonia as manager and listed eight players for the season. The caption gives no order for the ten people in this picture."
+        width: 1588
+        height: 1240
+        heading: "Legion Team Set for Another Big Year in Caging League"
+        text: |-
+          —Photo by Braun
+
+          With new uniforms of the Legion’s colors, the championship Legion basketball team, under the management of Laddie Gonia, will enter its second year in the city’s largest circuit. Th uniforms are already purchased for use in the opening game.
+
+          The roster of this year’s team will include Earl Fronk, George Frasch, Walter Vertz, Marty Kozlowski, Reuben Plantico, Jr., Mark Cope, Bob Pries and Edward (Polo) Lodl.
+      - id: stations-game
+        kind: Newspaper
+        date: "Undated"
+        title: "The Legion beats Miller’s Service Station to represent Two Rivers"
+        credit: "“American Legion Whips Stations To Win Right to Enter Tourney” · Post 165 scrapbook, photograph 56"
+        alt: "A column of league standings and a game report, with two small clippings mounted side by side underneath."
+        note: "A 30–23 win sent the Legion to the state municipal tournament at the Community House. The two separate slips below tell how the team went out of the tournament and who sat on the bench."
+        width: 1231
+        height: 1548
+        detail: { label: "Read about the men on the bench", bounds: [435, 1330, 432, 218] }
+        heading: "From the game report and the two slips below it"
+        text: |-
+          For the second consecutive time, the American Legion basketball team will represent Two Rivers in the State Municipal basketball tournament which opens at the Community House Friday night. The Legionnaires brought down the Miller’s Service Station team in the deciding tussle last night in a regular Senior League program by a score of 30 to 23. The victory put the Legion back into the lead in the loop.
+
+          […]
+
+          Marty Kozlowski was the siege gun for the Legion with six baskets and Bob Pries followed with four field goals and one free throw. Joe Lachowitz paced the Miller’s with three baskets and one free shot and Hilary LeClair was next with a trio of ringers.
+
+          [Below left]
+          First Game Saturday Night
+          The Two Rivers American Legion opened the Saturday evening basketball proceedings by taking a defeat for for a fast moving West Milwaukee club by a score of 48 to 37. It eliminated the local chances of staying in the meet.
+
+          [Below right]
+          Walter Johnson, in charge of the American Legion Golden Gloves, also assists in the handling of the basketball fortunes. Manager Laddie Gonia and Johnson sit alongside of each other on the bench and plan the strategy to be taken.
+      - id: championship
+        kind: Newspaper
+        date: "April 5, 1940"
+        title: "Miller’s Service Station 32, American Legion 27"
+        credit: "Duke Bridges · “Station Crew Wins Municipal Basketball Championship” · Two Rivers Reporter, April 5, 1940, p. 5 · Post 165 scrapbook, photograph 57"
+        page_url: "https://www.newspapers.com/image/1028123832/"
+        alt: "A wide headline above a single column of game coverage. At the foot of the column, Fronk is fourth in the Legion box score."
+        note: "On Friday, April 5, Duke Bridges wrote that Miller’s had won “last night.” Three hook shots by Billy Bridges settled the game. The box score lists baskets, free throws, and personal fouls. The 2 in Fronk’s middle column means two free throws."
+        width: 1885
+        height: 2942
+        detail: { label: "Read the box score", bounds: [229, 2470, 435, 472] }
+        heading: "From Duke Bridges’s report and the Legion box score"
+        text: |-
+          TIP LEGION IN FINAL CONTEST, SCORE: 32 TO 27
+          Miller’s Stage Rally in Final Moments to Win Second Series Game
+          By Duke Bridges
+
+          […]
+
+          It was a nip and tuck contest from the start as both teams played a creditable brand of ball. The well-known phrase of “it was anybody’s ball game” was applied until the final two moments of play when Billy Bridges of the Miller’s team broke loose and scored three successive hook shots from past the free throw circle. The Legion’s chances then dimmed as the electric clock paced off the time.
+
+          […]
+
+          The Legion staged an uprising during the third period and made the situation complicated, as they came to within one point of Miller’s and the scoreboard showed a recording of 22-21. The battle practically knotted until the last two moments of play when the Miller’s raced ahead to win 32-27.
+
+          […]
+
+          LEGION    FG FT PF
+          Cope, f    3 2 3
+          Pries, f    3 1 3
+          Kozlowski, c    2 1 2
+          Fronk, g    0 2 0
+          Vertz, g    1 0 3
+          Christensen, g    1 1 1
+          Totals    10 7 12
+      - id: gonia-athletics
+        kind: Newspaper
+        date: "November 10, 1944"
+        title: "Laddie Gonia’s work for the basketball team"
+        credit: "Robert E. Burns Post 165 · Armistice Day Edition, front page, November 10, 1944 · Post 165 scrapbook, photograph 130"
+        page_url: "https://www.newspapers.com/image/1028042155/"
+        alt: "A small portrait of Laddie Gonia in a suit and tie beside a notice headed “On Athletic Board.”"
+        note: "The Post thanked Gonia for volunteering on the athletic committee. Its basketball team had stopped playing during the war. The date on the front page is November 10, one day after the filing date at Newspapers.com."
+        width: 600
+        height: 800
+        heading: "On Athletic Board"
+        text: |-
+          For the duration of the war it has been necessary to withhold participation in basketball in the community by the American Legion because of the lack of material available. However, you can rest assured that this activity will be continued as soon as possible. Laddie Gonia, a member of the American Legion athletic committee for many years, has given his time gratis to help sponsor this Legion activity in the Municipal league and you can depend on Laddie to further this work in the future.
+      - id: gonia-family
+        kind: Photograph
+        date: "November 11, 1949"
+        title: "Lawrence Gonia follows his father as Post commander"
+        credit: "Robert E. Burns Post 165 · Armistice Day Edition, front page, November 11, 1949 · Post 165 scrapbook, photograph 102"
+        page_url: "https://www.newspapers.com/image/1028231957/"
+        alt: "Lawrence Gonia wears a Wisconsin Legion cap with the number 165."
+        note: "The caption identifies both father and son. The newspaper printed Lawrence’s invitation to veterans beside his portrait."
+        width: 520
+        height: 937
+        heading: "The portrait caption"
+        text: "POST COMMANDER — Lawrence Gonia, above, son of Past Commander Laddie Gonia, is the new commander of the Robert E. Burns post 165."
   - slug: allen-flag
     year: 1940
     timeline: true
@@ -1697,10 +1997,11 @@ chapters:
           Born in the town of Montpelier, Kewaunee county March 1, 1921 Ornie Boettcher was brought to this city by his parents at the age of seven. He attended the local schools and after leaving school had been employed at the Hamilton Manufacturing company up to the time of his induction.
   - slug: homecoming
     year: 1946
+    updated: "2026-12-31"
     timeline: true
     label: "World War II veterans come home"
-    title: "World War II veterans come home to Two Rivers"
-    intro: "The city and town of Two Rivers planned a welcome for returning World War II veterans. A photograph records the Post’s initiation later that year."
+    title: "Two generations of veterans at the Community House supper"
+    intro: "The city and town of Two Rivers expected about 600 veterans. More than 750 came. At the serving table, two veterans of World War I were ready for them."
     sources:
       - id: eleven-inducted
         kind: Newspaper
@@ -1785,6 +2086,47 @@ chapters:
           State department, district and county officials of the American Legion gathered at the J. E. Hamilton Community house here Tuesday to take part in the initiation of 32 new candidates to the local Robert E. Burns post, No. 165. Pictured above, Walter A. Rose, newly-elected state department commander, congratulates Clarence (Pat) Culligan, commander of the Burns post, on the aggressiveness of his organization in all Legion and civic affairs.
 
           Others in the picture are, left to right, Peter J. Beitzel, Manitowoc county commander; C. K. Wettengal, state personnel director for the Veterans Administration; Jack L. Spore, state department adjutant; J. S. Piechoneski, Green Bay regional personnel director for the VA; Commander Culligan; L. C. De Bruin, Green Bay regional director for the VA; Commander Rose; Gil Stordock, Wausau regional director for the VA; Morry De Wein, state department sergeant-at-arms; Edgar Paulsen, sixth district commander.
+      - id: welcome-servers
+        kind: Photograph
+        date: "August 6, 1946"
+        title: "It’s All Yours Boys, Come and Get It!"
+        credit: "Reporter Photo · Two Rivers Reporter, August 7, 1946, p. 1 via Newspapers.com"
+        page_url: "https://www.newspapers.com/image/1028143302/"
+        alt: "Two veterans of World War I stand on the left behind the serving table. Across from them, four men wait with plates in hand."
+        note: "Al Malley and Henry Schmeichel served supper at the J. E. Hamilton Community House. The names below follow the newspaper’s spelling."
+        width: 1080
+        height: 826
+        heading: "Caption"
+        text: |-
+          The gents who went through the first world war were on the “dishing out” end of the Vets’ welcome home party last night—taking care of the boys who turned the more recent victory job. Pictured here are Al Malley, left, and Henry Schmeichel, serving, left to right, Glen Messman, Elmer Krizizke, Donald Davis and Ray Stoeger.
+      - id: welcome-table
+        kind: Photograph
+        date: "August 6, 1946"
+        title: "Chow Down, For All Hands!"
+        credit: "Reporter Photo · Two Rivers Reporter, August 7, 1946, p. 1 via Newspapers.com"
+        page_url: "https://www.newspapers.com/image/1028143302/"
+        alt: "Men lean over their plates at a small table. One man raises a glass and another takes a bite."
+        note: "The caption names six veterans. Some faces are hard to see in the dark print. The names below follow the newspaper’s spelling."
+        width: 1072
+        height: 838
+        heading: "Caption"
+        text: |-
+          Two Rivers’ ex-soldiers and sailors needed little urging last night at the Community House when it came time to stow away that bountiful supply of groceries provided for just that purpose. Pictured above, making away with their share, are, left to right:: Henry Rusboldt, Art Vogel, Harvey Tirner, Clarence Kopetsky, Hilary Lesperance and John Lahey.
+      - id: welcome-token
+        kind: Newspaper
+        date: "August 7, 1946"
+        title: "One pocket piece would admit two"
+        credit: "Charley Kelley · Two Rivers Reporter, p. 9 via Newspapers.com"
+        page_url: "https://www.newspapers.com/image/1028143340/"
+        alt: "Two paragraphs explain how the veterans received their tokens and where anyone who missed the party could get one."
+        note: "The continuation of the front-page story gives the fair date as August 17. City manager John P. Hoffman chaired the arrangements committee."
+        width: 369
+        height: 393
+        heading: "From the continuation on page nine"
+        text: |-
+          As they came into the Community House last night, each veteran was registered by local young ladies, members of the “Sojourner” staff. They were presented with pocket pieces, a token of appreciation for their wartime service, and which will serve as admittance for themselves and one other person at the Veterans’ Day at the Manitowoc county fair, August 17.
+
+          Incidentally, City Manager John P. Hoffman, chairman of the arrangements committee, said this morning that any veterans of World War II who were not at last night’s party, may call for their tokens at the city hall.
   - slug: service-officer
     year: 1946
     timeline: true
@@ -2144,9 +2486,11 @@ chapters:
           KURT MUELLER and His Dogs
   - slug: a-daughters-letter
     year: 1949
+    updated: "2026-12-31"
     label: "A letter from Robert Burns’s daughter"
-    title: "Robert Burns’s daughter writes to the Post about her father"
-    intro: "In October 1949, Robert Burns’s daughter wrote from Mohawk, New York, to the American Legion post in Two Rivers that bore her father’s name."
+    title: "Two ballplayers in a letter from Robert Burns’s daughter"
+    intro: "Robert Burns signed a postcard home “Bobbie.” Thirty-one years later, his daughter wrote to the Post about another Bobbie."
+    related: [postcard-message]
     sources:
       - id: annette-excerpt
         kind: Correspondence
@@ -3178,11 +3522,11 @@ chapters:
           Because of the slight difference in the receipts in a campaign which was spirited to the end, the eight losing team members will be required to push the victorious octette in wheelbarrows secured from the city, from the Washington high school to the public square.
   - slug: auxiliary-toys
     year: 1959
-    updated: "2026-12-29"
+    updated: "2026-12-31"
     timeline: true
-    label: "Over 300 attend the Auxiliary conference"
-    title: "More than 300 gather at the Community House for the Legion Auxiliary conference"
-    intro: "The Two Rivers unit expected 200 people at its district conference. More than 300 came. A staff photographer caught four of the women looking over the toys."
+    label: "The Auxiliary’s collection of toys and games"
+    title: "What the Legion Auxiliary collected for children in Chippewa Falls and Union Grove"
+    intro: "Four women gathered at a table in the Community House. In front of them were the toys and games the Two Rivers unit had collected for children at two state institutions."
     related: [sons-hosts, joint-officers]
     sources:
       - id: auxiliary-toys
@@ -3272,6 +3616,113 @@ chapters:
           2. Temporary Class "B" / "Class B" License for American Legion Auxiliary - Unit 165, for Senior Center 70th Anniversary Celebration at Central Park West, August 7, 2024
           Recommended Action:
           Motion to approve the application and authorize issuance of the license
+      - id: junior-guests
+        kind: Newspaper
+        date: November 10, 1943
+        title: The girls who decided to join
+        credit: "“Junior Legion Auxiliary Here Well Organized” · Two Rivers Reporter, November 10, 1943, p. 10 · Post 165 scrapbook, photograph 21"
+        page_url: https://www.newspapers.com/image/1028002696/
+        alt: A two-column clipping ends with ten Junior Auxiliary officers, from president Jackie Beitzel to historian Joyce Wentorf.
+        note: The girls helped the senior Auxiliary on Poppy Day. The project list included making scrapbooks of cartoons and jokes for servicemen.
+        detail: { label: Find the ten officers, bounds: [427, 786, 424, 268] }
+        width: 851
+        height: 1054
+        heading: From the opening and closing paragraphs
+        text: |-
+          Junior Legion Auxiliary Here Well Organized
+
+          The Junior Legion Auxiliary of Two Rivers was started two years ago, just after the annual meeting of the entire county organizations was held at Valders. The girls enjoyed the idea of being guests but decided at the next meeting that they would be guests no longer. This time they would be members, and Mrs. Arthur Geske and Mrs. Oscar Muth were chosen as advisors to the junior group.
+
+          […]
+
+          Meetings are held monthly with the utmost solemnity and seriousness. The fun period starts after the meeting.
+
+          The officers this year include Jackie Beitzel, president; Bette Horn and Miriam Clayton, vice presidents; Jean Clayton, secretary; Jean Keip, treasurer; Sharon Jann, chaplain; Carole Laubenstein, sergeant-at-arms; Ann Henfer, color-bearer; Katherine Wood, publicity editor, and Joyce Wentorf, historian.
+      - id: junior-debate
+        kind: Photograph
+        date: "1945"
+        title: Jackie Beitzel and Katherine Wood on Washington High’s state championship debate team
+        credit: Washington High School, Neshotah, 1945, p. 53 · Lester Public Library, Two Rivers
+        page_url: https://content.mpl.org/digital/collection/LPLTR/id/9742
+        alt: Four students and their coach pose beside Washington High’s debate results. The district and state opponents are listed down the left side.
+        note: The two pairs argued different sides. Each pair won 18 debates over the season. The caption names the five people in the picture.
+        width: 2129
+        height: 2900
+        detail: { label: See the team portrait, bounds: [779, 895, 1346, 1985] }
+        heading: The championship and the caption
+        text: |-
+          A DEBATE TEAM
+
+          By placing first in the state tournament in the Capitol Building at Madison, March 3, the debate team under Coach Vernon E. Beckman brought honor to Washington High. This is the fourth state debate championship won by Two Rivers since 1937.
+
+          The debaters set an impressive record by winning thirty-six debates and losing eleven. Both negative and affirmative teams were evenly matched, each winning eighteen debates. Affirmative debaters were Jackie Beitzel, Aletha Bateman; Negative were John Nilles and Katherine Wood.
+
+          [Caption] Jackie Beitzel, Katherine Wood, Aletha Bateman, Coach Beckman, John Nilles.
+      - id: junior-annual
+        kind: Photograph
+        date: "1945"
+        title: Five Junior Auxiliary names on the Neshotah staff
+        credit: Washington High School, Neshotah, 1945, p. 59 · Lester Public Library, Two Rivers
+        page_url: https://content.mpl.org/digital/collection/LPLTR/id/9748
+        alt: A yearbook staff list above a portrait of editors Elaine Kreisa, Katherine Wood, and Cecilia LaMarsh.
+        note: Katherine Wood is an associate editor. Look for Jean Clayton under Classes, Joyce Wentorf under Faculty, Jackie Beitzel under Senior, and Jean Keip under Typing.
+        width: 2129
+        height: 2900
+        detail: { label: Read the staff assignments, bounds: [545, 171, 1549, 1218] }
+        heading: The editors’ portrait
+        text: |-
+          Seated: Elaine Kreisa.
+          Standing: Katherine Wood, Cecilia LaMarsh
+      - id: junior-henfer
+        kind: Photograph
+        date: "1947"
+        title: Ann Henfer works on the senior section
+        credit: Washington High School, Neshotah, 1947, p. 33 · Lester Public Library, Two Rivers
+        page_url: https://content.mpl.org/digital/collection/LPLTR/id/10151
+        alt: Yearbook staff sit in a line at a long table in front of windows. The caption above the photograph lists Henfer third among those seated.
+        note: Near the top left, the senior section lists Ann Henfer immediately after chairman Rosalind Durocher.
+        width: 1842
+        height: 2500
+        detail: { label: See the staff at the table, bounds: [10, 1530, 1820, 853] }
+        heading: From the staff list
+        text: |-
+          Senior Section
+          Chairman Rosalind Durocher
+          Ann Henfer
+          […]
+      - id: junior-editors
+        kind: Photograph
+        date: "1948"
+        title: Bette Horn, Sharon Jann, and Miriam Clayton on the annual staff
+        credit: Washington High School, Neshotah, 1948, Annual Staff, facing p. 50 · Lester Public Library, Two Rivers
+        page_url: https://content.mpl.org/digital/collection/LPLTR/id/10347
+        alt: Annual staff assignments above a group posed outside the school. Horn and Laubenstein appear together in the second row of the caption.
+        note: Bette Horn worked on the class pages. Sharon Jann headed activities and Miriam Clayton headed features. Look under Senior section for Carol Laubenstein. The Junior Auxiliary clipping spells the name Carole.
+        width: 1848
+        height: 2500
+        detail: { label: Find the four names at upper left, bounds: [34, 62, 900, 1050] }
+        heading: From the annual staff list
+        text: |-
+          Activities … Sharon Jann, Chairman,
+          Irene Hardin, Annabel Kipp, Mildred Dose.
+
+          Features … Miriam Clayton, Chairman,
+          Betty Becker, Ellen Mae Thiery.
+      - id: junior-news
+        kind: Photograph
+        date: "1948"
+        title: Bette Horn at the school paper
+        credit: Washington High School, Neshotah, 1948, Neshotah News editors · Lester Public Library, Two Rivers
+        page_url: https://content.mpl.org/digital/collection/LPLTR/id/10344
+        alt: Five girls sit shoulder to shoulder with copies of the school paper. Two boys stand behind them. The caption lists Horn fourth among the seated editors.
+        note: On the facing page, the school paper lists Bette Horn as feature editor and Miriam Clayton and Sharon Jann as columnists.
+        width: 1848
+        height: 770
+        heading: The photograph’s caption
+        text: |-
+          NESHOTAH NEWS EDITORS
+          Top Row: Reich, Ebel.
+          Row 1: Harding, Babich, Asplund, Horn, Melanson.
   - slug: boys-state
     year: 1959
     updated: "2026-12-29"
@@ -5839,7 +6290,7 @@ chapters:
     sources: []
   - slug: combined-guard
     year: 2022
-    updated: "2026-12-29"
+    updated: "2026-12-31"
     timeline: true
     label: "The Memorial Day parade returns"
     title: "Two Rivers brings back the full Memorial Day program"
@@ -6327,11 +6778,11 @@ chapters:
         height: 525
   - slug: last-bugle
     year: 2026
-    updated: "2026-12-29"
+    updated: "2026-12-31"
     timeline: true
     label: The Last Bugle
     title: The names under “165 Two Rivers”
-    intro: "A few lines in a Wisconsin newspaper lead back to a local police officer, the man who called commands at the cemetery and a radar operator from the class of 1950."
+    intro: "A few lines in a Wisconsin newspaper lead back to a local police officer, the man who called commands at the cemetery, and a radar operator from the class of 1950."
     related: [guard-dent, guard-roster, kurt-bugle, post-bugle-aug, carlson-service]
     sources:
       - id: bugle-2022-08
@@ -6498,3 +6949,18 @@ chapters:
         text: |-
           165 Two Rivers
           John R. Becker  K
+      - id: gordon-1964
+        kind: Photograph
+        date: 1964 yearbook
+        title: Ronald Gordon’s senior portrait
+        credit: "Washington High School, Two Rivers · Neshotah, 1964, p. 11 · Lester Public Library"
+        page_url: "https://content.mpl.org/digital/api/collection/LPLTR/id/11690/download#page=15"
+        alt: "Ronald Gordon smiles and looks up to the left. Beside his portrait, the yearbook lists his roles in chorus and pep band."
+        note: "Find Ron on the left in the fourth row. He was president of the chorus council and directed the pep band his senior year."
+        width: 570
+        height: 332
+        heading: "Beside the portrait"
+        text: |-
+          Ronald Gordon
+          Chorus Council Pres. 4; Pep
+          Band 2, 3, Director 4.

@@ -8,6 +8,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     www.amlegionauxwi.org www.classreport.org www.dejamartin.com www.lamberteckert.com www.lakeshorefamilyfuneralhomes.com www.virtualwall.org www.wisconsinmaritime.org
     www.va.gov www.presidency.ucsb.edu doa.wi.gov www.govinfo.gov www.lesterlibrary.org wilegion.org
     manitowoccountywi.gov my.lwv.org www.mthorebhistory.org
+    archives.cotedor.fr catalog.archives.gov highlandscurrent.org www.tributearchive.com alumni.oswego.edu www.ancestry.com prologue.blogs.archives.gov
     content.mpl.org www.flickr.com img1.wsimg.com wilenet.widoj.gov wisal.org www.weather.gov
     arc.lib.montana.edu blogs.loc.gov www.archives.gov asset.library.wisc.edu www.wbay.com vvaveteran.org mccmeetings.blob.core.usgovcloudapi.net
     d3n9y02raazwpg.cloudfront.net ussvicb.org theclio.com lakeshorecommunityfoundation.org
@@ -70,8 +71,47 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "#source-bugle-2024-10 .ph-transcription", text: /Cayemberg\s+WWII/
     assert_select "#source-bugle-2026-12 .ph-transcription", text: /John R. Becker\s+K/
     assert_select "#source-post-bugle-aug .ph-transcription", text: /Dorothy E. Ramsey\s+PG\s+Pamela Carlson\s+P/
-    assert_equal "2026-12-29", PostHistory.find("last-bugle").updated
+    assert_select "article a[href$='/ronald-gordon']"
+    assert_select "#source-gordon-1964 .ph-transcription", text: /Ronald Gordon.*Director 4/m
+    assert_equal "2026-12-31", PostHistory.find("last-bugle").updated
     assert_equal "2026-12-28", PostHistory.find("early-years").updated
+  end
+
+  test "the Community House lineup links each identified player to evidence and keeps the absences clear" do
+    get history_explore_path(view: "index")
+    names = css_select("#see-basketball [data-person] h3").map(&:text)
+    assert_equal [ "John Christensen", "Robert Pries", "Mark Cope", "Martin Kozlowski",
+      "Walter Vertz", "Lawrence Gonia", "Laddie Gonia" ], names
+    assert_select "#see-basketball .px-body", text: /Fronk was at work.*two free throws/
+    assert_select "#see-basketball-lawrence a[data-open-record=gonia-family]"
+    assert_select "#see-basketball-laddie a[data-open-record=gonia-athletics]"
+    assert_select "#see-junior-auxiliary a[href='#see-junior-meeting']"
+    assert_select "#see-junior-meeting .px-body", text: /Valders.*Jackie.*Katherine/
+    assert_select "#see-homecoming-supper .px-body", text: /750 veterans/
+    assert_select "#see-homecoming-pocket .px-image[data-open-record=welcome-token]"
+    assert_select "#years-2025-branch .py-follow[href='#years-2025-subfest']"
+  end
+
+  test "readers can compare the Army card, the two Bobbies, and the blanket without scripts" do
+    get history_explore_path(view: "index")
+    {
+      "postcard-return" => %w[burns-burial burns-return],
+      "postcard-bobbie" => %w[annette postcard-message],
+      "snow-blankets" => %w[boater-portrait blanket-pink],
+      "bugle-gordon" => %w[gordon-1964 guard-roster]
+    }.each do |stop, pair|
+      assert_equal pair, css_select("#see-#{stop} .px-pair .px-image").pluck("data-open-record")
+    end
+    assert_select "#see-postcard-address a[href='https://www.ancestry.com/search/collections/61174/records/2314652']"
+    assert_select "#see-postcard-dijon a[data-open-record=burns-dijon][data-region]"
+    assert_select "#see-drill-kneeling a[href$='APHSNMUI24BSZY8X']"
+
+    get history_story_path("robert-e-burns")
+    assert_select "article p a[href='https://www.ancestry.com/search/collections/61174/records/2314652']"
+    assert_select "article p a[href=?]", history_item_path("source-history-signers")
+    assert_select "#source-burns-register .ph-transcription", text: /October 9, 1918.*eleven.*Hospital 17.*October 17, 1918/m
+    assert_select "#source-burns-burial .ph-transcription", text: /Grave #58.*Dijon/m
+    assert_select "#source-burns-return .ph-transcription", text: /Cold Spring.*Received at Destination.*5-25-21/m
   end
 
   setup do
@@ -176,7 +216,8 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "#see-allen-flag a[data-region][data-open-record=manitowoc-visitors]"
     assert_select "#see-gonias a[data-region][data-open-record=edition-1949]"
     assert_select "#see-postcard-unit a[data-region][data-open-record=edition-1949]"
-    assert_select "#see-postcard-annette a[href='#see-postcard-unit']"
+    assert_select "#see-postcard-annette a[href='#see-postcard-bobbie']"
+    assert_select "#see-postcard-bobbie a[href='#see-postcard-unit']"
     assert_select "#see-postcard-poppies a[data-open-record=gonia-aux-1953]"
     assert_select "#see-banners-2024 .px-records a[href*=seehafernews]"
     assert_select "#see-allen-records .px-records a[href*=fold3]", count: 2
@@ -393,6 +434,8 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "#see-charter-call .px-action[href='#see-open-meeting']"
     assert_select "#see-open-meeting .px-action[href='#see-memorial-motion']"
     assert_select "#see-memorial-motion .px-follow[href='#see-park-banners']"
+    assert_select "#see-map-road .px-body", text: /voted to reconsider.*Connell Drive/
+    assert_select "#see-memorial-drive-vote .px-pair [data-open-record=drive-editorial]"
     assert_select "#see-map-park a[href='#see-sports-show']"
     assert_select "#see-map-park a[href='#see-banners-2024']"
     assert_select "#see-boys-state .px-body", text: /Post 165 sponsored.*Koprowski.*Rotary sponsored.*Rocheleau/
