@@ -88,16 +88,17 @@
 #post-history .ph-picker ol { list-style: none; margin: 11px 0; }
 #post-history .ph-toc a { min-height: 41px; text-decoration: none; color: var(--ph-ink); }
 #post-history .ph-picker a {
-  display: grid; grid-template-columns: 4ch 1fr; align-items: baseline; gap: 14px;
+  display: flex; align-items: baseline; gap: 14px;
   padding: 8px 3px 8px 13px; font-variant-numeric: tabular-nums;
   line-height: 1.35; text-wrap: balance; border-left: 3px solid transparent;
 }
-#post-history .ph-picker a span { color: var(--ph-muted); }
+/* Only dated chapters reserve space for a year. */
+#post-history .ph-picker a > span { flex: 0 0 4ch; color: var(--ph-muted); }
 #post-history .ph-picker a:hover { background: #eff4f7; }
 #post-history .ph-picker a[aria-current] { color: var(--ph-navy); font-weight: 700; border-color: var(--ph-red); }
 #post-history .ph-picker a[aria-current] span { color: var(--ph-red); }
 #post-history .ph-picker .ph-more-link {
-  display: flex; align-items: center; margin-top: 8px; border-top: 1px solid var(--ph-rule);
+  align-items: center; margin-top: 8px; border-top: 1px solid var(--ph-rule);
   color: var(--ph-blue); font-weight: 700; min-height: 48px;
 }
 #post-history .ph-toc :is(a, summary):focus-visible { outline-offset: -3px; }

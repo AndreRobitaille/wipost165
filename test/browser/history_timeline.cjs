@@ -47,8 +47,23 @@ async function check(browser, width, scripts) {
   await page.locator(".ph-extra[open] > summary").press("Enter")
   assert.equal(await page.locator(".ph-extra[open]").count(), 0)
 
+  const openContents = async () => {
+    const closed = page.locator(".ph-picker:not([open]) > summary")
+    if (await closed.count()) await closed.press("Enter")
+  }
+  await openContents()
+  // The register is an undated link. Its title must not wrap inside the four-digit year column.
+  const register = page.locator('.ph-picker a[href="/history/last-bugle"]')
+  await register.waitFor()
+  const lines = await register.evaluate(link => {
+    const text = document.createRange()
+    text.selectNodeContents(link)
+    return text.getClientRects().length
+  })
+  assert.ok(lines > 0 && lines <= 3, `Register title occupies ${lines} lines at ${width}px`)
+
   const follow = async id => {
-    if (scripts && width < 931) await page.locator(".ph-picker summary").press("Enter")
+    await openContents()
     await page.locator('[data-section="' + id + '"]').press("Enter")
     await page.waitForURL(history + "#" + id)
     await checkPosition(id)
