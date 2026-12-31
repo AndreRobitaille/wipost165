@@ -2,6 +2,57 @@
 # A detail uses a rectangle in full-image pixels, measured from the top left.
 # Names are in the left-to-right order of the original newspaper captions.
 references:
+  blanketpurpose:
+    label: "Two Rivers Reporter · July 18, 1939, p. 1"
+    url: "https://www.newspapers.com/image/1028091331/"
+  welcomeReport:
+    label: "Charley Kelley · The veterans’ welcome home, Two Rivers Reporter, August 7, 1946, p. 1"
+    url: "https://www.newspapers.com/image/1028143302/"
+  burnsOutbound:
+    label: "U.S. Army Transport Service · Company H at Hoboken, February 18, 1918, sheet 8, lines 172–173"
+    url: "https://www.ancestry.com/search/collections/61174/records/2314652"
+  burnsHome:
+    label: "Chip Rowe · Looking Back in Philipstown, The Highlands Current, May 18, 2021"
+    url: https://highlandscurrent.org/2021/05/18/looking-back-in-philipstown-43/
+  wheatonPier:
+    label: "Rachel Bartgis · The Wheaton at Hoboken, U.S. National Archives"
+    url: "https://prologue.blogs.archives.gov/2021/05/13/100th-anniversary-of-the-return-of-the-wheaton/"
+  burnsWheaton:
+    label: "U.S. Army transport Wheaton · Sheet 8, line 320 · National Archives via Ancestry"
+    url: https://www.ancestry.com/search/collections/61174/records/6750512
+  juniorsReporter:
+    label: "Junior Legion Auxiliary Here Well Organized · Two Rivers Reporter, November 10, 1943, p. 10"
+    url: https://www.newspapers.com/image/1028002696/
+  juniorClaytons:
+    label: "Celia and Heber Clayton’s family · Manitowoc Herald Times, October 23, 1972, and Herald Times Reporter, November 12, 1981, p. 3, Forest View transcriptions"
+    url: https://www.2manitowoc.com/89Ccobit.html#claytoncecilia
+  juniorNewsStaff:
+    label: "The Neshotah News staff · Washington High School, 1948, facing the editors’ photograph"
+    url: https://content.mpl.org/digital/collection/LPLTR/id/10345
+  juniorDeadlines:
+    label: "Making the annual · Washington High School, Neshotah, 1948, p. 50"
+    url: https://content.mpl.org/digital/collection/LPLTR/id/10346
+  juniorBeitzel:
+    label: "Jackie Beitzel’s senior portrait · Washington High School, Neshotah, 1945, p. 65"
+    url: https://content.mpl.org/digital/collection/LPLTR/id/9754
+  juniorWood:
+    label: "Katherine Wood’s senior portrait · Washington High School, Neshotah, 1945, p. 78"
+    url: https://content.mpl.org/digital/collection/LPLTR/id/9767
+  drillnotes:
+    label: "University of Wisconsin Digital Collections · Names from the back of the drill team photograph"
+    url: "https://search.library.wisc.edu/digital/APHSNMUI24BSZY8X"
+  gordonService:
+    label: "Ronald A. Gordon · Deja & Martin Funeral Chapels, Two Rivers"
+    url: https://www.dejamartin.com/obituaries/ronald-gordon
+  gordonSchool:
+    label: "Washington High School · Neshotah, 1964, p. 11 · Lester Public Library"
+    url: "https://content.mpl.org/digital/api/collection/LPLTR/id/11690/download#page=15"
+  robertBrien:
+    label: "Robert Walter Brien · Whiter-Hendrix Funeral Home, Ilion, New York, 2016"
+    url: https://www.tributearchive.com/obituaries/29575427/robert-bebo-brien
+  oswegoBrien:
+    label: "Robert Brien, class of 1956 · Oswego, Spring 2017, p. 45"
+    url: "https://alumni.oswego.edu/s/1552/images/editor_documents/026-056_oswego_sp2017_l6_low.pdf#page=47"
   redarrow:
     label: "Wisconsin National Guard"
     url: "https://dma.wi.gov/32nd-infantry-brigade-combat-team/"
@@ -1138,9 +1189,93 @@ stories:
         label: "What Post 165 offered a veteran"
       - to: "homecoming"
         label: "The 1946 welcome home"
+  - id: basketball
+    group: town
+    title: "The Legion basketball team at the Community House"
+    chapter: legion-basketball
+    cover: lose-crown
+    format: lineup
+    roster_label: "Two Rivers · Legion basketball"
+    frames:
+      - id: basketball
+        time: "Hamilton Community House · April 4, 1940"
+        heading: "Two points for a man missing from the picture"
+        text: "Earl Fronk was at work when the team posed for the Reporter. Look for him in the box score instead. He made two free throws against Miller’s Service Station. At the right of the picture are two future Post commanders, Lawrence Gonia in number 66 and his father, Laddie, in a suit."
+        image: lose-crown
+        cite: championship
+        alsoRecord: gonia-family
+    links:
+      - to: gonias
+        label: "What Lawrence and Laddie asked of their fellow veterans"
+      - to: sports-show
+        label: "When the Legion put a water tank in the gym"
+    people:
+      - id: basketball-christensen
+        name: John Christensen
+        description: "John Christensen, a guard, stands at the far left. He scored three points against Miller’s, a basket and a free throw. His name comes last in the Legion box score."
+        x: 8.2
+        y: 54
+        pointer: up
+        to: basketball-pries
+        link: "Next to Christensen, a forward with seven points"
+        source: championship
+      - id: basketball-pries
+        name: Robert Pries
+        description: "Second from the left. The November roster calls him Bob. He and Mark Cope, beside him, each made three baskets. Pries added one free throw."
+        x: 22.6
+        y: 69
+        pointer: up
+        to: basketball-cope
+        link: "Find the Legion’s high scorer"
+        source: championship
+      - id: basketball-cope
+        name: Mark Cope
+        description: "Cope stands between Robert Pries and Martin Kozlowski. He led the Legion with eight points in the city title game."
+        x: 36.5
+        y: 54
+        pointer: up
+        to: basketball-kozlowski
+        link: "Find the center who scored six baskets in another game against Miller’s"
+        source: championship
+      - id: basketball-kozlowski
+        name: Martin Kozlowski
+        description: "The Legion’s center stands in the middle of the photograph. In the game that sent the team to the state municipal tournament, the paper called him Marty and credited him with six baskets."
+        x: 50.7
+        y: 69
+        pointer: up
+        to: basketball-vertz
+        link: "Find Walter Vertz beside Kozlowski"
+        source: stations-game
+      - id: basketball-vertz
+        name: Walter Vertz
+        description: "Vertz stands to the left of number 66. The box score lists him at guard with Earl Fronk, who missed the picture because he was working."
+        x: 64.6
+        y: 54
+        pointer: up
+        to: basketball-lawrence
+        link: "Who wore number 66?"
+        source: championship
+      - id: basketball-lawrence
+        name: Lawrence Gonia
+        description: "Lawrence stands beside his father in a shirt marked 66. In 1949 the Post’s Armistice Day paper introduced him as commander. His portrait was on the front page."
+        x: 77.9
+        y: 69
+        pointer: up
+        to: city-hall-gonia
+        link: "Find Lawrence at the 1956 City Hall salute"
+        source: gonia-family
+      - id: basketball-laddie
+        name: Laddie Gonia
+        description: "At the far right is the team’s manager. The Post’s 1944 Armistice Day paper singled out the time he gave to the basketball team as a volunteer."
+        x: 90.3
+        y: 54
+        pointer: up
+        to: gonias-laddie
+        link: "Read Laddie’s 1957 message as commander"
+        source: gonia-athletics
   - id: "sports-show"
     group: "town"
-    title: "A water tank in the Community House gym"
+    title: "A duck named Don dives in the Community House gym"
     chapter: "sports-show"
     cover: "tank-family"
     frames:
@@ -1821,12 +1956,22 @@ stories:
         text: "The caption directed veterans to Orville Schaden, Norman Behrendt or Frederick Glandt. The paper said the squad had first appeared on the streets of Two Rivers about two years earlier."
         image: wwii-drill-news
         cite: wwii-drill-print
-        prompt: "Who was still on the older squad in 1954?"
+        prompt: "Where are the three fathers in the Braun Studio picture?"
         follow: [city-hall-schaden, Find Schaden at City Hall]
+      - id: drill-kneeling
+        time: "Braun Studio · In print by 1934"
+        heading: "Three fathers in the front row"
+        text: "Look at the five men kneeling on each side of the flags. The University of Wisconsin lists the names on the back of another print. Heber Clayton is in the middle of the five on the left. On the right, Laddie Gonia kneels nearest the flags. Count four places from the flags to find Ade Walters."
+        image: braun-group
+        detail: { label: "See the kneeling men on both sides", bounds: [51, 538, 1580, 373] }
+        cite: journal-drill
+        via: drillnotes
+        prompt: "Who was still on the older squad in 1954?"
+        follow: [city-hall, "Find their sons at City Hall in 1956"]
       - id: "drill-fathers"
         time: "May 27, 1954"
         heading: "Seventeen names on the retiring squad"
-        text: "When the World War I men turned their duties over to the World War II veterans, the paper printed the old squad’s last active list. Look in the right column for Laddie Gonia, Heber Clayton and Ade Walters. Then look at the men at City Hall."
+        text: "When the World War I men turned their duties over to the World War II veterans, the paper printed the old squad’s last active list. Look in the right column for Laddie Gonia, Heber Clayton, and Ade Walters. Then look at the men at City Hall."
         image: drill-retirement
         detail: { label: "Read the active list", bounds: [307, 317, 315, 276] }
         cite: drill-parade
@@ -2073,6 +2218,8 @@ stories:
         follow: [service-certificates, Kurt Carlson presents two certificates]
         alsoRecord: kurt-bugle
     links:
+      - to: basketball-lawrence
+        label: "Find Lawrence next to his father on the basketball team"
       - to: "city-hall-gonia"
         label: "Find Lawrence Gonia outside City Hall"
       - to: "claytons-troop"
@@ -2231,7 +2378,7 @@ stories:
         label: "The Post met William Allen’s casket in 1921"
   - id: "auxiliary-toys"
     group: town
-    title: "The Auxiliary at the Community House"
+    title: "The toys on the table at the Auxiliary conference"
     chapter: auxiliary-toys
     cover: auxiliary-toys
     frames:
@@ -2270,6 +2417,55 @@ stories:
         label: "The July meeting in the same building"
       - to: sons-convention-work
         label: "The Auxiliary’s part in the Sons’ convention"
+      - to: junior-auxiliary
+        label: The girls who joined the Junior Auxiliary
+  - id: junior-auxiliary
+    group: town
+    title: The Junior Auxiliary girls who won a state debate title
+    chapter: auxiliary-toys
+    cover: junior-debate
+    frames:
+      - id: junior-auxiliary
+        time: Washington High School · 1945
+        heading: Two sides of the same debate team
+        text: Jackie Beitzel argued for the proposition and Katherine Wood against it. Each pair of debaters won 18 times. On March 3, Washington High won the state tournament at the Capitol in Madison. Look for Jackie and Katherine again in the Legion scrapbook.
+        image: junior-debate
+        references: [juniorBeitzel, juniorWood]
+        prompt: Where did their names appear together in 1943?
+      - id: junior-meeting
+        time: Two Rivers Reporter · November 10, 1943
+        heading: “This time they would be members”
+        text: The Two Rivers girls had been guests at a county gathering in Valders. By the next meeting, they wanted to join. Two years on, the Reporter named Jackie as president of the Junior Auxiliary and Katherine as publicity editor. Miriam Clayton was a vice president and her sister Jean was secretary. The girls helped on Poppy Day. One assignment was to fill scrapbooks with jokes and cartoons for servicemen.
+        image: junior-guests
+        via: juniorsReporter
+        references: [juniorClaytons]
+        follow: [claytons-detail, Jean and Miriam’s father and brother at Forest View]
+        prompt: Who worked on a book for their classmates?
+      - id: junior-yearbooks
+        time: Washington High School · 1945 and 1947
+        heading: Five names on one page
+        text: Find Katherine Wood among the editors of the 1945 Neshotah. On that same page, Jean Clayton helped with the class pages, Joyce Wentorf with the faculty, Jackie Beitzel with the seniors, and Jean Keip with the typing. In 1947, the Junior Auxiliary’s color bearer, Ann Henfer, worked on the senior section.
+        image: junior-annual
+        paired: junior-henfer
+        labels: [1945 · The annual staff, 1947 · Ann Henfer at the table]
+        cite: junior-henfer
+        prompt: Which girls worked on both the yearbook and the school paper in 1948?
+      - id: junior-press
+        time: Washington High School · 1948
+        heading: The yearbook and a paper every two weeks
+        text: Sharon Jann headed activities and Miriam Clayton took charge of features for the yearbook. Both wrote columns for the school paper. Bette Horn worked on the class pages and edited features for the paper. Find her second from the right among the seated editors.
+        image: junior-news
+        paired: junior-editors
+        labels: [The Neshotah News editors, The annual staff]
+        cite: junior-editors
+        via: juniorNewsStaff
+        also: juniorDeadlines
+        follow: [madison-reporters, Two more school reporters go to Madison in 1961]
+    links:
+      - to: auxiliary-toys
+        label: What the Auxiliary collected at the Community House
+      - to: madison-reporters
+        label: Two school reporters run for office
   - id: "boys-state"
     group: "town"
     title: "A judge from Washington High"
@@ -3130,18 +3326,39 @@ stories:
       - id: "postcard-address"
         time: "Two Rivers · Wisconsin"
         heading: "“Answered”"
-        text: "That’s the word running diagonally across the card. Nick Rau’s name, city and state were enough. On the left, Burns supplied his own address in France, Company H, 127th Infantry."
+        text: "That’s the word running diagonally across the card. Nick Rau’s name, city, and state were enough. On the left, Burns gave his address in France, Company H, 127th Infantry. A month earlier, the Army’s passenger list at Hoboken put his name just above Melvin Peronto’s. Peronto became the first color sergeant of the Post named for Burns."
         image: "postcard-address"
+        via: burnsOutbound
+        cite: history-signers
         prompt: "Who was Bobbie?"
         follow: ["vietnam-armistice", "Company H on Armistice Day and a plea in 1968"]
       - id: "postcard-burns"
         time: "World War I · 32nd Division"
         heading: "The man behind the Post’s name"
-        text: "The return address calls him Corporal. The roll of honor lists him as Sgt. Robert E. Burns. He died of his wounds on October 9, 1918, at age 30. Veterans in Two Rivers named Post 165 for him."
+        text: "The return address calls him Corporal. The roll of honor lists him as Sgt. Robert E. Burns. He died of his wounds at eleven on the night of October 9, 1918, at Hospital No. 17 on Boulevard Voltaire in Dijon. The city’s death register gives his age as 30. Veterans in Two Rivers named Post 165 for him."
         image: "burns"
-        prompt: "Read his daughter’s words"
+        prompt: "Find the number on the cemetery sign"
         via: "burns"
         cite: "roll-entry"
+        alsoRecord: burns-register
+      - id: postcard-dijon
+        time: "Dijon, France · May 30, 1919"
+        heading: "Flags beside the crosses"
+        text: "The sign at the left gives the cemetery number, 14. You’ll find it again on the right side of Robert Burns’s burial card. The Army marked his grave with a cross. We can’t tell which one was his."
+        image: burns-dijon
+        prompt: "Find No. 14 on the card"
+        cite: burns-burial
+      - id: postcard-return
+        time: "Dijon, France · October 1918 to Cold Spring, New York · May 1921"
+        heading: "On the back of the card, a journey home"
+        text: "The Army buried Sgt. Burns in grave 58. Turn his card over to follow his return aboard the Wheaton. On May 25, 1921, Mrs. Margaret Lahey received his remains in Cold Spring. A local account published a century later describes Legionnaires carrying his coffin from the train to the Knights of Columbus Hall."
+        image: burns-burial
+        paired: burns-return
+        labels: ["1918 · Dijon", "1921 · Cold Spring"]
+        via: burnsWheaton
+        also: burnsHome
+        references: [wheatonPier]
+        prompt: "Read his daughter’s words"
       - id: "postcard-annette"
         time: "Mohawk, New York · October 12, 1949"
         heading: "A letter to the Post"
@@ -3149,12 +3366,23 @@ stories:
         image: "annette-excerpt"
         cite: "annette"
         chapter: "a-daughters-letter"
-        prompt: "Did Two Rivers have an Auxiliary?"
+        prompt: "Who else went by Bobbie?"
         follow: ["allen-flag", "The flag another family left the Post"]
+      - id: postcard-bobbie
+        time: "France, 1918 · Mohawk, New York, 1949"
+        heading: "Two ballplayers named Bobbie"
+        text: "Look at the last lines of Annette’s letter, then at the signature on the postcard. She called her father “a great ball player.” Her oldest son Robert went by Bobbie, too. “Bobbie is following his namesake,” she told the men in Two Rivers. Robert Brien played baseball in high school and college. He went on to coach basketball and football in Mohawk."
+        image: annette
+        paired: postcard-message
+        labels: ["1949 · Annette’s son in the right column", "1918 · Her father’s signature"]
+        via: robertBrien
+        also: oswegoBrien
+        chapter: a-daughters-letter
+        prompt: "Did Two Rivers have an Auxiliary?"
       - id: "postcard-unit"
         time: "Post 165 · November 11, 1949"
         heading: "The answer on the front page"
-        text: "Annette asked whether the Post had an Auxiliary. Just to the left of her letter, the editors introduced Marie Lintereur, the new Auxiliary president. Her column asked readers to help disabled veterans and their families. Farther down the page, the Post named Heber Clayton chairman of its poppy sale."
+        text: "Annette asked whether the Post had an Auxiliary. At the far left of the page, the editors introduced Marie Lintereur, the new Auxiliary president. Above Annette’s letter, the third name on the left under “Past Commanders” is Bert Larkin. He wrote to her guardian in 1921. Farther down the page, the Post named Heber Clayton chairman of its poppy sale."
         image: "edition-1949"
         detail: { label: "Find the poppy sale chairman", bounds: [128, 4410, 500, 308] }
         cite: "marie-lintereur"
@@ -3397,30 +3625,42 @@ stories:
         label: "Five more names from Hamilton"
       - to: "community-house"
         label: "Inside the Post’s meeting hall"
-  - id: "homecoming"
-    group: "service"
-    title: "The welcome home in 1946"
-    chapter: "homecoming"
-    cover: "welcome-edition"
+  - id: homecoming
+    group: service
+    title: "Who served supper to more than 750 veterans?"
+    chapter: homecoming
+    cover: welcome-servers
     frames:
-      - id: "homecoming"
-        time: "August 3, 1946 · Two Rivers"
-        heading: "A party just for veterans"
-        text: "The city and town of Two Rivers invited their returning World War II veterans to a party at the Hamilton Community House. Organizers expected about 600 veterans."
-        image: "welcome-edition"
-        prompt: "What was on the program?"
-      - id: "homecoming-pocket"
-        time: "Hamilton Community House"
-        heading: "A keepsake for every guest"
-        text: "The organizers promised food, beer, the Hamilton Band and barbershop singing. Each veteran would get a pocket piece to remember the night. Later that year the Post gathered in the same building for a different occasion."
-        image: "welcome"
-        follow: ["service-officer", "A veteran asked Mezera for advice that fall"]
+      - id: homecoming
+        time: "Two Rivers · Tuesday evening, August 6, 1946"
+        heading: "Veterans of World War I served the supper"
+        text: "Al Malley and Henry Schmeichel stood behind the serving table. Both had served in World War I. Now the men and women coming home from World War II were their guests. Veterans from the Legion and the VFW worked alongside the Community Club and the city council."
+        image: welcome-servers
+        via: welcomeReport
+        cite: welcome-edition
+        prompt: "How many came to supper?"
+      - id: homecoming-supper
+        time: "J. E. Hamilton Community House"
+        heading: "They’d planned for about 600"
+        text: "More than 750 veterans came to the party the city and town of Two Rivers gave them. They filled the banquet room and sat at card tables in the auditorium. The servers piled their plates with hot dogs, potatoes, beans, salad, pickles, and radishes. Gerald La Fave, a Seabee, and his son Donald, a hospital corpsman, came as guests. The paper tells their story under “Father and Son.”"
+        image: welcome-table
+        via: welcomeReport
+        cite: welcome
+        prompt: "What could a veteran do with a pocket piece?"
+      - id: homecoming-pocket
+        time: "At the door · August 6, 1946"
+        heading: "A ticket for two"
+        text: "Women from The Sojourner, the Two Rivers newsletter for people away in uniform, checked the veterans in. Each veteran got a pocket piece good for two admissions to the Manitowoc County Fair on August 17. Veterans who missed the party could pick one up at City Hall."
+        image: welcome-token
+        paired: club-1945
+        labels: ["The pocket pieces", "The wartime newsletter"]
+        follow: [service-officer, A veteran asked John Mezera for advice that fall]
     links:
-      - to: "community-house"
+      - to: community-house
         label: "Identify ten men at the Community House"
-      - to: "band"
+      - to: band
         label: "Meet the band’s president and director"
-        image: "kapitz-hamilton"
+        image: kapitz-hamilton
   - id: "walsh-field"
     group: "town"
     title: "July snow at Walsh Field"
@@ -3447,8 +3687,19 @@ stories:
         heading: "125 feet above the crowd"
         text: "A spotlight picked out the Great Eugene doing stunts on a swaying pole. Down on the field, King Eugene Kopetsky and Queen Betty Gunderson took their seats on a twelve-foot throne of ice."
         image: "snow-aerial"
-        prompt: "Who wrote the words to the festival song?"
+        prompt: "How could 7,000 blankets fit on the field?"
         cite: "festival-seven-thousand"
+      - id: snow-blankets
+        time: "Walsh Field · July 1939"
+        heading: "A blanket small enough for a lapel"
+        text: "Look beside Al Malley’s striped tie. The Sons of the American Legion sold these little blankets to help pay for drum and bugle corps uniforms and equipment. One newspaper column estimated that about 7,000 blankets made it to Walsh Field that night."
+        image: boater-portrait
+        paired: blanket-pink
+        labels: ["On a suit coat", "The Two Rivers slogan"]
+        cite: festival-blankets
+        alsoRecord: cool-city
+        via: blanketpurpose
+        prompt: "Who wrote the words to the festival song?"
       - id: "walsh-field-song"
         time: "The evening program"
         heading: "The words Bill Kapitz wrote in 1937"
@@ -3531,12 +3782,14 @@ stories:
         image: "elms"
         prompt: "See what happened the next morning"
         via: "trees"
-      - id: "memorial-drive-vote"
-        time: "November 21, 1928"
-        heading: "A name changed overnight"
-        text: "Lorenz Lueck and Lyman Fischer took the Post’s case to the county board. The supervisors reversed their vote. American Legion Memorial Drive would run along the lake between Two Rivers and Manitowoc."
-        image: "appeal"
-        via: "trees"
+      - id: memorial-drive-vote
+        time: "November 21–22, 1928"
+        heading: "What did the supervisors vote to do?"
+        text: "Commander Lorenz Lueck and past commander Lyman Fischer spoke up for the trees. They wanted the road named American Legion Memorial Drive. The board voted to reconsider Connell Drive. The paper called it a victory. The next day its editors were still asking the board to make the name official."
+        image: drive-reconsider
+        paired: drive-editorial
+        labels: ["The board’s vote", "The next day’s editorial"]
+        via: trees
         prompt: "What was left of the elms in 2017?"
       - id: "three-elms"
         time: "Two Rivers · 2017"
@@ -4290,8 +4543,20 @@ stories:
         via: local202604
         also: dentservice
         follow: [guard-ducat, The guard at William Ducat’s funeral]
-        prompt: What can one line tell us about a veteran?
+        prompt: Who directed the pep band?
         references: [siebservice]
+      - id: bugle-gordon
+        time: "Washington High, 1964 · Two Rivers Honor Guard, 2015"
+        heading: "The pep band director on the honor guard"
+        text: "Ronald Gordon directed the pep band his senior year at Washington High. He served in the Army in South Korea and Vietnam. Back home he became Post 165’s chaplain and commander. On the joint honor guard roster, look for Ron’s name between Gerald Schmidt and Harlan Sprang."
+        image: gordon-1964
+        paired: guard-roster
+        labels: ["1964 · Washington High", "2015 · Two Rivers Honor Guard"]
+        via: gordonService
+        also: gordonSchool
+        references: [salutefront]
+        cite: bugle-2023-06
+        prompt: "What can one line tell us about a veteran?"
       - id: bugle-officer
         time: October/November 2024
         heading: A question beside a police officer’s name

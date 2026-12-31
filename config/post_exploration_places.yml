@@ -95,6 +95,9 @@
     - to: "sports-show"
       label: "A water tank in the Community House gym"
       image: "tank-family"
+    - to: basketball
+      label: "The Legion basketball team at the Community House"
+      image: lose-crown
     - to: "banners-2024"
       label: "Eight banners in Central Park East"
       image: "memorial-43-report"
@@ -153,7 +156,7 @@
   y: 1000
   lx: 367
   ly: 1073
-  text: "For one night in 1928, the new road along the lake had another name. Two Legionnaires went before the county board the next morning."
+  text: "Post 165 planted elms in memory of those who died in World War I. In November 1928, two Legionnaires asked the county board to name the road for that memorial. The supervisors voted to reconsider their choice of Connell Drive."
   links:
     - to: "memorial-drive"
       label: "A quarter for the elms"

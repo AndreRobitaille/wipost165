@@ -153,6 +153,21 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
       chapter: o.chapter,
     });
   const rows = [...data.values()];
+  // Let readers omit spaces in the initials and surnames printed below a
+  // group photo. Use only the recorded spellings, never inferred relatives.
+  const photoNames = new Map();
+  for (const item of rows) {
+    if (!item.p) continue;
+    const name = item.norm;
+    const initials = name.replace(/^([a-z]) ([a-z]) /, "$1$2 ");
+    if (initials !== name) photoNames.set(initials, name);
+    const surname = name.match(/\bde [a-z]+$/)?.[0];
+    if (surname) {
+      const joined = surname.replace(" ", "");
+      for (const form of [name, initials, surname])
+        photoNames.set(form.replace(surname, joined), form === surname ? surname : name);
+    }
+  }
   const href = (path) => data.get(path)?.address || "#" + view + (path ? "/" + path : "");
   const link = (path, body, cls = "") =>
     '<a class="' + cls + '" href="' + esc(href(path)) + '">' + body + "</a>";
@@ -193,6 +208,13 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     "day-book",
   ];
   const decadeList = Array.from({ length: 12 }, (_, i) => 1910 + 10 * i);
+  // A caption may name the person who identified a relative, or explain
+  // who missed the sitting. Do not present that mention as a named pin.
+  function photoNote(i, term) {
+    if (!i.p || !term) return false;
+    const name = i.norm.split(" ");
+    return term.split(" ").some((word) => !name.includes(word) && !/^(19|20)\d\ds?$/.test(word));
+  }
   function score(i, q, decade) {
     if (decade && !i.years.some((y) => Number(y) >= decade && Number(y) < decade + 10)) return -1;
     if (!q) return 0;
@@ -204,7 +226,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     )
       return -1;
     const phrase = (str) => (" " + str + " ").includes(" " + q + " ");
-    const bonus = i.type === "person" ? 34 : i.type === "place" ? 15 : i.type === "story" ? 9 : 0;
+    const bonus = i.p && !photoNote(i, q) ? 34 : i.type === "place" ? 15 : i.type === "story" ? 9 : 0;
     return (
       bonus +
       100 * Number(i.norm === q) +
@@ -216,11 +238,18 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
       (q === "hamilton" && ["factory", "hamilton", "hamilton-five"].includes(i.id) ? 60 : 0)
     );
   }
+  function searchTerm(q) {
+    const term = normalize(q)
+      .replace(/^how (?:did|does) (.+?) get its name$/, "$1")
+      .replace(/^why (?!is |was )/, "")
+      .replace(
+        /^(?:why (?:is|was) (?:it|this|the road) (?:named|called)|show me|pictures of|photos of|what is|who was|tell me about) /,
+        "",
+      );
+    return photoNames.get(term) || term;
+  }
   function matches(q, decade) {
-    const term = normalize(q).replace(
-      /^(?:why (?:is|was) (?:it|this|the road) (?:named|called)|show me|pictures of|photos of|what is|who was|tell me about) /,
-      "",
-    );
+    const term = searchTerm(q);
     const picks = rows.map((i) => ({ i, n: score(i, term, +decade) })).filter((x) => x.n >= 0);
     if (term) picks.sort((a, b) => b.n - a.n);
     else if (decade) picks.sort((a, b) => Number(a.i.years[0]) - Number(b.i.years[0]));
@@ -228,37 +257,47 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
       picks.sort((a, b) => (featured.indexOf(a.i.image) + 1 || 999) - (featured.indexOf(b.i.image) + 1 || 999));
     return picks.map((x) => x.i);
   }
+  // Offsets in normalized text do not line up with the printed initials,
+  // punctuation or line breaks. Keep offsets into the unmodified source.
+  function passage(text, term) {
+    if (!text || !term) return;
+    const words = term.split(" ");
+    const tokens = [...text.matchAll(/[\p{L}\p{M}\d]+(?:[.’'][\p{L}\p{M}\d]+)*/gu)];
+    const values = tokens.map((m) => spell(m[0]));
+    const first = values.findIndex((_, n) => words.every((word, k) => word === values[n + k]));
+    if (first < 0) return;
+    const last = tokens[first + words.length - 1];
+    return { start: tokens[first].index, end: last.index + last[0].length };
+  }
+  function markedText(text, hit, focusable = false) {
+    if (!hit) return esc(text);
+    return esc(text.slice(0, hit.start)) +
+      (focusable ? '<mark tabindex="-1">' : "<mark>") +
+      esc(text.slice(hit.start, hit.end)) + "</mark>" + esc(text.slice(hit.end));
+  }
   function brief(i, q) {
-    const term = normalize(q),
-      findStr = (word) => word && word.length > 1;
-    const parts = [i.o?.kind === "Record" ? i.o.alt : null, i.body, i.c?.plain, i.o?.alt, i.r?.caption].filter(
-      Boolean,
-    );
-    const phrase = parts.find((p) => term && normalize(p).includes(term));
-    const line =
-      phrase ||
-      parts.find(
-        (p) =>
-          term &&
-          term
-            .split(" ")
-            .filter(findStr)
-            .every((x) => normalize(p).includes(x)),
-      ) ||
-      parts[0] ||
-      "";
-    const index = term ? line.toLowerCase().indexOf(term) : -1;
-    const start = index < 75 ? 0 : Math.max(0, line.lastIndexOf(" ", index - 45));
-    const sample = line.slice(start, start + 158);
-    const marked =
-      index < 0
-        ? esc(sample)
-        : esc(sample.slice(0, index - start)) +
-          "<mark>" +
-          esc(line.slice(index, index + term.length)) +
-          "</mark>" +
-          esc(sample.slice(index - start + term.length));
-    return (start ? "…" : "") + marked + (line.length > start + 158 ? "…" : "");
+    const term = searchTerm(q);
+    const parts = [
+      i.o?.kind === "Record" ? i.o.alt : null, i.body, i.c?.plain, i.o?.alt, i.r?.caption,
+      ...(i.r?.records || []).map((r) => r[2]), ...(i.f?.records || []).map((r) => r.summary),
+    ].filter(Boolean);
+    for (const part of parts) {
+      const hit = passage(part, term);
+      if (!hit) continue;
+      const start = hit.start < 75 ? 0 : Math.max(0, part.lastIndexOf(" ", hit.start - 45));
+      const end = Math.max(start + 158, hit.end);
+      return (start ? "…" : "") + markedText(part.slice(start, end), { start: hit.start - start, end: hit.end - start }) +
+        (part.length > end ? "…" : "");
+    }
+    // Keep the original transcription on its source page. A name can occur
+    // there even when neither the title nor the editor's note mentions it.
+    const text = i.o?.text;
+    const hit = passage(text, term);
+    if (hit) return "<small>Match in the transcription</small><mark>" + esc(text.slice(hit.start, hit.end)) + "</mark>";
+    const separate = term.includes(" ") && !(" " + i.search + " ").includes(" " + term + " ");
+    const line = parts[0] || "";
+    return (separate ? "<small>Words appear separately</small>" : "") +
+      esc(line.slice(0, 158)) + (line.length > 158 ? "…" : "");
   }
   const pathFor = (id) => (data.has("story/" + id) ? "story/" + id : "person/" + id);
   const annotated = (id) => stories.find((s) => s.people && s.cover === id);
@@ -299,13 +338,11 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
           );
         })
         .join("") || "";
-    const bounds = pins
-      ? ' style="width:min(100%, ' + (70 * o.width) / o.height + "vh, " + o.width + 'px)"'
-      : "";
+    // Reserve the fitted image before it decodes. Otherwise numbered links
+    // collapse into a row and the transcript can move after a reader jumps to it.
+    const bounds = `width:min(100%, ${70 * o.width / o.height}vh, ${o.width}px);aspect-ratio:${o.width}/${o.height}`;
     return (
-      '<figure><div class="mount"><div class="picture"' +
-      bounds +
-      ">" +
+      `<figure><div class="mount"><div class="picture" style="${bounds}">` +
       image(id) +
       pins +
       '</div></div><figcaption><button data-zoom="' +
@@ -482,12 +519,6 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     type: Object.hasOwn(labels, query.get("type")) ? query.get("type") : "",
     decade: decadeList.includes(+query.get("decade")) ? +query.get("decade") : 0,
   });
-  function searchMatches(q, decade) {
-    const term = normalize(q)
-      .replace(/^how (?:did|does) (.+?) get its name$/, "$1")
-      .replace(/^why (?!is |was )/, "");
-    return matches(term, decade);
-  }
   // Keep an undated photograph in the album without guessing its date from a related story.
   const photographs = matches("", 0).filter((i) => i.type === "photo");
   const photoAlbums = new Map([["", photographs]]);
@@ -518,7 +549,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
         return chapters.map((c) => data.get("chapter/" + c.id));
       case "find":
         if (type === "report" && !q && !decade) return years.reports.map((r) => data.get("report/" + r.id));
-        return searchMatches(q, decade).filter((i) => !type || i.type === type);
+        return matches(q, decade).filter((i) => !type || i.type === type);
       default:
         return [];
     }
@@ -589,9 +620,10 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     return i.title;
   }
   function result(i, q) {
+    const label = photoNote(i, searchTerm(q)) ? "Photo note" : kindNames[i.type];
     return link(
       i.path,
-      `${thumb(i.image)}<span><small>${esc(kindNames[i.type])} · ${esc(i.date)}</small>
+      `${thumb(i.image)}<span><small>${esc(label)} · ${esc(i.date)}</small>
     <strong>${esc(displayTitle(i))}</strong><span class="extract">${brief(i, q)}</span></span>${arrow}`,
       "opener match",
     );
@@ -608,7 +640,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
   function find() {
     const { q, type, decade } = terms();
     const list = listFor("find");
-    const all = searchMatches(q, decade);
+    const all = matches(q, decade);
     const options = Object.entries(labels)
       .map(([key, label]) =>
         all.some((i) => i.type === key) || key === type
@@ -659,16 +691,16 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     const p = locales[i.id];
     return `<div class="column"><h1>${esc(p.name)}</h1><p class="dateline">${esc(p.where)}</p>
       <p class="account">${esc(p.text)}</p>
-      ${i.id === "road" ? `<p class="account">Post 165 had planted elms along the road in memory of the men who died in World War I. On November 21, 1928, the supervisors reversed their vote and named the highway American Legion Memorial Drive.</p>` : ""}
       ${actions()}
       ${i.id === "road" ? teaser(data.get("chapter/memorial-drive"), "How Memorial Drive got its name") : ""}
       ${p.links.map((l) => opener(pathFor(l.to), thumb(l.image), l.label)).join("")}
       </div>`;
   }
 
-  function actions() {
+  function actions(hit) {
     return `<div class="work"><button data-share>${icon("share")}Share</button>
-        ${addButton("fix", "Suggest a correction", "pen")}</div>`;
+        ${addButton("fix", "Suggest a correction", "pen")}
+        ${hit ? '<button data-show-match>Show match in the transcription</button>' : ""}</div>`;
   }
   function disclosure(name, content) {
     return content ? `<details class="fold"><summary>${esc(name)}</summary>${content}</details>` : "";
@@ -802,9 +834,13 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
       (f?.paired ? figure(f.paired, f.labels[1]) : "");
     const lead = f?.paired || p;
     const body = `<div class="account"><p>${esc(i.body)}</p>${records(i)}</div>`;
+    const parent = history.state?.parent;
+    const fromResults = parent?.startsWith("#history/find?");
+    const hit = o?.text && fromResults &&
+      passage(o.text, searchTerm(new URLSearchParams(parent.split("?")[1]).get("q")));
     const citations = o
       ? credit(o) + originalLink(o) +
-        (o.text ? disclosure(o.heading || "Read the text", `<p class="transcript">${esc(o.text)}</p>`) : "")
+        (o.text ? disclosure(o.heading || "Read the text", `<p class="transcript">${markedText(o.text, hit, true)}</p>`) : "")
       : disclosure("See original records and sources", evidence(i));
     const identify = group
       ? roster(group, p)
@@ -816,7 +852,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
         ? '<a class="control visit" href="/visit">Visit Post 165 today ' + next + "</a>"
         : "";
     return `<article class="${visual ? "bound spread-page" : "column"}">
-      <div class="title-block"><p class="dateline">${esc(heading)}</p><h1>${esc(displayTitle(i))}</h1>${part}${actions()}${lead ? body : ""}</div>
+      <div class="title-block"><p class="dateline">${esc(heading)}</p><h1>${esc(displayTitle(i))}</h1>${part}${actions(hit)}${lead ? body : ""}</div>
       ${visual ? `<div class="photos">${visual}${identify}</div>` : ""}
       <div class="reading">${lead ? "" : body}${forward(i)}${notes}
       ${citations}${related(i)}</div></article>`;
@@ -980,6 +1016,12 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     if ("share" in a) {
       await shareHistory((a.share ? data.get(a.share) : current).share);
       return protectDialog($("#sharebox"));
+    }
+    if ("showMatch" in a) {
+      const hit = $(".transcript mark");
+      hit.closest("details").open = true;
+      hit.focus({ preventScroll: true });
+      return hit.scrollIntoView({ block: "center" });
     }
     if ("zoom" in a) return enlarge(a.zoom, a.bounds);
     if ("return" in a) return history.go(-(history.state?.depth || 1));

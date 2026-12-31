@@ -8,6 +8,14 @@
 </blockquote>
 <p class="ph-note"><%= link_to "Read the Auxiliary’s plans and see the turnout", history_explore_path(anchor: "see-auxiliary-turnout"), data: { turbo: false } %></p>
 
+<%= content_tag(single ? :h2 : :h3, "The girls who decided to join", class: "ph-subheading") %>
+<%= render "public_site/history/figure", id: "junior-debate", style: "ph-side", caption: "Jackie Beitzel and Katherine Wood helped Washington High win the state debate championship in Madison. Neshotah, 1945, page 53." %>
+<p>At a county meeting in Valders, the girls from Two Rivers were guests. By the next meeting, they’d made up their minds. “This time they would be members,” said a <%= render "public_site/history/link", id: "junior-guests", label: "1943 account of the Junior Legion Auxiliary" %>. Mrs. Arthur Geske and Mrs. Oscar Muth became their advisers.</p>
+<p>The girls helped on Poppy Day. One of their assignments was to make scrapbooks of jokes and cartoons for servicemen. Two names in the clipping turn up together in Washington High’s 1945 yearbook. Jackie Beitzel, the group’s president, argued the affirmative on the debate team. Katherine Wood, its publicity editor, argued the negative. Each pair won 18 debates.</p>
+<p>Look at <%= render "public_site/history/link", id: "junior-annual", label: "the list of students who put that yearbook together" %>. Five of the Junior Auxiliary’s ten officers are on the page, right down to Jean Keip, who helped run the typing committee.</p>
+<p>In 1943 the Junior Auxiliary had two <a href="https://www.2manitowoc.com/89Ccobit.html#claytoncecilia">Clayton sisters</a> in office. Jean was secretary and Miriam was one of two vice presidents. Their brother Owen was a charter member of the Sons. He and their father, Heber, both served as Post commander.</p>
+<p class="ph-note"><%= link_to "Find more of the girls at work on the yearbook and school paper", history_explore_path(anchor: "see-junior-yearbooks"), data: { turbo: false } %>.</p>
+
 <%= content_tag(single ? :h2 : :h3, "The Sixth District, sixty-four years later", class: "ph-subheading") %>
 <p>In July 2023 the Wisconsin Auxiliary honored Two Rivers Unit 165 at its convention in Rothschild. The <%= render "public_site/history/link", id: "2023-membership", label: "name of the membership award" %> takes a little explaining. The membership challenge was “Get New and Old Members Excited.” Take the initials, leave out “and” and you have GNOME.</p>
 <p>In June 2024, Unit 165 asked the City Council for <%= render "public_site/history/link", id: "2024-senior-license", label: "a temporary license" %> for the Senior Center’s seventieth anniversary party. The celebration took place in Central Park West in August. In 2026 the Wisconsin Auxiliary named <a href="https://www.amlegionauxwi.org/_files/ugd/8bea47_bb089fdc49a740e9ab75a0fb8c6e618f.pdf#page=4">Linda Lefky of Unit 165</a> for a public relations award.</p>

@@ -2,6 +2,9 @@
 # A year may have several reports. The first is the exact-year search destination.
 start: 1999-book
 references:
+  branchRiver25:
+    label: "Ryan Brahm, Seehafer News · April 15, 2025"
+    url: "https://www.seehafernews.com/2025/04/15/local-veterans-celebrate-the-raising-of-the-flag-at-the-golf-course-at-branch-river/"
   post2019:
     label: The American Legion · May 2019, Wisconsin
     url: https://www.legion.org/information-center/news/honor/2019/may/memorial-day-coast-to-coast-american-legion-style
@@ -2114,6 +2117,16 @@ reports:
     stop: [bugle-becker, Another Washington High graduate]
     chapter: last-bugle
     follow: [2024-cayemberg, The honors reported by another family]
+  - id: 2025-branch
+    date: April 12, 2025
+    label: Branch River
+    title: A flag flies again after three years
+    body: "Trouble with the rope had left the flagpole bare outside the clubhouse at the Golf Course at Branch River. Once it was fixed, the color guard from Two Rivers American Legion Post 165 and VFW Post 1248 presented the flag. Chris Hultgren, who supervised maintenance at the course, raised it with his son and Navy veteran Christian De Kok. Then the golf course held a brat fry for Old Glory Honor Flight."
+    records:
+      - [branchRiver25, See the color guard on the grass, "The flag stretches out in the wind at the left of the photograph. Post commander Kurt Carlson and county Legion commander Nancy Schnell Rivera spoke that morning."]
+    chapter: combined-guard
+    stop: [subfest, The guard at the maritime museum that summer]
+    follow: [2025-subfest, Four flags above the crowd in Manitowoc]
   - id: 2025-subfest
     date: July 4–6, 2025
     label: SubFest

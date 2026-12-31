@@ -3,7 +3,7 @@ class HistoryPreview < Data.define(:key, :source, :headline)
   # A chapter's first reference can be a notice or a list of names. Prefer
   # the illustration in the account when those are different.
   CHAPTER_COVERS = {
-    "memorial-drive" => "appeal", "snow-festival" => "snow-throw", "homecoming" => "handshake-wall",
+    "memorial-drive" => "appeal", "snow-festival" => "snow-throw", "homecoming" => "welcome-servers",
     "forest-view" => "krenke-procession", "a-daughters-letter" => "annette", "boys-state" => "junior-rotarians",
     "pioneers-rest" => "wreath-1986", "blue-star" => "blue-star-behringers", "combined-guard" => "guard-line",
     "wall-escort" => "wall-2019", "park-banners" => nil, "last-bugle" => "guard-dent"

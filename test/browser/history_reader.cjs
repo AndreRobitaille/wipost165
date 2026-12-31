@@ -23,7 +23,7 @@ async function check(browser, width) {
   })
 
   await page.goto(site.origin)
-  await page.locator(".launch-nav").getByText("History", { exact: true }).click()
+  await page.locator(".launch-nav, .quick-nav").getByText("History", { exact: true }).click()
   await page.waitForSelector("#look")
   await page.evaluate(() => document.fonts.ready)
   assert.equal(await page.evaluate(() => document.documentElement.scrollWidth), width)
@@ -67,8 +67,24 @@ async function check(browser, width) {
 
   await page.fill("#look", "Connie")
   await page.press("#look", "Enter")
+  // A slow full-size image must not collapse the numbered links into a
+  // single row or move the text below the photograph when it arrives.
+  const photo = /\/history\/corps-community-house-(?!small-)[^/]+\.webp$/
+  let releasePhoto
+  const pending = new Promise(resolve => { releasePhoto = resolve })
+  await page.route(photo, async route => {
+    await pending
+    return route.fallback()
+  })
   await page.locator('a[href="/history/explore/see-corps-connie"]').first().click()
   await page.waitForSelector(".work")
+  const frame = page.locator(".picture").first()
+  const reserved = await frame.evaluate(el => el.getBoundingClientRect().height)
+  releasePhoto()
+  await frame.locator("img").evaluate(image => image.decode())
+  await page.unroute(photo)
+  const loaded = await frame.evaluate(el => el.getBoundingClientRect().height)
+  assert.ok(reserved > 0 && Math.abs(loaded - reserved) < 1, `Photo shifted from ${reserved} to ${loaded}`)
   assert.equal(await page.getAttribute("[data-add=fix]", "href"), "/history/contribute?kind=fix&item=see-corps-connie")
   assert.equal(await page.getAttribute("[data-add=identify]", "href"), "/history/contribute?kind=identify&item=source-corps-community-house")
 
@@ -111,7 +127,8 @@ async function check(browser, width) {
   await page.goBack()
   await page.waitForSelector("#sharebox[open]", { state: "hidden" })
   await page.click("[data-add=identify]")
-  await page.waitForSelector("#contribution")
+  // Wait for the contribution module to attach the zoom handler.
+  await page.waitForSelector("#contribution[novalidate]")
   await page.click("a[data-zoom]")
   await page.waitForSelector("#hc-zoom[open]")
   await page.goBack()
@@ -157,6 +174,56 @@ async function check(browser, width) {
   await page.goto(reader + "#history/find?q=nonezzzzzz")
   await page.waitForSelector(".nothing")
   assert.match(await page.innerText("main"), /No matches/)
+  // Initials in a newspaper caption may be printed with extra spaces.
+  const search = async q => {
+    await page.fill("#look", q)
+    await page.press("#look", "Enter")
+    await page.locator(".results h1").waitFor()
+  }
+  await search("C.K. Wettengal")
+  const person = page.locator(".match").first()
+  assert.equal(await person.getAttribute("href"), "/history/explore/see-community-house-wettengal")
+  await person.press("Enter")
+  await page.waitForSelector(".picture a.picked")
+  assert.match(await page.getAttribute(".picture a.picked", "aria-label"), /C\. K\. Wettengal/)
+  await page.goBack()
+  await person.waitFor()
+  assert.ok(await person.evaluate(link => link === document.activeElement))
+
+  // Dean is in one marked position and identified several other people.
+  await search("Dean Hirvela")
+  await page.selectOption("#type", "person")
+  assert.match(await page.locator('.match[href$="/see-corps-dean"] small').first().innerText(), /^In a photo/)
+  assert.match(await page.locator('.match[href$="/see-corps-connie"] small').first().innerText(), /^Photo note/)
+
+  // Two words elsewhere in a chapter do not necessarily name one person.
+  await search("Ted Taddy")
+  const roster = page.locator('.match[href$="/source-guard-roster"]')
+  assert.match(await roster.innerText(), /Match in the transcription/)
+  assert.match(await page.locator('.match[href="/history/buddy-poppies"]').innerText(), /Words appear separately/)
+  await page.selectOption("#type", "document")
+  await roster.focus()
+  const position = await page.evaluate(() => scrollY)
+  await roster.press("Enter")
+  await page.locator("[data-show-match]").press("Enter")
+  const hit = page.locator(".transcript mark")
+  assert.equal(await hit.innerText(), "Ted Taddy")
+  assert.ok(await hit.evaluate(el => {
+    const box = el.getBoundingClientRect()
+    return el === document.activeElement && box.top >= 0 && box.bottom <= innerHeight
+  }))
+  assert.match(await page.innerText(".transcript"), /Ted Taddy, Army Reserve/)
+  await page.goBack()
+  await roster.waitFor()
+  assert.equal(await page.inputValue("#look"), "Ted Taddy")
+  assert.equal(await page.inputValue("#type"), "document")
+  assert.ok(await roster.evaluate(link => link === document.activeElement))
+  assert.equal(await page.evaluate(() => scrollY), position)
+  await page.goto(reader + "/source-guard-roster")
+  await page.waitForSelector(".work")
+  assert.equal(await page.locator("[data-show-match], .transcript mark").count(), 0)
+  assert.ok(!await page.isVisible(".transcript"))
+
   await page.goto(site.origin + "/about")
   const invitation = page.getByRole("link", { name: "Browse photos and stories", exact: true })
   assert.equal(await invitation.count(), 1)
