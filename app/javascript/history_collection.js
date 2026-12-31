@@ -30,6 +30,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
   const prints = byId(sources),
     locales = byId(places);
   const ref = { ...references, ...years.references };
+  const timeline = chapters.filter((chapter) => chapter.timeline);
   const data = new Map();
   const routes = new Map();
   const spell = (str) =>
@@ -85,6 +86,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
         image: f.image,
         extra: [
           s.title,
+          f.index_title,
           aliases,
           ...supporting,
           ...(f.records || []).map((r) => r.summary),
@@ -156,9 +158,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
   // Let readers omit spaces in the initials and surnames printed below a
   // group photo. Use only the recorded spellings, never inferred relatives.
   const photoNames = new Map();
-  for (const item of rows) {
-    if (!item.p) continue;
-    const name = item.norm;
+  for (const name of rows.flatMap((i) => i.p ? [i.norm] : (i.o?.pictured || []).map(normalize))) {
     const initials = name.replace(/^([a-z]) ([a-z]) /, "$1$2 ");
     if (initials !== name) photoNames.set(initials, name);
     const surname = name.match(/\bde [a-z]+$/)?.[0];
@@ -520,7 +520,27 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     decade: decadeList.includes(+query.get("decade")) ? +query.get("decade") : 0,
   });
   // Keep an undated photograph in the album without guessing its date from a related story.
-  const photographs = matches("", 0).filter((i) => i.type === "photo");
+  const pressPhoto = (i) => i.o?.kind === "Newspaper" && Array.isArray(i.o.pictured);
+  const inAlbum = (i) => i.type === "photo" || pressPhoto(i);
+  // A credit or the accompanying article can mention someone outside the picture.
+  // Match one reviewed name at a time, without inventing a numbered position.
+  function picturedName(i, term) {
+    if (!term || !i.o?.pictured?.length) return;
+    const words = term.split(" ").filter((w) => !/^(19|20)\d\ds?$/.test(w));
+    if (!words.length) return;
+    return i.o.pictured.find((name) => {
+      const parts = normalize(name).split(" ");
+      // A caption using a husband's name identifies his wife.
+      if (parts[0] === "mrs" && !words.includes("mrs")) return term === parts.at(-1);
+      return words.every((w) => parts.includes(w));
+    });
+  }
+  function matchesType(i, type, term) {
+    if (!type || type === i.type) return true;
+    if (type === "photo") return inAlbum(i);
+    return type === "person" && (term ? picturedName(i, term) : i.o?.pictured?.length);
+  }
+  const photographs = matches("", 0).filter(inAlbum);
   const photoAlbums = new Map([["", photographs]]);
   for (const decade of decadeList) {
     const items = photographs.filter((i) => i.years.some((y) => +y >= decade && +y < decade + 10));
@@ -544,12 +564,14 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
       case "photos":
         return photoList(query);
       case "stories":
-        return stories.map((s) => data.get("story/" + s.frames[0].id));
+        return stories.flatMap((s) => s.frames.filter((f, n) => !n || f.index_title).map((f) => data.get("story/" + f.id)));
       case "chapters":
         return chapters.map((c) => data.get("chapter/" + c.id));
-      case "find":
+      case "find": {
         if (type === "report" && !q && !decade) return years.reports.map((r) => data.get("report/" + r.id));
-        return matches(q, decade).filter((i) => !type || i.type === type);
+        const term = searchTerm(q);
+        return matches(q, decade).filter((i) => matchesType(i, type, term));
+      }
       default:
         return [];
     }
@@ -596,11 +618,24 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
   window.addEventListener("resize", checkListEnd);
   function book(path) {
     const list = listFor(path);
-    if (path === "photos")
+    if (path === "photos") {
+      const card = (i) => portrait(i.path, i.title, pressPhoto(i) ? "Newspaper photo · " + i.date : i.date);
       return `<div class="bound"><div class="album-head"><h1>Photographs</h1>${photoDates()}</div>
-      ${continuousList(list, (i) => portrait(i.path), "three album")}</div>`;
-    return `<div class="column"><h1>${path === "stories" ? "Stories" : "Chapters"}</h1>
-      ${continuousList(list, (i) => teaser(i, i.s?.title))}</div>`;
+      ${continuousList(list, card, "three album")}</div>`;
+    }
+    if (path === "stories") {
+      // A stable index independent of the order of featured cards. Keep every
+      // title available to Find on Page without fetching its thumbnail.
+      const title = (i) => i.f.index_title || i.s.title;
+      list.sort((a, b) => title(a).localeCompare(title(b), "en"));
+      return `<div class="column"><h1>All story titles</h1>
+        ${list.map((i) => opener(i.path, "", title(i), i.date)).join("")}</div>`;
+    }
+    const others = list.filter((i) => !i.c.timeline);
+    return `<div class="column"><h1>Chapters</h1>
+      ${teaser(data.get("chapter/last-bugle"), "The Last Bugle · Two Rivers names and issue dates")}
+      ${disclosure("More stories", others.map((i) => opener(i.path, "", i.title, i.date)).join(""))}
+      <h2>Timeline</h2>${continuousList(list.filter((i) => i.c.timeline), (i) => teaser(i))}</div>`;
   }
   function decades() {
     return `<div class="column"><h1>Choose a decade</h1>
@@ -620,11 +655,18 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     return i.title;
   }
   function result(i, q) {
-    const label = photoNote(i, searchTerm(q)) ? "Photo note" : kindNames[i.type];
+    const term = searchTerm(q);
+    const name = picturedName(i, term);
+    let label = pressPhoto(i) ? "Newspaper photo" : kindNames[i.type];
+    if (i.r?.photo) label = "Photograph";
+    if (i.r?.supporting) label = "Notice";
+    if (photoNote(i, term)) label = "Photo note";
+    if (name) label = "Pictured";
+    const excerpt = name ? "<mark>" + esc(name) + "</mark>" : brief(i, q);
     return link(
       i.path,
       `${thumb(i.image)}<span><small>${esc(label)} · ${esc(i.date)}</small>
-    <strong>${esc(displayTitle(i))}</strong><span class="extract">${brief(i, q)}</span></span>${arrow}`,
+    <strong>${esc(displayTitle(i))}</strong><span class="extract">${excerpt}</span></span>${arrow}`,
       "opener match",
     );
   }
@@ -639,11 +681,15 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
   }
   function find() {
     const { q, type, decade } = terms();
-    const list = listFor("find");
+    const results = listFor("find");
+    const browsing = type === "report" && !q;
+    const list = browsing ? results.filter((i) => !i.r.supporting) : results;
+    const notices = browsing ? results.filter((i) => i.r.supporting) : [];
     const all = matches(q, decade);
+    const term = searchTerm(q);
     const options = Object.entries(labels)
       .map(([key, label]) =>
-        all.some((i) => i.type === key) || key === type
+        all.some((i) => matchesType(i, key, term)) || key === type
           ? `<option value="${key}" ${type === key ? "selected" : ""}>${key === "report" ? "Accounts" : label}</option>`
           : "",
       )
@@ -654,6 +700,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
       (selection ? " for " + selection : "");
     return `<div class="column results">${searchForm(q)}
       <h1>${esc(heading)}</h1>
+      ${disclosure("More notices by year", notices.map((i) => opener(i.path, "", i.title, i.date)).join(""))}
       ${
         all.length
           ? `<div class="refine"><span role="status">${list.length} ${list.length === 1 ? "match" : "matches"}</span>
@@ -711,9 +758,13 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
       const target = data.get(path);
       if (target && target !== i && !links.has(path)) links.set(path, teaser(target, title));
     }
-    for (const l of [i.f?.follow, i.r?.stop]) if (l) add(pathFor(l[0]), l[1]);
-    if (i.r?.follow) add("report/" + i.r.follow[0], i.r.follow[1]);
+    for (const l of [i.f?.follow, i.r?.companion === "stop" ? null : i.r?.stop]) if (l) add(pathFor(l[0]), l[1]);
+    if (i.r?.follow && i.r.companion !== "follow") add("report/" + i.r.follow[0], i.r.follow[1]);
     if (i.p) add(pathFor(i.p.to), i.p.link);
+    if (i.f?.aside) add("story/" + i.s.id, i.s.title);
+    for (const frame of i.s?.frames || []) {
+      if (frame.aside) add("story/" + frame.id);
+    }
     for (const l of i.s?.links || []) add(pathFor(l.to), l.label);
     if (i.o)
       for (const j of rows) {
@@ -724,7 +775,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
           add(j.path);
       }
     if (i.chapter) add("chapter/" + i.chapter);
-    return disclosure("More on this subject", [...links.values()].join(""));
+    return disclosure(i.s?.frames.some((f) => f.aside) ? "Related accounts" : "More on this subject", [...links.values()].join(""));
   }
   function roster(s, p) {
     const names = s.people
@@ -736,23 +787,28 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
       <p>Choose a name or a number to see who it is.</p><div class="names">${names}</div>
       ${addButton("identify", "Identify someone in this photo", "pen")}</section>`;
   }
+  function readingOrder(i) {
+    return i.s.frames.filter((f) => Boolean(f.aside) === Boolean(i.f.aside));
+  }
   function forward(i) {
     let before, after;
     if (i.f) {
-      const pos = i.s.frames.indexOf(i.f);
-      before = i.s.frames[pos - 1]?.id;
-      after = i.s.frames[pos + 1]?.id;
+      const sequence = readingOrder(i);
+      const pos = sequence.indexOf(i.f);
+      before = sequence[pos - 1]?.id;
+      after = sequence[pos + 1]?.id;
       return turning(before && "story/" + before, after && "story/" + after, "Next part");
     }
     if (i.c) {
-      const pos = chapters.indexOf(i.c);
+      const sequence = i.c.timeline ? timeline : chapters.filter((chapter) => !chapter.timeline);
+      const pos = sequence.indexOf(i.c);
       return turning(
-        pos ? "chapter/" + chapters[pos - 1].id : "",
-        chapters[pos + 1] && "chapter/" + chapters[pos + 1].id,
+        pos ? "chapter/" + sequence[pos - 1].id : "",
+        sequence[pos + 1] && "chapter/" + sequence[pos + 1].id,
         "Next chapter",
       );
     }
-    if (i.type === "photo" && history.state?.parent?.startsWith("#history/photos")) {
+    if (inAlbum(i) && history.state?.parent?.startsWith("#history/photos")) {
       const list = photoList(new URLSearchParams(history.state.parent.split("?")[1]));
       const pos = list.indexOf(i);
       return turning(list[pos - 1]?.path, list[pos + 1]?.path, "Next photo");
@@ -812,16 +868,17 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     if (i.c) {
       const c = i.c;
       return `<article class="column chapter">
-        <p class="dateline">${c.year} · Chapter ${chapters.indexOf(c) + 1} of ${chapters.length}</p><h1>${esc(c.title)}</h1>
+        <p class="dateline">${c.year} · ${c.timeline ? "Timeline" : "More stories"}</p><h1>${esc(c.title)}</h1>
         ${actions()}${c.html}
         ${forward(i)}
         ${disclosure("Photos and documents", c.sources.map((id) => teaser(data.get("source/" + id))).join(""))}</article>`;
     }
     const { s, f, p, r, o } = i;
+    const sequence = f && readingOrder(i);
     const group = s?.people ? s : annotated(i.image);
     const heading =
       f && s.frames.length > 1
-        ? s.title + " · Part " + (s.frames.indexOf(f) + 1) + " of " + s.frames.length
+        ? s.title + (f.aside ? " · Related account" : " · Part " + (sequence.indexOf(f) + 1) + " of " + sequence.length)
         : p
           ? s.roster_label
           : r || o
@@ -833,13 +890,22 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     const visual = figure(i.image, f?.labels?.[0] || r?.caption, group, p, !o, f?.detail) +
       (f?.paired ? figure(f.paired, f.labels[1]) : "");
     const lead = f?.paired || p;
-    const body = `<div class="account"><p>${esc(i.body)}</p>${records(i)}</div>`;
+    const newspaper = r?.photo && !r.image && ref[r.records[0][0]];
+    const photoLink = newspaper ? `<a class="original" href="${esc(newspaper.url)}">See the newspaper photograph</a>` : "";
+    const companion = r?.companion === "follow" ? r.follow : r?.companion === "stop" ? r.stop : null;
+    const nextAccount = companion ? teaser(data.get(r.companion === "stop" ? pathFor(companion[0]) : "report/" + companion[0]), companion[1]) : "";
+    const account = f?.report ? action("report/" + f.report[0], esc(f.report[1])) : "";
+    const body = `<div class="account"><p>${esc(i.body)}</p>${account}${photoLink}${records(i)}</div>`;
     const parent = history.state?.parent;
     const fromResults = parent?.startsWith("#history/find?");
     const hit = o?.text && fromResults &&
       passage(o.text, searchTerm(new URLSearchParams(parent.split("?")[1]).get("q")));
+    const names = o?.pictured?.length
+      ? disclosure("Search for people in this photo",
+          '<div class="names">' + o.pictured.map((name) => action(findPath(name), esc(name))).join("") + "</div>")
+      : "";
     const citations = o
-      ? credit(o) + originalLink(o) +
+      ? names + credit(o) + originalLink(o) +
         (o.text ? disclosure(o.heading || "Read the text", `<p class="transcript">${markedText(o.text, hit, true)}</p>`) : "")
       : disclosure("See original records and sources", evidence(i));
     const identify = group
@@ -854,7 +920,7 @@ export function mount(catalog, { root, showHome, saveHome, skipToFooter, initial
     return `<article class="${visual ? "bound spread-page" : "column"}">
       <div class="title-block"><p class="dateline">${esc(heading)}</p><h1>${esc(displayTitle(i))}</h1>${part}${actions(hit)}${lead ? body : ""}</div>
       ${visual ? `<div class="photos">${visual}${identify}</div>` : ""}
-      <div class="reading">${lead ? "" : body}${forward(i)}${notes}
+      <div class="reading">${lead ? "" : body}${nextAccount}${forward(i)}${notes}
       ${citations}${related(i)}</div></article>`;
   }
   function backBar() {

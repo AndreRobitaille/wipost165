@@ -20,7 +20,7 @@
           <select name="kind" aria-controls="ph-results">
             <option value="">All types</option>
             <% sources.map(&:kind).uniq.sort.each do |kind| %>
-              <%= tag.option kind, value: kind %>
+              <%= tag.option kind == "Photograph" ? "All photographs" : kind, value: kind %>
             <% end %>
           </select>
         </label>
@@ -42,7 +42,7 @@
     <ul class="ph-grid" role="list" id="ph-results">
       <% sources.each do |source| %>
         <li id="source-<%= source.id %>" data-record="<%= source.id %>" data-chapter="<%= source.chapter %>" data-kind="<%= source.kind %>"
-            data-width="<%= source.width %>" data-height="<%= source.height %>"
+            <%= "data-press-photo" if source.press_photo? %> data-width="<%= source.width %>" data-height="<%= source.height %>"
             data-sharing="<%= HistoryItem.find("source-#{source.id}").share.to_json %>">
           <%= link_to image_path(source.image), data: { open_record: source.id }, class: "ph-select" do %>
             <span class="ph-thumb">
@@ -50,7 +50,7 @@
                     width: source.width, height: source.height %>
               <span class="ph-enlarge"><%= render "public_site/history/icon", name: :expand %></span>
             </span>
-            <span class="ph-record-date"><%= source.date %></span>
+            <span class="ph-record-date"><%= "Newspaper photo · " if source.press_photo? %><%= source.date %></span>
             <strong><%= source.title %></strong>
           <% end %>
           <details class="ph-source-details">

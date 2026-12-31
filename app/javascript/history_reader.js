@@ -41,10 +41,10 @@ async function loadBatch() {
     nextPage++
     skip.hidden = list.childElementCount >= total
     if (home.isConnected) status.textContent = "Showing " + list.childElementCount + " of " + total + " stories."
-    fallback.hidden = true
     return true
   } catch {
-    fallback.hidden = false
+    fallback.removeAttribute("data-path")
+    fallback.href = root.dataset.index + "#see-stories"
     if (home.isConnected) status.textContent = "More stories couldn’t load. You can still browse the full index."
     return false
   } finally {
@@ -130,7 +130,8 @@ async function openCollection(target) {
     const link = loadingNote.querySelector("a")
     const bookmark = target?.startsWith(root.dataset.explore + "/") ? "#" + target.split("/").pop() :
       target || location.hash || "#" + root.dataset.item
-    link.href = root.dataset.index + (/^#(see-|years|source-)/.test(bookmark) ? bookmark : "")
+    link.href = root.dataset.index + (bookmark === "#history/stories" ? "#see-stories" :
+      /^#(see-|years|source-)/.test(bookmark) ? bookmark : "")
     link.hidden = false
     loadingNote.focus()
   } finally {
@@ -177,7 +178,6 @@ document.querySelector("a.skip")?.addEventListener("click", event => {
 function start() {
   enhance(home)
   search.hidden = false
-  fallback.hidden = true
   skip.hidden = list.childElementCount >= total
   history.scrollRestoration = "manual"
   if (hasItem()) return openCollection()

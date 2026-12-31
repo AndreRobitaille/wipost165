@@ -71,12 +71,15 @@
         </div>
       </div>
       <section class="stories">
-        <h2>Stories from Two Rivers</h2>
+        <div class="album-head">
+          <h2>Stories from Two Rivers</h2>
+          <%= link_to "All story titles", history_explore_path(view: "index", anchor: "see-stories"),
+                class: "control", id: "all-stories", data: { path: "stories" } %>
+        </div>
         <button class="skip-list" hidden>Skip to footer</button>
         <div id="history-list" class="three" data-next="<%= history_cards_path(2) %>" data-total="<%= HistoryReader::CARDS.size %>">
           <%= render "public_site/history/cards", cards: HistoryReader.cards(1) %>
         </div>
-        <%= link_to "Browse all stories", history_explore_path(view: "index", anchor: "see-stories"), class: "control", id: "all-stories" %>
       </section>
     </div>
     <% if @history_item %></template><% end %>

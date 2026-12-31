@@ -114,11 +114,14 @@
   font: 700 16px/1.4 var(--ph-ui); color: var(--ph-red); letter-spacing: .055em; font-variant-numeric: tabular-nums;
 }
 #post-history .ph-year::before { content: ""; background: var(--ph-red); height: 2px; width: 32px; }
-#post-history .ph-chapter > p, #post-history blockquote p {
+#post-history :is(.ph-chapter, .ph-aside) > p, #post-history blockquote p {
   font: 400 clamp(19px, 1.58vw, 22px)/1.58 var(--ph-text); max-width: 66ch;
   margin: 0 0 1em; text-wrap: pretty;
 }
-#post-history .ph-chapter > .ph-subheading { margin: 1.22em 0 .5em; font-size: clamp(26px, 2.25vw, 34px); }
+#post-history .ph-aside { clear: both; display: flow-root; border-top: 1px solid var(--ph-rule); }
+#post-history .ph-aside summary { cursor: pointer; padding-block: 14px; color: var(--ph-blue); font: 700 17px/1.45 var(--ph-ui); }
+#post-history .ph-aside summary:hover { text-decoration: underline; }
+#post-history .ph-chapter .ph-subheading { margin: 1.22em 0 .5em; font-size: clamp(26px, 2.25vw, 34px); }
 #post-history .ph-chapter .ph-note { font: 400 15px/1.65 var(--ph-ui); color: var(--ph-muted); max-width: 78ch; }
 #post-history blockquote { margin: 28px 0 34px; border-left: 3px solid var(--ph-red); padding: 0 0 0 23px; }
 #post-history blockquote p { margin: 0 0 10px; color: var(--ph-navy); font-size: clamp(24px, 2.15vw, 32px); line-height: 1.38; }
@@ -1468,3 +1471,7 @@ html:has(#post-history dialog[open]) { overflow: hidden; }
   #post-history .py-terms button { font-size: 12px; }
   #post-history #py-found img { width: 75px; height: 92px; }
 }
+
+#post-history .px-related { margin: 16px 0; border-block: 1px solid var(--ph-rule); }
+#post-history .px-related :is(summary, a) { padding: 12px; cursor: pointer; font-weight: 600; }
+#post-history .px-related a { display: block; }

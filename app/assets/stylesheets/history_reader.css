@@ -397,6 +397,9 @@ body:has(#history-reader dialog[open]) { overflow: hidden; }
 #history-reader.hr .visit { margin-bottom: 18px; }
 #history-reader.hr .account, #history-reader.hr .chapter > p:not(.dateline) { font: normal clamp(21px, 1.65vw, 24px)/1.48 var(--serif); }
 #history-reader.hr .reading .account > p:first-child { margin-top: 0; }
+#history-reader.hr .chapter .ph-aside { clear: both; display: flow-root; border-top: 1px solid var(--rule); }
+#history-reader.hr .chapter .ph-aside summary { padding-block: 14px; cursor: pointer; }
+#history-reader.hr .chapter .ph-aside p { font: normal clamp(20px, 1.65vw, 24px)/1.48 var(--serif); }
 #history-reader.hr .fold { border-block: 1px solid var(--rule); margin-top: 18px; }
 #history-reader.hr .fold + .fold { margin-top: 0; border-top: none; }
 #history-reader.hr .fold summary { padding-block: 14px; }
