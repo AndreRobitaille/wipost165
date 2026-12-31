@@ -1,3 +1,5 @@
+# On a newspaper, pictured also places this clipping in Browse photos.
+# List only people identified in the picture. Use [] for a group with no verified names.
 # Each image is an individual view. Dates on clippings may be publication dates.
 # In transcriptions, square brackets mark editorial additions and uncertain readings.
 # Use timeline: true for chapters in the continuous account. Other chapters appear in More stories.
@@ -188,8 +190,133 @@ chapters:
         width: 2700
         height: 2130
         detail: { label: "Read the cemetery sign", bounds: [235, 1030, 390, 295] }
+  - slug: peace-early
+    year: 1918
+    updated: '2026-12-31'
+    label: Two peace celebrations
+    title: Why Two Rivers celebrated the end of the war twice
+    intro: When the factory whistles blew at three in the morning on November 11, 1918, some people in Two Rivers refused to get out of bed. The high school students’ own account helps explain why.
+    sources:
+      - id: peace-log
+        kind: Record
+        date: November 1918
+        title: Three entries in the High School Log
+        credit: Two Rivers High School, The Log Book, November 1918, p. 18 · Lester Public Library
+        page_url: https://content.mpl.org/digital/collection/LPLTR/id/14367
+        alt: Three dated entries about the early peace rumors, a Red Cross raffle, and the high school joining the parade.
+        note: These entries end the column. No student signed it.
+        width: 2100
+        height: 340
+        heading: High School Log
+        text: |-
+          Nov. 7. Premature peace rumors celebrated in more ways than one.
+
+          Nov. 8. Mr. Pufahl wins the pig in a raffle at the Red Cross Bazaar. Dreams of Thanksgiving dinner! Yum! Yum!
+
+          Nov. 11. Real peace at last! Half holiday awarded to entire city. High School partakes in grand parade.
+      - id: peace-staff
+        kind: Record
+        date: November 1918
+        title: The staff of The Log Book
+        credit: Two Rivers High School, The Log Book, November 1918, p. 20 · Lester Public Library
+        page_url: https://content.mpl.org/digital/collection/LPLTR/id/14369
+        alt: The magazine’s masthead names Martha Napiecinski as editor in chief, with Eunice Wolfe and Lydia Wegner as associate editors.
+        note: A single copy cost fifteen cents. A year’s subscription cost fifty cents.
+        width: 1988
+        height: 2700
+        detail:
+          label: Meet the editors
+          bounds: [215, 403, 807, 714]
+        heading: At the head of the staff list
+        text: Editor in Chief ..... Martha Napiecinski
+      - id: peace-martha
+        kind: Photograph
+        date: '1919'
+        title: Martha Napiecinski, nicknamed “Nap”
+        credit: Two Rivers High School, 1919 yearbook, p. 14 · Lester Public Library
+        page_url: https://content.mpl.org/digital/collection/LPLTR/id/7598
+        alt: Martha Napiecinski’s senior portrait is the second oval on a page of four student portraits. Her activities are printed to the right.
+        note: The yearbook names Martha as editor of both the student magazine and the yearbook. It also lists her as salutatorian.
+        width: 1275
+        height: 1855
+        detail:
+          label: Find Martha and her activities
+          bounds: [366, 669, 800, 382]
+        heading: Second portrait
+        text: MARTHA NAPIECINSKI   “Nap”
+      - id: peace-adeline
+        kind: Record
+        date: April 1919
+        title: What were students doing after the armistice?
+        credit: Adeline Palzer, War Work in Our School, The Log Book, April 1919, p. 21 · Lester Public Library
+        page_url: https://content.mpl.org/digital/collection/LPLTR/id/14526
+        alt: Two columns of Adeline Palzer’s account of the Red Cross, war savings stamps, and the children in France her school helped support.
+        note: Palzer names Alphonse Pauchet in the second column, just above the paragraph on history lessons.
+        width: 1988
+        height: 2700
+        detail:
+          label: Read about Alphonse and the weekly lesson
+          bounds: [1002, 1054, 756, 979]
+        heading: From the second column
+        text: |-
+          The Sophomore class has adopted a little French boy about ten years old. His name is Alphonse Pauchet.
+
+          Then, too, ever since the armistice was signed we have devoted one class period a week to the study of the great war.
+      - id: peace-factories
+        kind: Newspaper
+        date: November 11, 1932
+        title: Facing east at eleven
+        credit: City Observes Armistice Day · Post scrapbook, photograph 24
+        alt: Brief report on the fourteenth anniversary in Two Rivers and Manitowoc, ending with the factory whistles.
+        note: The anniversary and the words “this morning” place the account on Armistice Day in 1932.
+        width: 411
+        height: 437
+        heading: Last paragraph
+        text: Factory whistles were blown at 11 a. m. while workers and citizenry faced the east for one minute this morning.
+      - id: peace-bells
+        kind: Newspaper
+        date: November 10, 1933
+        title: A minute for the whistles and bells
+        credit: Whistles Are to Blow Here Early in Day · Post scrapbook, photograph 38
+        alt: A local column describes the commander’s request for one minute of whistles and bells and a gift of a silk flag to the high school band.
+        note: The paper says the next day would be Saturday, the fifteenth anniversary of the armistice.
+        width: 377
+        height: 1914
+        detail:
+          label: Read the commander’s request
+          bounds: [6, 559, 367, 261]
+        heading: The request for Saturday morning
+        text: Commander Arthur J. Wilsmann, of the Robert E. Burns Post, 165, American Legion today urged the management of all industrial plants of the city to have the whistles of their plants blown for one minute at 11 o’clock Saturday morning. The same request has been made to churches and schools so that the bells may ring during the short period.
+      - id: peace-clayton
+        kind: Newspaper
+        date: November 11, 1940
+        title: How Celia Clayton remembered the first Armistice Day
+        credit: Mrs. Heber Clayton, Armistice Day Edition, Two Rivers Reporter, p. 9 · Post scrapbook, photograph 61
+        page_url: https://www.newspapers.com/image/1028166849/
+        alt: The opening of a column by the Auxiliary president asks readers what they remember about the end of the war.
+        note: Clayton looked back twenty-two years. A fold hides part of the column below the opening paragraphs.
+        width: 406
+        height: 1114
+        heading: Opening paragraph
+        text: Do you remember how we all celebrated the conclusion of the World war Nov. 11, 1918? Few of us expected that each anniversary of that date would be observed as we see it today. The occasion of that first Armistice Day was enough in itself. The knowledge that the war had ended caused people to become mad with joy. There was no time or room for thought of how our nation could pause and bow in silent reverence and tribute to the slain, nor how each such commemoration would stimulate the growing “will to peace” throughout the world.
+      - id: company-h-field
+        kind: Newspaper
+        date: November 9, 1934
+        title: Two men waiting for orders on November 11
+        credit: The Reporter and Chronicle, p. 8 · Post scrapbook, photograph 39
+        page_url: https://www.newspapers.com/image/1028130843/
+        alt: A newspaper column headed “Recall the Signing of Armistice,” with a paragraph about Louis Schauer and Fred Lintereur.
+        note: The article names two men from Company H, 127th Infantry, the company in which Robert Burns had served.
+        width: 434
+        height: 1631
+        detail:
+          label: Find the two men from Company H
+          bounds: [8, 990, 420, 253]
+        heading: Orders for the morning of November 11, 1918
+        text: Louis Schauer and Fred Lintereur of Co. H. 127th Inf. 32nd Div. were stationed at Brey, France. Their company had moved up to the line on the 9th and was preparing to go over the top the morning of Nov. 11th when messengers came running with orders to cease all advances.
   - slug: early-years
     year: 1920
+    updated: "2026-12-31"
     timeline: true
     label: "Post 165 gets its charter"
     title: "Two Rivers veterans secure a charter for Post 165"
@@ -397,6 +524,120 @@ chapters:
           A. J. Wilsmann—1934.
 
           E. Ellingboe, Historian.
+      - id: gates-ambulances
+        kind: Photograph
+        date: July 1918
+        title: At the entrance to the hospital where Dr. Gates worked
+        credit: Courtesy of the American Red Cross · National Geographic Magazine, July 1918, p. 70 · Internet Archive
+        page_url: https://archive.org/details/sim_national-geographic_the-national-geographic-magazine_1918-07_34_1/page/n87/mode/1up
+        alt: Ambulances marked with crosses stand on both sides of a drive. Men in uniform line up in front of the long hospital building.
+        note: The July issue reached the library in Two Rivers. On November 14 The Reporter printed a letter from Major Gates and told readers where to find the pictures.
+        width: 2260
+        height: 1550
+        heading: From the caption
+        text: THE ENTRANCE TO AMERICAN MILITARY HOSPITAL NO. 1 AND ITS FLEET OF AMBULANCES WHICH BRING THE WOUNDED FROM THE HOSPITAL TRAINS AS THEY ARRIVE FROM THE FRONT
+      - id: rooms-fourth
+        kind: Newspaper
+        date: Summer 1929
+        title: A Fourth of July deficit
+        credit: Legion Plans Delegation to Kenosha Meet · Post scrapbook, photograph 37
+        alt: At the end of a column about the trip to Kenosha, the paper describes the vote of thanks for Lorenz Lueck.
+        note: The story looks ahead to the 1929 state convention in Kenosha and back to the honor guard for President Coolidge in 1928. It gives no dollar amount for the loss.
+        width: 446
+        height: 1531
+        detail:
+          label: Read the report on the deficit
+          bounds: [8, 1142, 432, 375]
+        heading: Under “Honor Lueck”
+        text: Reports of the financial side of the Independence Day celebration were read by Roland Bleser, and approved by the meeting. While the Legion was “in the hole” on the day, it was made plain that the venture was not undertaken for profit and that the success of the celebration was regarded as sufficient compensation for the deficit.
+      - id: rooms-opening
+        kind: Newspaper
+        date: April 29, 1931
+        title: Every seat taken
+        credit: The Reporter and Chronicle · April 29, 1931, p. 2 · Post scrapbook, photograph 35
+        alt: Three paragraphs describe the drill team, the Meistersinger Guild in new dress suits, and the Hamiltonians.
+        note: The Post met at the Community House on April 28. The orchestra played during the meeting and again for the dance.
+        width: 466
+        height: 581
+        heading: From “Every Seat Taken”
+        text: Every seat in the huge auditorium was taken when the program got under way at 8:15 o’clock last night. The opening of the event was a unique affair with the crack Robert E. Burns Post Drill team, under the command of Arthur J. Wilsmann, advancing the colors to the stage. The famous “Spirit of 76” long a feature of the local post was included in the fine opening.
+      - id: rooms-lunch
+        kind: Newspaper
+        date: April 29, 1931
+        title: Lunch for about 400
+        credit: The Reporter and Chronicle · April 29, 1931, p. 2 · Post scrapbook, photograph 35
+        alt: The closing paragraphs name the two hosts, Roland C. Bleser and Mrs. Oscar Muth, and give the crowd estimates.
+        note: The last paragraph gives two counts. The local Auxiliary served lunch to Legion and Auxiliary members. Hundreds more came for the program.
+        width: 417
+        height: 789
+        heading: End of “Five Posts of County Attend Joint Meeting”
+        text: The local auxiliary members served lunch to approximately 400 members of the Legionnaires and auxiliaries, while an additional 350 persons entered the Community House auditorium for the program.
+      - id: rooms-fee
+        kind: Correspondence
+        date: December 28, 1937
+        title: Ten people in a room for 200
+        credit: Arthur P. Eckley, Two Rivers Municipal Department of Recreation · Post scrapbook, photograph 49
+        alt: A drawing of the Community House heads a letter explaining the new fees for three meeting rooms.
+        note: The Recreation Board planned to start charging for meeting rooms after January 1. Eckley gave examples of the scheduling problem without naming the groups involved.
+        width: 1549
+        height: 2022
+        heading: From the first paragraph
+        text: Many of these organizations reserve large rooms with no apparent idea of the number that may attend their meeting, and we find a room that may accommodate 200 persons in use for a meeting attended by 10 to 20 people. Individuals representing organizations make reservations for facilities and do not use them, thereby depriving some other group from having access to the rooms.
+      - id: rooms-list
+        kind: Correspondence
+        date: December 28, 1937
+        title: Who could meet for free?
+        credit: Arthur Eckley, second page of the Community House letter · Post scrapbook, photograph 49
+        alt: The Junior Legion Drum Corps appears just below the Boy Scouts in the right column of exemptions.
+        note: Groups left off this list could apply to the Board of Recreation.
+        width: 1561
+        height: 1998
+        detail:
+          label: Read both columns
+          bounds: [285, 567, 1002, 275]
+        heading: From the second page
+        text: |-
+          The following organizations have been declared exempt from the payment of fees:
+
+          Red Cross    Boy Scouts
+          Ladies Charitable Ass’n    Jr. Legion Drum Corps
+          Girl Scouts    Relief Recipients
+          School Groups    City Meetings
+      - id: rooms-revision
+        kind: Record
+        date: January 13, 1938
+        title: The new rate sheet
+        credit: Meeting Room Rates, Community House · Post scrapbook, photograph 11
+        alt: The last column of exemptions begins with patriotic organizations and ends with the Sons of the Legion.
+        note: Room B was now 50 cents for the first hour. A dollar covered the first hour in the banquet room and use of the kitchen for light refreshments.
+        width: 1546
+        height: 1899
+        detail:
+          label: Find the Sons of the Legion
+          bounds: [224, 1068, 1117, 363]
+        heading: At the foot of the sheet
+        text: |-
+          The following organizations are exempt from payment of fees except for hours beyond the usual closing hour of the building in which case, the charge made will be the same as though the meeting had just opened.
+
+          Red Cross    Patriotic Organizations
+          Ladies Charitable Ass’n.    Old Settlers Club
+          City Meetings    Girl Scouts
+          Boy Scouts    School Groups
+          Relief Workers    Sons of the Legion
+      - id: rooms-answer
+        kind: Correspondence
+        date: January 15, 1938
+        title: The director’s answer to Ned Slocum
+        credit: Arthur P. Eckley to Ned Slocum, excerpt · Post scrapbook, photograph 11
+        alt: The second paragraph tells Slocum how late his group could stay without a charge.
+        note: The director sent the new schedule to Slocum, then commander of Post 165.
+        width: 1160
+        height: 345
+        heading: From Eckley’s letter
+        text: |-
+          I am enclosing a revised rate schedule for the use of the Community House.
+
+          You will note that Patriotic organizations, which includes your own, are exempt from the payment of fees to the closing hour of the building. I trust that this schedule will prove satisfactory to your group.
   - slug: memorial-drive
     year: 1928
     updated: "2026-12-31"
@@ -935,6 +1176,7 @@ chapters:
     label: "July snowball fights at the Snow Festival"
     title: "July snowball fights at the Post’s Snow Festival"
     intro: "Post 165 brought snow to Walsh Field in July. Local photographers recorded the drum corps, the crowds, and a snowball fight under the lights."
+    related: [uniform-caption, uniform-details, uniform-subscribers]
     sources:
       - id: snow
         kind: Program
@@ -1283,6 +1525,18 @@ chapters:
         heading: "Between the drum corps and the mosquitoes"
         text: |-
           Although the weather was perfect there were about seven thousand blankets in the field. These were the souvenir blankets sold by the Sons of the legion.
+      - id: lewis-transfers
+        kind: Newspaper
+        date: July 18, 1939
+        title: How the lettering got onto the little blankets
+        credit: “Yes, ‘Cool City’ Now Has an Official Souvenir” · Two Rivers Reporter, p. 1 via Newspapers.com
+        page_url: https://www.newspapers.com/image/1028091331/
+        alt: A front-page column names the Webster brothers at Crescent Woolen Mills, Glenn Lewis, Walter Kappelman, and the women of the Auxiliary.
+        note: The Websters explained why Malley needed transfers. At Lewis Cleaners the women were already putting the slogan on the wool.
+        width: 371
+        height: 602
+        heading: From “Gets Fast Service”
+        text: Malley got unusually speedy service from the firm when he sent to the East for the transfers. He sent his order last Saturday, and received the transfers yesterday. Through the courtesy of Glenn Lewis and Walter Kappelman, owners of the Lewis Cleaners plant, the facilities of the firm are being used by members of the Ladies Auxiliary of the Robert E. Burns post of the American Legion today to transfer the slogan to the miniature blankets.
   - slug: legion-basketball
     year: 1939
     updated: "2026-12-31"
@@ -1293,7 +1547,7 @@ chapters:
     sources:
       - id: lose-crown
         kind: Photograph
-        date: "April 5, 1940"
+        date: "Published April 5, 1940"
         title: "The Legion lineup in the city championship coverage"
         credit: "Reporter Photo · “American Legion Loses Crown” · Two Rivers Reporter, April 5, 1940, p. 5 · Post 165 scrapbook, photograph 57"
         page_url: "https://www.newspapers.com/image/1028123832/"
@@ -1443,9 +1697,10 @@ chapters:
           Robert E. Burns
   - slug: scrapbook
     year: 1940
+    updated: "2026-12-31"
     label: "Frank Shekosky’s handmade scrapbook pages"
     title: "Frank Shekosky makes the covers and pages for the Post scrapbook"
-    intro: "Frank P. Shekosky of Hamilton Manufacturing made the covers and cardboard pages that hold the Post’s photographs, letters and clippings."
+    intro: In January 1941, Alfred Allie forwarded a letter to William Hoefert with instructions from a Post meeting. You can still read what he asked Hoefert to save.
     related: [hoefert-letter]
     sources:
       - id: scrapbook
@@ -2088,6 +2343,7 @@ chapters:
           Others in the picture are, left to right, Peter J. Beitzel, Manitowoc county commander; C. K. Wettengal, state personnel director for the Veterans Administration; Jack L. Spore, state department adjutant; J. S. Piechoneski, Green Bay regional personnel director for the VA; Commander Culligan; L. C. De Bruin, Green Bay regional director for the VA; Commander Rose; Gil Stordock, Wausau regional director for the VA; Morry De Wein, state department sergeant-at-arms; Edgar Paulsen, sixth district commander.
       - id: welcome-servers
         kind: Photograph
+        pictured: ["Al Malley", "Henry Schmeichel", "Glen Messman", "Elmer Krizizke", "Donald Davis", "Ray Stoeger"]
         date: "August 6, 1946"
         title: "It’s All Yours Boys, Come and Get It!"
         credit: "Reporter Photo · Two Rivers Reporter, August 7, 1946, p. 1 via Newspapers.com"
@@ -2101,6 +2357,7 @@ chapters:
           The gents who went through the first world war were on the “dishing out” end of the Vets’ welcome home party last night—taking care of the boys who turned the more recent victory job. Pictured here are Al Malley, left, and Henry Schmeichel, serving, left to right, Glen Messman, Elmer Krizizke, Donald Davis and Ray Stoeger.
       - id: welcome-table
         kind: Photograph
+        pictured: ["Henry Rusboldt", "Art Vogel", "Harvey Tirner", "Clarence Kopetsky", "Hilary Lesperance", "John Lahey"]
         date: "August 6, 1946"
         title: "Chow Down, For All Hands!"
         credit: "Reporter Photo · Two Rivers Reporter, August 7, 1946, p. 1 via Newspapers.com"
@@ -2129,6 +2386,7 @@ chapters:
           Incidentally, City Manager John P. Hoffman, chairman of the arrangements committee, said this morning that any veterans of World War II who were not at last night’s party, may call for their tokens at the city hall.
   - slug: service-officer
     year: 1946
+    updated: "2026-12-31"
     timeline: true
     label: "John Mezera helps veterans file claims"
     title: "John Mezera advises a veteran too ill to work"
@@ -2202,18 +2460,20 @@ chapters:
           and their dependents in the adjudication of claims and in securing relief.
       - id: camp-1956
         kind: Newspaper
-        date: "November 10, 1956"
-        title: "“Both men and women are equally eligible”"
-        credit: "Two Rivers Reporter · Post 165 Veterans Day edition, 1956 via Newspapers.com"
-        page_url: "https://www.newspapers.com/image/1028287754/"
-        alt: "County service officer T. C. Eckardt’s column and portrait. The last paragraph names women and men as eligible to stay at Camp American Legion."
-        note: "Post 165’s 1956 edition carried T. C. Eckardt’s explanation of who could stay at the Wisconsin Legion’s camp. The year before, Commander Clarence Anderson had named Eckardt and Post service officer John Mezera as the two people to see for an application."
+        date: November 10, 1956
+        title: “Both men and women are equally eligible”
+        credit: Two Rivers Reporter · Post 165 Veterans Day edition, 1956 via Newspapers.com
+        page_url: https://www.newspapers.com/image/1028287754/
+        alt: County service officer T. C. Eckardt’s column and portrait. The last paragraph names women and men as eligible to stay at Camp American Legion.
+        note: Post 165’s 1956 edition carried T. C. Eckardt’s explanation of who could stay at the Wisconsin Legion’s camp. The year before, Commander Clarence Anderson had named Eckardt and Post service officer John Mezera as the two people to see for an application.
         width: 408
         height: 2151
-        detail: { label: "Read who could apply", bounds: [0, 1915, 395, 106] }
-        heading: "From the last paragraph of “Interest in Camp Grows”"
-        text: |-
-          Guests need not be American Legion members as all veterans, both men and women are equally eligible.
+        detail:
+          label: Read who could apply
+          bounds: [0, 1915, 395, 106]
+        heading: From the last paragraph of “Interest in Camp Grows”
+        text: Guests need not be American Legion members as all veterans, both men and women are equally eligible.
+        pictured: [T. C. Eckardt]
       - id: camp-application
         kind: Newspaper
         date: "November 11, 1955"
@@ -2429,6 +2689,7 @@ chapters:
           The firing squad to the right of Lorenz Lueck from left are: Owen Clayton, Joseph Shedivy Jr., Al Malley Jr., Richard Walters and Ben Braley. The color guard in background from left are Heber Clayton, Peter J. Beitzel, Ade Walters and Edward Ellingboe. Post Commander Earl Daetz and daughter Brenda Rae, 4, are at left. (Photo by staff photographer)
   - slug: sports-show
     year: 1948
+    updated: "2026-12-31"
     label: "A water tank for the Sports Show"
     title: "A duck named Don dives in the Community House gym"
     intro: "Post 165 members built a portable tank for the 1948 Sports Show in Two Rivers. Milwaukee anglers cast into inner tubes and retrievers chased a diving duck."
@@ -2439,7 +2700,7 @@ chapters:
         date: "Published April 23, 1948"
         title: "Testing the tank at Streu Construction"
         credit: "Two Rivers Reporter · April 23, 1948"
-        alt: "Kurt Mueller and his daughter stand on a diving board with retrievers above a rectangular tank of water."
+        alt: "Kurt Mueller and his daughter Bonnie stand on a diving board with retrievers above a rectangular tank of water."
         note: "The newspaper places this photograph in the Streu Construction garage. Two dogs were on the board and a third sat on the side of the tank. The photograph ran before the show."
         width: 1334
         height: 923
@@ -2663,12 +2924,12 @@ chapters:
           The members of the Legion Auxiliary donate their time in selling these poppies.
   - slug: claytons
     year: 1952
-    updated: "2026-12-29"
+    updated: "2026-12-31"
     timeline: true
     label: "Two Post commanders in the Clayton family"
     title: "Heber Clayton and his son Owen both led Post 165"
     intro: "Owen Clayton helped give a dinner for the fathers of the Sons of the American Legion. Twelve years later Post 165 elected him commander in the same building."
-    related: [memorial-44-report, forest-salute, mem-anderley]
+    related: [memorial-44-report, forest-salute, mem-anderley, color-guards, first-sons]
     sources:
       - id: clayton-owen
         kind: Photograph
@@ -2717,13 +2978,14 @@ chapters:
         text: "[…] the old equipment had been stored which includes camp equipment, pup tents, troop flags, etc."
       - id: anderson-install
         kind: Newspaper
-        date: "July 7, 1955"
-        title: "Owen Clayton installed as chaplain"
-        credit: "“Legion Heads Are Installed” · Two Rivers"
-        alt: "A newspaper listing of Post 165 officers continues below a portrait of Commander Clarence Anderson."
-        note: "The portrait is Anderson’s. Below it, the list identifies John W. Mezera as historian and service officer, followed by Owen Clayton as chaplain."
+        date: July 7, 1955
+        title: Commander Clarence Anderson above the list of Post officers
+        credit: “Legion Heads Are Installed” · Two Rivers
+        alt: A newspaper listing of Post 165 officers continues below a portrait of Commander Clarence Anderson.
+        note: The portrait is Anderson’s. Below it, the list identifies John W. Mezera as historian and service officer, followed by Owen Clayton as chaplain.
         width: 403
         height: 1405
+        pictured: [Clarence Anderson]
       - id: mike-scout
         kind: Photograph
         date: November 10, 1944
@@ -2819,6 +3081,38 @@ chapters:
           James E. West   CHIEF SCOUT
           Elbert K. Fretwell   CHIEF SCOUT EXECUTIVE
           [Gold seal, lettering indistinct]
+      - id: troop-22-photo
+        kind: Photograph
+        date: Published November 10, 1944
+        title: The four rows of Post 165’s Scout Troop 22
+        credit: Robert E. Burns Post 165, Armistice Day edition, November 10, 1944, front page · Post scrapbook, photograph 130
+        page_url: https://www.newspapers.com/image/1028042155/
+        alt: Four rows of Scouts beneath exposed pipes. Scoutmaster Fred Keip wears a light shirt and tie in the middle of the third row.
+        note: The six boys in front sit cross-legged. Each row behind them has seven people. The paper names all 27.
+        width: 1537
+        height: 1131
+      - id: troop-22-key
+        kind: Photograph
+        date: Published November 10, 1944
+        title: Who’s who in Troop 22
+        credit: “American Legion’s Active Boy Scout Troop No. 22” · Post 165, Armistice Day edition, November 10, 1944, front page · Post scrapbook, photograph 130
+        page_url: https://www.newspapers.com/image/1028042155/
+        alt: The complete clipping names each person from left to right, starting in the front row and working back.
+        note: Start at opposite ends of the third row. James Mezera and Eldred Vanderbloemen also appear together in the Sons’ color guard portrait.
+        width: 1731
+        height: 1671
+        detail:
+          label: Read the four rows of names
+          bounds: [20, 1288, 1684, 364]
+        heading: The four rows, from left to right
+        text: |-
+          American Legion’s Active Boy Scout Troop No. 22
+
+          Led by Scoutmaster Fred Keip, a Legionnaire, the Robert E. Burns post 165, American Legion’s Boy Scout Troop No. 22, pictured above, is one of the most active in the county council. Front, left to right, are Sanford Severson, Donald Bleser, Paul Lintereur, Floyd Lonzo, Bobby Keip and Jerry Pok. Second row, left to right: Lawrence Richards, Theodore Karbowski, treasurer; Ernest Des Jarlais, patrol leader; Victor Wisniewski, patrol leader; Allan Wolfe, Alfred Ebel, scribe; Fred Keip, Jr., patrol leader.
+
+          Third row, left to right: James Mezera, junior assistant scoutmaster; Donald Mixa, Jackie Bruemmer, Fred Keip, scoutmaster; John Benesch, Gladwyn Doughman, Eldred Vanderbloemen, senior patrol leader.
+
+          Back row, left to right: Melvin Erickson, quartermaster; Raymond Ploeckelmann, George Vogel, assistant patrol leader; James Schmitt, Roland Shikowski, assistant patrol leader; Bob Helsel, Donald Schultz.
   - slug: post-commanders
     year: 1954
     updated: "2026-12-29"
@@ -3093,6 +3387,7 @@ chapters:
         original: history-originals/page-1029095320.jpg
   - slug: veterans-day
     year: 1956
+    updated: "2026-12-31"
     label: "Veterans Day at City Hall"
     title: "Ten men at City Hall for the Veterans Day salute"
     intro: "A World War II captain commanded the detail and a World War I veteran sounded taps outside Two Rivers City Hall in November 1956."
@@ -3305,14 +3600,16 @@ chapters:
           on Armistice Day, November 11, 1947.
   - slug: march-of-dimes
     year: 1957
-    updated: "2026-12-29"
-    label: "March of Dimes collections"
+    updated: "2026-12-31"
+    timeline: true
+    label: Who collected the March of Dimes canisters?
     title: "The Post collects March of Dimes canisters across Two Rivers"
     intro: "Post 165 distributed scores of March of Dimes canisters in Two Rivers. The veterans were also responsible for picking them up again."
     related: [flag-caption, lawrence-gonia-1954]
     sources:
       - id: dimes-canister
         kind: Newspaper
+        pictured: ["Peter J. Beitzel", "James Kraftcheck"]
         date: "Marked 1956"
         title: "A collection canister for the Elks"
         credit: "Newspaper photograph · Post 165 scrapbook"
@@ -3378,6 +3675,7 @@ chapters:
         text: "1961    March of Dimes"
       - id: 1961-organizers
         kind: Photograph
+        pictured: ["Louis F. Stark", "R. A. Doncheck", "Ed Anderson", "Glenroy Kueppen", "Walter Rosinsky", "Laddie Gonia", "Walter Biesemeyer", "Peter J. Beitzel"]
         date: Published December 22, 1960
         title: Eight men planning the January March of Dimes
         credit: "Staff photograph · Two Rivers Reporter · December 22, 1960, p. 4-M via Newspapers.com"
@@ -3394,6 +3692,7 @@ chapters:
         original: history-originals/page-1028299816.jpg
   - slug: membership-night
     year: 1958
+    updated: "2026-12-31"
     label: "The Post’s membership drives"
     title: "How the Post recruited veterans and kept them coming back"
     intro: "Orville Schaden wanted every new member to have something worth doing. His own name appears four times on the committee list."
@@ -3524,13 +3823,14 @@ chapters:
     year: 1959
     updated: "2026-12-31"
     timeline: true
-    label: "The Auxiliary’s collection of toys and games"
-    title: "What the Legion Auxiliary collected for children in Chippewa Falls and Union Grove"
+    label: Toys for children and the Junior Auxiliary
+    title: Toys on the Auxiliary table and the girls who joined in Two Rivers
     intro: "Four women gathered at a table in the Community House. In front of them were the toys and games the Two Rivers unit had collected for children at two state institutions."
     related: [sons-hosts, joint-officers]
     sources:
       - id: auxiliary-toys
         kind: Newspaper
+        pictured: ["Mrs. William C. Dufano"]
         date: "May 1, 1959"
         title: "District officers pleased over contribution"
         credit: "Staff photograph · Manitowoc Herald-Times and Two Rivers Reporter, p. M-5 via Newspapers.com"
@@ -3543,6 +3843,7 @@ chapters:
         page_url: "https://www.newspapers.com/image/1028302111/"
       - id: dufano-portrait
         kind: Newspaper
+        pictured: ["Doris Dufano"]
         date: "November 10, 1944"
         title: "Auxiliary Head"
         credit: "Robert E. Burns Post 165 · Armistice Day Edition, front page via Newspapers.com"
@@ -3640,6 +3941,7 @@ chapters:
           The officers this year include Jackie Beitzel, president; Bette Horn and Miriam Clayton, vice presidents; Jean Clayton, secretary; Jean Keip, treasurer; Sharon Jann, chaplain; Carole Laubenstein, sergeant-at-arms; Ann Henfer, color-bearer; Katherine Wood, publicity editor, and Joyce Wentorf, historian.
       - id: junior-debate
         kind: Photograph
+        pictured: ["Jackie Beitzel", "Katherine Wood", "Aletha Bateman", "Vernon E. Beckman", "John Nilles"]
         date: "1945"
         title: Jackie Beitzel and Katherine Wood on Washington High’s state championship debate team
         credit: Washington High School, Neshotah, 1945, p. 53 · Lester Public Library, Two Rivers
@@ -3723,9 +4025,81 @@ chapters:
           NESHOTAH NEWS EDITORS
           Top Row: Reich, Ebel.
           Row 1: Harding, Babich, Asplund, Horn, Melanson.
+      - id: bateman-portrait
+        kind: Photograph
+        date: '1945'
+        title: Aletha Bateman, Washington High School debate champion
+        credit: Washington High School, Neshotah, 1945, p. 64 · Lester Public Library, Two Rivers
+        page_url: https://content.mpl.org/digital/collection/LPLTR/id/9753
+        alt: Aletha Bateman in her senior portrait. Near the end of her list of activities, between Student Congress and National Honor Society, is Legion Oratory.
+        note: The yearbook calls her Lee. On page 53 she’s one of the four students who won the state debate championship.
+        width: 1010
+        height: 562
+        heading: From Aletha’s senior entry
+        text: ALETHA BATEMAN    Lee […] Debate 1, 3, 4 […] Neshotah News 3, 4; Neshotah Annual 4 […] Student Congress 3; Legion Oratory; National Honor Society.
+      - id: bateman-wins
+        kind: Newspaper
+        date: March 29, 1945
+        title: Fifth in Wisconsin for a speech on the Constitution
+        credit: “Aletha Bateman Among Top Winners In Legion’s State Oratorical Contest” · Two Rivers Reporter, March 29, 1945, p. 4 · Post 165 scrapbook, photograph 112
+        page_url: https://www.newspapers.com/image/1028053075/
+        alt: Headline from the Post scrapbook above the report of Aletha Bateman’s finish at the state contest.
+        note: Only two girls competed at the state meet in Appleton. Two Rivers’ Aletha Bateman placed fifth. Sheboygan’s Carol Hagedorn tied for seventh.
+        width: 766
+        height: 223
+        heading: From the report under the headline
+        text: |-
+          […] was the fifth place winner last night in the state oratorical contest for high school students, sponsored by the state department of the American Legion and held at Appleton.
+
+          Miss Bateman, representing the sixth district and the local Robert E. Burns post, Peter J. Beitzel commander, gave as her original oration, “The Constitution in Our Every Day Life.”
+      - id: evelyn-keip
+        kind: Photograph
+        date: November 11, 1941
+        title: Evelyn Keip, Auxiliary president
+        credit: Braun photo · “Auxiliary Head,” Post 165, Armistice Day edition, November 11, 1941, front page · Post scrapbook, photograph 62
+        alt: Portrait of Evelyn Keip printed beside her Armistice Day message. The caption calls her Mrs. Fred Keip.
+        note: Two years later, the Junior Auxiliary named her daughter Jean as treasurer.
+        width: 380
+        height: 760
+        heading: The caption under the portrait
+        text: |-
+          Braun photo
+
+          Mrs. Fred Keip, above, president of the auxiliary of the Robert E. Burns post 165, American Legion.
+      - id: keip-citizenship
+        kind: Newspaper
+        date: November 11, 1941
+        title: Evelyn Keip on education outside the classroom
+        credit: “Armistice Day Message from Auxiliary Head” · Post 165, Armistice Day edition, November 11, 1941, front page · Post scrapbook, photograph 62
+        alt: Opening paragraphs of a column by the Auxiliary president, including Boys and Girls State and citizenship classes.
+        note: Find the two programs at the end of the third paragraph.
+        width: 406
+        height: 959
+        detail:
+          label: Read the paragraph on citizenship
+          bounds: [8, 786, 389, 172]
+        heading: What education meant to the Auxiliary
+        text: We of the Auxiliary think of education not so much in the schools, but in the activities contributing to the training for citizenship and supporting projects such as Legion Boys and Girls State or other organizations and classes in citizenship for the foreign born.
+      - id: jean-keip
+        kind: Photograph
+        date: '1945'
+        title: Jean Keip of the Junior Auxiliary
+        credit: Washington High School, Neshotah, 1945, p. 70 · Lester Public Library, Two Rivers
+        page_url: https://content.mpl.org/digital/collection/LPLTR/id/9759
+        alt: Jean Keip’s senior portrait next to her activities and a two-line verse.
+        note: Page 59 names Jean as one of the students in charge of typing the yearbook.
+        width: 934
+        height: 454
+        heading: From her senior page
+        text: |-
+          I’m a worker, it’s plain to see,
+          Why can’t everyone be like me?
+
+          Polliwog Manager 4; G. A. A. 1, 2;
+          Neshotah Annual Staff 4.
   - slug: boys-state
     year: 1959
-    updated: "2026-12-29"
+    updated: "2026-12-31"
     timeline: true
     label: "Washington High at Boys State"
     title: "A Washington High junior becomes a judge at Badger Boys State"
@@ -3966,6 +4340,7 @@ chapters:
         original: history-originals/page-291296341.jpg
       - id: 1983-byline
         kind: Newspaper
+        pictured: ["John Bunke"]
         date: April 25, 1983
         title: John Bunke reports for Washington High School
         credit: "John Bunke · Herald-Times-Reporter · April 25, 1983, p. 9 via Newspapers.com"
@@ -4078,9 +4453,10 @@ chapters:
           Row 2: K. Virnoche, N. Heili, M. Brice, J. Jirikowic, R. Schmitt.
   - slug: city-manager
     year: 1960
+    updated: "2026-12-31"
     label: "The city manager joins Post 165"
     title: "City Manager Robert Broucek receives his Legion card"
-    intro: "Robert Broucek came to talk about how Two Rivers was run. At the same meeting, Post 165 gave the Navy veteran his membership card."
+    intro: At the Hamilton Community House, Peter Beitzel hands a membership card to a Navy veteran. The Post commander and Auxiliary president stand at opposite ends of the group.
     related: [handshake-wall, flag-caption]
     sources:
       - id: broucek
@@ -4148,6 +4524,7 @@ chapters:
         original: history-originals/page-109240098.jpg
   - slug: lakefront
     year: 1965
+    updated: "2026-12-31"
     timeline: true
     label: "Squadron 165’s drum and bugle corps"
     title: "Sons and daughters march in Squadron 165’s drum and bugle corps"
@@ -4226,23 +4603,67 @@ chapters:
           Missing from the line of march this year will be the popular Sons of the American Legion Drum and Bugle Corps. Many of the boys are now in the service fighting in a cause their fathers served a quarter of a century ago.
       - id: color-guards
         kind: Photograph
-        date: "Undated"
-        title: "Two of the Sons’ first color guards"
-        credit: "“Color Guards of Drum Corps” · Post 165 scrapbook"
-        alt: "Eldred Vanderbloemen at left and James Mezera at right stand in profile, in matching uniforms and plumed hats."
-        note: "Both names appear on the squadron’s 1936 charter list. The newspaper caption says the two had served as color guards since the corps began."
+        date: In print by July 18, 1939
+        title: Eldred Vanderbloemen and James Mezera in the new uniforms
+        credit: Vassar Photo · “Color Guards of Drum Corps” · Post 165 scrapbook, photo 61
+        alt: Eldred Vanderbloemen at left and James Mezera at right stand in profile in matching uniforms with white trousers, crossed belts, and high caps.
+        note: Both names appear on the squadron’s 1936 charter list. The July 18, 1939, Two Rivers Reporter printed this photograph with a different caption. This clipping says the two had served as color guards from the start.
         width: 811
         height: 1279
-        heading: "The caption"
-        text: "Pictured above Eldred Vanderbloemen, left, and James Mezera, have been color guards of the Sons of the American Legion drum and bugle corps since its organization."
+        heading: The caption in the scrapbook
+        text: Pictured above Eldred Vanderbloemen, left, and James Mezera, have been color guards of the Sons of the American Legion drum and bugle corps since its organization.
+      - id: uniform-caption
+        kind: Newspaper
+        date: July 18, 1939
+        title: The colors of the new uniforms
+        credit: Caption under a Vassar photograph · Two Rivers Reporter, p. 2 via Newspapers.com
+        page_url: https://www.newspapers.com/image/1028091345/
+        alt: A caption names Eldred Vanderbloemen and James Mezera, then gives the colors that the photograph leaves out.
+        note: The newspaper ran the same portrait the Post saved under a different heading. Here the credit to Vassar appears at upper right.
+        width: 718
+        height: 238
+        heading: Under “New Uniforms for Sons of the Legion”
+        text: |-
+          —Vassar Photo
+          The two color guards of the Sons of the Legion Drum and Bugle corps, Eldred Vanderbloemen, left, and James Mezera, are shown in this picture wearing the new uniforms which will be seen by the general public for the first time on Saturday at the Snow Festival. The uniforms are in cadet style with white trousers, gold coats with blue trim, and orange and blue hats. The uniforms were purchased with funds raised mainly through public subscription recently.
+      - id: uniform-details
+        kind: Newspaper
+        date: July 18, 1939
+        title: Gold buttons, white belts, and two drum majors in white
+        credit: “Will Strut in Flashy Uniforms on Saturday” · Two Rivers Reporter, p. 2 via Newspapers.com
+        page_url: https://www.newspapers.com/image/1028091345/
+        alt: The first column describes the new cadet uniforms, the two exceptions, and plans for a drill and a concert.
+        note: The paper expected 54 boys. Look at the drum major in the picture of the musicians on the march at Walsh Field.
+        width: 370
+        height: 976
+        heading: Under “Cadet Style”
+        text: |-
+          The new uniforms are fashioned after those worn by the cadets at West Point. The caps are cadet style, in a bright orange color with a bright blue pom pom on top. They have straps which rest on the chin. The Sons of the Legion emblem is on the front.
+
+          Coats have a military cut and are in gold with a blue braid trim and gold buttons. There are also cross belts of white. Trousers are white.
+      - id: uniform-subscribers
+        kind: Newspaper
+        date: July 18, 1939
+        title: Quarters from people in Two Rivers
+        credit: “Will Strut in Flashy Uniforms on Saturday” · Two Rivers Reporter, p. 2 via Newspapers.com
+        page_url: https://www.newspapers.com/image/1028091345/
+        alt: The second column describes the 25-cent contributions and lists four men who helped the corps.
+        note: The uniforms had already been bought by the time the paper ran a story about selling souvenir blankets.
+        width: 365
+        height: 287
+        heading: From the end of the report
+        text: |-
+          Funds to purchase were raised by getting 25 cent contributions from scores of local residents.
+
+          William Kapitz is in charge of the drum section, Edward McNichols in charge of the bugle section, and Joseph Vanderbloemen is drill master. Heber Clayton is liaison officer.
   - slug: vietnam
     year: 1966
-    updated: "2026-12-29"
+    updated: "2026-12-31"
     timeline: true
-    label: "An invitation to Vietnam veterans"
-    title: "Post 165 invites Vietnam-era veterans to join"
-    intro: "In 1966 the Post invited a new generation of veterans to join. Two years later the commander of the Sons wrote about the parents waiting at home."
-    related: [postcard-address, shimulunas-post, sons-planning, forest-salute, gail-speech]
+    label: Two Rivers families during the Vietnam War
+    title: Two Rivers families and Post 165 during the Vietnam War
+    intro: In a family photograph, eight-year-old Gail Brefczynski looks up at a case of medals. Ten years later she stood before her neighbors at Pioneers Rest.
+    related: [postcard-address, shimulunas-post, sons-planning, forest-salute, gail-speech, 1979-leaders, wreath-1978]
     sources:
       - id: vietnam-membership
         kind: Newspaper
@@ -4668,7 +5089,7 @@ chapters:
           Members of the American Legion Auxiliary, under the chairmanship of Mrs. William Dufano, prepared the convention meal.
   - slug: pioneers-rest
     year: 1971
-    updated: "2026-12-29"
+    updated: "2026-12-31"
     timeline: true
     label: "Gold Star mothers on Memorial Day"
     title: "Gold Star mothers lay the Memorial Day wreath in Two Rivers"
@@ -5228,6 +5649,7 @@ chapters:
         original: history-originals/page-291540508.jpg
       - id: 1971-wreath
         kind: Newspaper
+        pictured: ["Frances Wisniewski", "Luke Taddy"]
         date: May 31, 1971
         title: Frances Wisniewski and Luke Taddy at the monument
         credit: "Staff photograph, “WREATH-LAYING” · Manitowoc Herald-Times and Two Rivers Reporter, June 1, 1971, p. 2-M via Newspapers.com"
@@ -5268,10 +5690,10 @@ chapters:
     sources: []
   - slug: armory
     year: 1987
-    updated: "2026-12-29"
+    updated: "2026-12-31"
     label: "The Armory dance and nursing scholarships"
     title: "A veterans’ dance at the Armory and the Post’s nursing scholarships"
-    intro: "At the Two Rivers Armory on May 9, 1987, the Bob Kuether orchestra played for the veterans’ dance. One of the door prizes was a quilt from Mrs. Amos Benninghouse."
+    intro: Pat Day named nursing scholarships among the causes the veterans hoped to support. Look in the back row of Washington High’s 1987 awards picture for a recipient.
     related: [junior-rotarians]
     sources:
       - id: armory-dance
@@ -5288,6 +5710,7 @@ chapters:
         page_url: "https://www.newspapers.com/image/1029080036/"
       - id: school-delegates
         kind: Newspaper
+        pictured: ["Brad Pecore"]
         date: "April 24, 1992"
         title: "Washington High’s Badger State delegates and alternates"
         credit: "Dennis Hernet · Herald Times Reporter, p. A-2 via Newspapers.com"
@@ -5312,6 +5735,7 @@ chapters:
         page_url: "https://www.newspapers.com/image/1029341025/"
       - id: nursing-rohrer
         kind: Newspaper
+        pictured: ["Stacy Rohrer"]
         date: "May 24, 1987"
         title: "Two Rivers students earn awards"
         credit: "Staff photograph by Daryl Cornick · Herald-Times-Reporter and Maritime Shopper, p. G-8 via Newspapers.com"
@@ -5337,7 +5761,7 @@ chapters:
         original: history-originals/page-291965572.jpg
   - slug: buddy-poppies
     year: 1987
-    updated: "2026-12-29"
+    updated: "2026-12-31"
     timeline: true
     label: "Buddy Poppies help veterans"
     title: "How the Buddy Poppy sale helped veterans in town and in hospitals"
@@ -5385,10 +5809,10 @@ chapters:
       - id: poppy-hat
         kind: Photograph
         date: July 23, 1964
-        title: Mrs. Ted Pagels models her prizewinning hat
+        title: Mildred “Millie” Pagels models her prizewinning hat
         credit: "Staff photograph, “Wins State Award” · Two Rivers Reporter, July 23, 1964, p. M-5"
         page_url: https://www.newspapers.com/image/1029206405/
-        alt: "Mrs. Ted Pagels wears a broad hat of poppies. Auxiliary president Mrs. Clement Wachtel stands beside her."
+        alt: "Mildred Pagels wears a broad hat of poppies. Auxiliary president Mrs. Clement Wachtel stands beside her."
         note: "The newspaper print is dark. The column beside the photograph gives the number of poppies and says where the hat went on display."
         detail:
           label: Read the printed caption
@@ -5428,8 +5852,34 @@ chapters:
         width: 638
         height: 77
         original: history-originals/page-293632714.jpg
+      - id: pagels-portrait
+        kind: Photograph
+        date: November 10, 1951
+        title: Mildred Pagels, president of the Two Rivers Auxiliary
+        credit: “Heads Auxiliary” · Post 165, 16th annual Armistice Day edition, November 10, 1951, front page · scrapbook, photograph 97
+        alt: Mildred Pagels wears glasses and two strands of beads in a newspaper portrait.
+        note: The caption gives her name as Mrs. Ted Pagels. The same name appears in the byline of the next column.
+        width: 486
+        height: 900
+        heading: The caption
+        text: HEADS AUXILIARY — Mrs. Ted Pagels (above), is president of the Auxiliary of the Robert E. Burns post 165, American Legion, Two Rivers.
+      - id: pagels-gifts
+        kind: Newspaper
+        date: November 10, 1951
+        title: How a veteran in the hospital could send a Christmas present home
+        credit: Mrs. Ted Pagels, “Holiday Message From Leader of Post Auxiliary” · Post 165, Armistice Day edition, November 10, 1951, front page · scrapbook, photograph 97
+        alt: In the last paragraph, Mildred Pagels explains how Auxiliary members helped veterans choose and send gifts to their families.
+        note: At the hospital gift shop, the veteran picked the presents. Volunteers wrapped them and got them ready to mail at no cost to the veteran.
+        width: 511
+        height: 2842
+        detail:
+          label: Read about the Christmas gift shops
+          bounds: [9, 1812, 495, 638]
+        heading: From the last paragraph
+        text: '[…] Gift shops are set up at the hospitals and the veterans can choose the gifts they want to send to their loved ones. Auxiliary members on duty at these gift shops gift wrap and prepare these packages for mailing with no charge whatsoever to the veteran. […]'
   - slug: hamilton-firemen
     year: 1988
+    updated: "2026-12-31"
     label: "Post 165 honors three firefighters"
     title: "Post 165 honors three firefighters who helped a Hamilton worker"
     intro: "Post 165 honored the three men who used a defibrillator to help a Hamilton Industries employee."
@@ -5437,6 +5887,7 @@ chapters:
     sources:
       - id: hamilton-firemen
         kind: Newspaper
+        pictured: ["Don Taddy", "Roy Sheeter", "Duane Stoehr", "Mike Augsburger", "Pat Day"]
         date: "August 9, 1988"
         title: "Post 165 honors three Two Rivers firefighters"
         credit: "Ron Hoerth · Herald Times Reporter, p. 3 via Newspapers.com"
@@ -5449,11 +5900,11 @@ chapters:
         page_url: "https://www.newspapers.com/image/1029097417/"
   - slug: milecki
     year: 1995
-    updated: "2026-12-29"
+    updated: "2026-12-31"
     timeline: true
     label: Michael Milecki of Washington Street
-    title: Michael Milecki and the line through his name
-    intro: "Post 165 member Michael Milecki appears on two lists of soldiers leaving Hoboken in 1918. A red line crosses his name on one. His mother’s address ties both to Two Rivers."
+    title: Michael Milecki of Hamilton and Troop 22
+    intro: The Scout leader’s name appears on two passenger lists at Hoboken. A red line runs through one entry. His Army number is still legible.
     related: [mike-scout, mike-charter, mike-program]
     sources:
       - id: milecki-may
@@ -5679,11 +6130,11 @@ chapters:
           Orville Schaden, chairman; Clarence Anderson, vice chairman; John Mezera, Roland C. Bleser, Michael Milecki, Walter Johnson, Joseph Richard, Clarence Culligan, Willard Ducat, Walter Kanzelberger, Edward Ellingboe, Heber Clayton, Richard Walters, Charles Plowman, Joseph Menchal, Sam Morella, Earl Mathieson, Lawrence Gonia, Ade Walters and Laddie Gonia.
   - slug: big-book
     year: 1999
-    updated: "2026-12-29"
+    updated: "2026-12-31"
     timeline: true
     label: "Pat Day opens the Post scrapbook"
     title: "Pat Day opens the Post scrapbook to a photograph from 1921"
-    intro: "A newspaper photograph shows Pat Day holding the Post’s Big Book of Facts. Compare the open scrapbook in his hands with the same pages photographed in 2026."
+    intro: Twenty-seven years apart, two photographers caught the scrapbook open to the same five men. Frank Shekosky made the covers and cardboard pages. Pat Day wanted the book to keep growing.
     related: [scrapbook, shekosky, snow]
     sources:
       - id: day-book
@@ -5836,16 +6287,19 @@ chapters:
           As commander of Post 165, I ask all you members to take a little time and visit Clarence.
       - id: five-commanders
         kind: Newspaper
-        date: "February 1939"
+        date: February 1939
         title: The five men in Pat Day’s open book
-        credit: "The National Legionnaire · February 1939, pp. 6–7 · Post 165 scrapbook"
-        alt: Five men in uniform above a row of reproduced signatures. A three-column account runs under the picture.
-        note: "The newspaper places the group in Kansas City at the Legion’s 1921 convention. National headquarters offered prints to posts that met its membership and birthday observance requirements. How Post 165 obtained its copy is still an open question."
+        credit: The National Legionnaire · February 1939, pp. 6–7 · Post 165 scrapbook
+        alt: Jacques, Diaz, Foch, Pershing and Beatty, from left, in the 1921 group photograph above their signatures. A three-column account runs below.
+        note: The newspaper places the group in Kansas City at the Legion’s 1921 convention. National headquarters offered prints to posts that met its membership and birthday observance requirements. How Post 165 obtained its copy is still an open question.
         width: 1754
         height: 1654
-        detail: { label: "Read which posts could qualify", bounds: [1157, 1390, 597, 264] }
+        detail:
+          label: Read which posts could qualify
+          bounds: [1157, 1390, 597, 264]
         heading: Newspaper headline
         text: Historic Picture of Five World War Commanders Is Post Award
+        pictured: [Jacques, Diaz, Foch, Pershing, Beatty]
       - id: day-portrait
         kind: Photograph
         date: Published March 6, 2012
@@ -6043,7 +6497,7 @@ chapters:
         original: history-originals/page-292240112.jpg
   - slug: blue-star
     year: 1999
-    updated: "2026-12-29"
+    updated: "2026-12-31"
     timeline: true
     label: "Blue Star banners for military families"
     title: "The Post and the Elks bring Blue Star banners to military families"
@@ -6190,7 +6644,7 @@ chapters:
           The Two Rivers Elks/Legion established their Blue Star Banner program in 1999 in order to provide Blue Star Banners to parents and spouses of active duty military personnel and to help revive this American tradition.
   - slug: vets-club
     year: 2017
-    updated: "2026-12-29"
+    updated: "2026-12-31"
     timeline: true
     label: "A new meeting place after the Vets Club"
     title: "Post 165 plans a move from the Vets Club to the Armory"
@@ -6280,6 +6734,26 @@ chapters:
         heading: "On the building"
         text: |-
           Therefore, in August, 1943, the Veterans moved their belongings to the remodeled Coast Guard building, donated to them by the United States Government.
+      - id: club-benke
+        kind: Photograph
+        date: About 1908–1915
+        title: The lookout tower at the harbor
+        credit: H. C. Benke postcard · Lester Public Library, via the Manitowoc County Historical Society
+        page_url: https://www.manitowoccountyhistory.org/stories/vfw-tworivers
+        alt: A row of windows looks out from the top of a tower at the Life Saving Station. Men sit on a bench near the water.
+        note: The station stood on East Street at the north side of the harbor entrance. The Historical Society dates this postcard to about 1908–1915 and identifies Capt. George Sogge and his crew.
+        width: 1628
+        height: 966
+      - id: club-tower
+        kind: Photograph
+        date: Published February 1945
+        title: The tower across from Walsh Field
+        credit: The Sojourner, Two Rivers · February 1945, p. 1, upper left · Lester Public Library, University of Wisconsin Digital Collections
+        page_url: https://asset.library.wisc.edu/1711.dl/WGV2IR5VP6CKC8W/E/file-e3492.pdf#page=2
+        alt: A flag flies to the left of the VFW clubhouse. The tower rises between two dormers above the entrance.
+        note: A bank of windows now stood where the porch had been. The other photographs on the front page take us inside the club.
+        width: 685
+        height: 453
   - slug: wall-escort
     year: 2019
     timeline: true
@@ -6292,9 +6766,9 @@ chapters:
     year: 2022
     updated: "2026-12-31"
     timeline: true
-    label: "The Memorial Day parade returns"
-    title: "Two Rivers brings back the full Memorial Day program"
-    intro: "After a two-year interruption, the city and Post 165 brought back the full Memorial Day program. A photograph shows the joint Legion and VFW honor guard."
+    label: The combined honor guard at a veteran’s funeral
+    title: The white glove and the flag at a Two Rivers veteran’s funeral
+    intro: Follow the bell cord from a white glove to the clapper. Three small plates on the stand tell who gave the bell and who designed its stand.
     related: [memorial-43-report, trail-supper]
     sources:
       - id: guard-invitation
@@ -6562,17 +7036,19 @@ chapters:
           The children went back to school bragging about how many people arrived to present them their ALF dogs!
   - slug: youth-government
     year: 2024
+    updated: "2026-12-31"
     label: "Youth Government Day at the courthouse"
     title: "Two Rivers students visit the courthouse for Youth Government Day"
-    intro: "Post 165 and Auxiliary Unit 165 joined students from Two Rivers and across Manitowoc County for Youth Government Day at the courthouse."
+    intro: Look for the Legion caps among the students in the courtroom. The next stops included the offices of the county treasurer, clerk and sheriff.
     sources:
       - id: county-courtroom
         kind: Newspaper
+        pictured: ["Judge Rohrer", "Commander Koenig"]
         date: "April 16, 2024"
         title: "Manitowoc County hosts Youth Government Day"
         credit: "Badger Legionnaire · June/July 2024, p. 8"
         page_url: "https://img1.wsimg.com/blobby/go/b3421eb7-36e9-43f7-86b8-17a5786633b2/downloads/LEGION%20WISCONSIN%20june%202024.pdf#page=8"
-        alt: "Two views from the courtroom benches. Students and adults in Legion caps face the speakers."
+        alt: "Students and adults in Legion caps face two speakers from the courtroom benches. The caption names Judge Rohrer in the left photograph and Commander Koenig in the right."
         note: "The first column names Post 165 and Auxiliary Unit 165 separately. Three other Legion posts and Sons of the American Legion Squadron 477 also sent representatives. The 107 students came from across the county."
         width: 1070
         height: 876
@@ -6615,12 +7091,14 @@ chapters:
           At the ceremony we had the privilege of presenting our nation’s color.
   - slug: car-show
     year: 2024
+    updated: "2026-12-31"
     label: "The honor guard at the Post’s car show"
     title: "The Legion and VFW present the colors at the Walsh Field car show"
-    intro: "A Labor Day weekend photograph shows the combined honor guard of Legion Post 165 and VFW Post 1248 presenting the colors in Two Rivers."
+    intro: A name under a photograph at Walsh Field also appears above a column from 1968. Two summers after the photograph, a pink Studebaker caught another visitor’s eye.
     sources:
       - id: car-show-guard
         kind: Newspaper
+        pictured: []
         date: "August 31, 2024"
         title: "The combined honor guard at Post 165’s car show"
         credit: "Submitted by Dean Hirvela · Badger Legionnaire · Dec. 2024/Jan. 2025, p. 7"
@@ -6644,6 +7122,7 @@ chapters:
     sources:
       - id: service-certificates
         kind: Newspaper
+        pictured: ["Kurt Carlson", "Howard Havlichek", "Richard Mott"]
         date: "Published April/May 2026"
         title: "Post 165 service certificates"
         credit: "Badger Legionnaire · April/May 2026, p. 10"
@@ -6780,7 +7259,7 @@ chapters:
     year: 2026
     updated: "2026-12-31"
     timeline: true
-    label: The Last Bugle
+    label: The Last Bugle and the names under 165
     title: The names under “165 Two Rivers”
     intro: "A few lines in a Wisconsin newspaper lead back to a local police officer, the man who called commands at the cemetery, and a radar operator from the class of 1950."
     related: [guard-dent, guard-roster, kurt-bugle, post-bugle-aug, carlson-service]
@@ -6964,3 +7443,23 @@ chapters:
           Ronald Gordon
           Chorus Council Pres. 4; Pep
           Band 2, 3, Director 4.
+      - id: hanson-owl
+        kind: Photograph
+        date: '1969'
+        title: The owl above Washington High’s Science Club
+        credit: Washington High School, Neshotah, 1969, p. 70 · Lester Public Library, Two Rivers
+        page_url: https://content.mpl.org/digital/collection/LPLTR/id/12111
+        alt: Eleven students and their adviser in three rows. Mr. Hanson sits in the middle of the front row. Above the back row an owl hangs on the wall.
+        note: The caption calls him Mr. Hanson. The faculty page spells the Science Club adviser’s name Alvin Hansen. The 1973 yearbook lists Alvin Hanson under Biology.
+        width: 806
+        height: 800
+        detail:
+          label: Find the owl above the back row
+          bounds: [314, 34, 205, 162]
+        heading: The yearbook caption
+        text: |-
+          SCIENCE CLUB
+
+          Who gives a hoot about science?
+
+          Row 1: M. Hashek, Mr. Hanson, C. Anderson. Row 2: R. Fitch, T. Krueger, J. Sievert, M. Hills, D. Copeskey. Row 3: D. Schmidt, C. Webster, B. Klein, B. Schmidt.

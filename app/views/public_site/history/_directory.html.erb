@@ -24,6 +24,11 @@
                 <div><strong><%= story[:title] %></strong><span><%= story[:frames].first[:time] %></span></div>
                 <span aria-hidden="true">→</span>
               </a>
+              <% story[:frames].drop(1).each do |frame| %>
+                <% if frame[:index_title] %>
+                  <%= link_to frame[:index_title], "#see-#{frame[:id]}" %>
+                <% end %>
+              <% end %>
             </li>
           <% end %>
         </ul>

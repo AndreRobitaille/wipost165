@@ -12,7 +12,7 @@
 </div>
 <figcaption class="px-comparison">
   <% records.each_with_index do |source, index| %>
-    <% detail = records.all?(&:detail) ? source.detail : nil %>
+    <% detail = source.detail %>
     <% label = detail ? detail.fetch(:label) : frame.fetch(:labels).fetch(index) %>
     <div>
       <%= link_to image_path(source.image), data: { open_record: source.id, region: detail&.fetch(:bounds)&.join(" ") } do %>

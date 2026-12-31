@@ -140,7 +140,8 @@ class PostHistory extends HTMLElement {
       // Chapter sources include documents shared with other chapters.
       const related = form.elements.chapter.selectedOptions[0]?.dataset.related?.split(" ") || []
       this.filtered = this.all.filter(item => {
-        const match = (!type || type === item.kind) && (!chapter || item.chapter === chapter || related.includes(item.id))
+        const inType = !type || type === item.kind || (type === "Photograph" && item.node.hasAttribute("data-press-photo"))
+        const match = inType && (!chapter || item.chapter === chapter || related.includes(item.id))
           && terms.every(term => item.index.includes(term))
         item.node.hidden = !match
         matchedExcerpt(item, terms)
@@ -435,8 +436,9 @@ class PostExplore extends HTMLElement {
       if (!this.page) return
       if (event.key === "ArrowLeft" || event.key === "ArrowRight") {
         const delta = event.key === "ArrowLeft" ? -1 : 1
-        const link = this.page.querySelector(delta < 0 ? "[data-person-prev]" : "[data-person-next]")
-        const next = delta < 0 ? this.page.previousElementSibling : this.page.nextElementSibling
+        const link = this.page.querySelector(delta < 0 ? "[data-person-prev], .px-previous" : "[data-person-next], .px-action")
+        const portrait = this.page.closest(".px-portraits")
+        const next = portrait && (delta < 0 ? this.page.previousElementSibling : this.page.nextElementSibling)
         if (!link && !next) return
         event.preventDefault()
         this.go(link ? link.hash : "#" + next.id)
@@ -612,8 +614,15 @@ class PostExplore extends HTMLElement {
     this.finder = finder
   }
 
+  // Leave short notices in the date picker, search and direct links.
+  adjacentReport(delta) {
+    let index = this.picker.selectedIndex + delta
+    while (this.reports[index]?.hasAttribute("data-supporting")) index += delta
+    return this.reports[index]
+  }
+
   stepYear(delta, keepControl = false) {
-    const next = this.reports[this.picker.selectedIndex + delta]
+    const next = this.adjacentReport(delta)
     if (next) this.go("#" + next.id, keepControl)
   }
 
@@ -627,7 +636,7 @@ class PostExplore extends HTMLElement {
     const active = list.querySelector('a[href="#' + report.id + '"]')
     active.setAttribute("aria-current", "location")
     this.years.querySelectorAll("[data-step]").forEach(button => {
-      const adjacent = this.reports[this.picker.selectedIndex + Number(button.dataset.step)]
+      const adjacent = this.adjacentReport(Number(button.dataset.step))
       button.setAttribute("aria-disabled", String(!adjacent))
     })
     const heading = report.querySelector("h3")

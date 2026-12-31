@@ -196,6 +196,39 @@ async function check(browser, width) {
   assert.match(await page.locator('.match[href$="/see-corps-dean"] small').first().innerText(), /^In a photo/)
   assert.match(await page.locator('.match[href$="/see-corps-connie"] small').first().innerText(), /^Photo note/)
 
+  // The photograph and the accompanying article are the same newspaper record.
+  await search("District officers pleased")
+  await page.selectOption("#type", "photo")
+  assert.equal(await page.locator('.match[href$="/source-auxiliary-toys"]').count(), 1)
+  await search("Roy Sheeter")
+  const firemen = page.locator('.match[href$="/source-hamilton-firemen"]')
+  for (const type of ["photo", "document", "person", ""]) {
+    await page.selectOption("#type", type)
+    assert.equal(await firemen.count(), 1)
+  }
+  await firemen.press("Enter")
+  await page.waitForSelector(".work")
+  assert.match(await page.innerText(".dateline"), /Newspaper/)
+  assert.equal(await page.locator(".pin, [data-add=identify]").count(), 0)
+  await page.locator("summary").filter({ hasText: "Search for people" }).press("Enter")
+  const name = page.locator(".names a").filter({ hasText: "Roy Sheeter" })
+  await name.press("Enter")
+  await page.waitForSelector(".results")
+  await page.goBack()
+  await name.waitFor()
+  assert.ok(await name.evaluate(link => link === document.activeElement))
+  await page.goBack()
+  await firemen.waitFor()
+  await search("Glen Messman")
+  await page.selectOption("#type", "person")
+  assert.match(await page.innerText('.match[href$="/source-welcome-servers"] small'), /^Pictured/)
+  // The submitter is credited in this caption. No individual in the group is named.
+  await search("Dean Hirvela")
+  await page.selectOption("#type", "photo")
+  assert.equal(await page.locator('.match[href$="/source-car-show-guard"]').count(), 1)
+  await page.selectOption("#type", "person")
+  assert.equal(await page.locator('.match[href$="/source-car-show-guard"]').count(), 0)
+
   // Two words elsewhere in a chapter do not necessarily name one person.
   await search("Ted Taddy")
   const roster = page.locator('.match[href$="/source-guard-roster"]')
@@ -223,6 +256,21 @@ async function check(browser, width) {
   await page.waitForSelector(".work")
   assert.equal(await page.locator("[data-show-match], .transcript mark").count(), 0)
   assert.ok(!await page.isVisible(".transcript"))
+
+  // A retired feature still has a permanent link in the complete title list.
+  await page.goto(reader)
+  await page.waitForSelector("#look")
+  await page.locator("#all-stories").press("Enter")
+  const originalLead = page.locator('.column .opener[href$="/see-wall-2019"]')
+  await originalLead.press("Enter")
+  await page.waitForSelector(".work")
+  assert.equal(page.url(), reader + "/see-wall-2019")
+  await page.goBack()
+  await originalLead.waitFor()
+  assert.ok(await originalLead.evaluate(link => link === document.activeElement))
+  await page.goBack()
+  await page.waitForSelector("#all-stories")
+  assert.equal(await page.evaluate(() => document.activeElement.id), "all-stories")
 
   await page.goto(site.origin + "/about")
   const invitation = page.getByRole("link", { name: "Browse photos and stories", exact: true })

@@ -2,6 +2,66 @@
 # A detail uses a rectangle in full-image pixels, measured from the top left.
 # Names are in the left-to-right order of the original newspaper captions.
 references:
+  shimParents:
+    label: Capt. Trevor Shimulunas · WWII Glider Pilot’s Briefing · December 2020, p. 14
+    url: https://ww2gp.org/gpBriefing/bgo01.pdf#page=14
+  polkSurvey:
+    label: 2200 Polk Street · Wisconsin Historical Society, 1975 survey, record 65515
+    url: https://wisconsinhistory.org/record/property/HI65515/2200-polk
+  polkMove:
+    label: U.S. Coast Guard Station · Two Rivers Fishing Village nomination, section 8, p. 7
+    url: https://npgallery.nps.gov/pdfhost/docs/NRHP/Text/86003580.pdf#page=37
+  belzWork:
+    label: Dennis L. Belz · Deja & Martin Funeral Chapels, December 2026
+    url: https://www.dejamartin.com/obituaries/dennis-belz
+  belzFather:
+    label: Belz Funeral · Manitowoc Herald-Times and Two Rivers Reporter, May 31, 1972, p. T-7
+    url: https://www.newspapers.com/image/292005429/
+  hansonClub:
+    label: Science Club adviser · Washington High School, Neshotah, 1969, p. 9
+    url: https://content.mpl.org/digital/collection/LPLTR/id/12050
+  hansonBio:
+    label: Alvin Hanson, Biology · Washington High School, Neshotah, 1973, p. 39
+    url: https://content.mpl.org/digital/collection/LPLTR/id/12894
+  pagelsFamily:
+    label: Mildred M. Pagels and Theodore J. Pagels · Herald Times Reporter notices transcribed in the Forest View collection
+    url: https://www.2manitowoc.com/89Cnobit.html#:~:text=MILDRED%20M.%20%22MILLIE%22%20PAGELS
+  pagelsKnox:
+    label: Theodore and Mildred Henrickson Pagels · Wichmann Funeral Homes, Mary Jean Knox, 2022
+    url: https://www.wichmannfuneralhomes.com/obituaries/mary-jean-pagel-knox
+  batemanAppleton:
+    label: Local Contestant to Take Part in Legion’s State Oratorical Contest · Two Rivers Reporter, March 27, 1945, p. 5
+    url: https://www.newspapers.com/image/1028052761/
+  batemanResults:
+    label: Aletha Bateman Among Top Winners and Washington High honor roll · Two Rivers Reporter, March 29, 1945, p. 4
+    url: https://www.newspapers.com/image/1028053075/
+  batemanTaught:
+    label: Aletha ‘Lee’ Kuether · Herald Times Reporter, February 16, 2010, Holy Cross transcription
+    url: https://www.2manitowoc.com/89DKOSobit.html#:~:text=ALETHA%20KUETHER
+  batemanNews:
+    label: Neshotah News editorial staff · Washington High School, Neshotah, 1945, digital leaf 60
+    url: https://content.mpl.org/digital/collection/LPLTR/id/9745
+  evelynKeip:
+    label: Evelyn and Fred Keip · Pioneers’ Rest transcriptions of October 8, 1969, p. 28, and December 15, 1985, p. 3
+    url: https://www.2manitowoc.com/89AJobit.html#:~:text=EVELYN%20KEIP
+  jeanKimmes:
+    label: Jean Kimmes · Manitowoc Herald Times Reporter, March 5–7, 2014
+    url: https://www.legacy.com/us/obituaries/htrnews/name/jean-kimmes-obituary?id=21877830
+  uniforms1939:
+    label: New Uniforms for Sons of the Legion · Two Rivers Reporter, July 18, 1939, p. 2
+    url: https://www.newspapers.com/image/1028091345/
+  guards1940:
+    label: U.S. census · Two Rivers, 1940 · Ward 4, sheet 3A, lines 26–36 · National Archives
+    url: https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/wi/manitowoc-county/ed/36-47/m-t0627-04495-00436.jpg
+  firstpeace:
+    label: “Peace Is Here,” The Reporter, November 7, 1918, p. 1
+    url: https://www.newspapers.com/image/1028230549/
+  warover:
+    label: “How It Happened in Two Rivers,” The Chronicle, November 12, 1918, p. 1
+    url: https://www.newspapers.com/image/1027784149/
+  surepeace:
+    label: “Are Sure It Is Now True,” The Reporter, November 14, 1918, p. 1
+    url: https://www.newspapers.com/image/1028230575/
   blanketpurpose:
     label: "Two Rivers Reporter · July 18, 1939, p. 1"
     url: "https://www.newspapers.com/image/1028091331/"
@@ -411,7 +471,7 @@ references:
     label: "Herald-Times-Reporter · June 1, 1987, p. 6"
     url: "https://www.newspapers.com/image/1029080036/"
   nursing87:
-    label: "Herald-Times-Reporter · May 24, 1987, p. 72"
+    label: "Herald-Times-Reporter and Maritime Shopper · May 24, 1987, p. G-8"
     url: "https://www.newspapers.com/image/1029143897/"
   nursing94:
     label: "Herald-Times-Reporter · June 4, 1994, p. 8"
@@ -702,7 +762,7 @@ references:
     label: "Herald-Times-Reporter · November 11, 1969, p. 20"
     url: "https://www.newspapers.com/image/293869787/"
   marchpost68:
-    label: "“Gives Support to Sub Museum” · Herald-Times-Reporter, March 12, 1968, p. 2"
+    label: "“Gives Support to Sub Museum” · Manitowoc Herald-Times and Two Rivers Reporter, March 12, 1968, p. 2-M"
     url: "https://www.newspapers.com/image/291589523/"
   wallpanel:
     label: "The Virtual Wall · Vietnam Veterans Memorial, Panel 38E"
@@ -744,7 +804,7 @@ references:
     label: "Naval History and Heritage Command · Cobia (SS-245)"
     url: "https://www.history.navy.mil/research/histories/ship-histories/danfs/c/cobia.html"
   hopsonboth:
-    label: "Memorial Day photographs · Herald-Times-Reporter, May 31, 1968, image 11"
+    label: "Memorial Day photographs · Manitowoc Herald-Times and Two Rivers Reporter, May 31, 1968, p. M-11"
     url: "https://www.newspapers.com/image/293574535/"
   williamson50:
     label: "Two Rivers observance · Herald-Times-Reporter, May 31, 1969, image 2"
@@ -1111,9 +1171,361 @@ references:
     url: "https://www.fold3.com/record/626988764/michael-milecki-1895-us-veterans-affairs-birls-death-file-1850-2010"
 
 stories:
+  - id: four-keips
+    group: town
+    title: Three photographs of the Keip family
+    chapter: auxiliary-toys
+    cover: evelyn-keip
+    frames:
+      - id: four-keips
+        time: Two Rivers · November 11, 1941
+        heading: What Evelyn Keip wanted students to learn
+        text: On the front page of the Post’s Armistice Day paper, Auxiliary president Evelyn Keip wrote about learning to be a citizen. She pointed to Boys State, Girls State, and citizenship classes for people born abroad. The caption beneath her portrait gives her husband’s name.
+        image: evelyn-keip
+        paired: keip-citizenship
+        labels: [Mrs. Fred Keip, Her Armistice Day column]
+        cite: keip-citizenship
+        via: evelynKeip
+        also: jeanKimmes
+        prompt: Which name in the Junior Auxiliary list is her daughter’s?
+      - id: keip-treasurer
+        time: Two Rivers · 1943 and 1945
+        heading: From treasurer to bookkeeper
+        text: Look for the two Jeans in the officers’ list. Jean Clayton was secretary. Jean Keip, Evelyn’s daughter, was treasurer. Two years later Jean Keip helped oversee the typing of Washington High’s yearbook. As Jean Kimmes, she kept the books at Kimmes Well & Pump in Two Rivers.
+        image: jean-keip
+        paired: junior-guests
+        labels: [Jean’s senior portrait, The Junior Auxiliary officers]
+        cite: junior-guests
+        alsoRecord: junior-annual
+        via: jeanKimmes
+        also: evelynKeip
+        prompt: Where do her father and brother appear together?
+      - id: keip-troop
+        time: Troop 22 · November 1944
+        heading: A patrol leader and his father
+        text: In the middle of the third row, wearing a light shirt and tie, is Jean’s father, Scoutmaster Fred Keip. Her brother Fred Jr. was a patrol leader, at the right end of the second row. Their father served in the Army in World War I and worked for more than thirty years at Mirro.
+        image: troop-22-photo
+        cite: troop-22-key
+        via: evelynKeip
+        also: jeanKimmes
+        follow: [troop-22, See the names of all 27 in the photograph]
+    links:
+      - to: junior-auxiliary
+        label: Two more Junior Auxiliary officers at the Capitol
+      - to: boys-state
+        label: A Washington High student takes the judge’s seat
+  - id: troop-22
+    group: town
+    title: Who’s in the 1944 photograph of Two Rivers Scout Troop 22?
+    chapter: claytons
+    cover: troop-22-photo
+    format: lineup
+    roster_label: Troop 22 · Published November 1944
+    frames:
+      - id: troop-22
+        time: Post 165’s Armistice Day edition · November 10, 1944
+        heading: Two color guards in Scout uniforms
+        text: The paper named all 27 people in the picture. Start with the third row. James Mezera, the junior assistant scoutmaster, is at the far left. Eldred Vanderbloemen, the senior patrol leader, is at the far right. In their drum and bugle corps portrait, the two stand side by side.
+        image: troop-22-photo
+        cite: troop-22-key
+        alsoRecord: color-guards
+        via: dufano44
+    links:
+      - to: lakefront-guards
+        label: Meet the two color guards
+      - to: claytons-mike
+        label: Who signed the troop charter?
+    people:
+      - id: troop-sanford-severson
+        name: Sanford Severson
+        description: He sits cross-legged at the far left of the front row, next to Donald Bleser.
+        x: 14.38
+        y: 85.32
+        pointer: up
+        source: troop-22-key
+        to: troop-donald-bleser
+        link: Find Donald Bleser
+      - id: troop-donald-bleser
+        name: Donald Bleser
+        description: Second from the left in front. The name Donald Bleser also comes first on the list of boys who organized the Sons in 1936.
+        x: 28.3
+        y: 85.32
+        pointer: up
+        source: troop-22-key
+        to: corps-1936
+        link: The first meeting of the Sons
+      - id: troop-paul-lintereur
+        name: Paul Lintereur
+        description: Third from the left in front. Look for the checked shirt between Donald Bleser and Floyd Lonzo.
+        x: 41.9
+        y: 85.32
+        pointer: up
+        source: troop-22-key
+        to: troop-floyd-lonzo
+        link: Find Floyd Lonzo
+      - id: troop-floyd-lonzo
+        name: Floyd Lonzo
+        description: Fourth from the left in front, between Paul Lintereur in the checked shirt and Bobby Keip.
+        x: 55.3
+        y: 85.32
+        pointer: up
+        source: troop-22-key
+        to: troop-bobby-keip
+        link: Find Bobby Keip
+      - id: troop-bobby-keip
+        name: Bobby Keip
+        description: Second from the right in the front row. Look for Fred Keip Jr. one row back at the right.
+        x: 70.92
+        y: 85.32
+        pointer: up
+        source: troop-22-key
+        to: troop-jerry-pok
+        link: Find Jerry Pok
+      - id: troop-jerry-pok
+        name: Jerry Pok
+        description: He sits at the far right of the front row beside Bobby Keip.
+        x: 85.95
+        y: 85.32
+        pointer: up
+        source: troop-22-key
+        to: troop-lawrence-richards
+        link: Find Lawrence Richards
+      - id: troop-lawrence-richards
+        name: Lawrence Richards
+        description: At the left end of the second row, just behind Sanford Severson.
+        x: 12.04
+        y: 58.27
+        pointer: up
+        source: troop-22-key
+        to: troop-theodore-karbowski
+        link: Find Theodore Karbowski
+      - id: troop-theodore-karbowski
+        name: Theodore Karbowski
+        description: The troop treasurer is second from the left in the second row.
+        x: 23.62
+        y: 58.27
+        pointer: up
+        source: troop-22-key
+        to: troop-ernest-des-jarlais
+        link: Find Ernest Des Jarlais
+      - id: troop-ernest-des-jarlais
+        name: Ernest Des Jarlais
+        description: Third from the left in the second row. He and Victor Wisniewski beside him were patrol leaders.
+        x: 35.0
+        y: 58.27
+        pointer: up
+        source: troop-22-key
+        to: troop-victor-wisniewski
+        link: Find Victor Wisniewski
+      - id: troop-victor-wisniewski
+        name: Victor Wisniewski
+        description: A patrol leader in the middle of the second row. To his left in the picture is Ernest Des Jarlais.
+        x: 45.09
+        y: 58.27
+        pointer: up
+        source: troop-22-key
+        to: troop-allan-wolfe
+        link: Find Allan Wolfe
+      - id: troop-allan-wolfe
+        name: Allan Wolfe
+        description: Fifth from the left in the second row, between patrol leader Victor Wisniewski and scribe Alfred Ebel.
+        x: 54.98
+        y: 58.27
+        pointer: up
+        source: troop-22-key
+        to: troop-alfred-ebel
+        link: Find Alfred Ebel
+      - id: troop-alfred-ebel
+        name: Alfred Ebel
+        description: Second from the right in the second row. The caption calls him the troop’s scribe.
+        x: 65.78
+        y: 58.27
+        pointer: up
+        source: troop-22-key
+        to: troop-fred-keip-jr
+        link: Find Fred Keip Jr.
+      - id: troop-fred-keip-jr
+        name: Fred Keip Jr.
+        description: A patrol leader at the far right of the second row. The scoutmaster is in the middle of the row behind him.
+        x: 78.4
+        y: 58.27
+        pointer: up
+        source: troop-22-key
+        to: troop-james-mezera
+        link: Find James Mezera
+      - id: troop-james-mezera
+        name: James Mezera
+        description: The junior assistant scoutmaster stands at the left end of the third row. In the color guard portrait with Eldred Vanderbloemen, James is on the right.
+        x: 8.52
+        y: 35.63
+        pointer: up
+        source: troop-22-key
+        to: lakefront-guards
+        link: The two boys in their plumed hats
+      - id: troop-donald-mixa
+        name: Donald Mixa
+        description: Second from the left in the third row, between James Mezera and Jackie Bruemmer.
+        x: 22.12
+        y: 36.07
+        pointer: up
+        source: troop-22-key
+        to: troop-jackie-bruemmer
+        link: Find Jackie Bruemmer
+      - id: troop-jackie-bruemmer
+        name: Jackie Bruemmer
+        description: Third from the left in the third row, just to the left of the scoutmaster in the photograph.
+        x: 33.96
+        y: 35.63
+        pointer: up
+        source: troop-22-key
+        to: troop-fred-keip
+        link: Find Fred Keip
+      - id: troop-fred-keip
+        name: Fred Keip
+        description: In a light shirt and tie in the middle of the third row. The Post identified its scoutmaster as a Legion member.
+        x: 48.67
+        y: 32.01
+        pointer: up
+        source: troop-22-key
+        to: claytons-mike
+        link: The man who chaired the troop committee
+      - id: troop-john-benesch
+        name: John Benesch
+        description: Fifth from the left in the third row. The scoutmaster is on his left in the picture.
+        x: 61.61
+        y: 36.34
+        pointer: up
+        source: troop-22-key
+        to: troop-gladwyn-doughman
+        link: Find Gladwyn Doughman
+      - id: troop-gladwyn-doughman
+        name: Gladwyn Doughman
+        description: Second from the right in the third row, between John Benesch and Eldred Vanderbloemen.
+        x: 72.48
+        y: 36.25
+        pointer: up
+        source: troop-22-key
+        to: troop-eldred-vanderbloemen
+        link: Find Eldred Vanderbloemen
+      - id: troop-eldred-vanderbloemen
+        name: Eldred Vanderbloemen
+        description: The senior patrol leader stands at the right end of the third row. In the color guard portrait with James Mezera, Eldred is on the left.
+        x: 89.0
+        y: 38.46
+        pointer: up
+        source: troop-22-key
+        to: lakefront-guards
+        link: Look for Eldred beside James Mezera
+      - id: troop-melvin-erickson
+        name: Melvin Erickson
+        description: At the far left in the back row. The caption names him as the troop’s quartermaster.
+        x: 20.56
+        y: 5.75
+        pointer: down
+        source: troop-22-key
+        to: troop-raymond-ploeckelmann
+        link: Find Raymond Ploeckelmann
+      - id: troop-raymond-ploeckelmann
+        name: Raymond Ploeckelmann
+        description: Second from the left in the back row, between Melvin Erickson and George Vogel.
+        x: 31.1
+        y: 5.75
+        pointer: down
+        source: troop-22-key
+        to: troop-george-vogel
+        link: Find George Vogel
+      - id: troop-george-vogel
+        name: George Vogel
+        description: An assistant patrol leader, third from the left in the back row.
+        x: 41.12
+        y: 5.75
+        pointer: down
+        source: troop-22-key
+        to: troop-james-schmitt
+        link: Find James Schmitt
+      - id: troop-james-schmitt
+        name: James Schmitt
+        description: In the middle of the back row, just to the right of the scoutmaster in the photograph.
+        x: 55.24
+        y: 4.69
+        pointer: down
+        source: troop-22-key
+        to: troop-roland-shikowski
+        link: Find Roland Shikowski
+      - id: troop-roland-shikowski
+        name: Roland Shikowski
+        description: An assistant patrol leader, fifth from the left in the back row.
+        x: 65.26
+        y: 5.75
+        pointer: down
+        source: troop-22-key
+        to: troop-bob-helsel
+        link: Find Bob Helsel
+      - id: troop-bob-helsel
+        name: Bob Helsel
+        description: Second from the right in the back row, between Roland Shikowski and Donald Schultz.
+        x: 75.41
+        y: 4.77
+        pointer: down
+        source: troop-22-key
+        to: troop-donald-schultz
+        link: Find Donald Schultz
+      - id: troop-donald-schultz
+        name: Donald Schultz
+        description: At the far right in the back row, above senior patrol leader Eldred Vanderbloemen.
+        x: 86.14
+        y: 4.86
+        pointer: down
+        source: troop-22-key
+        to: claytons-troop
+        link: What became of the troop’s tents?
+  - id: peace-twice
+    group: town
+    title: The week Two Rivers celebrated twice
+    chapter: peace-early
+    cover: peace-martha
+    frames:
+      - id: peace-twice
+        time: Two Rivers High School · November 1918
+        heading: Two peace celebrations and a pig
+        text: Martha Napiecinski was editor of the high school magazine. Look at the last three entries in the November log. Between the two peace celebrations came the news that Mr. Pufahl had won a pig.
+        image: peace-martha
+        cite: peace-staff
+        paired: peace-log
+        prompt: What went wrong on Thursday?
+        labels: [Martha Napiecinski, The last three entries]
+      - id: peace-thursday
+        time: November 7 and 11, 1918
+        heading: “Real peace at last!”
+        text: Twice on Thursday, the Chamber of Commerce got word from Chicago that the war was over. It wasn’t. When the factory whistles blew at three on Monday morning some people stayed in bed. By day’s end the city had held two parades. The high school marched, too.
+        image: peace-log
+        via: warover
+        also: surepeace
+        references: [firstpeace]
+        prompt: What did they do when they went back to school?
+      - id: peace-students
+        time: April 1919
+        heading: A boy in France named Alphonse
+        text: Read down the right column of Adeline Palzer’s article. The sophomores were helping a French boy about ten years old. The students had also begun to study the war one class period a week.
+        image: peace-adeline
+        prompt: When did the Post ask the whistles to sound?
+      - id: peace-minute
+        time: Armistice Day · 1932 and 1933
+        heading: One minute at eleven
+        text: In 1932 people faced east for a minute while the whistles blew. The next year Post commander Arthur Wilsmann asked the factories to blow their whistles at eleven and the churches and schools to ring their bells.
+        image: peace-factories
+        paired: peace-bells
+        cite: peace-clayton
+        follow: [postcard, A postcard from the war]
+        labels: [Armistice Day in 1932, The commander’s request in 1933]
+    links:
+      - to: postcard
+        label: Robert Burns wrote home that March
+      - to: charter-call
+        label: A call to Two Rivers veterans in 1919
   - id: "service-officer"
     group: "service"
-    title: "A veteran came to John Mezera for advice"
+    title: What John Mezera told a veteran too ill to work
     chapter: "service-officer"
     cover: "mezera-recruit-face"
     frames:
@@ -1173,6 +1585,7 @@ stories:
         references: [vahospitals, kinghome]
         follow: [buddy-poppy-letter, A letter about local help for veterans in hospitals]
         prompt: "Who had the camp applications in 1967?"
+        aside: true
       - id: "camp-1967"
         chapter: service-officer
         time: "VFW Club · July 5, 1967"
@@ -1191,14 +1604,14 @@ stories:
         label: "The 1946 welcome home"
   - id: basketball
     group: town
-    title: "The Legion basketball team at the Community House"
+    title: The player missing from the Legion basketball picture
     chapter: legion-basketball
     cover: lose-crown
     format: lineup
     roster_label: "Two Rivers · Legion basketball"
     frames:
       - id: basketball
-        time: "Hamilton Community House · April 4, 1940"
+        time: "Championship game · April 4, 1940"
         heading: "Two points for a man missing from the picture"
         text: "Earl Fronk was at work when the team posed for the Reporter. Look for him in the box score instead. He made two free throws against Miller’s Service Station. At the right of the picture are two future Post commanders, Lawrence Gonia in number 66 and his father, Laddie, in a suit."
         image: lose-crown
@@ -1275,14 +1688,14 @@ stories:
         source: gonia-athletics
   - id: "sports-show"
     group: "town"
-    title: "A duck named Don dives in the Community House gym"
+    title: A duck named Don dives in the Community House gym
     chapter: "sports-show"
     cover: "tank-family"
     frames:
       - id: "sports-show"
         time: "Streu Construction garage · April 1948"
         heading: "Testing the tank"
-        text: "Two retrievers stand on the board. A third waits at the side. Trainer Kurt Mueller and his daughter are trying out the portable tank that members of Post 165 built for their Sports Show. It spent a week here before the show at the Hamilton Community House."
+        text: "Two retrievers stand on the board. A third waits at the side. Trainer Kurt Mueller and his daughter Bonnie are trying out the portable tank that members of Post 165 built for their Sports Show. It spent a week here before the show at the Hamilton Community House."
         image: "tank-family"
         cite: "six-acts"
         prompt: "How big a tank did the Post need?"
@@ -1308,7 +1721,7 @@ stories:
         label: "Another of Culligan’s committees"
   - id: armory
     group: town
-    title: "The Armory and Washington High"
+    title: An Armory dance, a prize quilt, and a nursing scholarship
     chapter: armory
     cover: school-delegates
     frames:
@@ -1345,14 +1758,17 @@ stories:
         also: school87
         detail: { label: "Find the three delegates", bounds: [8, 15, 525, 299] }
         follow: [boys-state, Meet two earlier delegates in another school photograph]
+        aside: true
     links:
       - to: boys-state-reports
         label: "What two boys reported when they came home"
       - to: youth-government
         label: "See students in the county courtroom in 2024"
+      - to: boys-state-lists
+        label: How Washington High selected delegates
   - id: "hamilton-firemen"
     group: town
-    title: "Three firefighters and two commanders"
+    title: Three firefighters help a Hamilton worker
     chapter: hamilton-firemen
     cover: hamilton-firemen
     frames:
@@ -1374,6 +1790,7 @@ stories:
             summary: "The officers’ report names Day as the man who installed Taddy."
         follow: [wiesner, The Two Rivers police officer Post 165 nominated in 2026]
         prompt: "Which job did Don Taddy have in 1990?"
+        aside: true
       - id: "taddy-offices"
         time: "Post 165 · 1988 to 1992"
         heading: "Commander, chaplain and commander again"
@@ -1384,6 +1801,7 @@ stories:
         references: [mottofficers, veteransday1992]
         follow: ["adjutant-1998", "Why Day asked members to visit the adjutant"]
         prompt: "What could neighbors borrow from the fire station?"
+        aside: true
       - id: "fire-station"
         time: "Vets Club and City Council · 1969"
         heading: "A wheelchair to borrow from the fire station"
@@ -1401,7 +1819,7 @@ stories:
         label: "A state nomination and a national award"
   - id: buddy-poppies
     group: service
-    title: "Who the Buddy Poppies helped"
+    title: The first poppy on the city manager’s lapel
     chapter: buddy-poppies
     cover: poppies-1987
     frames:
@@ -1434,12 +1852,24 @@ stories:
         references: [poppies1993]
         follow: [combined-guard, The two posts on Memorial Day]
         prompt: What did more than 400 poppies look like on one hat?
+        aside: true
       - id: poppy-hat
         time: Two Rivers · July 1964
-        heading: Third prize in the Reporter window
-        text: "Mrs. Ted Pagels made the hat for the American Legion Auxiliary with more than 400 poppies. It took third place in Wausau. Back home, the newspaper put it in the window. Auxiliary president Mrs. Clement Wachtel is beside her."
+        heading: Millie Pagels and the hat in the window
+        text: Mildred “Millie” Pagels made this hat with more than 400 poppies. It took third place for the Two Rivers American Legion Auxiliary at the state convention in Wausau. The Reporter printed her picture and put the hat in its window. Auxiliary president Mrs. Clement Wachtel stands beside her.
         image: poppy-hat
         via: hat64
+        prompt: What did Millie write about when she was president?
+        references: [pagelsFamily, pagelsKnox]
+      - id: pagels-christmas
+        time: Post 165’s Armistice Day edition · November 1951
+        heading: The veteran picked the presents
+        text: Thirteen years before the hat, the Post printed Millie’s portrait next to her column. Auxiliary members sent boxes of gifts to hospitals. A veteran could choose a present for someone at home. The women wrapped it and got it ready to mail, free of charge.
+        image: pagels-portrait
+        paired: pagels-gifts
+        labels: [Mildred Pagels, Her Christmas gift shop column]
+        cite: pagels-gifts
+        references: [pagelsFamily]
         prompt: What two requests reached City Hall in May 2011?
       - id: council-invitation
         time: City Council · May 2011
@@ -1451,6 +1881,7 @@ stories:
         cite: parade-invitation-2011
         via: twoRiversMay2011
         follow: [pioneers-route, The route to Pioneers Rest]
+        aside: true
     links:
       - to: pioneers-graves-1986
         label: "Naidl, Wojta and Day at Pioneers Rest"
@@ -1458,18 +1889,21 @@ stories:
         label: "The Auxiliary’s poppies in 1953"
   - id: "big-book"
     group: "service"
-    title: "The book Pat Day wanted Two Rivers to see"
+    title: Pat Day opens the scrapbook to a 1921 photograph
     chapter: "big-book"
     cover: "day-book"
     frames:
-      - id: "big-book"
-        time: "Published February 28, 1999"
-        heading: "“We want to see it grow.”"
-        text: "Commander Pat Day wanted people in Two Rivers to see what the veterans had done. He also wanted Post 165 to keep adding to its Big Book of Facts. Look down at the book in his hands. There are five men in the picture on the page."
-        image: "day-book"
-        via: "daybook"
-        cite: "day-history"
-        prompt: "Can we still turn to those pages?"
+      - id: big-book
+        time: Published February 28, 1999
+        heading: The pages Pat Day showed the photographer
+        text: Frank Shekosky made the covers and cardboard pages. In 1999, Commander Pat Day opened the Big Book of Facts for a newspaper photographer. Look for the five men on the page in his hands.
+        image: day-book
+        via: daybook
+        cite: day-history
+        prompt: Compare the pages up close
+        alsoRecord: scrapbook
+        paired: open-book
+        labels: [Pat Day in 1999, The same pages in 2026]
       - id: "book-opening"
         time: "Post 165 scrapbook · December 26, 2026"
         heading: "The same five men"
@@ -1507,6 +1941,7 @@ stories:
         also: "mottofficers"
         prompt: "Who looked after the membership records?"
         follow: ["pioneers-salute", "Luke Taddy as Memorial Day chairman in 1977"]
+        aside: true
       - id: adjutant-1998
         time: A letter from Pat Day · August 30, 1998
         heading: “take a little time and visit Clarence.”
@@ -1517,6 +1952,7 @@ stories:
         references: [veteransday1992]
         prompt: What else did Pat Day do for veterans and their families?
         follow: [pioneers-flags, Clarence Shimulunas in his Post 165 cap]
+        aside: true
       - id: day-squad
         time: Patrick Lynchon Day · 1919–2012
         heading: The commander on the funeral squad
@@ -1529,6 +1965,7 @@ stories:
         references: [flagburn1990, adjutant1998]
         follow: [pioneers-wreath-1986, Pat Day with Eleanor Shavlik on Memorial Day]
         prompt: What does the signature on his 1940 card tell us?
+        aside: true
       - id: day-card
         time: Two Rivers · October 16, 1940
         heading: Patrick L. Day, age 21
@@ -1542,6 +1979,7 @@ stories:
         also: dayback
         references: [dayobit]
         prompt: What did Dennis Hernet find in the book?
+        aside: true
       - id: "book-weather"
         time: "Two Rivers Reporter · July 24, 1937"
         heading: "Snow tonight at 8:30"
@@ -1551,6 +1989,7 @@ stories:
         cite: "day-history"
         via: "daybook"
         follow: ["walsh-field", "What happened when the snow reached Walsh Field?"]
+        aside: true
     links:
       - to: "membership-tv"
         label: "What it took to get members to a meeting in 1954"
@@ -1558,7 +1997,7 @@ stories:
         label: "Where the Legionnaires found snow for July"
   - id: "vets-club"
     group: "service"
-    title: "Where would Post 165 meet next?"
+    title: When the Vets Club closed its doors to the public
     chapter: "vets-club"
     cover: "club-room"
     frames:
@@ -1579,16 +2018,27 @@ stories:
         via: "trailsupper"
         prompt: "Why did the Vets Club have a lookout tower?"
         follow: ["blue-star", "When the Elks and Legion invited military families"]
-      - id: "club-address"
-        time: "The Sojourner · February 1945"
-        heading: "A lookout tower on Polk Street"
-        text: "The VFW clubhouse had once stood at the harbor entrance. It was a Coast Guard building. In 1945 a Two Rivers newsletter showed the folks away in uniform the rooms inside. Look for the fireplace, the kitchen and the rows of chairs."
-        image: "club-1945"
-        cite: "club-quarters"
-        via: "clubrooms1945"
-        also: "clubtower"
-        references: [clubcover]
-        prompt: "Where did the Legion plan to meet after the club closed?"
+      - id: club-harbor
+        time: From East Street to 22nd and Polk
+        heading: The tower that crossed town
+        text: Look at the porch to the left of the tower. On the postcard it opens onto the lawn at the harbor. In the second picture, windows fill the opening. The old Coast Guard building had come through Neshotah Park to a new spot across from Walsh Field. It became the VFW clubhouse where Post 165 would meet.
+        image: club-benke
+        paired: club-tower
+        labels: [At the harbor · about 1908–1915, On Polk Street · published in 1945]
+        cite: club-tower
+        via: clubtower
+        references: [polkMove, clubcover]
+        prompt: What was inside the clubhouse?
+      - id: club-address
+        time: The Sojourner · February 1945
+        heading: A fireplace, a kitchen, and an honor roll
+        text: This is the page that went out to people from Two Rivers serving in the war. The honor roll sits in the little picture in the middle of the page. The tower lasted into the 1980s. Look for it in the state survey photograph, then compare the last picture in Bob Fay’s account.
+        image: club-1945
+        cite: club-quarters
+        via: clubrooms1945
+        also: clubtower
+        references: [polkSurvey, clubcover]
+        prompt: Where did the Legion plan to meet after the club closed?
       - id: "sprang-invitation"
         time: "Commander Sprang · January 2017"
         heading: "“I didn’t join until I retired from work”"
@@ -1614,7 +2064,7 @@ stories:
         label: "Pat Day on getting members to a meeting in 1999"
   - id: "membership-night"
     group: "service"
-    title: "What brought a veteran back?"
+    title: The eleven men in the 1958 membership drive photograph
     chapter: "membership-night"
     cover: "membership-print-58"
     frames:
@@ -1640,6 +2090,7 @@ stories:
         text: "Remus Doncheck was in his second term as adjutant. The Post’s Veterans Day edition made a point of thanking him for a job that had taken hours. He’d worked his way through the backlog in the Post’s records."
         image: "doncheck-1955"
         prompt: "Why did the same picture have a different caption in 1958?"
+        aside: true
       - id: "membership-treasurer"
         time: "Two Rivers Reporter · November 10, 1958"
         heading: "The Post divided the job"
@@ -1648,6 +2099,7 @@ stories:
         cite: "daetz-1958"
         alsoRecord: "doncheck-1955"
         prompt: "Where did the two men turn up in 1960?"
+        aside: true
       - id: "membership-officers"
         time: "Petrie’s Recreation Room · July 1960"
         heading: "A summer meeting in Two Rivers"
@@ -1656,6 +2108,7 @@ stories:
         via: "daetzoffice"
         prompt: "What did Daetz remember about the membership drive?"
         follow: ["forest-view", "Find Daetz and his daughter at Forest View"]
+        aside: true
       - id: "membership-memory"
         time: "Two Rivers Reporter · November 10, 1960"
         heading: "The losing team in Central Park"
@@ -1686,11 +2139,14 @@ stories:
           - source: "dayinvitation"
             summary: "The following November he asked veterans to join so the Post could keep helping them and their families."
         follow: ["big-book", "The book Pat Day wanted Two Rivers to see"]
+        aside: true
     links:
       - to: "gonias"
         label: "A father and son on bringing veterans into the Post"
       - to: "vietnam"
         label: "An invitation to Vietnam veterans in 1966"
+      - to: city-manager
+        label: The city manager gets his membership card
   - id: "cards-by-air"
     group: "service"
     title: "The membership cards went by air"
@@ -1734,18 +2190,18 @@ stories:
         label: "Why a good night on television mattered"
   - id: "car-show"
     group: "service"
-    title: "The name under the car show photograph"
+    title: The honor guard at the Walsh Field car show
     chapter: "car-show"
     cover: "car-show-guard"
     frames:
-      - id: "car-show"
-        time: "Walsh Field · August 31, 2024"
-        heading: "Who sent in the photograph?"
-        text: "The combined honor guard of Legion Post 165 and VFW Post 1248 presented the colors at the Legion’s car show at Walsh Field. The last line credits the man who sent the picture to the state paper, Honor Guard Captain Dean Hirvela. The same name is on a column in Post 165’s 1968 Veterans Day edition."
-        image: "car-show-guard"
-        via: "peaceplea"
-        also: "walshshow"
-        follow: ["vietnam-armistice", "Read what the Sons’ commander hoped for in 1968"]
+      - id: car-show
+        time: Walsh Field · August 31, 2024
+        heading: The combined guard at Walsh Field
+        text: The combined honor guard of Legion Post 165 and VFW Post 1248 presented the colors at the Legion’s car show at Walsh Field. The last line credits the man who sent the picture to the state paper, Honor Guard Captain Dean Hirvela. The same name is on a column in Post 165’s 1968 Veterans Day edition.
+        image: car-show-guard
+        via: peaceplea
+        also: walshshow
+        follow: [vietnam-armistice, Read what the Sons’ commander hoped for in 1968]
     links:
       - to: "banners-2024"
         label: "The two posts hand eight banners to the city"
@@ -1851,7 +2307,7 @@ stories:
         label: "Two students report to the Post"
   - id: "youth-government"
     group: "town"
-    title: "A seat in the county courtroom"
+    title: Two Rivers students in the county courtroom
     chapter: "youth-government"
     cover: "county-courtroom"
     frames:
@@ -1958,6 +2414,7 @@ stories:
         cite: wwii-drill-print
         prompt: "Where are the three fathers in the Braun Studio picture?"
         follow: [city-hall-schaden, Find Schaden at City Hall]
+        aside: true
       - id: drill-kneeling
         time: "Braun Studio · In print by 1934"
         heading: "Three fathers in the front row"
@@ -1968,16 +2425,18 @@ stories:
         via: drillnotes
         prompt: "Who was still on the older squad in 1954?"
         follow: [city-hall, "Find their sons at City Hall in 1956"]
-      - id: "drill-fathers"
-        time: "May 27, 1954"
-        heading: "Seventeen names on the retiring squad"
-        text: "When the World War I men turned their duties over to the World War II veterans, the paper printed the old squad’s last active list. Look in the right column for Laddie Gonia, Heber Clayton, and Ade Walters. Then look at the men at City Hall."
+      - id: drill-fathers
+        time: May 27, 1954
+        heading: Seventeen names on the retiring squad
+        text: When the World War I men turned their duties over to the World War II veterans, the paper printed the old squad’s last active list. Look in the right column for Laddie Gonia, Heber Clayton, and Ade Walters. Then look at the men at City Hall.
         image: drill-retirement
-        detail: { label: "Read the active list", bounds: [307, 317, 315, 276] }
+        detail:
+          label: Read the active list
+          bounds: [307, 317, 315, 276]
         cite: drill-parade
         via: drillturn
-        prompt: "What happened four days after the story ran?"
-        follow: [mezera-camp, John Mezera, another man on the list]
+        prompt: What happened four days after the story ran?
+        follow: [drill-rain, The parade caught in the rain]
       - id: "drill-rain"
         time: "Memorial Day · May 31, 1954"
         heading: "Six Gold Star mothers on the platform"
@@ -1988,6 +2447,7 @@ stories:
         also: drillorder
         prompt: "Who marched after all?"
         follow: [banners-names, The invitation sent to mothers in 1944]
+        aside: true
       - id: "drill-after-rain"
         time: "Later that morning · May 31, 1954"
         heading: "The band led a smaller procession"
@@ -1997,6 +2457,7 @@ stories:
         via: drillrain
         prompt: "Whose sons are second, fourth and fifth at City Hall?"
         follow: [city-hall-lueck, Find Lueck with his bugle in 1956]
+        aside: true
       - id: "drill-sons"
         time: "Two Rivers City Hall · November 1956"
         heading: "Second, fourth and fifth from the left"
@@ -2013,9 +2474,11 @@ stories:
         label: "Find Peter Beitzel on the 1956 detail"
       - to: claytons-detail
         label: "Heber and Owen at Forest View in 1960"
+      - to: walters
+        label: A father on his son’s Memorial Day committee
   - id: "walters"
     group: "service"
-    title: "A father on his son’s committee"
+    title: Ade Walters serves on his son’s Memorial Day committee
     chapter: "walters"
     cover: "walters-memorial"
     frames:
@@ -2043,6 +2506,7 @@ stories:
         cite: "flag-caption"
         prompt: "Where did they stand at Forest View?"
         follow: ["city-hall-walters", "Find Richard at City Hall"]
+        aside: true
       - id: "walters-detail"
         time: "Forest View Cemetery · November 1960"
         heading: "The sons in one line, the fathers in another"
@@ -2070,6 +2534,7 @@ stories:
         image: 1964-walters
         via: expenses64
         follow: [pioneers-wiltgen, Richard walks beside Mary Wiltgen in 1968]
+        aside: true
     links:
       - to: "forest-view"
         label: "The family graves at Forest View"
@@ -2078,16 +2543,16 @@ stories:
   - id: "december-meeting"
     group: service
     chapter: december-meeting
-    title: "Wednesday night at the VFW Center"
+    title: The volunteers behind the Veterans Day newspaper
     cover: commander-mail
     frames:
-      - id: "december-meeting"
-        time: "Two Rivers · Wednesday, December 7, 1966"
-        heading: "Two reasons to pause"
-        text: "Twenty-five years after the attack on Pearl Harbor, Commander Clarence Shimulunas called for a moment of silence at the Post meeting. The men also remembered one of their own, Clinton Bryant. The same report carried news from Rudy’s Lanes."
+      - id: december-meeting
+        time: Two Rivers · Wednesday, December 7, 1966
+        heading: Two reasons to pause
+        text: The volunteers behind the Veterans Day paper had a thank-you from Walter Czechanski. The bowlers had won at Rudy’s Lanes. Twenty-five years after Pearl Harbor, Commander Clarence Shimulunas called for silence. The members remembered Clinton Bryant.
         image: commander-mail
         via: december1966
-        prompt: "What happened at the bowling alley?"
+        prompt: What happened at the bowling alley?
         follow: [pearl-harbor, Edgar Hetue on deck at Pearl Harbor]
       - id: "meeting-bowlers"
         time: "Rudy’s Lanes · November 13, 1966"
@@ -2097,6 +2562,7 @@ stories:
         detail: { label: "Find the five Appleton bowlers", bounds: [1565, 8, 543, 308] }
         via: december1966
         prompt: "Who else got a thank-you at the meeting?"
+        aside: true
       - id: "meeting-paper"
         time: "Two Rivers Reporter · November 10, 1966"
         heading: "The commander read it at home"
@@ -2146,6 +2612,7 @@ stories:
           - source: daumpin
             summary: "The March 1 account puts the pin presentation at an Auxiliary meeting back in Two Rivers."
         prompt: "What did the Auxiliary present in June?"
+        aside: true
       - id: "auxiliary-corsage"
         time: "VFW Clubhouse · Reported June 20, 1967"
         heading: "A red, white and blue corsage"
@@ -2155,6 +2622,7 @@ stories:
         cite: wisniewski-1956
         via: frances1967
         follow: [pioneers-rest, Where Wisniewski laid a wreath in 1971]
+        aside: true
     links:
       - to: gonias-laddie
         label: "What the Post commander wrote in 1957"
@@ -2162,7 +2630,7 @@ stories:
         label: "Where the Post kept its clippings"
   - id: "gonias"
     group: "service"
-    title: "What the Post promised a veteran"
+    title: What Lawrence and Laddie Gonia promised veterans
     chapter: "post-commanders"
     cover: "lawrence-gonia-1954"
     frames:
@@ -2195,6 +2663,7 @@ stories:
         image: "war-certificates"
         via: "certificates2015"
         prompt: "What did the Post honor in 2026?"
+        aside: true
       - id: service-certificates
         time: Badger Legionnaire · April/May 2026
         chapter: service-certificates
@@ -2203,6 +2672,7 @@ stories:
         image: service-certificates
         follow: [membership-tv, 'What could compete with a good night on television?']
         prompt: Who else in the Carlson family belonged to Post 165?
+        aside: true
       - id: pam-carlson
         time: Two Rivers · 2026
         chapter: service-certificates
@@ -2217,6 +2687,7 @@ stories:
         references: [kurtlastbugle, kurtservice]
         follow: [service-certificates, Kurt Carlson presents two certificates]
         alsoRecord: kurt-bugle
+        aside: true
     links:
       - to: basketball-lawrence
         label: "Find Lawrence next to his father on the basketball team"
@@ -2226,18 +2697,19 @@ stories:
         label: "The two sons on the Scout committee"
   - id: "vietnam"
     group: "service"
-    title: "Post 165 and the Vietnam War"
+    title: Two Rivers families and the Vietnam War
     chapter: "vietnam"
     cover: "vietnam-membership"
     frames:
       - id: vietnam
         time: Post 165 · November 10, 1966
         heading: “You veterans in Two Rivers”
-        text: "The Post commander closed his column with an invitation to join. Here on the same page, Wisconsin commander W. H. Emanuel explained what had changed. The Legion had opened membership to veterans of the Vietnam era."
+        text: The Post commander closed his column with an invitation to join. Here on the same page, Wisconsin commander W. H. Emanuel explained what had changed. The Legion had opened membership to veterans of the Vietnam era.
         image: vietnam-membership
         via: eligibility
         prompt: Whom did the Post remember in March 1968?
         cite: 1966-heads-auxiliary
+        follow: [vietnam-medals, Gail looks up at her father’s medals]
       - id: vietnam-panel
         time: Two Rivers · March 1968
         heading: Two men the Post remembered, one panel in Washington
@@ -2264,6 +2736,7 @@ stories:
         cite: mezera-claim
         prompt: "What did the Sons’ commander ask for two pages later?"
         follow: [service-officer, John Mezera answers a veteran’s question in 1946]
+        aside: true
       - id: "vietnam-armistice"
         time: "Veterans Day · November 11, 1968"
         heading: "Fifty years after the armistice"
@@ -2278,22 +2751,36 @@ stories:
         cite: "postcard-address"
         prompt: "Who was on coffee duty in December?"
         follow: ["postcard-address", "Find Company H on Robert Burns’s postcard"]
-      - id: "vietnam-inductees"
-        time: "Two Rivers · December 1968 to July 1969"
-        heading: "Coffee for the men heading out"
-        text: "The next month the Post had an assignment for Joe Shedivy and Luke Taddy. They were to serve coffee and doughnuts to men leaving for military service or examinations. The following summer Shedivy brought a trophy to the Post meeting."
+      - id: vietnam-inductees
+        time: Two Rivers · December 1968 to July 1969
+        heading: Coffee for the men heading out
+        text: The next month the Post had an assignment for Joe Shedivy and Luke Taddy. They were to serve coffee and doughnuts to men leaving for military service or examinations. The following summer Shedivy brought a trophy to the Post meeting.
         records:
           - source: shedivycoffee
-            summary: "The December meeting report named the two men for the coffee detail."
+            summary: The December meeting report named the two men for the coffee detail.
           - source: shedivydav
-            summary: "Wisconsin’s Disabled American Veterans named Shedivy its Outstanding Disabled Veteran of the Year."
+            summary: Wisconsin’s Disabled American Veterans named Shedivy its Outstanding Disabled Veteran of the Year.
           - source: shedivyaward
-            summary: "At the VFW clubhouse in July, Post 165’s service officer showed members the DAV trophy."
+            summary: At the VFW clubhouse in July, Post 165’s service officer showed members the DAV trophy.
         via: shedivyguide
         also: shedivyservice
         references: [shedivynom]
-        prompt: "Whom did Shedivy represent in 1985?"
+        prompt: Which two brothers served Post 165 on the same day?
         follow: [pioneers-route, Luke Taddy as marshal on Memorial Day in 1971]
+        aside: true
+      - id: vietnam-belz
+        time: Two Rivers · 1972 to 1979
+        heading: Two brothers, one on each page
+        text: On the front page of the May 30, 1978, paper, Don Belz walks beside Frances Wisniewski in Central Park. On page two, his brother Dennis opens the program at the cemetery with a prayer. Their father had worked at Mirro and on the Two Rivers police force. Don went into police work for Manitowoc County. After Navy service in Vietnam, Dennis came home to Two Rivers and worked as a maintenance mechanic at Mirro.
+        image: wreath-1978
+        paired: 1979-leaders
+        labels: [Don beside Frances in 1978, Dennis in the middle in 1979]
+        cite: gail-speech
+        via: belzWork
+        also: belzFather
+        references: [trwreath78, trspeech78, whsplan79]
+        follow: [two-speakers-gail, The student who spoke that day in 1978]
+        prompt: Whom did Shedivy represent in 1985?
       - id: "vietnam-memorial"
         chapter: vietnam-memorial
         time: "Two Rivers · Memorial Day, May 27, 1985"
@@ -2310,6 +2797,8 @@ stories:
         prompt: "Who lined the route of The Wall That Heals in 2019?"
         references: [shedivyservice]
       - id: wall-2019
+        # A direct index link survives changes to the opening cards.
+        index_title: "The Wall That Heals comes to town"
         chapter: wall-escort
         time: "Two Rivers · September 10, 2019"
         heading: "The flags beside the truck"
@@ -2321,6 +2810,7 @@ stories:
         references: [wallnews]
         prompt: "Who answered the call for flags?"
         follow: [vietnam-memorial, Six Two Rivers families at the 1985 dedication]
+        aside: true
       - id: wall-escort
         chapter: wall-escort
         time: "Two Rivers · September 10, 2019"
@@ -2332,11 +2822,14 @@ stories:
         also: wallhost
         references: [wallnews, marchpost68, wallpanel]
         follow: [vietnam-panel, Two names on Panel 38E in Washington]
+        aside: true
     links:
       - to: "gonias"
         label: "How Lawrence Gonia asked veterans to join"
       - to: "blue-star"
         label: "A Blue Star in a Navy family’s window"
+      - to: vietnam-medals
+        label: The medals in Gail’s family photograph
   - id: "charter-call"
     group: "service"
     title: "Two invitations to local veterans"
@@ -2378,7 +2871,7 @@ stories:
         label: "The Post met William Allen’s casket in 1921"
   - id: "auxiliary-toys"
     group: town
-    title: "The toys on the table at the Auxiliary conference"
+    title: The toys on the table at the Auxiliary conference
     chapter: auxiliary-toys
     cover: auxiliary-toys
     frames:
@@ -2440,7 +2933,19 @@ stories:
         via: juniorsReporter
         references: [juniorClaytons]
         follow: [claytons-detail, Jean and Miriam’s father and brother at Forest View]
-        prompt: Who worked on a book for their classmates?
+        prompt: Which of the debaters gave a speech for Post 165?
+      - id: junior-bateman
+        time: Appleton · March 28, 1945
+        heading: One more name in the debate picture
+        text: Jackie Beitzel’s debate partner had another contest that month. At Appleton Vocational School, Aletha Bateman gave her own speech, “The Constitution in Our Every Day Life,” for Post 165 and the Sixth District. She placed fifth in Wisconsin. As Lee Kuether, she later taught English in Manitowoc, Mishicot, and Valders.
+        image: bateman-portrait
+        paired: bateman-wins
+        labels: [Aletha’s senior portrait, The result in the Post scrapbook]
+        cite: bateman-wins
+        via: batemanResults
+        also: batemanAppleton
+        references: [batemanNews, batemanTaught]
+        prompt: Which girls worked on a book for their classmates?
       - id: junior-yearbooks
         time: Washington High School · 1945 and 1947
         heading: Five names on one page
@@ -2450,6 +2955,7 @@ stories:
         labels: [1945 · The annual staff, 1947 · Ann Henfer at the table]
         cite: junior-henfer
         prompt: Which girls worked on both the yearbook and the school paper in 1948?
+        follow: [four-keips, Jean Keip’s family in three pictures]
       - id: junior-press
         time: Washington High School · 1948
         heading: The yearbook and a paper every two weeks
@@ -2468,18 +2974,19 @@ stories:
         label: Two school reporters run for office
   - id: "boys-state"
     group: "town"
-    title: "A judge from Washington High"
+    title: The Washington High student who became a judge at Boys State
     chapter: "boys-state"
     cover: junior-rotarians
     frames:
       - id: boys-state
-        time: "Washington High · June 1959"
-        heading: "Two delegates in the front row"
-        text: "Robert Koprowski sits at the far left. Dennis Rocheleau is third from the left, in a bow tie. Both were Junior Rotarians. When they went to Badger Boys State at Ripon College, Post 165 sponsored Koprowski and Two Rivers Rotary sponsored Rocheleau. Koprowski served as a judge in a model city."
+        time: Washington High · June 1959
+        heading: Two delegates in the front row
+        text: Robert Koprowski sits at the far left. Dennis Rocheleau is third from the left, in a bow tie. Both were Junior Rotarians. When they went to Badger Boys State at Ripon College, Post 165 sponsored Koprowski and Two Rivers Rotary sponsored Rocheleau. Koprowski served as a judge in a model city.
         image: junior-rotarians
         via: boysdeparture
         also: boysjudge
-        prompt: "What did their sponsors ask of them?"
+        prompt: What did their sponsors ask of them?
+        follow: [madison-reporters, Two Girls State delegates tell their story]
       - id: boys-state-column
         time: "Post 165 · November 10, 1951"
         heading: "A report in person"
@@ -2490,17 +2997,17 @@ stories:
         cite: culligan-1954
         prompt: "Follow the students to both meetings"
       - id: boys-state-reports
-        time: "Two Rivers · June 29 and July 7, 1959"
-        heading: "Monday noon at the Elks Club"
-        text: "Junior Rotarians met at the Elks Club on Mondays at noon. On Monday, June 29, Koprowski and Rocheleau told Rotary about Ripon there. Culligan took the Rotary gavel that day. On July 7 the boys reported again at the installation of Post and Auxiliary officers. Sharon Trybeck and Lois Puls spoke about Badger Girls State."
+        time: Two Rivers · June 29 and July 7, 1959
+        heading: Monday noon at the Elks Club
+        text: Junior Rotarians met at the Elks Club on Mondays at noon. On Monday, June 29, Koprowski and Rocheleau told Rotary about Ripon there. Culligan took the Rotary gavel that day. On July 7 the boys reported again at the installation of Post and Auxiliary officers. Sharon Trybeck and Lois Puls spoke about Badger Girls State.
         image: koprowski-yearbook
         paired: rocheleau-yearbook
-        labels: ["Robert Koprowski · Post 165", "Dennis Rocheleau · Rotary"]
+        labels: [Robert Koprowski · Post 165, Dennis Rocheleau · Rotary]
         alsoRecord: rocheleau-yearbook
         via: boysrotary
         also: boysinstallation
-        prompt: "Who won at sheepshead?"
-        follow: ["youth-government", "Join students at the county courthouse in 2024"]
+        prompt: Who won at sheepshead?
+        follow: [july-cards, 'Who won at sheepshead after the reports?']
       - id: "july-cards"
         time: "Hamilton Community House · July 7, 1959"
         heading: "Three names in the card results"
@@ -2509,6 +3016,7 @@ stories:
         via: "boysinstallation"
         prompt: "Who was welcome at the Veterans Club in 1972?"
         follow: ["membership-officers", "Where did the Post install officers the next summer?"]
+        aside: true
       - id: "auxiliary-invitation"
         time: "Veterans Club · Reported October 20, 1972"
         heading: "Spouses were welcome, members or not"
@@ -2518,6 +3026,7 @@ stories:
         via: "potluck1972"
         also: "boysinstallation"
         prompt: "Who reported back in 1940?"
+        aside: true
       - id: "boys-state-1940"
         time: "Auxiliary meeting · July 9, 1940"
         heading: "Six students back from Delafield"
@@ -2531,6 +3040,7 @@ stories:
             summary: "The report describes what Robert Rehrauer and Wallace Bonk told the audience."
         follow: ["community-house-culligan", "Find Culligan at the Community House"]
         prompt: "Who did the Post sponsor in another generation?"
+        aside: true
       - id: boys-state-lists
         time: "Two Rivers High School · 2015–17"
         heading: "Who sponsored each delegate?"
@@ -2569,6 +3079,10 @@ stories:
         label: "Culligan’s search for a tank"
       - to: "claytons"
         label: "The Claytons at the Community House"
+      - to: youth-government
+        label: A day at the county courthouse
+      - to: madison-reporters
+        label: The girls who reported from Madison
   - id: "claytons"
     group: "service"
     title: "Heber and Owen Clayton"
@@ -2679,7 +3193,7 @@ stories:
         label: "A request for bugles from Camp Gordon"
   - id: corps-photo
     group: service
-    title: "The drum and bugle corps, circa 1969"
+    title: Who’s in the Squadron 165 drum and bugle corps photo?
     chapter: lakefront
     cover: corps-community-house
     format: lineup
@@ -2691,6 +3205,7 @@ stories:
         text: "Between the two polar bears, the bass drums give the group’s name. These are the young musicians and marchers of Sons of the American Legion Squadron 165. Girls marched ahead of the corps on the drill team and played in the corps, too."
         image: corps-community-house
         references: [unitforty, shedivyguide, copeskeyinstall, chairvote]
+        report: [1966-hirvela, "Beatrice Hirvela’s invitation to join the Auxiliary"]
     links:
       - to: corps-portraits
         label: "Compare two portraits of Squadron 165"
@@ -2789,20 +3304,20 @@ stories:
         label: "The supper the Sons gave their fathers in 1940"
   - id: "pioneers-rest"
     group: "service"
-    title: "The wreath before the Memorial Day parade"
+    title: The mothers who laid the Memorial Day wreath
     chapter: "pioneers-rest"
     cover: "frances-wisniewski"
     frames:
       - id: pioneers-rest
         time: East Central Park · May 31, 1971
         heading: Before the march
-        text: "Luke Taddy escorted Frances Wisniewski to the Old Soldier Monument before he led the Memorial Day parade. She laid the wreath for the Gold Star Mothers. Fifteen years earlier, as Auxiliary president, Wisniewski had written that “action and not words is what counts.”"
+        text: Luke Taddy escorted Frances Wisniewski to the Old Soldier Monument before he led the Memorial Day parade. She laid the wreath for the Gold Star Mothers. Fifteen years earlier, as Auxiliary president, Wisniewski had written that “action and not words is what counts.”
         image: 1971-wreath
         cite: wisniewski-1956
         alsoRecord: tribute-mothers
         via: procession1971
         prompt: Where did the parade go?
-        follow: [july-cards, Find Wisniewski among the card winners in 1959]
+        follow: [two-speakers, Two students from the Raider Band]
       - id: "pioneers-route"
         time: "Two Rivers · 1971 and 1974"
         heading: "From 18th and Washington to Pioneers Rest"
@@ -2816,16 +3331,18 @@ stories:
             summary: "The route printed three years later called for a turn west at 22nd Street, then north on Forest Avenue. Post 165 was in the proposed lineup."
         prompt: "Who laid the wreath in 1977?"
         follow: [walters-list, Three generations of the Walters family]
-      - id: "pioneers-wreath"
-        time: "Central Park and Pioneers Rest · May 30, 1977"
-        heading: "A mother in the third column, her son in the first"
-        text: "Gold Star mother Mrs. Anton Shimulunas laid a wreath at the Union Soldier monument in Central Park. At the cemetery, Post 165 chaplain Dennis Belz gave the invocation. Commander Clarence Shimulunas welcomed the guests. He was her son."
-        image: "wreath-1977"
-        cite: "shimulunas-missing"
-        alsoRecord: "shimulunas-post"
-        via: "salute1977"
-        also: "shimfamily"
-        prompt: "Find the two families on the Army list"
+        aside: true
+      - id: pioneers-wreath
+        time: Central Park and Pioneers Rest · May 30, 1977
+        heading: A mother in the third column, her son in the first
+        text: Gold Star mother Amanda Shimulunas laid a wreath at the Union Soldier monument in Central Park. The newspaper calls her Mrs. Anton Shimulunas. At the cemetery, Post 165 chaplain Dennis Belz gave the invocation. Commander Clarence Shimulunas welcomed the guests. He was her son.
+        image: wreath-1977
+        cite: shimulunas-missing
+        alsoRecord: shimulunas-post
+        via: salute1977
+        also: shimfamily
+        prompt: Find the two families on the Army list
+        references: [shimParents]
       - id: pioneers-roll
         time: War Department · 1946
         heading: Two names in the middle column
@@ -2886,6 +3403,7 @@ stories:
         references: [gailaward78, whsplan78, trwreath78, octmedals, marilynnotice]
         follow: [two-speakers, 'From the VFW clubhouse to the cemetery, twice']
         prompt: "Where did Luke Taddy and Clarence Shimulunas turn up in 1985?"
+        aside: true
       - id: "pioneers-flags"
         time: "Before Memorial Day · May 1985"
         heading: "Finding the graves for the flags"
@@ -2894,14 +3412,17 @@ stories:
         via: "flagsplaced"
         also: "eligibility"
         follow: ["pioneers-graves-1986", "Day and Shimulunas at the cemetery the next year"]
+        aside: true
     links:
       - to: "banners-names"
         label: "The Post’s 1944 service for the families"
       - to: "claytons-detail"
         label: "Find the Claytons in the 1960 salute"
+      - to: two-speakers
+        label: Two students who spoke at the cemetery
   - id: "pioneers-graves-1986"
     group: "town"
-    title: "The wreath Eleanor Shavlik carried"
+    title: Eleanor Shavlik’s wreath for Memorial Day
     chapter: "pioneers-rest"
     cover: "wreath-1986"
     frames:
@@ -2944,6 +3465,7 @@ stories:
         also: countyfund
         references: [daydedication]
         follow: [pioneers-wreath-1986, Pat Day’s assignment in Two Rivers that May]
+        aside: true
     links:
       - to: "pioneers-salute"
         label: "Another Memorial Day at Pioneers Rest"
@@ -2951,7 +3473,7 @@ stories:
         label: "Six families in the park a year earlier"
   - id: "combined-guard"
     group: "service"
-    title: "Two posts stand together on Memorial Day"
+    title: The bell in the park and the honor guard at a funeral
     chapter: "combined-guard"
     cover: "guard-line"
     frames:
@@ -2973,6 +3495,7 @@ stories:
         via: guardlistener
         also: guardvisit
         prompt: Who was the veteran the two posts came to honor?
+        aside: true
       - id: guard-duker
         time: Two Rivers · May 29, 2015
         heading: Duker’s family names both posts
@@ -3017,6 +3540,7 @@ stories:
         references: [manitowocboats, cobianavy]
         prompt: "Where did the Post stand at the museum in 2025?"
         follow: [subfest, Find the four flags on the walkway]
+        aside: true
       - id: "subfest"
         time: "Manitowoc · July 4–6, 2025"
         heading: Four flags at the bend in the walkway
@@ -3024,6 +3548,7 @@ stories:
         image: subfest-rail
         cite: subfest-guard
         prompt: Who helped with the wreaths in December?
+        aside: true
       - id: "wreaths"
         time: "Two Rivers · December 2025"
         heading: "Making room for the wreaths"
@@ -3034,6 +3559,7 @@ stories:
         also: wreathscall
         references: [wreathsadvance]
         follow: ["pioneers-wreath", "A Gold Star mother’s wreath in 1977"]
+        aside: true
     links:
       - to: "car-show"
         label: "The two posts at Walsh Field"
@@ -3070,19 +3596,19 @@ stories:
         label: "What a Sons commander wrote about parents in 1968"
   - id: "blue-star"
     group: "service"
-    title: "A Blue Star in the window"
+    title: What two stars in one family’s window meant
     chapter: "blue-star"
     cover: "blue-star-behringers"
     frames:
-      - id: "blue-star"
-        time: "Post 165 and Elks Lodge 1380 · May 3, 2002"
-        heading: "A flag for the front window"
-        text: "This 2002 report says the Post and Elks “have initiated” a program for military families. They had already been working together since 1999. Parents and spouses could ask for a replica of a World War II service flag."
-        image: "blue-star-launch"
-        via: "bluelaunch"
-        also: "stardate"
+      - id: blue-star
+        time: Post 165 and Elks Lodge 1380 · May 3, 2002
+        heading: A flag for the front window
+        text: A blue star in a window stood for someone in the family serving in the military. The Two Rivers Elks and Post 165 had offered banners together since 1999. Look for one star in a window and two in a family portrait.
+        image: blue-star-launch
+        via: bluelaunch
+        also: stardate
         references: [blueorchid, bluemothers]
-        prompt: "Where did one family hang theirs?"
+        prompt: Where did one family hang theirs?
       - id: "blue-star-window"
         time: "Herald Times Reporter · March 21, 2003"
         heading: "Between two lamps"
@@ -3129,6 +3655,7 @@ stories:
         also: bluewojta
         references: [stardate]
         prompt: "How far away did one request come from?"
+        aside: true
       - id: "blue-star-committee"
         time: "June 22, 2009"
         heading: "“I received a request from Kentucky”"
@@ -3138,6 +3665,7 @@ stories:
         via: stardate
         also: bluewojta
         prompt: "How many stars can you count in the next photograph?"
+        aside: true
       - id: "blue-star-2010"
         time: "Published September 15, 2010"
         heading: "Six banners, seven stars"
@@ -3156,6 +3684,7 @@ stories:
         image: "phonograph-launch"
         detail: { label: "Read “Flags Given”", bounds: [393, 763, 402, 230] }
         follow: ["banners-2024", "See how two posts remembered the fallen in 2024"]
+        aside: true
     links:
       - to: "record-drive"
         label: "The drive announced at the same meeting"
@@ -3312,17 +3841,18 @@ stories:
         label: "A Hamilton welder at sea"
   - id: "postcard"
     group: "service"
-    title: "Robert Burns’s postcard"
+    title: Robert Burns’s postcard from France
     chapter: "robert-e-burns"
     cover: "postcard-message"
     format: "turn"
     frames:
-      - id: "postcard"
-        time: "France · March 23, 1918"
-        heading: "“Hello Nick.”"
-        text: "“How is the world using you.” Robert E. Burns signed his postcard home to Two Rivers with a single word, “Bobbie.” On the other side, someone left a message in blue pencil."
-        image: "postcard-message"
-        prompt: "Turn the postcard over"
+      - id: postcard
+        time: France · March 23, 1918
+        heading: “Hello Nick.”
+        text: “How is the world using you.” Robert E. Burns signed his postcard home to Two Rivers with a single word, “Bobbie.” On the other side, someone left a message in blue pencil.
+        image: postcard-message
+        prompt: Turn the postcard over
+        follow: [postcard-annette, The letter his daughter Annette wrote to the Post]
       - id: "postcard-address"
         time: "Two Rivers · Wisconsin"
         heading: "“Answered”"
@@ -3369,16 +3899,17 @@ stories:
         prompt: "Who else went by Bobbie?"
         follow: ["allen-flag", "The flag another family left the Post"]
       - id: postcard-bobbie
-        time: "France, 1918 · Mohawk, New York, 1949"
-        heading: "Two ballplayers named Bobbie"
-        text: "Look at the last lines of Annette’s letter, then at the signature on the postcard. She called her father “a great ball player.” Her oldest son Robert went by Bobbie, too. “Bobbie is following his namesake,” she told the men in Two Rivers. Robert Brien played baseball in high school and college. He went on to coach basketball and football in Mohawk."
+        time: France, 1918 · Mohawk, New York, 1949
+        heading: Two ballplayers named Bobbie
+        text: Look at the last lines of Annette’s letter, then at the signature on the postcard. She called her father “a great ball player.” Her oldest son Robert went by Bobbie, too. “Bobbie is following his namesake,” she told the men in Two Rivers. Robert Brien played baseball in high school and college. He went on to coach basketball and football in Mohawk.
         image: annette
         paired: postcard-message
-        labels: ["1949 · Annette’s son in the right column", "1918 · Her father’s signature"]
+        labels: [1949 · Annette’s son in the right column, 1918 · Her father’s signature]
         via: robertBrien
         also: oswegoBrien
         chapter: a-daughters-letter
-        prompt: "Did Two Rivers have an Auxiliary?"
+        prompt: Did Two Rivers have an Auxiliary?
+        follow: [postcard-unit, Read the Auxiliary’s account on the same page]
       - id: "postcard-unit"
         time: "Post 165 · November 11, 1949"
         heading: "The answer on the front page"
@@ -3390,6 +3921,7 @@ stories:
         via: "goniason"
         chapter: "a-daughters-letter"
         prompt: "What did the poppies pay for?"
+        aside: true
       - id: "postcard-poppies"
         time: "Two Rivers · Undated photograph"
         heading: "Poppies in the window"
@@ -3399,6 +3931,7 @@ stories:
         chapter: "a-daughters-letter"
         follow: ["claytons", "Meet Heber Clayton and his son Owen"]
         prompt: "What did the Post want on the clubhouse wall?"
+        aside: true
       - id: "burns-wall"
         chapter: robert-e-burns
         time: "Two Rivers · Reported December 9, 1968"
@@ -3410,6 +3943,7 @@ stories:
         cite: burns
         alsoRecord: postcard-address
         follow: [big-book, The book Pat Day wanted Two Rivers to see]
+        aside: true
     links:
       - to: "red-arrow"
         label: "The 127th in France and New Guinea"
@@ -3417,7 +3951,7 @@ stories:
         label: "The elms planted for the fallen"
   - id: "red-arrow"
     group: "service"
-    title: "The 127th in two world wars"
+    title: Two generations in the 127th Infantry
     chapter: "robert-e-burns"
     cover: "burns"
     frames:
@@ -3500,7 +4034,7 @@ stories:
         label: "His name on the Hamilton memorial"
   - id: "bugles"
     group: "service"
-    title: "Bugles for an Army battalion"
+    title: The Army’s request for bugles from Two Rivers
     chapter: "bugles"
     cover: "sons-leaders"
     frames:
@@ -3542,6 +4076,7 @@ stories:
         references: [saluteroute, salutecorps]
         prompt: "Who played across town the next year?"
         follow: [lakefront, The sons and daughters in the corps two years earlier]
+        aside: true
       - id: hopson-both
         time: Two Rivers · Memorial Day 1968
         heading: Two buglers at the same time
@@ -3555,6 +4090,7 @@ stories:
         prompt: Who marked fifty Memorial Days in 1969?
         follow: [pioneers-rest, Another mother at the monument in 1971]
         alsoRecord: hopson-1968
+        aside: true
       - id: hopson-williamson
         time: Two Rivers · 1954, 1967 and 1969
         heading: Frank Williamson’s uniform from France
@@ -3565,6 +4101,7 @@ stories:
         references: [williamson50]
         follow: [drill-after-rain, Follow the smaller procession in 1954]
         prompt: Which two veterans had marched together for 24 years?
+        aside: true
       - id: companions-1970
         time: Memorial Day · May 30, 1970
         heading: Twenty-four years and two different uniforms
@@ -3573,6 +4110,7 @@ stories:
         image: marchers-1970
         via: companions70
         follow: [hopson-both, Two buglers at two cemeteries in 1968]
+        aside: true
     links:
       - to: "band"
         label: "Who kept the Hamilton Band playing?"
@@ -3581,7 +4119,7 @@ stories:
         label: "Kapitz’s song at Walsh Field"
   - id: "transport"
     group: "service"
-    title: "A sailor on the Atlantic run"
+    title: Frank Anderley’s Atlantic crossing and the oak gavel
     chapter: "gavel"
     cover: "mem-anderley"
     frames:
@@ -3611,6 +4149,7 @@ stories:
         also: mannhistory
         follow: [community-house, Another place where the Post met]
         prompt: "What did John Mezera remember about the gavel?"
+        aside: true
       - id: "gavel-memory"
         time: "Two Rivers · March 22, 1987"
         heading: "John Mezera remembered two gavels"
@@ -3627,7 +4166,7 @@ stories:
         label: "Inside the Post’s meeting hall"
   - id: homecoming
     group: service
-    title: "Who served supper to more than 750 veterans?"
+    title: A pocket piece for two at the county fair
     chapter: homecoming
     cover: welcome-servers
     frames:
@@ -3661,9 +4200,11 @@ stories:
       - to: band
         label: "Meet the band’s president and director"
         image: kapitz-hamilton
+      - to: station
+        label: The Coast Guard trainees who came to Two Rivers
   - id: "walsh-field"
     group: "town"
-    title: "July snow at Walsh Field"
+    title: The July snowball fight at Walsh Field
     chapter: "snow-festival"
     cover: "snow-scramble"
     frames:
@@ -3690,16 +4231,16 @@ stories:
         prompt: "How could 7,000 blankets fit on the field?"
         cite: "festival-seven-thousand"
       - id: snow-blankets
-        time: "Walsh Field · July 1939"
-        heading: "A blanket small enough for a lapel"
-        text: "Look beside Al Malley’s striped tie. The Sons of the American Legion sold these little blankets to help pay for drum and bugle corps uniforms and equipment. One newspaper column estimated that about 7,000 blankets made it to Walsh Field that night."
+        time: Two Rivers · July 1939
+        heading: A blanket small enough for a lapel
+        text: Look beside Al Malley’s striped tie. The Webster brothers at Crescent Woolen Mills told him how to get the lettering onto wool. At Lewis Cleaners, women of the Auxiliary put on the transfers. The Sons sold the blankets to help their drum and bugle corps. A writer at Walsh Field estimated there were 7,000 on the field that night.
         image: boater-portrait
         paired: blanket-pink
-        labels: ["On a suit coat", "The Two Rivers slogan"]
+        labels: [On a suit coat, The Two Rivers slogan]
         cite: festival-blankets
-        alsoRecord: cool-city
+        alsoRecord: lewis-transfers
         via: blanketpurpose
-        prompt: "Who wrote the words to the festival song?"
+        prompt: Who wrote the words to the festival song?
       - id: "walsh-field-song"
         time: "The evening program"
         heading: "The words Bill Kapitz wrote in 1937"
@@ -3734,6 +4275,7 @@ stories:
             summary: "Both groups also marched in Kellnersville and Reedsville. The Sons went to Sheboygan as well."
         prompt: "What did the Post sponsor at Walsh Field in winter?"
         follow: [lakefront, "Who marched in the Sons’ corps in 1965?"]
+        aside: true
       - id: "walsh-skating"
         time: "Walsh Field · January 1970"
         heading: "Four records in subzero weather"
@@ -3745,6 +4287,7 @@ stories:
             summary: "In January 1970 Daetz set records at 110 and 220 yards. In the older girls’ division Bauknecht set them at 440 and 880."
         prompt: "Where did the Post’s festival stand turn up again?"
         follow: [vietnam-shedivy, Read Shedivy’s advice for returning veterans]
+        aside: true
       - id: "snow-washington"
         time: "Washington Street · June 20, 1988"
         heading: "The address in the council minutes"
@@ -3757,14 +4300,17 @@ stories:
           - source: snowpark
             summary: "In 2026 the festival took place in Neshotah Park. The parade ran down Garfield Street."
         follow: [car-show, A different summer gathering at Walsh Field]
+        aside: true
     links:
       - to: "bugles-request"
         label: "Read the Army’s request"
       - to: "community-house-stordock"
         label: "Find a festival speaker seven years later"
+      - to: car-show
+        label: The honor guard at the car show on Walsh Field
   - id: "memorial-drive"
     group: "town"
-    title: "How Memorial Drive got its name"
+    title: How Memorial Drive got its name
     chapter: "memorial-drive"
     cover: "appeal"
     frames:
@@ -3942,9 +4488,11 @@ stories:
         label: "The day Two Rivers closed for Roy"
       - to: "red-arrow"
         label: "Two generations of the 127th"
+      - to: thirteenth
+        label: Roy Krenke and George Watson on 13th Street
   - id: "station"
     group: "town"
-    title: "Coast Guard boot camp"
+    title: Coast Guard boot camp in Two Rivers
     chapter: "wartime-two-rivers"
     cover: "coast-guard-training"
     frames:
@@ -4036,7 +4584,7 @@ stories:
         label: "Roy Krenke’s D-Day story"
   - id: "lakefront"
     group: town
-    title: "Who marched in the Sons’ drum and bugle corps?"
+    title: The young musicians of Squadron 165
     chapter: lakefront
     cover: sons-braun
     frames:
@@ -4066,17 +4614,19 @@ stories:
         cite: sal-may-1936
         alsoRecord: first-sons
         prompt: "Who carried the colors when the corps began?"
-      - id: "lakefront-guards"
-        time: "An earlier photograph · Two Rivers"
-        heading: "Two names on the charter list"
-        text: "Look for James Allen Mezera and Eldred A. Vanderbloemen near the bottom of the 1936 list. In the portrait Eldred is on the left and James on the right. They were color guards from the start of the corps."
+      - id: lakefront-guards
+        time: Two Rivers · July 1939
+        heading: The two boys lived on the same block
+        text: Eldred Vanderbloemen stands on the left and James Mezera on the right. They carried the colors from the start of the corps. In April 1940 the census taker went from the Mezera family to the Vanderbloemens on 22nd Street. Both boys were ten.
         image: color-guards
         paired: first-sons
-        labels: ["The first guards", "The charter list"]
-        cite: sal-may-1936
+        labels: [In new uniforms, The charter list]
+        cite: uniform-caption
         alsoRecord: first-sons
-        prompt: "What happened when the whistle blew?"
-        follow: [hopson-taps, The boy who played taps at Pioneers Rest]
+        prompt: What happened when the whistle blew?
+        follow: [troop-22, Find James and Eldred five years later]
+        via: uniforms1939
+        also: guards1940
       - id: corps-whistle
         time: "Rehearsal rules · April 1, 1940"
         heading: "At the sound of the whistle"
@@ -4120,7 +4670,7 @@ stories:
         label: "The firing squad and color guard at Forest View"
   - id: "city-manager"
     group: town
-    title: "The city manager’s Legion card"
+    title: The city manager receives his Legion card
     chapter: city-manager
     cover: broucek
     format: lineup
@@ -4174,18 +4724,18 @@ stories:
         source: broucek-caption
   - id: "city-hall"
     group: "town"
-    title: "The men at City Hall"
+    title: Ten men outside City Hall in November 1956
     chapter: "veterans-day"
     cover: "flag"
     format: "lineup"
     roster_label: "City Hall · 1956"
     frames:
-      - id: "city-hall"
-        time: "Veterans Day · November 1956"
-        heading: "The men at City Hall"
-        text: "On Monday morning, Post 165 fired three volleys at eleven. A World War II captain led the detail. A World War I veteran played taps. The newspaper printed the names of all ten men."
-        image: "flag"
-        cite: "flag-caption"
+      - id: city-hall
+        time: Two Rivers · Monday, November 12, 1956
+        heading: The men at City Hall
+        text: On Monday morning, Post 165 fired three volleys at eleven. A World War II captain led the detail. A World War I veteran played taps. The newspaper printed the names of all ten men.
+        image: flag
+        cite: flag-caption
     links:
       - to: "community-house"
         label: "Find familiar faces ten years earlier"
@@ -4274,7 +4824,7 @@ stories:
         source: "history-commanders"
   - id: "community-house"
     group: "town"
-    title: "Inside the Community House"
+    title: Ten men under the emblem at the Community House
     chapter: "homecoming"
     cover: "handshake-wall"
     format: "lineup"
@@ -4560,12 +5110,22 @@ stories:
       - id: bugle-officer
         time: October/November 2024
         heading: A question beside a police officer’s name
-        text: "The state paper prints WWII under Kenneth K. Cayemberg. His family recalls service in Korea in 1951 and 1952. In June 1951 the local paper reported that he had volunteered. In August the family visited him at Fort Leonard Wood."
+        text: The state paper prints WWII under Kenneth K. Cayemberg. His family recalls service in Korea in 1951 and 1952. In June 1951 the local paper reported that he had volunteered. In August the family visited him at Fort Leonard Wood.
         image: bugle-2024-10
         via: local202410
         also: kenservice
-        prompt: Which veteran was pictured at Camp Roberts?
+        prompt: Who’s sitting under the owl?
         references: [kenvolunteers, kendeparture, kenvisit, hansonservice]
+      - id: bugle-hanson
+        time: Washington High School · 1969
+        heading: The owl above Mr. Hanson
+        text: “Who gives a hoot about science?” Look just above the back row for the yearbook staff’s answer. In front, between M. Hashek and C. Anderson, sits the club’s adviser, Al Hanson. After Army service during the Korean War, he taught in Randolph and then spent 25 years teaching biology in Two Rivers.
+        image: hanson-owl
+        cite: bugle-2024-10
+        via: hansonservice
+        also: hansonBio
+        references: [hansonClub, local202410]
+        prompt: Which veteran was pictured at Camp Roberts?
       - id: bugle-wanek
         time: February/March 2025
         heading: Arnold Wanek’s furlough
@@ -4598,14 +5158,14 @@ stories:
         label: Two certificates and a Post commander
   - id: post-offices
     group: service
-    title: Pat Day, Richard Mott and two lists of officers
+    title: Pat Day’s wartime letters and the friends he missed on Memorial Day
     chapter: post-commanders
     cover: day-salute
     frames:
       - id: post-offices
         time: July 1991 and July 1997
         heading: The installing officer becomes commander
-        text: "Look for Pat Day and Richard Mott. Day installed Mott in 1991 and served as service officer. In the second clipping Day is commander and Mott is chaplain. Jon Jindra is finance officer in both."
+        text: In 1991 Pat Day installed Richard Mott as commander. In 1997 Day took command and Mott served as chaplain. Jon Jindra was finance officer both times. Later he told a reporter about the friends he missed on Memorial Day.
         image: mott-1991
         paired: day-1997
         labels: [The 1991–92 officers, The 1997–98 officers]
@@ -4619,6 +5179,7 @@ stories:
         image: program-1992
         via: taddy92
         prompt: How did Pat and Alice stay in touch during the war?
+        aside: true
       - id: day-letters
         time: Flag Day · June 14, 2001
         heading: Letters several times a week
@@ -4650,12 +5211,12 @@ stories:
       - id: vietnam-medals
         time: Two Rivers · October 1968
         heading: A family gathered around a medal case
-        text: "Army Lt. Col. John Reeves presented Ed Brefczynski’s medals to his widow and children. From the left are Steven, 10, Gail, 8, Susan, 15, Marilyn and Lori, 12. The caption names the Bronze Star and Purple Heart."
+        text: Army Lt. Col. John Reeves presented Ed Brefczynski’s medals to his widow and children. From the left are Steven, 10, Gail, 8, Susan, 15, Marilyn and Lori, 12. The caption names the Bronze Star and Purple Heart.
         image: medals-family
         via: octmedals
         also: tworiversmen
         prompt: What did the children remember about Marilyn?
-        follow: [two-speakers, Gail’s speech ten years later]
+        follow: [two-speakers-gail, Gail’s speech ten years later]
       - id: vietnam-marilyn
         time: A family notice · November 2014
         heading: The Scrabble Queen
@@ -4671,18 +5232,19 @@ stories:
         label: The men on Panel 38E
   - id: milecki
     group: service
-    title: The red line through Michael Milecki’s name
+    title: Michael Milecki, from Washington Street to Troop 22
     chapter: milecki
     cover: milecki-may
     frames:
       - id: milecki
         time: Hoboken · May 10, 1918
         heading: A name crossed out
-        text: "Michael Milecki of Two Rivers appears on two lists of soldiers leaving for France. Look down the left margin of this one for 123. A red line runs almost the width of the sheet. Just above it you can still read 2024311."
+        text: Michael Milecki worked at Hamilton for thirty years and helped run Scout Troop 22. On this Army passenger list, look beside number 123. A red line runs through his entry, but you can still read 2024311.
         image: milecki-may
         via: caserta
         also: mileckinotice
         prompt: Where does that number appear again?
+        follow: [claytons-mike, Find Milecki on the Scout committee]
       - id: milecki-out
         time: July 26, 1918
         heading: At the very bottom

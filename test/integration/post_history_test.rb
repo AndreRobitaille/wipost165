@@ -8,6 +8,8 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     www.amlegionauxwi.org www.classreport.org www.dejamartin.com www.lamberteckert.com www.lakeshorefamilyfuneralhomes.com www.virtualwall.org www.wisconsinmaritime.org
     www.va.gov www.presidency.ucsb.edu doa.wi.gov www.govinfo.gov www.lesterlibrary.org wilegion.org
     manitowoccountywi.gov my.lwv.org www.mthorebhistory.org
+    archive.org guides.loc.gov ww2gp.org static1.squarespace.com www.legacy.com nara-1940-census.s3.us-east-2.amazonaws.com
+    www.wichmannfuneralhomes.com wisconsinhistory.org happeningnext.com
     archives.cotedor.fr catalog.archives.gov highlandscurrent.org www.tributearchive.com alumni.oswego.edu www.ancestry.com prologue.blogs.archives.gov
     content.mpl.org www.flickr.com img1.wsimg.com wilenet.widoj.gov wisal.org www.weather.gov
     arc.lib.montana.edu blogs.loc.gov www.archives.gov asset.library.wisc.edu www.wbay.com vvaveteran.org mccmeetings.blob.core.usgovcloudapi.net
@@ -74,7 +76,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "article a[href$='/ronald-gordon']"
     assert_select "#source-gordon-1964 .ph-transcription", text: /Ronald Gordon.*Director 4/m
     assert_equal "2026-12-31", PostHistory.find("last-bugle").updated
-    assert_equal "2026-12-28", PostHistory.find("early-years").updated
+    assert_equal "2026-12-31", PostHistory.find("early-years").updated
   end
 
   test "the Community House lineup links each identified player to evidence and keeps the absences clear" do
@@ -390,13 +392,14 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "#see-gonias .px-follow[href='#see-vietnam']"
     assert_select "#see-claytons .px-follow[href='#see-vietnam-armistice']"
     assert_select "#see-vietnam .px-action[href='#see-vietnam-panel']"
-    assert_select "#see-vietnam-panel .px-action[href='#see-vietnam-shedivy']"
-    assert_select "#see-vietnam-shedivy .px-action[href='#see-vietnam-armistice']"
+    assert_select "#see-vietnam-panel .px-action[href='#see-vietnam-armistice']"
+    assert_select "#see-vietnam-shedivy .px-action[href='#see-vietnam-inductees']"
     assert_select "#see-vietnam [data-open-record=vietnam-membership][data-region]"
     assert_select "#see-vietnam-armistice .px-body", text: /Squadron 165.*his own hope.*cease fire/
     assert_select "#see-vietnam-armistice .px-records", text: /1918.*Post sponsored his squadron.*color guard/m
-    assert_select "#see-vietnam-armistice .px-action[href='#see-vietnam-inductees']"
-    assert_select "#see-vietnam-inductees .px-action[href='#see-vietnam-memorial']"
+    assert_select "#see-vietnam-armistice .px-action[href='#see-vietnam-belz']"
+    assert_select "#see-vietnam-inductees .px-action[href='#see-wall-2019']"
+    assert_select "#see-vietnam-belz .px-action[href='#see-vietnam-memorial']"
     assert_select "#see-vietnam-armistice .px-follow[href='#see-postcard-address']"
     assert_select "#see-postcard-address .px-follow[href='#see-vietnam-armistice']"
   end
@@ -657,7 +660,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
       assert_equal story, PostHistory.find(story.slug)
       assert_select "main [id=?]", story.slug, count: 1
       assert_select "main article a[href=?]", history_story_path(story), count: 1
-      links = css_select("main article[id='#{story.slug}'] details a[data-open-record]")
+      links = css_select("main article[id='#{story.slug}'] .ph-references details a[data-open-record]")
       assert_equal story.references.map(&:id), links.pluck("data-open-record")
     end
   end
@@ -875,7 +878,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     assert_select "#see-boys-state .px-image[data-open-record=junior-rotarians]"
     assert_equal %w[koprowski-yearbook rocheleau-yearbook], css_select("#see-boys-state-reports .px-image").pluck("data-open-record")
     assert_select "#see-boys-state-reports .px-body", text: /June 29.*July 7/
-    assert_select "#see-boys-state-reports a[href='#see-youth-government']"
+    assert_select "[data-story=boys-state] .px-branches a[href='#see-youth-government']"
     assert_select "#see-youth-government .px-body", text: /Post 165 and Auxiliary Unit 165.*among the 107/
     assert_select "#see-youth-government figcaption a[href$='#page=8']"
   end
@@ -1100,8 +1103,11 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
     end
     assert_select "article", text: /six Gold Star mothers/i
     get history_explore_path(view: "index")
-    assert_select "#see-drill-fathers a.px-action[href='#see-drill-rain']"
-    assert_select "#see-drill-after-rain a.px-action[href='#see-drill-sons']"
+    assert_select "#see-drill-fathers a.px-action[href='#see-drill-sons']"
+    assert_select "#see-drill-rain a.px-action[href='#see-drill-after-rain']"
+    assert_select "[data-story=drill-handoff] .px-related a[href='#see-drill-rain']"
+    assert_select "#see-hamilton-firemen .px-action[href='#see-fire-station']"
+    assert_select "#see-armory-nursing .px-action", count: 0
     assert_select "#years-1954-drill .py-pair a[data-open-record=flag]"
     assert_select "#years-1954-rain .py-body", text: /smaller procession/
     assert_select "#years-1955-camp .py-body", text: /answer is to render service/

@@ -5,10 +5,14 @@ module HistoryReader
   LEAD = "walsh-field"
   FEATURED = {
     "corps-photo" => [ "See who’s in the drum and bugle corps photo", "Community House · About 1969" ],
-    "service-officer" => [ "One veteran helps another", "Two Rivers · 1946" ],
-    "wall-2019" => [ "The Wall That Heals comes to town", "Two Rivers · 2019" ]
+    "basketball" => [ "Earl Fronk scored two points. Why isn’t he in the picture?", "Community House · 1940" ],
+    "wall-2019" => [ "The flags along the route of The Wall That Heals", "Two Rivers · 2019" ]
   }.freeze
-  CARDS = (FEATURED.keys + (PostExploration::STORIES.pluck(:id) - FEATURED.keys - [ LEAD ])).freeze
+  # These photographs have direct links from the relevant stories and the full index.
+  INDEX_ONLY = %w[city-manager car-show youth-government].freeze
+  OPENING = (FEATURED.keys + %w[service-officer homecoming junior-auxiliary troop-22 peace-twice big-book
+    sports-show hamilton-firemen drill-handoff postcard memorial-drive hamilton milecki vietnam-medals march-of-dimes]).freeze
+  CARDS = (OPENING + (PostExploration::STORIES.pluck(:id) - OPENING - INDEX_ONLY - [ LEAD ])).freeze
 
   def self.cards(page)
     CARDS.slice((page - 1) * BATCH, BATCH) || []
@@ -56,7 +60,7 @@ module HistoryReader
       anchor["href"] = "#history/#{target}" if target
       anchor.css("img").each { |image| image["loading"] = "lazy" }
     end
-    { id: story.slug, title: story.title, intro: story.intro, year: story.year, share: HistoryItem.find("chapter-#{story.slug}").share,
+    { id: story.slug, title: story.title, intro: story.intro, year: story.year, timeline: story.timeline, share: HistoryItem.find("chapter-#{story.slug}").share,
       html: page.at_css("article").inner_html.strip,
       plain: page.text.squish, sources: story.references.map(&:id) }
   end
