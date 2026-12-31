@@ -108,7 +108,7 @@ class PostHistoryTest < ActionDispatch::IntegrationTest
 
     get history_story_path("robert-e-burns")
     assert_select "article p a[href='https://www.ancestry.com/search/collections/61174/records/2314652']"
-    assert_select "article p a[href=?]", history_item_path("source-history-signers")
+    assert_select "article p a[href=?]", history_path(anchor: "source-history-signers")
     assert_select "#source-burns-register .ph-transcription", text: /October 9, 1918.*eleven.*Hospital 17.*October 17, 1918/m
     assert_select "#source-burns-burial .ph-transcription", text: /Grave #58.*Dijon/m
     assert_select "#source-burns-return .ph-transcription", text: /Cold Spring.*Received at Destination.*5-25-21/m
